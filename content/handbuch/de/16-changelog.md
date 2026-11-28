@@ -6,10 +6,16 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste vollständige Fassung aller Seiten und Kernfunktionen.
 
-### 28. November 2026 – Akzente am Bild
+### 28. November 2026 – Akzente neu: fünf Formen am Abschnitt
 
 **Neu**
-- **Akzente für „Bild“ und „Bild mit Text“:** Die Gruppe **„Akzent“** gibt es jetzt auch an Bildern – ein Motiv auf einer Ecke, als Rahmen ums Bild oder über der oberen bzw. unteren Kante („Bild mit Text“: Ecken und Rahmen innerhalb der Bildfläche). Standard „Kein Akzent“ – bestehende Bilder bleiben unverändert. Siehe [Akzente](08-animation.md#akzente).
+- **Akzent am Abschnitt:** Die Gruppe **„Akzent“** jedes Abschnitts zeigt ein geometrisches Muster hinter dem Inhalt – **Wellen**, **Kreise**, **Linien**, **Topografie** oder **Dreiecke**, als Hintergrund oder am rechten bzw. linken Rand. Einstellbar sind Farbe (frei, mit leichten Abwandlungen oder „Einfarbig“), Intensität (Menge), Größe, Deckkraft und eine Animation beim Scrollen (Einblenden, Parallax, Bewegung der Elemente). Siehe [Akzente](08-animation.md#akzente).
+
+**Bitte prüfen**
+- **Entfernt:** die Gruppe „Akzent“ an Überschrift, Text, Button, Bild und „Bild mit Text“, die Blöcke **„Linien-Grafik“**, **„Linien-Animation“** und **„Freies Dekor“** sowie die Gruppe „Dekor“ des Abschnitts. Ziel: weniger Einstellungen, ein Ort für Akzente. Haben Sie diese genutzt, zeigen die Stellen kein Motiv mehr; markierte Wörter (`[[…]]`) zeigen wieder den Textmarker. Wählen Sie im betreffenden Abschnitt unter „Akzent“ eine Form.
+
+**Demo-Shops**
+- **Nordform:** Kreise am Rand beim Abo, Linien bei den Fakten. **Kessel & Blatt:** Topografie hinter der Ernte, Wellen bei den Werten. **OSTRA:** Kreise beim Nachfüll-Kreislauf, Wellen beim Newsletter.
 
 ### 27. November 2026 – Akzente
 
@@ -93,7 +99,7 @@ Erste vollständige Fassung aller Seiten und Kernfunktionen.
 ### 27. November 2026 – Linien-Motive
 
 **Neu**
-- **14 neue Linien-Motive** für „Linien-Grafik“, „Dekor“ und die Dekor-Ebene des Abschnitts: Kreis um ein Wort, Doppelte Unterstreichung, Zickzack-Linie, Funkeln (drei Sterne), Häkchen im Kreis, Lupe, Herz, Geschenk, Sprechblase, **Brief** (für Newsletter und Kontakt), Kalenderblatt mit Häkchen, Paket mit Bewegungslinien, Füllstand (die Linie im Glas steigt beim Zeichnen) und Uhr. Die Auswahl „Motiv“ ist jetzt nach Zweck geordnet: Hervorheben, Hinweisen, Stimmung, Kommunikation, Struktur, Abo und Nachfüllen. Siehe [Motive nach Zweck](08-animation.md#motive-nach-zweck).
+- **14 neue Linien-Motive** für „Linien-Grafik“, „Dekor“ und die Dekor-Ebene des Abschnitts: Kreis um ein Wort, Doppelte Unterstreichung, Zickzack-Linie, Funkeln (drei Sterne), Häkchen im Kreis, Lupe, Herz, Geschenk, Sprechblase, **Brief** (für Newsletter und Kontakt), Kalenderblatt mit Häkchen, Paket mit Bewegungslinien, Füllstand (die Linie im Glas steigt beim Zeichnen) und Uhr. Die Auswahl „Motiv“ ist jetzt nach Zweck geordnet: Hervorheben, Hinweisen, Stimmung, Kommunikation, Struktur, Abo und Nachfüllen. Siehe [Motive nach Zweck](08-animation.md#akzente).
 
 **Behoben**
 - **„Pfad mit Punkten“ mit „Punkt läuft entlang“:** Der Punkt lief am Ende etwas über den letzten Kreis hinaus; er bleibt jetzt genau in dessen Mitte stehen.
@@ -133,7 +139,7 @@ Editor-Erlebnis und Abwärtskompatibilität (unabhängiges Review vom 27. Novemb
 **Neu**
 - **Zähler-Leiste:** eigene Ausrichtung auch „Am Ende“.
 - **Laufband:** Geschwindigkeit „Schnell“ wie bei der Logo-Leiste.
-- **Dekor:** Mit „Nur Desktop“ oder „Nur Handy“ zeigt der Theme-Editor in der anderen Vorschau einen Hinweis statt nichts. Neuer Handbuch-Abschnitt [Block „Dekor“](08-animation.md#linien-grafik-und-dekor).
+- **Dekor:** Mit „Nur Desktop“ oder „Nur Handy“ zeigt der Theme-Editor in der anderen Vorschau einen Hinweis statt nichts. Neuer Handbuch-Abschnitt [Block „Dekor“](08-animation.md#akzente).
 - **Kachel-Hintergrund mit eigener Farbe:** Die Schrift in der Kachel wird automatisch Schwarz oder Weiß, je nachdem, was besser lesbar ist.
 
 **Geändert**
@@ -267,7 +273,7 @@ Rückmeldungen aus dem Theme-Editor (Runde W).
 - Theme-Einstellung **„Warenkorb nach dem Hinzufügen“**: Seitenleiste (wie bisher), Hinweis unter der Kopfzeile oder Warenkorbseite. Siehe [Warenkorb](07-cart-and-checkout.md#warenkorb-nach-dem-hinzufügen).
 - **„Proben in Produktlisten ausblenden“** (Standard an): Gratisproben erscheinen nicht mehr in Kollektionen, Suche und Empfehlungen.
 - Mengenregeln und Mengenpreise aus Shopify B2B auf der Produktseite und im Warenkorb.
-- Block **„Linien-Grafik“** und Gruppe **„Dekor“** im Abschnitt: 13 Linien-Motive, die beim Scrollen entstehen, mitlaufen, wandern, sich drehen oder einen Punkt entlangführen – ohne Layout-Sprung, bei „Bewegung reduzieren“ still. Siehe [Animation](08-animation.md#linien-grafik-und-dekor).
+- Block **„Linien-Grafik“** und Gruppe **„Dekor“** im Abschnitt: 13 Linien-Motive, die beim Scrollen entstehen, mitlaufen, wandern, sich drehen oder einen Punkt entlangführen – ohne Layout-Sprung, bei „Bewegung reduzieren“ still. Siehe [Animation](08-animation.md#akzente).
 
 **Verbessert**
 - Warenkorb: Änderungen treffen immer die richtige Position, auch wenn der Warenkorb in einem zweiten Tab geändert wurde. Nach „Zurück“ im Browser zeigt der Warenkorb den aktuellen Stand. Abo-Wechsel im Warenkorb nimmt einen Plan der gewählten Variante; Fehler erscheinen an der Position. Fehlermeldungen ohne Text von Shopify zeigen einen verständlichen Hinweis. Die Stufe „Kostenloser Versand“ entfällt, wenn nichts versendet wird (z. B. nur Gutscheine).

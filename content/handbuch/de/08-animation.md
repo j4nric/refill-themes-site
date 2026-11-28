@@ -70,36 +70,34 @@ Tipps:
 
 ## Akzente
 
-**„Überschrift“**, **„Text“**, **„Button“**, **„Bild“** und **„Bild mit Text“** haben eine Gruppe **„Akzent“**: ein fertig gestaltetes Linien-Motiv aus derselben Bibliothek wie Linien-Grafik und Dekor, ohne eigenen Block und ohne Positionieren von Hand. Standard ist **„Kein Akzent“** – dann ändert sich am Block nichts.
+Jeder **„Abschnitt“** hat eine Gruppe **„Akzent“**: ein ruhiges geometrisches Muster hinter dem Inhalt. Es gibt fünf Formen, und wenige Einstellungen genügen, damit es zu jedem Abschnitt passt. Standard ist **„Keine“** – dann ändert sich am Abschnitt nichts.
 
 | Einstellung | Wirkung |
 |---|---|
-| **„Motiv“** | Eines der 27 Motive (Liste unter [Motive nach Zweck](#motive-nach-zweck)). Für Überschrift und Text passen die Motive zum Hervorheben, für Buttons der Pfeil oder Funkeln. |
-| **„Position“** (Überschrift, Text) | **„Am markierten Wort“** (Standard): Setzen Sie ein Wort in doppelte eckige Klammern, z. B. `Nachfüllen statt [[wegwerfen]]`. „Kreis um ein Wort“ und „Rahmen-Ecken“ umschließen das Wort, „Schwung“, „Doppelte Unterstreichung“, „Zickzack“ und „Wellen“ stehen darunter, alle anderen Motive klein oben am Wortende. Das Motiv ersetzt dort den Textmarker. Bei mehreren Markierungen gilt die erste. Ohne Markierung steht der Akzent unter dem Text, im Theme-Editor mit dem Hinweis „Nur im Editor sichtbar“. Weitere Positionen: **„Unter dem Text“**, **„Über dem Text“** (beide nehmen etwas Platz ein), **„Links“**, **„Rechts“**, **„Ecke oben rechts“**, **„Ecke unten links“**, **„Hinter dem Text“** (für ruhige Motive wie Höhenlinien in „Schema: Linie“). |
-| **„Position“** (Bild) | **„Ecke oben rechts“** (Standard), **„Ecke oben links“**, **„Ecke unten rechts“**, **„Ecke unten links“**: das Motiv sitzt auf der Ecke und ragt halb über den Bildrand; **„Rahmen ums Bild“** (passt zu „Rahmen-Ecken“ und „Kreis um ein Wort“); **„Über der oberen Kante“** bzw. **„Über der unteren Kante“**: mittig, halb über dem Rand. Am Handy bleiben Ecken und Rahmen innerhalb des Bilds. |
-| **„Position“** (Bild mit Text) | Die vier Ecken und **„Rahmen ums Bild“**, immer innerhalb der Bildfläche (der Block schneidet am Rand ab). Das Motiv steht nie auf der Textfläche. |
-| **„Position“** (Button) | **„Zeigt auf den Button (links)“** (Standard) bzw. **„(rechts)“**: Pfeil neben dem Button; **„Über dem Button“**; **„Funkeln beim Hover“**: das Motiv erscheint nur, solange die Maus über dem Button steht oder er per Tastatur angesteuert ist. |
-| **„Größe“** | Klein, Mittel, Groß – im Verhältnis zur Schriftgröße des Blocks, also bei großen Überschriften größer als bei Fließtext; am Bild im Verhältnis zur Bildbreite. |
-| **„Farbe“** | Rollen des Farbschemas oder Markenfarben, Standard „Schema: Akzent“. |
-| **„Strichstärke“** | Fein, Mittel, Kräftig – wie bei der Linien-Grafik. |
-| **„Animation“** | **„Zeichnen“** (die Linie entsteht), **„Schweben“**, **„Pulsieren“**, **„Leicht wackeln“** oder **„Ohne“**. |
-| **„Abspielen“** | **„Einmal beim Sichtbarwerden“** (Standard; „Zeichnen“ wartet unsichtbar, bis der Akzent zur Hälfte im Fenster steht), **„Beim Überfahren mit der Maus“** oder **„Beim Laden (ca. 5 s)“** (wiederholt sich gut 4 Sekunden lang und bleibt dann stehen – so bleibt die Seite ohne Pause-Knopf barrierefrei; sparsam, höchstens einmal je Ansicht). Tipp: Kurze Markierungen von ein bis drei Wörtern wirken am besten; lange Markierungen brechen mit Akzent als Block um. |
+| **„Form“** | **„Wellen“**, **„Kreise“**, **„Linien“**, **„Topografie“** (Höhenlinien) oder **„Dreiecke“**. |
+| **„Position“** | **„Hintergrund“** (ganze Fläche), **„Rechts“** oder **„Links“** (Streifen am Rand, der zur Mitte hin ausblendet). Am Handy werden „Rechts“ und „Links“ zu einem leiseren Hintergrund mit halber Deckkraft. In Rechts-nach-links-Sprachen tauschen die Seiten. |
+| **„Farbe“** | Freie Farbe. Leer: gedämpfte Textfarbe des Farbschemas. Die Elemente erscheinen in drei Abwandlungen dieser Farbe – Grundfarbe, etwas heller, etwas dunkler. |
+| **„Einfarbig“** | Alle Elemente in genau der gewählten Farbe. |
+| **„Intensität“** | Stufe 1–5: Menge der Elemente (mehr Kreise, Linien, Dreiecke, Wellen bzw. Höhenlinien). Das Muster ist fest – es sieht bei jedem Besuch und im Editor gleich aus. |
+| **„Größe“** | 50–200 %: Größe der Elemente. Die Linien bleiben dabei gleich fein. |
+| **„Deckkraft“** | 5–100 % (Standard 30 %). Hinter Text eher niedrig lassen, damit er gut lesbar bleibt. |
+| **„Animieren“** | Aus (Standard): Das Muster steht still. An: **„Art der Animation“** – **„Einblenden“** (erscheint beim Hereinscrollen), **„Parallax“** (die Ebenen gleiten verschieden schnell) oder **„Bewegung der Elemente“** (treiben leicht quer und drehen sich). |
 | **„Am Handy zeigen“** | Aus: Der Akzent entfällt unter 750 px Fensterbreite. |
 
-- Akzente verschieben nichts, fangen keine Klicks ab und werden von Screenreadern übersprungen. „Unter dem Text“ und „Über dem Text“ halten ihren Platz von Anfang an frei; alle anderen Positionen liegen über bzw. hinter dem Block.
-- Bei „Bewegung reduzieren“ (System oder Bedienhilfen), ohne JavaScript und in erzwungenen Farben steht das Motiv fertig gezeichnet still; „Hinter dem Text“ entfällt bei „Hoher Kontrast“.
-- Am Handy rücken „Links“, „Rechts“ und die Pfeile an die obere Ecke des Textes bzw. Buttons, damit nichts über den Bildschirmrand ragt.
-- Anders als Linien-Grafik und Dekor bewegen sich Akzente nach Zeit, nicht beim Scrollen. Die Einstellungen unter „Theme-Einstellungen → Animation“ gelten auch hier nicht.
-- Im Theme-Editor spielt der Akzent beim Auswählen des Blocks noch einmal ab.
-- Auf Fotos: Achten Sie darauf, dass die gewählte Farbe auf dem Bild gut zu sehen ist (z. B. „Schema: Text“ auf hellen Bildern).
+- **Alle Bewegung hängt am Scrollen**, nichts läuft von selbst. Bei „Bewegung reduzieren“ (System oder [Bedienhilfen-Panel](13-accessibility.md#bedienhilfen-panel-optional)) steht das Muster still. Browser ohne Scroll-Animationen (Firefox, Safari vor Version 26) zeigen es ebenfalls still.
+- Der Akzent verschiebt nichts, fängt keine Klicks ab und wird von Screenreadern übersprungen. Bei „Hoher Kontrast“ und in erzwungenen Farben entfällt er.
+- Mit einem Hintergrundvideo liegt der Akzent über dem Video, beide hinter dem Inhalt.
+- Kacheln mit Text (z. B. Zähler-Leiste, Zeitleiste) können einen **„Kachel-Hintergrund“** bekommen, damit Text über dem Muster gut lesbar bleibt (siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#das-prinzip)).
+- Die Einstellungen unter „Theme-Einstellungen → Animation“ gelten hier nicht: Wer „Animieren“ einschaltet, hat die Bewegung bewusst gewählt.
 
-**Wann „Freies Dekor“?** Wenn ein Motiv frei im Abschnitt stehen soll (an x/y), eine eigene Grafik gebraucht wird oder sich das Motiv beim Scrollen bewegen soll. Für alles, was an einer Überschrift, einem Wort oder einem Button hängt, ist der Akzent einfacher.
+Tipp: Ein Akzent je Bildschirmhöhe genügt. Ruhige Formen (Topografie, Wellen) passen hinter Text, Kreise und Dreiecke eher an den Rand.
+
 ## Section „Durchblick“
 
 Ein Abschnitt wie ein Fenster in der Seite: Dahinter liegt ein Bild, ein Video, eine Farbe oder ein Muster. Beim Scrollen bleibt der Hintergrund stehen (oder läuft langsamer mit), die Seite gleitet darüber. Gut als ruhiger Brecher zwischen Produktabschnitten, z. B. für ein Stimmungsbild mit einem Satz und einem Button.
 
 1. **„Abschnitt hinzufügen“** → Kategorie **„Medien“** → **„Durchblick: Bild“** oder **„Durchblick: Muster“**.
-2. Inhalte fügen Sie als **„Platzierter Inhalt“** hinzu; darin wie in einer Gruppe **„Überschrift“**, **„Text“**, **„Button“**, **„Bild“** usw. Mehrere „Platzierte Inhalte“ stehen an verschiedenen Stellen im Fenster. Zusätzlich passt der Block **„Freies Dekor“** hinein (eigene x/y-Position, siehe [Block „Freies Dekor“](#block-freies-dekor)).
+2. Inhalte fügen Sie als **„Platzierter Inhalt“** hinzu; darin wie in einer Gruppe **„Überschrift“**, **„Text“**, **„Button“**, **„Bild“** usw. Mehrere „Platzierte Inhalte“ stehen an verschiedenen Stellen im Fenster.
 3. Abschnitt-Einstellungen:
 
 | Gruppe | Einstellung | Wirkung |
@@ -126,70 +124,6 @@ Tipps:
 - Der Effekt braucht kein JavaScript und funktioniert auch auf dem iPhone. Er hängt nicht am Schalter „Animationen aktivieren“; nur das Einblenden der Inhalte folgt den Theme-Einstellungen.
 - Im Theme-Editor umrahmt die Auswahl bei „Frei (x/y)“ die ganze Fensterfläche – der Inhalt selbst steht an seiner Position.
 
-## Linien-Grafik und Dekor
-
-Der Block **„Linien-Grafik“** und die Gruppe **„Dekor“** jedes Abschnitts zeigen dieselben Linien-Motive. Unter **„Beim Scrollen“** wählen Sie, was das Motiv tut, während es durch das Fenster läuft:
-
-| Einstellung | Wirkung |
-|---|---|
-| Zeichnen (Strich entsteht beim Scrollen) | Die Linie entsteht, bis das Motiv etwa die Mitte des Fensters erreicht; danach bleibt sie fertig stehen. |
-| Mitlaufen (Parallaxe) | Das Motiv verschiebt sich leicht gegen die Scrollrichtung. |
-| Welle (wandert seitlich) | Das Motiv wandert um eine Breite zur Seite; Wellen laufen dabei nahtlos weiter. |
-| Drehen | Das Motiv dreht sich um bis zu 40° in jede Richtung, in der Mitte steht es gerade. |
-| Punkt läuft entlang | Ein Punkt wandert auf der Linie vom Anfang zum Ende (z. B. Zeitleiste, Orbit). |
-| Ruhig (ohne Bewegung) | Keine Bewegung. |
-
-- Die Bewegung folgt nur dem Scrollen, nie der Zeit; nichts läuft von selbst.
-- Bei „Bewegung reduzieren“ (System oder Bedienhilfen) und ohne JavaScript steht das Motiv fertig gezeichnet still; der Punkt steht am Ende der Linie.
-- Aktuelle Browser (Chrome, Edge, Safari ab 26) bewegen die Motive ohne zusätzliches Skript. Andere Browser laden ein kleines Skript nach, das nur rechnet, solange ein Motiv sichtbar ist.
-- Die Einstellungen unter „Theme-Einstellungen → Animation“ gelten hier nicht: Wer ein Scroll-Verhalten wählt, hat die Bewegung bewusst eingeschaltet.
-
-### Welcher Block wofür
-
-Drei Blöcke und die [Akzente](#akzente) nutzen dieselben 27 Motive:
-
-- **„Linien-Grafik“** steht im Inhalt wie ein Bild (z. B. unter einer Überschrift oder zwischen Spalten) und nimmt Platz ein.
-- **„Freies Dekor“** (für Fortgeschrittene) liegt frei über oder hinter dem Bereich, in dem es steht, und verschiebt nichts – oder steht mit „Im Inhalt“ wie eine Linien-Grafik im Fluss. Es kann statt eines Motivs eine eigene Grafik zeigen.
-- **„Linien-Animation“** zeigt Wellenlinien, die beim Scrollen seitlich wandern (eigene Bewegung, keine Motivauswahl).
-
-Für ein Motiv hinter einem ganzen Abschnitt genügt die Gruppe **„Dekor“** des Abschnitts (siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#das-prinzip)).
-
-### Motive nach Zweck
-
-Die Auswahl „Motiv“ ist nach Zweck geordnet:
-
-| Zweck | Motive |
-|---|---|
-| Hervorheben | Kreis um ein Wort, Schwung, Doppelte Unterstreichung, Zickzack-Linie, Funkeln (drei Sterne), Rahmen-Ecken |
-| Hinweisen | Geschwungener Pfeil, Häkchen im Kreis, Lupe |
-| Stimmung | Herz, Geschenk, Wellen, Höhenlinien, Zweig, Dampf-Kringel, Tropfen mit Ringen, Orbit |
-| Kommunikation | Sprechblase, Brief (Umschlag) |
-| Struktur | Pfad mit Punkten, Verbindungslinie, Messlinien |
-| Abo und Nachfüllen | Kreislauf, Kalenderblatt mit Häkchen, Paket mit Bewegungslinien, Füllstand, Uhr |
-
-- **Brief** passt zu Newsletter-Anmeldung und Kontakt, z. B. als Linien-Grafik über dem Formular oder als [Akzent](#akzente) an der Überschrift; mit „Zeichnen“ entsteht erst der Umschlag, dann Klappe und Falze.
-- **Kreis um ein Wort**, **Doppelte Unterstreichung** und **Schwung** setzen Sie am einfachsten als [Akzent](#akzente) „Am markierten Wort“ an ein Wort der Überschrift.
-- **Füllstand:** Mit „Zeichnen“ steigt die Linie im Glas vom Boden auf ihre Höhe; mit „Punkt läuft entlang“ steigt ein Punkt wie eine Blase auf.
-
-### Block „Freies Dekor“
-
-Der Block **„Freies Dekor“** (Kategorie „Medien“, bis 27.11.2026 „Dekor“) setzt ein Linien-Motiv oder eine eigene Grafik in einen Abschnitt, eine Gruppe oder eine Spalte. Er ist rein schmückend: Screenreader überspringen ihn, und er fängt keine Klicks ab.
-
-| Einstellung | Wirkung |
-|---|---|
-| **„Motiv“** | Eines der Linien-Motive. Ausgeblendet, sobald eine eigene Grafik gewählt ist. |
-| **„Eigene Grafik“** | SVG oder PNG aus „Dateien“, ersetzt das Motiv. **„Grafik in der gewählten Farbe zeigen“** färbt sie in „Farbe“ ein (für einfarbige Grafiken mit transparentem Hintergrund). Strichstärke, Spiegeln und Wiederholungen wirken auf eigene Grafiken nicht und sind dann ausgeblendet; von den Bewegungen wirken nur „Mitlaufen“ und „Drehen“, die übrigen stehen still. |
-| **„Platzierung“** | **„Frei“**: Das Dekor liegt über oder hinter dem Bereich, in dem der Block steht (Abschnitt, Gruppe oder Spalte), und verschiebt nichts. Die Position setzen **„Waagerecht“** und **„Senkrecht“** in Prozent dieses Bereichs; was über den Rand ragt, wird abgeschnitten. **„Im Inhalt“**: Das Dekor nimmt Platz ein wie eine Linien-Grafik und steht zwischen den anderen Blöcken. |
-| **„Ebene“** | Nur bei „Frei“: **„Hinter dem Inhalt“** (Standard) oder **„Vor dem Inhalt“**. Vor dem Inhalt kann es Text überdecken – sparsam und mit geringer „Deckkraft“ einsetzen. |
-| **„Ausrichtung der Gruppe übernehmen“**, **„Ausrichtung“** | Nur bei „Im Inhalt“, wie unter [Gruppe und Spalten](03-sections-and-blocks.md#gruppe-und-spalten). |
-| **„Größe“**, **„Größe am Handy“** | Breite in Prozent des Bereichs. „Handy“ heißt hier: Fenster schmaler als 750 px, unabhängig von der Spaltenbreite. |
-| **„Drehung“** | −180° bis 180°. |
-| **„Anzeigen auf“** | „Allen Geräten“, „Nur Desktop“ (ab 750 px Fensterbreite) oder „Nur Handy“. Im Theme-Editor steht in der anderen Vorschau ein Hinweis „Nur im Editor sichtbar“ an der Stelle des Dekors, damit der Block auffindbar bleibt. |
-| **„Farbe“**, **„Strichstärke“**, **„Deckkraft“**, **„Spiegeln“**, **„Wiederholungen nebeneinander“** | Aussehen wie bei der Linien-Grafik; die Strichstärke frei in px. |
-| **„Beim Scrollen“**, **„Geschwindigkeit“** | Bewegung wie oben; bei „Bewegung reduzieren“ steht das Dekor still. |
-
-In erzwungenen Farben („Hoher Kontrast“) entfällt frei platziertes Dekor, weil es hinter oder über Text läge.
-
 ## Weitere Bewegung im Theme
 
 Diese Effekte stellen Sie dort ein, wo sie wirken. Auch für sie gilt „Bewegung reduzieren“.
@@ -202,7 +136,7 @@ Diese Effekte stellen Sie dort ein, wo sie wirken. Auch für sie gilt „Bewegun
 | Rollende Zahlen in der Datentafel | Block „Datentafel“ → „Zahlen beim ersten Sichtbarwerden einrollen“ |
 | Einträge der Zeitleiste nacheinander | Block „Zeitleiste“ → „Animationsgeschwindigkeit der Einträge“: „Schnell“, „Wie Theme-Einstellung“ (Standard, folgt „Geschwindigkeit der Textanimation“), „Langsam“, „Sehr langsam“ – Dauer und Abstand, mit denen Linie, Punkt und Text jedes Eintrags erscheinen. Erscheint mit Text-Animation „Überschriften + Akzent“ oder „Alle Texte“ |
 | Laufband | Block „Laufband“ (mit Pause-Button). Den Knopf zeigen Laufband und durchlaufende Logo-Leiste als Symbol (Standard) oder Text: Theme-Einstellungen → „Animation“ → „Laufband“ → „Schalter zum Anhalten“ |
-| Linien-Motive beim Scrollen | Block „Linien-Grafik“ und Abschnitt → „Dekor“, siehe oben |
+| Muster beim Scrollen | Abschnitt → „Akzent“ → „Animieren“, siehe [Akzente](#akzente) |
 | Hintergrundvideo (mit Pause-Knopf) | Abschnitt → „Hintergrund“ und Block „Bild mit Text“ → „Video statt Bild“, siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#das-prinzip) |
 
 Die Seitenübergänge haben eine Besonderheit: Klickt jemand auf eine Produktkarte, wandert das Produktbild in die Galerie der Produktseite, und die Kopfzeile bleibt stehen. Das gehört zum „Seitenübergang“ und entfällt mit „Kein Übergang“.

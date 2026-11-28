@@ -2,7 +2,7 @@
  "slug": "custom-section",
  "kind": "section",
  "source": "sections/custom-section.liquid",
- "source_sha1": "c45310cdfc48",
+ "source_sha1": "29c9975013ed",
  "accepts_blocks": true,
  "en": {
   "name": "Section",
@@ -72,179 +72,64 @@
    },
    {
     "type": "header",
-    "content": "Decoration"
-   },
-   {
-    "type": "paragraph",
-    "content": "Line motif behind the content. Does not shift the layout, does not catch clicks and is hidden from screen readers."
+    "content": "Accent"
    },
    {
     "type": "select",
-    "id": "decor_motif",
-    "label": "Motif",
+    "id": "accent_shape",
+    "label": "Shape",
     "default": "none",
     "options": [
      {
       "value": "none",
       "label": "None"
-     },
-     {
-      "value": "circle_mark",
-      "label": "Circle around a word"
-     },
-     {
-      "value": "swash",
-      "label": "Swash (underline)"
-     },
-     {
-      "value": "double_underline",
-      "label": "Double underline"
-     },
-     {
-      "value": "zigzag",
-      "label": "Zigzag line"
-     },
-     {
-      "value": "sparkle",
-      "label": "Sparkle (three stars)"
-     },
-     {
-      "value": "corners",
-      "label": "Frame corners"
-     },
-     {
-      "value": "arrow",
-      "label": "Curved arrow"
-     },
-     {
-      "value": "check",
-      "label": "Check mark in a circle"
-     },
-     {
-      "value": "magnifier",
-      "label": "Magnifying glass"
-     },
-     {
-      "value": "heart",
-      "label": "Heart"
-     },
-     {
-      "value": "gift",
-      "label": "Gift (box with bow)"
      },
      {
       "value": "waves",
       "label": "Waves"
      },
      {
-      "value": "contours",
-      "label": "Contour lines"
+      "value": "circles",
+      "label": "Circles"
      },
      {
-      "value": "branch",
-      "label": "Branch with leaf veins"
+      "value": "lines",
+      "label": "Lines"
      },
      {
-      "value": "steam",
-      "label": "Steam curls"
+      "value": "topography",
+      "label": "Topography"
      },
      {
-      "value": "drops",
-      "label": "Drop with ripples"
-     },
-     {
-      "value": "orbit",
-      "label": "Orbit"
-     },
-     {
-      "value": "speech",
-      "label": "Speech bubble"
-     },
-     {
-      "value": "letter",
-      "label": "Letter (envelope)"
-     },
-     {
-      "value": "path_dots",
-      "label": "Path with dots"
-     },
-     {
-      "value": "connector",
-      "label": "Connector line"
-     },
-     {
-      "value": "scale",
-      "label": "Measuring scale"
-     },
-     {
-      "value": "cycle",
-      "label": "Cycle (arrow ring)"
-     },
-     {
-      "value": "calendar",
-      "label": "Calendar page with check mark"
-     },
-     {
-      "value": "parcel",
-      "label": "Parcel with motion lines"
-     },
-     {
-      "value": "fill_level",
-      "label": "Fill level (jar filling up)"
-     },
-     {
-      "value": "clock",
-      "label": "Clock"
+      "value": "triangles",
+      "label": "Triangles"
      }
     ]
    },
    {
     "type": "select",
-    "id": "decor_position",
+    "id": "accent_position",
     "label": "Position",
-    "default": "top_end",
+    "info": "Right and left fade out toward the center. On phones they become a quieter background. In right-to-left languages the sides swap.",
+    "default": "background",
     "options": [
      {
       "value": "background",
-      "label": "Background (full area)"
+      "label": "Background"
      },
      {
-      "value": "top_end",
-      "label": "Top right corner"
+      "value": "end",
+      "label": "Right"
      },
      {
-      "value": "top_start",
-      "label": "Top left corner"
-     },
-     {
-      "value": "bottom_end",
-      "label": "Bottom right corner"
-     },
-     {
-      "value": "bottom_start",
-      "label": "Bottom left corner"
-     },
-     {
-      "value": "edge_start",
-      "label": "Left edge"
-     },
-     {
-      "value": "edge_end",
-      "label": "Right edge"
-     },
-     {
-      "value": "heading",
-      "label": "Behind the heading (top)"
-     },
-     {
-      "value": "transition",
-      "label": "Transition to the next section (bottom edge)"
+      "value": "start",
+      "label": "Left"
      }
     ],
     "visible_if": [
      {
-      "setting": "decor_motif",
-      "label": "Motif",
+      "setting": "accent_shape",
+      "label": "Shape",
       "op": "is_not",
       "value": "None"
      }
@@ -252,8 +137,54 @@
     "hidden_by_default": true,
     "hidden_by": [
      {
-      "setting": "decor_motif",
-      "label": "Motif",
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "accent_color",
+    "label": "Color",
+    "info": "Empty: the color scheme’s muted text color. With several elements, they appear in slightly lighter and darker variations of this color.",
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "accent_mono",
+    "label": "Single color",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
       "op": "is_not",
       "value": "None"
      }
@@ -261,18 +192,70 @@
    },
    {
     "type": "range",
-    "id": "decor_size",
+    "id": "accent_intensity",
+    "label": "Intensity",
+    "default": 3,
+    "min": 1,
+    "max": 5,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "accent_size",
     "label": "Size",
-    "info": "Width of the motif relative to the section. Not used for “Background”.",
-    "default": 40,
-    "min": 10,
+    "default": 100,
+    "min": 50,
+    "max": 200,
+    "step": 10,
+    "unit": "%",
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "accent_opacity",
+    "label": "Opacity",
+    "default": 30,
+    "min": 5,
     "max": 100,
     "step": 5,
     "unit": "%",
     "visible_if": [
      {
-      "setting": "decor_motif",
-      "label": "Motif",
+      "setting": "accent_shape",
+      "label": "Shape",
       "op": "is_not",
       "value": "None"
      }
@@ -280,8 +263,31 @@
     "hidden_by_default": true,
     "hidden_by": [
      {
-      "setting": "decor_motif",
-      "label": "Motif",
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "accent_animation",
+    "label": "Animate",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is_not",
+      "value": "None"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
       "op": "is_not",
       "value": "None"
      }
@@ -289,78 +295,57 @@
    },
    {
     "type": "select",
-    "id": "decor_color",
-    "label": "Color",
-    "default": "rule",
+    "id": "accent_motion",
+    "label": "Animation style",
+    "info": "Everything moves as you scroll, never on its own. With “Reduce motion” the pattern stays still.",
+    "default": "fade",
     "options": [
      {
-      "value": "scheme",
-      "label": "Scheme: text"
+      "value": "fade",
+      "label": "Fade in"
      },
      {
-      "value": "ink_soft",
-      "label": "Scheme: secondary text"
+      "value": "parallax",
+      "label": "Parallax"
      },
      {
-      "value": "rule",
-      "label": "Scheme: line"
-     },
-     {
-      "value": "signal",
-      "label": "Scheme: accent"
-     },
-     {
-      "value": "accent_1",
-      "label": "Brand color: accent 1"
-     },
-     {
-      "value": "accent_2",
-      "label": "Brand color: accent 2"
-     },
-     {
-      "value": "sale",
-      "label": "Brand color: promotion / sale"
-     },
-     {
-      "value": "highlight",
-      "label": "Brand color: highlight"
-     },
-     {
-      "value": "success",
-      "label": "Brand color: success / seal"
+      "value": "move",
+      "label": "Moving elements"
      }
     ],
     "visible_if": [
      {
-      "setting": "decor_motif",
-      "label": "Motif",
+      "setting": "accent_shape",
+      "label": "Shape",
       "op": "is_not",
       "value": "None"
+     },
+     "and",
+     {
+      "setting": "accent_animation",
+      "label": "Animate",
+      "op": "on"
      }
     ],
     "hidden_by_default": true,
     "hidden_by": [
      {
-      "setting": "decor_motif",
-      "label": "Motif",
+      "setting": "accent_shape",
+      "label": "Shape",
       "op": "is_not",
       "value": "None"
      }
     ]
    },
    {
-    "type": "range",
-    "id": "decor_opacity",
-    "label": "Opacity",
-    "default": 100,
-    "min": 10,
-    "max": 100,
-    "step": 10,
-    "unit": "%",
+    "type": "checkbox",
+    "id": "accent_mobile",
+    "label": "Show on phones",
+    "default": true,
     "visible_if": [
      {
-      "setting": "decor_motif",
-      "label": "Motif",
+      "setting": "accent_shape",
+      "label": "Shape",
       "op": "is_not",
       "value": "None"
      }
@@ -368,135 +353,8 @@
     "hidden_by_default": true,
     "hidden_by": [
      {
-      "setting": "decor_motif",
-      "label": "Motif",
-      "op": "is_not",
-      "value": "None"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "decor_behavior",
-    "label": "On scroll",
-    "default": "draw",
-    "options": [
-     {
-      "value": "draw",
-      "label": "Draw (line appears as you scroll)"
-     },
-     {
-      "value": "drift",
-      "label": "Drift (parallax)"
-     },
-     {
-      "value": "wave",
-      "label": "Wave (moves sideways)"
-     },
-     {
-      "value": "rotate",
-      "label": "Rotate"
-     },
-     {
-      "value": "travel",
-      "label": "Dot travels along"
-     },
-     {
-      "value": "still",
-      "label": "Still (no motion)"
-     }
-    ],
-    "visible_if": [
-     {
-      "setting": "decor_motif",
-      "label": "Motif",
-      "op": "is_not",
-      "value": "None"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "decor_motif",
-      "label": "Motif",
-      "op": "is_not",
-      "value": "None"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "decor_stroke",
-    "label": "Line weight",
-    "default": "fine",
-    "options": [
-     {
-      "value": "fine",
-      "label": "Fine"
-     },
-     {
-      "value": "medium",
-      "label": "Medium"
-     },
-     {
-      "value": "heavy",
-      "label": "Bold"
-     }
-    ],
-    "visible_if": [
-     {
-      "setting": "decor_motif",
-      "label": "Motif",
-      "op": "is_not",
-      "value": "None"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "decor_motif",
-      "label": "Motif",
-      "op": "is_not",
-      "value": "None"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "decor_flip",
-    "label": "Mirror",
-    "default": "none",
-    "options": [
-     {
-      "value": "none",
-      "label": "None"
-     },
-     {
-      "value": "horizontal",
-      "label": "Horizontal"
-     },
-     {
-      "value": "vertical",
-      "label": "Vertical"
-     },
-     {
-      "value": "both",
-      "label": "Both"
-     }
-    ],
-    "visible_if": [
-     {
-      "setting": "decor_motif",
-      "label": "Motif",
-      "op": "is_not",
-      "value": "None"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "decor_motif",
-      "label": "Motif",
+      "setting": "accent_shape",
+      "label": "Shape",
       "op": "is_not",
       "value": "None"
      }
@@ -694,433 +552,291 @@
    },
    {
     "type": "header",
-    "content": "Dekor"
-   },
-   {
-    "type": "paragraph",
-    "content": "Linien-Motiv hinter dem Inhalt. Verschiebt nichts, fängt keine Klicks ab und ist für Screenreader unsichtbar."
+    "content": "Akzent"
    },
    {
     "type": "select",
-    "id": "decor_motif",
-    "label": "Motiv",
+    "id": "accent_shape",
+    "label": "Form",
     "default": "none",
     "options": [
      {
       "value": "none",
-      "label": "Keins"
-     },
-     {
-      "value": "circle_mark",
-      "label": "Kreis um ein Wort"
-     },
-     {
-      "value": "swash",
-      "label": "Schwung (Unterstreichung)"
-     },
-     {
-      "value": "double_underline",
-      "label": "Doppelte Unterstreichung"
-     },
-     {
-      "value": "zigzag",
-      "label": "Zickzack-Linie"
-     },
-     {
-      "value": "sparkle",
-      "label": "Funkeln (drei Sterne)"
-     },
-     {
-      "value": "corners",
-      "label": "Rahmen-Ecken"
-     },
-     {
-      "value": "arrow",
-      "label": "Geschwungener Pfeil"
-     },
-     {
-      "value": "check",
-      "label": "Häkchen im Kreis"
-     },
-     {
-      "value": "magnifier",
-      "label": "Lupe"
-     },
-     {
-      "value": "heart",
-      "label": "Herz"
-     },
-     {
-      "value": "gift",
-      "label": "Geschenk (Paket mit Schleife)"
+      "label": "Keine"
      },
      {
       "value": "waves",
       "label": "Wellen"
      },
      {
-      "value": "contours",
-      "label": "Höhenlinien"
+      "value": "circles",
+      "label": "Kreise"
      },
      {
-      "value": "branch",
-      "label": "Zweig mit Blattadern"
+      "value": "lines",
+      "label": "Linien"
      },
      {
-      "value": "steam",
-      "label": "Dampf-Kringel"
+      "value": "topography",
+      "label": "Topografie"
      },
      {
-      "value": "drops",
-      "label": "Tropfen mit Ringen"
-     },
-     {
-      "value": "orbit",
-      "label": "Orbit"
-     },
-     {
-      "value": "speech",
-      "label": "Sprechblase"
-     },
-     {
-      "value": "letter",
-      "label": "Brief (Umschlag)"
-     },
-     {
-      "value": "path_dots",
-      "label": "Pfad mit Punkten"
-     },
-     {
-      "value": "connector",
-      "label": "Verbindungslinie"
-     },
-     {
-      "value": "scale",
-      "label": "Messlinien (Skala)"
-     },
-     {
-      "value": "cycle",
-      "label": "Kreislauf (Pfeilring)"
-     },
-     {
-      "value": "calendar",
-      "label": "Kalenderblatt mit Häkchen"
-     },
-     {
-      "value": "parcel",
-      "label": "Paket mit Bewegungslinien"
-     },
-     {
-      "value": "fill_level",
-      "label": "Füllstand (Glas, das sich füllt)"
-     },
-     {
-      "value": "clock",
-      "label": "Uhr"
+      "value": "triangles",
+      "label": "Dreiecke"
      }
     ]
    },
    {
     "type": "select",
-    "id": "decor_position",
+    "id": "accent_position",
     "label": "Position",
-    "default": "top_end",
+    "info": "Rechts und links blenden zur Mitte hin aus. Am Handy werden sie zu einem leiseren Hintergrund. In Rechts-nach-links-Sprachen tauschen die Seiten.",
+    "default": "background",
     "options": [
      {
       "value": "background",
-      "label": "Hintergrund (ganze Fläche)"
+      "label": "Hintergrund"
      },
      {
-      "value": "top_end",
-      "label": "Ecke oben rechts"
+      "value": "end",
+      "label": "Rechts"
      },
      {
-      "value": "top_start",
-      "label": "Ecke oben links"
-     },
-     {
-      "value": "bottom_end",
-      "label": "Ecke unten rechts"
-     },
-     {
-      "value": "bottom_start",
-      "label": "Ecke unten links"
-     },
-     {
-      "value": "edge_start",
-      "label": "Rand links"
-     },
-     {
-      "value": "edge_end",
-      "label": "Rand rechts"
-     },
-     {
-      "value": "heading",
-      "label": "Hinter der Überschrift (oben)"
-     },
-     {
-      "value": "transition",
-      "label": "Übergang zum nächsten Abschnitt (Unterkante)"
+      "value": "start",
+      "label": "Links"
      }
     ],
     "visible_if": [
      {
-      "setting": "decor_motif",
-      "label": "Motiv",
+      "setting": "accent_shape",
+      "label": "Form",
       "op": "is_not",
-      "value": "Keins"
+      "value": "Keine"
      }
     ],
     "hidden_by_default": true,
     "hidden_by": [
      {
-      "setting": "decor_motif",
-      "label": "Motiv",
+      "setting": "accent_shape",
+      "label": "Form",
       "op": "is_not",
-      "value": "Keins"
+      "value": "Keine"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "accent_color",
+    "label": "Farbe",
+    "info": "Leer: gedämpfte Textfarbe des Farbschemas. Bei mehreren Elementen erscheinen sie in leicht helleren und dunkleren Abwandlungen dieser Farbe.",
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "accent_mono",
+    "label": "Einfarbig",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
      }
     ]
    },
    {
     "type": "range",
-    "id": "decor_size",
+    "id": "accent_intensity",
+    "label": "Intensität",
+    "default": 3,
+    "min": 1,
+    "max": 5,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "accent_size",
     "label": "Größe",
-    "info": "Breite des Motivs im Verhältnis zum Abschnitt. Gilt nicht für „Hintergrund“.",
-    "default": 40,
-    "min": 10,
+    "default": 100,
+    "min": 50,
+    "max": 200,
+    "step": 10,
+    "unit": "%",
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "accent_opacity",
+    "label": "Deckkraft",
+    "default": 30,
+    "min": 5,
     "max": 100,
     "step": 5,
     "unit": "%",
     "visible_if": [
      {
-      "setting": "decor_motif",
-      "label": "Motiv",
+      "setting": "accent_shape",
+      "label": "Form",
       "op": "is_not",
-      "value": "Keins"
+      "value": "Keine"
      }
     ],
     "hidden_by_default": true,
     "hidden_by": [
      {
-      "setting": "decor_motif",
-      "label": "Motiv",
+      "setting": "accent_shape",
+      "label": "Form",
       "op": "is_not",
-      "value": "Keins"
+      "value": "Keine"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "accent_animation",
+    "label": "Animieren",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is_not",
+      "value": "Keine"
      }
     ]
    },
    {
     "type": "select",
-    "id": "decor_color",
-    "label": "Farbe",
-    "default": "rule",
+    "id": "accent_motion",
+    "label": "Art der Animation",
+    "info": "Alles bewegt sich beim Scrollen, nicht von selbst. Bei „Bewegung reduzieren“ steht das Muster still.",
+    "default": "fade",
     "options": [
      {
-      "value": "scheme",
-      "label": "Schema: Text"
+      "value": "fade",
+      "label": "Einblenden"
      },
      {
-      "value": "ink_soft",
-      "label": "Schema: Sekundärtext"
+      "value": "parallax",
+      "label": "Parallax"
      },
      {
-      "value": "rule",
-      "label": "Schema: Linie"
-     },
-     {
-      "value": "signal",
-      "label": "Schema: Akzent"
-     },
-     {
-      "value": "accent_1",
-      "label": "Markenfarbe: Akzent 1"
-     },
-     {
-      "value": "accent_2",
-      "label": "Markenfarbe: Akzent 2"
-     },
-     {
-      "value": "sale",
-      "label": "Markenfarbe: Aktion / Sale"
-     },
-     {
-      "value": "highlight",
-      "label": "Markenfarbe: Hervorhebung"
-     },
-     {
-      "value": "success",
-      "label": "Markenfarbe: Erfolg / Siegel"
+      "value": "move",
+      "label": "Bewegung der Elemente"
      }
     ],
     "visible_if": [
      {
-      "setting": "decor_motif",
-      "label": "Motiv",
+      "setting": "accent_shape",
+      "label": "Form",
       "op": "is_not",
-      "value": "Keins"
+      "value": "Keine"
+     },
+     "and",
+     {
+      "setting": "accent_animation",
+      "label": "Animieren",
+      "op": "on"
      }
     ],
     "hidden_by_default": true,
     "hidden_by": [
      {
-      "setting": "decor_motif",
-      "label": "Motiv",
+      "setting": "accent_shape",
+      "label": "Form",
       "op": "is_not",
-      "value": "Keins"
+      "value": "Keine"
      }
     ]
    },
    {
-    "type": "range",
-    "id": "decor_opacity",
-    "label": "Deckkraft",
-    "default": 100,
-    "min": 10,
-    "max": 100,
-    "step": 10,
-    "unit": "%",
+    "type": "checkbox",
+    "id": "accent_mobile",
+    "label": "Am Handy zeigen",
+    "default": true,
     "visible_if": [
      {
-      "setting": "decor_motif",
-      "label": "Motiv",
+      "setting": "accent_shape",
+      "label": "Form",
       "op": "is_not",
-      "value": "Keins"
+      "value": "Keine"
      }
     ],
     "hidden_by_default": true,
     "hidden_by": [
      {
-      "setting": "decor_motif",
-      "label": "Motiv",
+      "setting": "accent_shape",
+      "label": "Form",
       "op": "is_not",
-      "value": "Keins"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "decor_behavior",
-    "label": "Beim Scrollen",
-    "default": "draw",
-    "options": [
-     {
-      "value": "draw",
-      "label": "Zeichnen (Strich entsteht beim Scrollen)"
-     },
-     {
-      "value": "drift",
-      "label": "Mitlaufen (Parallaxe)"
-     },
-     {
-      "value": "wave",
-      "label": "Welle (wandert seitlich)"
-     },
-     {
-      "value": "rotate",
-      "label": "Drehen"
-     },
-     {
-      "value": "travel",
-      "label": "Punkt läuft entlang"
-     },
-     {
-      "value": "still",
-      "label": "Ruhig (ohne Bewegung)"
-     }
-    ],
-    "visible_if": [
-     {
-      "setting": "decor_motif",
-      "label": "Motiv",
-      "op": "is_not",
-      "value": "Keins"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "decor_motif",
-      "label": "Motiv",
-      "op": "is_not",
-      "value": "Keins"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "decor_stroke",
-    "label": "Strichstärke",
-    "default": "fine",
-    "options": [
-     {
-      "value": "fine",
-      "label": "Fein"
-     },
-     {
-      "value": "medium",
-      "label": "Mittel"
-     },
-     {
-      "value": "heavy",
-      "label": "Kräftig"
-     }
-    ],
-    "visible_if": [
-     {
-      "setting": "decor_motif",
-      "label": "Motiv",
-      "op": "is_not",
-      "value": "Keins"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "decor_motif",
-      "label": "Motiv",
-      "op": "is_not",
-      "value": "Keins"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "decor_flip",
-    "label": "Spiegeln",
-    "default": "none",
-    "options": [
-     {
-      "value": "none",
-      "label": "Nicht spiegeln"
-     },
-     {
-      "value": "horizontal",
-      "label": "Waagerecht"
-     },
-     {
-      "value": "vertical",
-      "label": "Senkrecht"
-     },
-     {
-      "value": "both",
-      "label": "Beides"
-     }
-    ],
-    "visible_if": [
-     {
-      "setting": "decor_motif",
-      "label": "Motiv",
-      "op": "is_not",
-      "value": "Keins"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "decor_motif",
-      "label": "Motiv",
-      "op": "is_not",
-      "value": "Keins"
+      "value": "Keine"
      }
     ]
    },

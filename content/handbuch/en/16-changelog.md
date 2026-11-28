@@ -6,10 +6,16 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First complete version of all pages and core features.
 
-### November 28, 2026 – accents on images
+### November 28, 2026 – new accents: five shapes on the section
 
 **New**
-- **Accents for “Image” and “Image with text”:** the **“Accent”** group is now available on images too – a motif on a corner, as a frame around the image or across the top or bottom edge (“Image with text”: corners and frame inside the image area). Default “No accent” – existing images stay unchanged. See [Accents](08-animation.md#accents).
+- **Accent on the section:** every section’s **“Accent”** group shows a geometric pattern behind the content – **waves**, **circles**, **lines**, **topography** or **triangles**, as the background or at the right or left edge. You can set the color (any color, with subtle variations or “Single color”), intensity (amount), size, opacity and an animation on scroll (fade in, parallax, moving elements). See [Accents](08-animation.md#accents).
+
+**Please check**
+- **Removed:** the “Accent” group on heading, text, button, image and “Image with text”, the **“Line art”**, **“Line animation”** and **“Free decoration”** blocks, and the section’s “Decoration” group. Goal: fewer settings, one place for accents. If you used them, those spots no longer show a motif; marked words (`[[…]]`) show the text highlight again. Choose a shape under “Accent” in the section in question.
+
+**Demo stores**
+- **Nordform:** circles at the edge of the subscription section, lines by the facts. **Kessel & Blatt:** topography behind the harvest, waves by the values. **OSTRA:** circles by the refill cycle, waves by the newsletter.
 
 ### November 27, 2026 – accents
 
@@ -93,7 +99,7 @@ First complete version of all pages and core features.
 ### November 27, 2026 – line motifs
 
 **New**
-- **14 new line motifs** for “Line art”, “Decoration” and the section’s decoration layer: Circle around a word, Double underline, Zigzag line, Sparkle (three stars), Check mark in a circle, Magnifying glass, Heart, Gift, Speech bubble, **Letter** (for newsletter and contact), Calendar page with check mark, Parcel with motion lines, Fill level (the line in the jar rises while drawing) and Clock. The “Motif” list is now ordered by purpose: highlight, point out, mood, communication, structure, subscription and refills. See [Motifs by purpose](08-animation.md#motifs-by-purpose).
+- **14 new line motifs** for “Line art”, “Decoration” and the section’s decoration layer: Circle around a word, Double underline, Zigzag line, Sparkle (three stars), Check mark in a circle, Magnifying glass, Heart, Gift, Speech bubble, **Letter** (for newsletter and contact), Calendar page with check mark, Parcel with motion lines, Fill level (the line in the jar rises while drawing) and Clock. The “Motif” list is now ordered by purpose: highlight, point out, mood, communication, structure, subscription and refills. See [Motifs by purpose](08-animation.md#accents).
 
 **Fixed**
 - **“Path with dots” with “Dot travels along”:** at the end the dot moved slightly past the last circle; it now stops exactly in its center.
@@ -133,7 +139,7 @@ Editor experience and backward compatibility (independent review of November 27)
 **New**
 - **Counter bar:** own alignment can also be “End”.
 - **Scrolling text:** speed “Fast”, as in the logo list.
-- **Decoration:** with “Desktop only” or “Mobile only”, the theme editor shows a note in the other preview instead of nothing. New manual section [“Decoration” block](08-animation.md#line-art-and-decoration).
+- **Decoration:** with “Desktop only” or “Mobile only”, the theme editor shows a note in the other preview instead of nothing. New manual section [“Decoration” block](08-animation.md#accents).
 - **Tile background with a custom color:** the text in the tile automatically turns black or white, whichever is easier to read.
 
 **Changed**
@@ -267,7 +273,7 @@ Feedback from the theme editor (round W).
 - Theme setting **“Cart after adding”**: drawer (as before), notification below the header or cart page. See [Cart](07-cart-and-checkout.md#cart-after-adding).
 - **“Hide samples in product lists”** (on by default): free samples no longer appear in collections, search and recommendations.
 - Quantity rules and volume pricing from Shopify B2B on the product page and in the cart.
-- **“Line art”** block and **“Decoration”** group in the section: 13 line motifs that draw, drift, move sideways, rotate or lead a dot along as you scroll – without layout shift, still with reduced motion. See [Animation](08-animation.md#line-art-and-decoration).
+- **“Line art”** block and **“Decoration”** group in the section: 13 line motifs that draw, drift, move sideways, rotate or lead a dot along as you scroll – without layout shift, still with reduced motion. See [Animation](08-animation.md#accents).
 
 **Improved**
 - Cart: changes always hit the right line, even if the cart was changed in a second tab. After “Back” in the browser the cart shows the current state. Switching to a subscription in the cart uses a plan of the selected variant; errors appear at the line. Errors without a message from Shopify show a clear notice. The “Free shipping” tier is skipped when nothing ships (e.g. gift cards only).

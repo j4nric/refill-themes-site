@@ -2,7 +2,7 @@
  "slug": "window",
  "kind": "section",
  "source": "sections/window.liquid",
- "source_sha1": "0d0ad5fb2101",
+ "source_sha1": "bf18d9f3e689",
  "accepts_blocks": true,
  "en": {
   "name": "Window view",
@@ -985,7 +985,7 @@
    "slug": "_window-item",
    "kind": "block",
    "source": "blocks/_window-item.liquid",
-   "source_sha1": "08ea2ef48cad",
+   "source_sha1": "3b55c9110293",
    "accepts_blocks": true,
    "en": {
     "name": "Placed content",
