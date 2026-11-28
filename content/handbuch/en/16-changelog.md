@@ -6,6 +6,11 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First complete version of all pages and core features.
 
+### November 28, 2026 – accents on images
+
+**New**
+- **Accents for “Image” and “Image with text”:** the **“Accent”** group is now available on images too – a motif on a corner, as a frame around the image or across the top or bottom edge (“Image with text”: corners and frame inside the image area). Default “No accent” – existing images stay unchanged. See [Accents](08-animation.md#accents).
+
 ### November 27, 2026 – accents
 
 **New**

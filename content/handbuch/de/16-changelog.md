@@ -6,6 +6,11 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste vollständige Fassung aller Seiten und Kernfunktionen.
 
+### 28. November 2026 – Akzente am Bild
+
+**Neu**
+- **Akzente für „Bild“ und „Bild mit Text“:** Die Gruppe **„Akzent“** gibt es jetzt auch an Bildern – ein Motiv auf einer Ecke, als Rahmen ums Bild oder über der oberen bzw. unteren Kante („Bild mit Text“: Ecken und Rahmen innerhalb der Bildfläche). Standard „Kein Akzent“ – bestehende Bilder bleiben unverändert. Siehe [Akzente](08-animation.md#akzente).
+
 ### 27. November 2026 – Akzente
 
 **Neu**

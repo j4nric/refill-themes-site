@@ -70,14 +70,16 @@ Tips:
 
 ## Accents
 
-**“Heading”**, **“Text”** and **“Button”** have an **“Accent”** group: a ready-made line motif from the same library as line art and decoration, without a separate block and without positioning by hand. The default is **“No accent”** – the block stays exactly as before.
+**“Heading”**, **“Text”**, **“Button”**, **“Image”** and **“Image with text”** have an **“Accent”** group: a ready-made line motif from the same library as line art and decoration, without a separate block and without positioning by hand. The default is **“No accent”** – the block stays exactly as before.
 
 | Setting | Effect |
 |---|---|
 | **“Motif”** | One of the 27 motifs (list under [Motifs by purpose](#motifs-by-purpose)). For headings and text, the highlight motifs work best; for buttons, the arrow or sparkle. |
 | **“Position”** (heading, text) | **“At the marked word”** (default): put a word in double square brackets, e.g. `Refill instead of [[buying new]]`. “Circle around a word” and “Frame corners” enclose the word; “Swash”, “Double underline”, “Zigzag” and “Waves” sit underneath; all other motifs sit small at the top of the word’s end. The motif replaces the text marker there. With several marked words, the first one counts. Without a marked word the accent sits below the text, with an “Only visible in the editor” note in the theme editor. Other positions: **“Below the text”**, **“Above the text”** (both take up a little space), **“Left”**, **“Right”**, **“Top right corner”**, **“Bottom left corner”**, **“Behind the text”** (for calm motifs such as contour lines in “Scheme: rule”). |
+| **“Position”** (image) | **“Top right corner”** (default), **“Top left corner”**, **“Bottom right corner”**, **“Bottom left corner”**: the motif sits on the corner and reaches halfway past the image edge; **“Frame around the image”** (suits “Frame corners” and “Circle around a word”); **“Across the top edge”** or **“Across the bottom edge”**: centered, halfway over the edge. On phones, corners and the frame stay inside the image. |
+| **“Position”** (image with text) | The four corners and **“Frame around the image”**, always inside the image area (the block clips at its edge). The motif never sits on the text panel. |
 | **“Position”** (button) | **“Points at the button (left)”** (default) or **“(right)”**: an arrow next to the button; **“Above the button”**; **“Sparkle on hover”**: the motif only appears while the pointer is over the button or it has keyboard focus. |
-| **“Size”** | Small, Medium, Large – relative to the block’s font size, so larger on big headings than on body text. |
+| **“Size”** | Small, Medium, Large – relative to the block’s font size, so larger on big headings than on body text; on images relative to the image width. |
 | **“Color”** | Color scheme roles or brand colors, default “Scheme: accent”. |
 | **“Stroke weight”** | Fine, Medium, Bold – as for line art. |
 | **“Animation”** | **“Draw”** (the line appears), **“Float”**, **“Pulse”**, **“Wiggle gently”** or **“None”**. |
@@ -89,6 +91,7 @@ Tips:
 - On phones, “Left”, “Right” and the arrows move to the top corner of the text or button so nothing sticks out past the screen edge.
 - Unlike line art and decoration, accents move over time, not on scroll. The settings under “Theme settings → Animation” don’t apply here either.
 - In the theme editor the accent plays again when you select the block.
+- On photos, make sure the chosen color stands out against the image (e.g. “Scheme: text” on light images).
 
 **When to use “Free decoration”?** When a motif should sit freely in the section (at x/y), you need your own graphic, or the motif should move as you scroll. For anything attached to a heading, a word or a button, the accent is simpler.
 ## “Window view” section

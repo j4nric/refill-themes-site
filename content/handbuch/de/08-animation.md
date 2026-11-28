@@ -70,14 +70,16 @@ Tipps:
 
 ## Akzente
 
-**„Überschrift“**, **„Text“** und **„Button“** haben eine Gruppe **„Akzent“**: ein fertig gestaltetes Linien-Motiv aus derselben Bibliothek wie Linien-Grafik und Dekor, ohne eigenen Block und ohne Positionieren von Hand. Standard ist **„Kein Akzent“** – dann ändert sich am Block nichts.
+**„Überschrift“**, **„Text“**, **„Button“**, **„Bild“** und **„Bild mit Text“** haben eine Gruppe **„Akzent“**: ein fertig gestaltetes Linien-Motiv aus derselben Bibliothek wie Linien-Grafik und Dekor, ohne eigenen Block und ohne Positionieren von Hand. Standard ist **„Kein Akzent“** – dann ändert sich am Block nichts.
 
 | Einstellung | Wirkung |
 |---|---|
 | **„Motiv“** | Eines der 27 Motive (Liste unter [Motive nach Zweck](#motive-nach-zweck)). Für Überschrift und Text passen die Motive zum Hervorheben, für Buttons der Pfeil oder Funkeln. |
 | **„Position“** (Überschrift, Text) | **„Am markierten Wort“** (Standard): Setzen Sie ein Wort in doppelte eckige Klammern, z. B. `Nachfüllen statt [[wegwerfen]]`. „Kreis um ein Wort“ und „Rahmen-Ecken“ umschließen das Wort, „Schwung“, „Doppelte Unterstreichung“, „Zickzack“ und „Wellen“ stehen darunter, alle anderen Motive klein oben am Wortende. Das Motiv ersetzt dort den Textmarker. Bei mehreren Markierungen gilt die erste. Ohne Markierung steht der Akzent unter dem Text, im Theme-Editor mit dem Hinweis „Nur im Editor sichtbar“. Weitere Positionen: **„Unter dem Text“**, **„Über dem Text“** (beide nehmen etwas Platz ein), **„Links“**, **„Rechts“**, **„Ecke oben rechts“**, **„Ecke unten links“**, **„Hinter dem Text“** (für ruhige Motive wie Höhenlinien in „Schema: Linie“). |
+| **„Position“** (Bild) | **„Ecke oben rechts“** (Standard), **„Ecke oben links“**, **„Ecke unten rechts“**, **„Ecke unten links“**: das Motiv sitzt auf der Ecke und ragt halb über den Bildrand; **„Rahmen ums Bild“** (passt zu „Rahmen-Ecken“ und „Kreis um ein Wort“); **„Über der oberen Kante“** bzw. **„Über der unteren Kante“**: mittig, halb über dem Rand. Am Handy bleiben Ecken und Rahmen innerhalb des Bilds. |
+| **„Position“** (Bild mit Text) | Die vier Ecken und **„Rahmen ums Bild“**, immer innerhalb der Bildfläche (der Block schneidet am Rand ab). Das Motiv steht nie auf der Textfläche. |
 | **„Position“** (Button) | **„Zeigt auf den Button (links)“** (Standard) bzw. **„(rechts)“**: Pfeil neben dem Button; **„Über dem Button“**; **„Funkeln beim Hover“**: das Motiv erscheint nur, solange die Maus über dem Button steht oder er per Tastatur angesteuert ist. |
-| **„Größe“** | Klein, Mittel, Groß – im Verhältnis zur Schriftgröße des Blocks, also bei großen Überschriften größer als bei Fließtext. |
+| **„Größe“** | Klein, Mittel, Groß – im Verhältnis zur Schriftgröße des Blocks, also bei großen Überschriften größer als bei Fließtext; am Bild im Verhältnis zur Bildbreite. |
 | **„Farbe“** | Rollen des Farbschemas oder Markenfarben, Standard „Schema: Akzent“. |
 | **„Strichstärke“** | Fein, Mittel, Kräftig – wie bei der Linien-Grafik. |
 | **„Animation“** | **„Zeichnen“** (die Linie entsteht), **„Schweben“**, **„Pulsieren“**, **„Leicht wackeln“** oder **„Ohne“**. |
@@ -89,6 +91,7 @@ Tipps:
 - Am Handy rücken „Links“, „Rechts“ und die Pfeile an die obere Ecke des Textes bzw. Buttons, damit nichts über den Bildschirmrand ragt.
 - Anders als Linien-Grafik und Dekor bewegen sich Akzente nach Zeit, nicht beim Scrollen. Die Einstellungen unter „Theme-Einstellungen → Animation“ gelten auch hier nicht.
 - Im Theme-Editor spielt der Akzent beim Auswählen des Blocks noch einmal ab.
+- Auf Fotos: Achten Sie darauf, dass die gewählte Farbe auf dem Bild gut zu sehen ist (z. B. „Schema: Text“ auf hellen Bildern).
 
 **Wann „Freies Dekor“?** Wenn ein Motiv frei im Abschnitt stehen soll (an x/y), eine eigene Grafik gebraucht wird oder sich das Motiv beim Scrollen bewegen soll. Für alles, was an einer Überschrift, einem Wort oder einem Button hängt, ist der Akzent einfacher.
 ## Section „Durchblick“
