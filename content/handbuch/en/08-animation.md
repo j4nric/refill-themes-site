@@ -75,6 +75,7 @@ Every **“Section”** has an **“Accent”** group: a calm geometric pattern 
 | Setting | Effect |
 |---|---|
 | **“Shape”** | **“Waves”**, **“Circles”**, **“Lines”**, **“Topography”** (contour lines) or **“Triangles”**. |
+| **“Style”** | Circles and triangles only: **“Outline”** (default) or **“Filled”** – the shapes then become solid areas in the color. Filled shapes look stronger; choose a lower opacity. |
 | **“Position”** | **“Background”** (the whole area), **“Right”** or **“Left”** (a strip at the edge that fades out toward the center). On phones, “Right” and “Left” become a quieter background at half opacity. In right-to-left languages the sides swap. |
 | **“Color”** | Any color. Empty: the color scheme’s muted text color. The elements appear in three variations of this color – the base color, slightly lighter and slightly darker. |
 | **“Single color”** | All elements in exactly the chosen color. |

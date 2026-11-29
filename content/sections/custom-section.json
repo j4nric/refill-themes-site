@@ -2,7 +2,7 @@
  "slug": "custom-section",
  "kind": "section",
  "source": "sections/custom-section.liquid",
- "source_sha1": "29c9975013ed",
+ "source_sha1": "574335313681",
  "accepts_blocks": true,
  "en": {
   "name": "Section",
@@ -103,6 +103,53 @@
      {
       "value": "triangles",
       "label": "Triangles"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "accent_style",
+    "label": "Style",
+    "default": "outline",
+    "options": [
+     {
+      "value": "outline",
+      "label": "Outline"
+     },
+     {
+      "value": "filled",
+      "label": "Filled"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is",
+      "value": "Circles"
+     },
+     "or",
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is",
+      "value": "Triangles"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is",
+      "value": "Circles"
+     },
+     "or",
+     {
+      "setting": "accent_shape",
+      "label": "Shape",
+      "op": "is",
+      "value": "Triangles"
      }
     ]
    },
@@ -583,6 +630,53 @@
      {
       "value": "triangles",
       "label": "Dreiecke"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "accent_style",
+    "label": "Stil",
+    "default": "outline",
+    "options": [
+     {
+      "value": "outline",
+      "label": "Linie"
+     },
+     {
+      "value": "filled",
+      "label": "Gefüllt"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is",
+      "value": "Kreise"
+     },
+     "or",
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is",
+      "value": "Dreiecke"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is",
+      "value": "Kreise"
+     },
+     "or",
+     {
+      "setting": "accent_shape",
+      "label": "Form",
+      "op": "is",
+      "value": "Dreiecke"
      }
     ]
    },

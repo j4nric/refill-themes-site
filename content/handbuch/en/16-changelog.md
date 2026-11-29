@@ -6,6 +6,11 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First complete version of all pages and core features.
 
+### November 29, 2026 – filled accents
+
+**New**
+- **“Style” for circles and triangles:** under “Accent”, circles and triangles can now appear **“Filled”** instead of as outlines – as solid areas in the chosen color (with subtle variations or “Single color”). The default stays “Outline”. See [Accents](08-animation.md#accents).
+
 ### November 28, 2026 – new accents: five shapes on the section
 
 **New**

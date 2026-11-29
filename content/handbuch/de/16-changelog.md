@@ -6,6 +6,11 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste vollständige Fassung aller Seiten und Kernfunktionen.
 
+### 29. November 2026 – Gefüllte Akzente
+
+**Neu**
+- **„Stil“ für Kreise und Dreiecke:** Unter „Akzent“ können Kreise und Dreiecke jetzt **„Gefüllt“** statt als Linie erscheinen – als Flächen in der gewählten Farbe (mit leichten Abwandlungen oder „Einfarbig“). Standard bleibt „Linie“. Siehe [Akzente](08-animation.md#akzente).
+
 ### 28. November 2026 – Akzente neu: fünf Formen am Abschnitt
 
 **Neu**

@@ -75,6 +75,7 @@ Jeder **„Abschnitt“** hat eine Gruppe **„Akzent“**: ein ruhiges geometri
 | Einstellung | Wirkung |
 |---|---|
 | **„Form“** | **„Wellen“**, **„Kreise“**, **„Linien“**, **„Topografie“** (Höhenlinien) oder **„Dreiecke“**. |
+| **„Stil“** | Nur bei Kreisen und Dreiecken: **„Linie“** (Standard) oder **„Gefüllt“** – die Formen sind dann Flächen in der Farbe. Gefüllte Formen wirken kräftiger; die Deckkraft eher niedriger wählen. |
 | **„Position“** | **„Hintergrund“** (ganze Fläche), **„Rechts“** oder **„Links“** (Streifen am Rand, der zur Mitte hin ausblendet). Am Handy werden „Rechts“ und „Links“ zu einem leiseren Hintergrund mit halber Deckkraft. In Rechts-nach-links-Sprachen tauschen die Seiten. |
 | **„Farbe“** | Freie Farbe. Leer: gedämpfte Textfarbe des Farbschemas. Die Elemente erscheinen in drei Abwandlungen dieser Farbe – Grundfarbe, etwas heller, etwas dunkler. |
 | **„Einfarbig“** | Alle Elemente in genau der gewählten Farbe. |
