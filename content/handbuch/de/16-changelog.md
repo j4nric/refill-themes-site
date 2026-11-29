@@ -11,6 +11,9 @@ Erste vollständige Fassung aller Seiten und Kernfunktionen.
 **Neu**
 - **„Stil“ für Kreise und Dreiecke:** Unter „Akzent“ können Kreise und Dreiecke jetzt **„Gefüllt“** statt als Linie erscheinen – als Flächen in der gewählten Farbe (mit leichten Abwandlungen oder „Einfarbig“). Standard bleibt „Linie“. Siehe [Akzente](08-animation.md#akzente).
 
+**Geändert**
+- **Neue Installationen:** In allen drei Stilvarianten ist **„Vergleichen“ auf Produktkarten** jetzt eingeschaltet (wie in den Demo-Shops). Bestehende Shops bleiben unverändert.
+
 **Behoben**
 - **Produktzeilen** (Set, „Häufig zusammen gekauft“, „Shop the look“, Schnellbestellung, „Erneut bestellen“): Der Produktname ist mindestens 24 px hoch, damit er sich auf Touch-Geräten sicher antippen lässt und nicht an die Variantenauswahl stößt (WCAG 2.5.8). Die Zeilen werden dadurch 2 px höher.
 

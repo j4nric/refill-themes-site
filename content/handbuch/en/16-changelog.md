@@ -11,6 +11,9 @@ First complete version of all pages and core features.
 **New**
 - **“Style” for circles and triangles:** under “Accent”, circles and triangles can now appear **“Filled”** instead of as outlines – as solid areas in the chosen color (with subtle variations or “Single color”). The default stays “Outline”. See [Accents](08-animation.md#accents).
 
+**Changed**
+- **New installs:** all three presets now have **“Compare” on product cards** switched on (as in the demo stores). Existing stores stay unchanged.
+
 **Fixed**
 - **Product rows** (bundle, “Pairs well with”, “Shop the look”, quick order, “Order again”): the product name is at least 24 px tall so it is easy to tap on touch devices and doesn’t touch the variant picker (WCAG 2.5.8). The rows are 2 px taller as a result.
 

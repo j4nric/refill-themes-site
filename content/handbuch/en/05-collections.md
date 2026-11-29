@@ -182,7 +182,7 @@ The “Search” template contains **“Search: header”** and **“Search: res
 
 Customers put two to four products side by side: price, unit price, price per day or serving, data table values, any metafields, profile, rating, availability, subscription and “Add to cart”.
 
-1. **Turn on the “Compare” checkbox:** Theme settings → **“Product data”** → **“‘Compare’ checkbox on product cards”** (off by default). On the product page, add the **“Compare checkbox”** block, e.g. below the buy buttons. In individual blocks with product cards you can turn the checkbox off with **“Show ‘Compare’ checkbox”** (see [Product cards](#product-cards)).
+1. **Turn on the “Compare” checkbox:** Theme settings → **“Product data”** → **“‘Compare’ checkbox on product cards”** (on in all three presets, otherwise off). On the product page, add the **“Compare checkbox”** block, e.g. below the buy buttons. In individual blocks with product cards you can turn the checkbox off with **“Show ‘Compare’ checkbox”** (see [Product cards](#product-cards)).
 2. **Design the comparison view:** Theme editor → Templates → Search → **compare**. The **“Product comparison”** block contains the rows as blocks (**“Comparison row”**): choose the content, the label is optional. “Price per day or serving” uses the serving metafields from Theme settings → “Product data” (only for products with one price).
 3. **“Compare” page (optional):** Create a page with the **compare** template. It shows the current selection with a “Compare” button and your **“Suggested comparisons”**: one comparison per line in the format “Title | handle-a, handle-b, handle-c” (2–4 product handles). The suggestions are links and work without JavaScript. The page works well in the menu.
 
