@@ -11,17 +11,19 @@ So ist die Vorlage `product` im Stil Refill bestückt (von oben nach unten in de
 | Block | Kurz | Mehr dazu |
 |---|---|---|
 | Produktbilder | Galerie links | [Galerie](#produktbilder) |
-| Produkttitel, Bewertungssterne, Preis | Kopf der Kaufspalte | [unten](#titel-und-preis) |
-| Kennzahlen | Portion, Preis pro Tag, Reichweite | [Produktdaten](09-product-data.md) |
-| Variantenauswahl, Kaufoptionen, Kauf-Buttons | Auswahl und Kauf | [unten](#variantenauswahl), [Abo](10-subscriptions.md) |
+| Produkttitel mit Etikett-Zeile (Produkttyp · Bewertung) | Kopf der Kaufspalte | [unten](#titel-und-preis) |
+| Kennzahlen | Portion, Reichweite, Preis pro Tag | [Produktdaten](09-product-data.md) |
+| Variantenauswahl, Kaufoptionen mit Füllbalken, Preis (nur Hinweise), Kauf-Buttons | Auswahl und Kauf | [unten](#variantenauswahl), [Abo](10-subscriptions.md) |
 | Lieferdatum, Abholung im Geschäft | Lieferung | [unten](#lieferdatum) |
-| Häufig zusammen gekauft | Ergänzungen | [unten](#häufig-zusammen-gekauft) |
-| Profil-Skalen | Eigenschaften als Skala (Geschmack, Textur …) | [Produktdaten](09-product-data.md#profil-skalen) |
+| Info-Popup, Profil-Skalen, Rechner | Anwendung | siehe Info-Popup unten |
 | Siegel & Zertifikate, Vorteilsliste (USPs) | Vertrauen | [unten](#vorteilsliste-usps) |
 | Produktbeschreibung, Metafeld-Inhalt, Pflichtangaben, Produktsicherheit | aufklappbare Angaben | [unten](#metafeld-inhalt), [Pflichtangaben](11-compliance.md) |
-| Fixierte Kaufleiste | beim Scrollen | – |
+| Häufig zusammen gekauft | Ergänzungen („Passt gut dazu“) | [unten](#häufig-zusammen-gekauft) |
+| Fixierte Kaufleiste | am Handy ab dem ersten Scrollen | [unten](#fixierte-kaufleiste) |
 
-Darunter folgen die Abschnitte „Datentafel und Inhaltsstoffe“, „Routine mit Produkten“, Produktempfehlungen und „Zuletzt angesehen“. „Produktempfehlungen“ hat wie jeder Abschnitt „Farbschema“, „Abstand oben und unten“, „Breite“ und „Linie über dem Abschnitt“. Mortar und Pumice ergänzen ein Info-Popup und eine andere Galerie, siehe [Stile](02-presets.md).
+Die Reihenfolge folgt dem Stil „Etikett“: Am Handy stehen Titel, Kennzahlen, Packungsgröße, Kaufart mit Füllbalken und der Kaufknopf direkt unter der Galerie; Anwendung, Vertrauen und die aufklappbaren Angaben folgen danach. Am Desktop steht die Galerie links (etwas breiter, sie bleibt beim Scrollen stehen), die Kaufspalte rechts.
+
+Darunter folgen die Abschnitte „Datentafel und Inhaltsstoffe“, „Routine mit Produkten“, Produktempfehlungen und „Zuletzt angesehen“. „Produktempfehlungen“ hat wie jeder Abschnitt „Farbschema“ (Standard „Karton“, Schema 2: eine ruhige Fläche, die die Empfehlungen vom Kaufbereich absetzt), „Abstand oben und unten“, „Breite“ und „Linie über dem Abschnitt“. Die Überschriften von „Produktempfehlungen“ und „Zuletzt angesehen“ stehen groß als Abschnittstitel; für „Zuletzt angesehen“ wählen Sie „Karton“ im Farbschema des Abschnitts, in dem der Block steht. Mortar und Pumice ergänzen ein Info-Popup und eine andere Galerie, siehe [Stile](02-presets.md).
 
 Aufklappbare Blöcke, die direkt untereinander stehen (Beschreibung, Metafeld-Inhalt, Pflichtangaben, Produktsicherheit), teilen sich eine Trennlinie und wirken wie ein gemeinsamer Stapel.
 
@@ -41,7 +43,7 @@ Block **„Produktbilder“** → **„Anordnung auf großen Bildschirmen“**:
 
 Beim **Slider** erscheinen zwei weitere Einstellungen: **„Vorschaubilder“** („Unten“, „Oben“, „Links“, „Rechts“ oder „Keine (Punkte oder Zähler)“) und – nur bei „Keine“ – **„Position anzeigen als“** („Zähler (1 / 4)“ oder „Punkte“). Vorschaubilder links oder rechts stehen am Handy unten. Hat ein Produkt nur ein Bild, entfallen die Vorschaubilder.
 
-**„Seitenverhältnis“**: 1 : 1 oder 4 : 5. Am Handy ist die Galerie immer eine Wischleiste mit Zähler bzw. Vorschaubildern. Videos, YouTube/Vimeo und 3D-Modelle stehen in derselben Galerie; auf Handys mit AR erscheint „In deinem Raum ansehen“.
+**„Seitenverhältnis“**: 1 : 1 oder 4 : 5. Für den Stil „Etikett“ empfehlen wir 1 : 1: Dann stehen am Handy Titel und Kennzahlen noch im ersten Bildschirm. Am Handy ist die Galerie immer eine Wischleiste mit Zähler („1 / 5“ unten rechts) bzw. Vorschaubildern. Produkte stehen unten auf der Bildfläche; Vorschaubilder haben einen dünnen Rahmen, das aktuelle einen doppelt so starken. Videos, YouTube/Vimeo und 3D-Modelle stehen in derselben Galerie; auf Handys mit AR erscheint „In deinem Raum ansehen“.
 
 ### Variantenbild
 
@@ -64,9 +66,9 @@ Das Vollbild lädt Bilder in der Auflösung, die der Bildschirm braucht. Bei „
 
 ## Titel und Preis
 
-**„Produkttitel“**: **„Marke anzeigen“** mit **„Position der Marke“** (über oder unter dem Titel) und **„Marke verlinken“** (Seite mit allen Produkten der Marke). **„Unterzeile anzeigen“** erscheint, sobald unter Theme-Einstellungen → „Produktdaten“ ein **„Metafeld: Unterzeile“** eingetragen ist.
+**„Produkttitel“**: **„Etikett-Zeile anzeigen“** mit **„Position der Marke“** (über oder unter dem Titel), **„Text der Etikett-Zeile“** („Marke“ oder „Produkttyp“) und **„Marke verlinken“** (Seite mit allen Produkten der Marke). **„Bewertung in der Etikett-Zeile anzeigen“** setzt Sterne und Zahl in dieselbe Zeile („Pflanzenextrakte · ★ 4,5 (73)“); in den Vorlagen ist das an, der eigene Block „Bewertungssterne“ entfällt dort. Der Titel steht in der Überschriften-Schrift, am Handy 44 px. **„Unterzeile anzeigen“** erscheint, sobald unter Theme-Einstellungen → „Produktdaten“ ein **„Metafeld: Unterzeile“** eingetragen ist.
 
-**„Preis“**: **„Hinweis zu Steuern und Versand anzeigen“**, **„Shop Pay Ratenzahlung anzeigen“** (erscheint nur, wenn Ratenzahlung im Shop aktiv ist) und **„Farbe des Streichpreises“** (leer = Sekundärtext des Farbschemas).
+**„Preis“**: **„Bei Abo-Produkten nur Hinweise zeigen“** (in den Vorlagen an): Bietet die gewählte Variante ein Abo an, steht der Preis in jeder Kaufart-Zeile und im Kaufknopf; der Block zeigt dann nur den Hinweis zu Steuern und Versand. Bei Produkten ohne Abo steht der Preis groß in der Überschriften-Schrift. Dazu **„Hinweis zu Steuern und Versand anzeigen“**, **„Shop Pay Ratenzahlung anzeigen“** (erscheint nur, wenn Ratenzahlung im Shop aktiv ist) und **„Farbe des Streichpreises“** (leer = Sekundärtext des Farbschemas).
 
 ### Bewertungssterne
 
@@ -101,11 +103,13 @@ Block **„Variantenauswahl“**:
 
 **Farbfelder** kommen aus Shopify: Wählen Sie beim Produkt eine Produktkategorie mit einem Attribut wie „Farbe“ und verbinden Sie die Option mit diesem Kategorie-Metafeld; jeder Wert bekommt dort eine Farbe oder ein Bild.
 
-Kaufoptionen (Einmalkauf oder Abo) beschreibt [Abo](10-subscriptions.md). Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**), **„Benachrichtigung bei Verfügbarkeit anbieten“** und unter **„Erweitert“** das Metafeld für den Vorbestell-Termin ein.
+Die Packungsgröße steht als gleich breite Felder (zwei je Zeile am Handy), die gewählte in Tinte; Farbfelder sind 36 px groß und eckig. Kaufoptionen (Einmalkauf oder Abo, mit Füllbalken) beschreibt [Abo](10-subscriptions.md).
+
+**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 17,91 €“, Stückpreis); in schmalen Spalten steht der Preis unter dem Text. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**), **„Benachrichtigung bei Verfügbarkeit anbieten“** und unter **„Erweitert“** das Metafeld für den Vorbestell-Termin ein.
 
 ## Lieferdatum
 
-Der Block **„Lieferdatum“** zeigt eine Zeile wie „Voraussichtlich geliefert bis Mi., 25.11.“, an Versandtagen vor dem Bestellschluss ergänzt um „bei Bestellung bis 14 Uhr“. Das Datum rechnet der Browser in der Zeitzone des Shops.
+Der Block **„Lieferdatum“** zeigt eine Zeile in der Daten-Schrift (ohne Symbol) wie „Voraussichtlich geliefert bis Mi., 25.11.“, an Versandtagen vor dem Bestellschluss ergänzt um „bei Bestellung bis 14 Uhr“. Das Datum rechnet der Browser in der Zeitzone des Shops.
 
 | Gruppe | Einstellung | Bedeutung |
 |---|---|---|
@@ -118,11 +122,15 @@ Der Block **„Lieferdatum“** zeigt eine Zeile wie „Voraussichtlich geliefer
 
 **Lieferzeit je Produkt:** Legen Sie das Produkt-Metafeld `custom.delivery_days` (Einzeiliger Text) an und tragen Sie die Werktage ein, z. B. `3` oder `3-5`.
 
-Bei ausverkauften Varianten und bei Vorbestellungen blendet sich die Zeile aus. Ohne JavaScript steht dort „Lieferzeit: 1–2 Werktage nach Versand“. Die Lieferzeitleiste des Abos nutzt dasselbe Datum für „Bei dir“, siehe [Abo](10-subscriptions.md#4-lieferzeitleiste).
+Bei ausverkauften Varianten und bei Vorbestellungen blendet sich die Zeile aus. Ohne JavaScript steht dort „Lieferzeit: 1–2 Werktage nach Versand“. Der Füllbalken der Kaufoptionen nutzt dasselbe Datum für „Bei dir“, siehe [Abo](10-subscriptions.md#4-lieferzeitleiste).
+
+## Fixierte Kaufleiste
+
+Der Block **„Fixierte Kaufleiste“** erscheint am Handy ab dem ersten Scrollen und bleibt, solange der eigentliche Kaufknopf nicht zu sehen ist; ganz oben und solange der Kaufknopf im Bild ist, ist sie verborgen. Links stehen Kaufart (Variante und Abo-Plan bzw. „Einmalkauf“) und Preis, rechts der Knopf. Sie hält Abstand zur Home-Leiste des iPhones. **„Auch auf großen Bildschirmen“** zeigt sie zusätzlich am Desktop. Ohne JavaScript bleibt sie aus.
 
 ## Häufig zusammen gekauft
 
-Der Block **„Häufig zusammen gekauft“** (Kategorie „Produkt: Kauf“) zeigt das Produkt der Seite mit bis zu drei Ergänzungen. Jede Zeile hat ein Kontrollkästchen, Bild und Titel (beide verlinkt), darunter die Varianten als Schalter in einer Zeile (ab drei Optionen eine Auswahlliste, ohne Wahl der Variantenname) und darunter Preis und Grundpreis – alle Zeilen gleich hoch wie im [Set](07-cart-and-checkout.md#set-zusammenstellen); darunter stehen der Gesamtpreis und **„Alle hinzufügen“** bzw. **„Auswahl hinzufügen“**. Ein Klick legt alles mit einem Schritt in den Warenkorb, der sich danach öffnet.
+Der Block **„Häufig zusammen gekauft“** (Kategorie „Produkt: Kauf“) zeigt das Produkt der Seite mit bis zu drei Ergänzungen. Jede Zeile hat ein quadratisches Kästchen (gewählt: gefüllt), Bild und Titel (beide verlinkt), darunter die Varianten als Schalter in einer Zeile (ab drei Optionen eine Auswahlliste, ohne Wahl der Variantenname) und darunter Preis und Grundpreis – alle Zeilen gleich hoch wie im [Set](07-cart-and-checkout.md#set-zusammenstellen). Der Gesamtpreis steht groß in einer Zelle in der Leitfarbe (auf einer Produktseite mit Kaufoptionen auf Karton, siehe unten) – neben der Liste, wenn der Platz reicht, sonst darunter – zusammen mit **„Alle hinzufügen“** bzw. **„Auswahl hinzufügen“**. Auf dem Farbschema „Etikett“ (Schema 5) ist die Zelle weiß. Ein Klick legt alles mit einem Schritt in den Warenkorb, der sich danach öffnet.
 
 | Einstellung | Wirkung |
 |---|---|
@@ -147,15 +155,15 @@ Das Produkt der Seite folgt der gewählten Variante und Kaufoption (Einmalkauf o
 
 Der Block **„Routine mit Produkten“** (Kategorie „Produkte & Kollektionen“) zeigt Schritte mit verknüpften Produkten und legt alle mit einem Klick in den Warenkorb – etwa eine Morgen- und Abendroutine, ein Tee-Ritual oder eine Gesichtsroutine. Er funktioniert auf jeder Seite, auch auf der Produktseite (in den Stilen als eigener Abschnitt unter der Datentafel).
 
-Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ oder „Schritt 1“), **„Titel“**, **„Text“** und optional ein **„Produkt“**. Mit Produkt erscheint eine kleine Karte mit Bild, Titel (Link zur Produktseite), Preis und – bei mehreren verfügbaren Varianten – einer kompakten Auswahl.
+Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ oder „Schritt 1“), **„Titel“**, **„Text“** und optional ein **„Produkt“**. Mit Produkt erscheint eine Produktzeile mit Bild, Titel (Link zur Produktseite), Preis und – bei mehreren verfügbaren Varianten – einer kompakten Auswahl.
 
 | Einstellung | Wirkung |
 |---|---|
 | „Überschrift“, „Einleitung“ | Kopf des Blocks; beides optional. |
 | „Anordnung“ | „Untereinander“ (Standard, nummerierte Liste mit Karte rechts ab 600 px Breite) oder „Nebeneinander“ (Spalten ab 600 px, schmaler untereinander). |
-| „Schritte nummerieren“ | „01“, „02“ … in der Daten-Schrift. |
+| „Schritte nummerieren“ | „01“, „02“ … groß in der Überschriften-Schrift, links neben dem Schritt (nebeneinander: darüber). |
 | „„Alle in den Warenkorb“ zeigen“ | Gesamtpreis und Button unter den Schritten. |
-| „Button-Stil“, „Button-Größe“ | Standard Sekundär, damit der Kauf-Button der Seite die laute Stelle bleibt. |
+| „Button-Stil“, „Button-Größe“ | Standard Primär (seit 30.11.2026; vorher Sekundär). Die mitgelieferten Vorlagen setzen den Stil selbst. |
 
 **So verhält sich „Alle in den Warenkorb“:**
 
@@ -247,3 +255,7 @@ Eigene Texte oder Badges setzen Sie als weitere Blöcke daneben in denselben Abs
 | eigener Schlüssel, z. B. `custom.care`, `custom.size_chart` | Rich Text, Text, Seite, Datei oder Metaobjekt | „Metafeld-Inhalt“, „Info-Popup“ |
 
 Alle Metafelder für Kennzahlen, Datentafel, Inhaltsstoffe und Siegel stehen in [Produktdaten](09-product-data.md), die Pflichtangaben in [Pflichtangaben](11-compliance.md).
+
+### Eine Leitfarben-Fläche je Bildschirm
+
+Auf einer Produktseite mit Kaufoptionen gehört die Leitfarbe der gewählten Kaufart (und der Datentafel). Preis pro Einheit der Kennzahlen, das Ergebnis von Reichweiten- und Ersparnisrechner und die Summe „Häufig zusammen gekauft“ stehen dort auf Karton mit Tinte, damit der Blick einen Halt hat. Ohne Kaufoptionen (Produkt ohne Abo) bleiben sie in der Leitfarbe. Es gibt dafür keine Einstellung.

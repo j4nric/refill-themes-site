@@ -34,7 +34,7 @@ Check alt texts and contrast before launch using the list in [Check before launc
 In **Theme settings → “Accessibility options”**, **“Show accessibility panel”** turns on a floating button (off by default). It opens a panel where visitors adjust the display for themselves:
 
 - **Text size** in four steps (100 to 150 %),
-- **High contrast** (black on white, at least 7 : 1),
+- **High contrast** (black on white, at least 7 : 1; selection and labels in yellow with black),
 - **Line and letter spacing**, **Easy-to-read font** (system font), **Underline links**,
 - **Highlight keyboard focus**, **Reading mask** and **Reduce motion** (animations, page transitions, scrolling text and autoplaying videos off).
 

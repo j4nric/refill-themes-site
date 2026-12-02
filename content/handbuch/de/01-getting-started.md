@@ -2,7 +2,7 @@
 
 Refill ist ein Shopify-Theme für Produkte, die Kunden regelmäßig nachkaufen: Nahrungsergänzung, Tee, Kaffee und Gewürze, Naturkosmetik und Drogerieartikel, Tiernahrung. Abo, Packungsgrößen, „Erneut bestellen“ und klare Produktangaben sind eingebaut.
 
-Dieses Handbuch beschreibt Version 0.9.0. Alle Bezeichnungen in Anführungszeichen sind genau so im Theme-Editor zu finden.
+Dieses Handbuch beschreibt Version 1.0.0. Alle Bezeichnungen in Anführungszeichen sind genau so im Theme-Editor zu finden.
 
 ## Inhalt dieses Handbuchs
 
@@ -95,11 +95,27 @@ Tipp: Ändern Sie zuerst „Akzent“ und „Text auf Akzent“ – das sind die
 
 ### Schriften
 
-**Theme-Einstellungen → „Typografie“**: drei Schriften für **„Überschriften“**, **„Fließtext“** und **„Daten und Preise“**. Die Daten-Schrift erscheint bei Zahlen, Preisen, Einheiten und kurzen Labels; eine Schrift mit fester Zeichenbreite eignet sich am besten. Unter **„Schriftgrößen“** skaliert **„Größe der Überschriften“** alle Überschriften und Titel, **„Größe von Text und Labels“** Fließtext, Labels, Preise, Kennzahlen, Formulare und Buttons – jeweils in allen Abschnitten und Blöcken (90–120 %). Eingabefelder bleiben mindestens 16 px groß.
+**Theme-Einstellungen → „Typografie“**: drei Schriften für **„Überschriften“**, **„Fließtext“** und **„Daten und Preise“**. Die Daten-Schrift erscheint bei Zahlen, Preisen, Einheiten und kurzen Labels; eine Schrift mit fester Zeichenbreite eignet sich am besten. Unter **„Schriftgrößen“** skaliert **„Größe der Überschriften“** alle Überschriften und Titel, **„Größe von Text und Labels“** Fließtext, Labels, Preise, Kennzahlen, Formulare und Buttons – jeweils in allen Abschnitten und Blöcken (Überschriften 80–120 %, Text 90–120 %). Eingabefelder bleiben mindestens 16 px groß. **„Schreibweise der Überschriften“**: „Versalien“ (Standard, große Überschriften in Großbuchstaben) oder „Wie eingegeben“; Fließtext, Knöpfe und Produktnamen bleiben immer, wie eingegeben. Sehr lange Wörter (etwa „Barrierefreiheitsstärkungsgesetz“) passen in großen Versalien-Überschriften am Handy nicht in eine Zeile: Sie brechen mitten im Wort um, in den größten Stufen mit Trennstrich; über den Rand läuft nichts. Wer das vermeiden will, wählt für solche Überschriften eine kleinere Größe oder ein kürzeres Wort und prüft die Seite in der Handy-Vorschau.
 
 ### Ecken
 
-**Theme-Einstellungen → „Layout“ → „Ecken“**: **„Karten, Bilder und Flächen“** (eckig, leicht oder weich gerundet), dazu getrennt **„Buttons“** und **„Eingabefelder“** (wie Karten und Bilder, eckig bis rund oder „Pille“). Auswahllisten zeigen einen eigenen Pfeil mit festem Abstand zum Rand.
+**Theme-Einstellungen → „Layout“ → „Ecken“**: **„Karten, Bilder und Flächen“** (eckig, leicht, weich, rund oder sehr rund gerundet; bei „Sehr rund“ werden kleine Elemente wie Badges und Auswahlzeilen zur Pille), dazu getrennt **„Buttons“** und **„Eingabefelder“** (wie Karten und Bilder, eckig bis rund oder „Pille“). Auswahllisten zeigen einen eigenen Pfeil mit festem Abstand zum Rand.
+
+### Stil
+
+**Theme-Einstellungen → „Stil“**: Diese Schalter ändern die Form, nicht den Inhalt – überall im Shop, ohne dass sich Aufbau oder Reihenfolge ändern. Die drei Stilvarianten zeigen drei abgestimmte Kombinationen: Refill „Etikett“ (eckig, kräftige Linien, Kästchen), Mortar „Kontor“ (Serife, Banderole, Doppellinien, Punkte) und Pumice „Flakon“ (leichte Grotesk, Klarglas, feine Linien, viel Luft). Andere Kombinationen sind nicht einzeln geprüft.
+
+| Einstellung | Wirkung |
+|---|---|
+| **„Etikett“** | Tafel (Fläche mit Balken), Banderole (Rahmen im Rahmen, Doppellinie) oder Klarglas (Papier mit Rand, Leitfarbe nur auf der Hauptzeile) – Etikett-Tafel, Datentafel, Gutschein |
+| **„Starke Linien“** | Kräftig (5 px), doppelt oder fein (1 px, Trennlinien in der Linienfarbe des Schemas) – Tabellenkopf, FAQ, Kopfzeile, Vorteils-Leiste, Summe im Warenkorb |
+| **„Karten“** | Rahmen um die ganze Karte oder Kachel (nur das Bild als Fläche) |
+| **„Auswahlzeilen“** | Verbunden mit Kästchen oder einzeln mit Punkt – Kaufart, Produktfinder, Filter, Mengenstaffel |
+| **„Markierungen“** | Quadrat oder Punkt |
+| **„Füllstand“** | Balken mit Teilstrichen oder Röhre |
+| **„Regalbrett“** | Brett, Doppellinie oder Haarlinie |
+| **„Luft“** | Normal oder luftig (mehr Abstand zwischen Abschnitten und Karten) |
+| **„Preisschild“** | Schild oder Anhänger |
 
 ### Buttons
 
@@ -142,12 +158,14 @@ Neue Abschnitte fügen Sie über **„Abschnitt hinzufügen“** ein. Fertige Vo
 
 Abschnitt **„Fußzeile“** mit Blöcken **„Text“**, **„Menü“**, **„Newsletter“** und **„Social Media“** (zusammen bis zu acht Blöcke). Lassen Sie die **„Überschrift“** eines Menüs leer, erscheint der Name des Menüs; neue Menü-Blöcke sind mit dem Shopify-Menü **„Footer“** vorbelegt. Die **„Untere Leiste“** zeigt optional **„Auswahl Land/Region anzeigen“**, **„Sprachauswahl anzeigen“**, **„Zahlungssymbole anzeigen“**, **„Links zu Rechtstexten anzeigen“**, dazu **„Flaggen anzeigen“** für die Länderauswahl. Land und Sprache erscheinen als kompakte Knöpfe mit Liste (siehe [Kopfzeile und Navigation](04-header.md#land-und-sprache-in-der-fu%C3%9Fzeile)), erst, wenn unter **Einstellungen → Märkte** mehr als ein Land bzw. eine Sprache aktiv ist.
 
+Ganz oben steht der Shopname groß in der Überschriften-Schrift über die ganze Breite (lange Namen brechen um); auf dunklem Farbschema in der Leitfarbe. Abschalten mit **„Shopname groß oben zeigen“** im Abschnitt **„Fußzeile“**. Neue Shops starten mit Schema 4 (dunkel).
+
 Im Abschnitt **„Fußzeile“** selbst stellen Sie unter **„Spaltenüberschriften“** ein, wie die Überschriften der Spalten aussehen: **„Farbe“** (Schema-Farbe, Markenfarbe oder eigene Farbe; zu schwache Kontraste ersetzt das Theme durch die Schema-Farbe), **„Schrift“** (Daten-, Überschriften- oder Fließtext-Schrift), **„Größe“** (S, M, L), **„Fett“** und **„Versalien“**. Voreinstellung wie bisher: Daten-Schrift, klein, in Versalien, Sekundärtext.
 
 ### Social Media und „Follow on Shop“
 
 1. Theme-Einstellungen → **„Social Media“**: vollständige Profil-Adressen eintragen, z. B. `https://www.instagram.com/ihrshop` (Instagram, Facebook, TikTok, YouTube, X). Leere Felder übernehmen die Links aus **Einstellungen → Marke**, falls dort welche stehen.
-2. Der Fußzeilen-Block **„Social Media“** zeigt nur Netzwerke mit Link, als Icons (Name für Screenreader) oder unter **„Darstellung“** als **„Icons mit Namen“**. Ohne Links und ohne Shop-Knopf blendet er sich aus.
+2. Der Fußzeilen-Block **„Social Media“** zeigt nur Netzwerke mit Link, als Icons (Name für Screenreader) oder unter **„Darstellung“** als **„Icons mit Namen“** oder **„Nur Namen als Text“** (in der Daten-Schrift, nebeneinander). Ohne Links und ohne Shop-Knopf blendet er sich aus.
 3. Die Profile gehen außerdem als `sameAs` in die strukturierten Daten des Shops (Startseite) ein, das X-Profil als `twitter:site`.
 4. Die Einstellung **„Follow on Shop“ anzeigen** (Standard aus) zeigt den Knopf, mit dem Kundschaft Ihrem Shop in der Shop-App folgt. Shopify legt Aussehen und Farben fest. Voraussetzung sind **Shop Pay** und der Vertriebskanal **Shop**.
 

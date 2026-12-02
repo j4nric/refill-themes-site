@@ -11,17 +11,19 @@ This is the `product` template in the Refill style (top to bottom in the buy col
 | Block | In short | More |
 |---|---|---|
 | Product media | Gallery on the left | [Gallery](#product-media) |
-| Product title, Rating stars, Price | Top of the buy column | [below](#title-and-price) |
-| Key figures | Serving, price per day, supply duration | [Product data](09-product-data.md) |
-| Variant picker, Purchase options, Buy buttons | Choosing and buying | [below](#variant-picker), [Subscriptions](10-subscriptions.md) |
+| Product title with label line (product type · rating) | Top of the buy column | [below](#title-and-price) |
+| Key figures | Serving, supply duration, price per day | [Product data](09-product-data.md) |
+| Variant picker, Purchase options with fill bar, Price (notes only), Buy buttons | Choosing and buying | [below](#variant-picker), [Subscriptions](10-subscriptions.md) |
 | Delivery date, Pickup availability | Delivery | [below](#delivery-date) |
-| Often bought together | Add-ons | [below](#often-bought-together) |
-| Profile scales | Properties as a scale (taste, texture …) | [Product data](09-product-data.md#profile-scales) |
+| Info pop-up, Profile scales, calculators | Usage | see Info pop-up below |
 | Badges and certificates, Benefit list (USPs) | Trust | [below](#benefit-list-usps) |
 | Product description, Metafield content, Mandatory information, Product safety | Collapsible details | [below](#metafield-content), [Mandatory information](11-compliance.md) |
-| Sticky buy bar | While scrolling | – |
+| Often bought together | Add-ons (“Goes well with”) | [below](#often-bought-together) |
+| Sticky buy bar | On phones from the first scroll | [below](#sticky-buy-bar) |
 
-Below follow the “Facts table and ingredients” and “Routine with products” sections, product recommendations and “Recently viewed”. Like every section, “Product recommendations” has “Color scheme”, “Spacing above and below”, “Width” and “Line above section”. Mortar and Pumice add an info pop-up and a different gallery, see [Theme styles](02-presets.md).
+The order follows the “Label” style: on phones the title, key figures, pack size, purchase option with fill bar and the buy button sit right below the gallery; usage, trust and the collapsible details follow. On desktop the gallery is on the left (slightly wider, it stays in place while scrolling), the buy column on the right.
+
+Below follow the “Facts table and ingredients” and “Routine with products” sections, product recommendations and “Recently viewed”. Like every section, “Product recommendations” has “Color scheme” (default “Card stock”, scheme 2: a calm surface that sets the recommendations apart from the buy area), “Spacing above and below”, “Width” and “Line above section”. The headings of “Product recommendations” and “Recently viewed” are large section titles; for “Recently viewed”, choose “Card stock” in the color scheme of the section the block sits in. Mortar and Pumice add an info pop-up and a different gallery, see [Theme styles](02-presets.md).
 
 Collapsible blocks placed directly below each other (description, metafield content, mandatory information, product safety) share one divider and read as a single stack.
 
@@ -41,7 +43,7 @@ Gallery and buying column sit side by side from tablet width (windows from about
 
 With **Slider**, two more settings appear: **“Thumbnails”** (“Below”, “Above”, “Left”, “Right” or “None (dots or counter)”) and – only with “None” – **“Show position as”** (“Counter (1 / 4)” or “Dots”). Thumbnails on the left or right move below the image on phones. If a product has only one image, there are no thumbnails.
 
-**“Aspect ratio”**: 1 : 1 or 4 : 5. On phones the gallery is always a swipeable strip with a counter or thumbnails. Videos, YouTube/Vimeo and 3D models live in the same gallery; phones with AR show “View in your space”.
+**“Aspect ratio”**: 1 : 1 or 4 : 5. For the “Label” style we recommend 1 : 1: title and key figures then still fit on the first phone screen. On phones the gallery is always a swipeable strip with a counter (“1 / 5” bottom right) or thumbnails. Products sit at the bottom of the image area; thumbnails have a thin border, the current one a border twice as strong. Videos, YouTube/Vimeo and 3D models live in the same gallery; phones with AR show “View in your space”.
 
 ### Variant image
 
@@ -64,9 +66,9 @@ Full screen loads images at the resolution the screen needs. With reduced motion
 
 ## Title and price
 
-**“Product title”**: **“Show brand”** with **“Brand position”** (above or below the title) and **“Link brand”** (to a page with all of that brand's products). **“Show subtitle”** appears once **“Metafield: subtitle”** is set under Theme settings → “Product data”.
+**“Product title”**: **“Show label line”** with **“Brand position”** (above or below the title), **“Label line text”** (“Brand” or “Product type”) and **“Link brand”** (to a page with all of that brand's products). **“Show rating in the label line”** puts stars and number on the same line (“Plant extracts · ★ 4.5 (73)”); it is on in the templates, which no longer use a separate “Rating stars” block. The title uses the heading font, 44 px on phones. **“Show subtitle”** appears once **“Metafield: subtitle”** is set under Theme settings → “Product data”.
 
-**“Price”**: **“Show tax and shipping note”**, **“Show Shop Pay Installments”** (only appears when installments are active in your store) and **“Compare-at price color”** (empty = the color scheme's secondary text).
+**“Price”**: **“Show notes only for subscription products”** (on in the templates): when the selected variant offers a subscription, the price appears in every purchase option row and in the buy button, and the block only shows the tax and shipping note. Products without a subscription show the price large in the heading font. Plus **“Show tax and shipping note”**, **“Show Shop Pay Installments”** (only appears when installments are active in your store) and **“Compare-at price color”** (empty = the color scheme's secondary text).
 
 ### Rating stars
 
@@ -118,11 +120,15 @@ The **“Delivery date”** block shows one line such as “Estimated delivery b
 
 **Delivery time per product:** create the product metafield `custom.delivery_days` (single line text) and enter business days, e.g. `3` or `3-5`.
 
-The line is hidden for sold-out variants and pre-orders. Without JavaScript it reads “Delivery: 1–2 business days after dispatch”. The subscription delivery timeline uses the same date for “With you”, see [Subscriptions](10-subscriptions.md#4-delivery-timeline).
+The line uses the data font and has no icon. It is hidden for sold-out variants and pre-orders. Without JavaScript it reads “Delivery: 1–2 business days after dispatch”. The fill bar in the purchase options uses the same date for “With you”, see [Subscriptions](10-subscriptions.md#4-delivery-timeline).
+
+## Sticky buy bar
+
+The **“Sticky buy bar”** block appears on phones from the first scroll and stays while the actual buy button is out of view; at the very top and while the buy button is visible it is hidden. On the left it shows the purchase option (variant and subscription plan, or “One-time purchase”) and the price, on the right the button. It keeps clear of the iPhone home indicator. **“Also on large screens”** shows it on desktop too. Without JavaScript it stays hidden.
 
 ## Often bought together
 
-The **“Often bought together”** block (category “Product: buying”) shows the product on the page with up to three add-ons. Each row has a checkbox, image and title (both linked), below it the variants as buttons in one row (a dropdown from three options, the variant name when there is no choice) and below that price and unit price – all rows the same height as in [Build a set](07-cart-and-checkout.md#build-a-set); below are the total and **“Add all”** or **“Add selected”**. One click adds everything in a single step and opens the cart.
+The **“Often bought together”** block (category “Product: buying”) shows the product on the page with up to three add-ons. Each row has a square checkbox (filled when selected), image and title (both linked), below it the variants as buttons in one row (a dropdown from three options, the variant name when there is no choice) and below that price and unit price – all rows the same height as in [Build a set](07-cart-and-checkout.md#build-a-set). The total stands large in a cell in the lead color (on a product page with purchase options on card stock, see below) – next to the list when there is room, otherwise below it – together with **“Add all”** or **“Add selected”**. On the “Label” color scheme (scheme 5) the cell is white. One click adds everything in a single step and opens the cart.
 
 | Setting | Effect |
 |---|---|
@@ -147,15 +153,15 @@ The page's product follows the selected variant and purchase option (one-time or
 
 The **“Routine with products”** block (category “Products and collections”) shows steps with linked products and adds them all to the cart with one click – e.g. a morning and evening routine, a tea ritual or a skincare routine. It works on any page, including the product page (in the styles as its own section below the facts table).
 
-Each **“Step”** has **“Time”** (a short label like “Morning” or “Step 1”), **“Title”**, **“Text”** and optionally a **“Product”**. With a product, a small card appears with image, title (link to the product page), price and – with several available variants – a compact picker.
+Each **“Step”** has **“Time”** (a short label like “Morning” or “Step 1”), **“Title”**, **“Text”** and optionally a **“Product”**. With a product, a product row appears with image, title (link to the product page), price and – with several available variants – a compact picker.
 
 | Setting | Effect |
 |---|---|
 | “Heading”, “Introduction” | Top of the block; both optional. |
 | “Layout” | “Stacked” (default, numbered list with the card on the right from 600 px width) or “Side by side” (columns from 600 px, stacked when narrower). |
-| “Number the steps” | “01”, “02” … in the data font. |
+| “Number the steps” | “01”, “02” … large in the heading font, to the left of the step (side by side: above it). |
 | “Show “Add all to cart”” | Total price and button below the steps. |
-| “Button style”, “Button size” | Secondary by default, so the page’s buy button stays the loud element. |
+| “Button style”, “Button size” | Primary by default (since November 30, 2026; secondary before). The included templates set the style themselves. |
 
 **How “Add all to cart” behaves:**
 
@@ -245,3 +251,7 @@ Add your own text or badges as further blocks next to it in the same section; in
 | your own key, e.g. `custom.care`, `custom.size_chart` | Rich text, text, page, file or metaobject | “Metafield content”, “Info pop-up” |
 
 All metafields for key figures, facts table, ingredients and badges are in [Product data](09-product-data.md); mandatory information is in [Mandatory information](11-compliance.md).
+
+### One lead-color surface per screen
+
+On a product page with purchase options, the lead color belongs to the selected purchase option (and the data table). The price per unit of the key figures, the result of the supply and savings calculators and the “Often bought together” total sit on card stock with ink there, so the eye has one anchor. Without purchase options (a product without subscription) they keep the lead color. There is no setting for this.

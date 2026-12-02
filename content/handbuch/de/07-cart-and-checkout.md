@@ -5,8 +5,10 @@ Refill hat einen Warenkorb als seitliches Fenster (Drawer) und eine Warenkorbsei
 ## Warenkorb-Drawer
 
 - Öffnet sich, wenn Kunden ein Produkt in den Warenkorb legen oder auf das Warenkorb-Symbol klicken.
-- Enthält Positionen mit Mengenauswahl, Abo-Wechsel je Position, den Fortschrittsbalken und „Passt dazu“.
+- Aufbau von oben nach unten: Kopf „WARENKORB · 2“ mit Schließen-Kreuz, Fortschrittsbalken, Positionen, Gratisprobe und „Passt dazu“ (auf Karton), unten der Fuß mit Zwischensumme, Abo-Ersparnis, Steuerhinweis und **„Zur Kasse →“** über die ganze Breite.
+- Unter „Zur Kasse“ steht eine Zeile in der Daten-Schrift: **„Liefertermin +“** und **„Geschenkoptionen +“** (wenn eingeschaltet, siehe [Wunschliefertermin](#wunschliefertermin) und [Geschenkoptionen](#geschenkoptionen)) und **„Zum Warenkorb“**. Ein Klick öffnet das Feld oben im Fuß, über der Zwischensumme; es ist immer nur eines offen. So bleibt „Zur Kasse“ am Handy bei einer Position ohne Scrollen sichtbar.
 - Bei vielen Positionen scrollt nur die Liste; Zwischensumme und „Zur Kasse“ bleiben unten stehen. Lange Produkttitel stehen in höchstens drei Zeilen.
+- Am Handy füllt der Drawer den Bildschirm, am Computer ist er 480 px breit.
 - Schließt mit Escape, Klick daneben oder dem Schließen-Button; der Fokus kehrt zum Auslöser zurück.
 - Ohne JavaScript führt das Warenkorb-Symbol auf die Warenkorbseite.
 
@@ -19,7 +21,7 @@ Theme-Einstellungen → **„Warenkorb“** → **„Warenkorbtyp“** legt fest
 | Auswahl | Nach „In den Warenkorb“ | Warenkorb-Symbol |
 |---|---|---|
 | **„Seitenleiste“** (Standard) | Der Drawer öffnet sich. | öffnet den Drawer |
-| **„Hinweis“** | Unter der Kopfzeile erscheint kurz „In den Warenkorb gelegt“ mit Produktname, „Zum Warenkorb“ und „Zur Kasse“. Kunden kaufen ohne Unterbrechung weiter; der Hinweis schließt mit Escape, Klick daneben oder dem Schließen-Button. | öffnet den Drawer |
+| **„Hinweis“** | Oben rechts unter der Kopfzeile erscheint eine Karte mit dem Etikett „In den Warenkorb gelegt“, dem Produktnamen, „Warenkorb“ und „Zur Kasse“. Kunden kaufen ohne Unterbrechung weiter; der Hinweis schließt mit Escape, Klick daneben oder dem Schließen-Button. | öffnet den Drawer |
 | **„Seite“** | Die Warenkorbseite öffnet sich. | führt auf die Warenkorbseite, kein Drawer |
 
 Screenreader hören bei „Hinweis“ „In den Warenkorb gelegt: Produktname“; der Fokus bleibt am Kaufknopf. Ohne JavaScript führt jeder Kauf auf die Warenkorbseite. Auf Landingpages (Vorlage „Landing“, Kopfzeile ohne Drawer) öffnet sich immer die Warenkorbseite.
@@ -30,7 +32,7 @@ Theme-Einstellungen → **„Warenkorb“** → **„Anzahl im Warenkorb“**. D
 
 | Darstellung | Kopfzeile | Drawer-Titel und Warenkorbseite |
 |---|---|---|
-| **„Automatisch“** (Standard, wie bisher) | „WARENKORB (2)“ neben Text, Blase am Symbol (Handy) | „WARENKORB (2)“; Seite: Label „2 Artikel“ rechts |
+| **„Automatisch“** (Standard) | „Warenkorb · 2“ als dunkles Feld | Drawer: „WARENKORB · 2“; Seite: Label „2 Artikel“ rechts |
 | **„In Klammern (2)“** | „(2)“ hinter Wort bzw. Symbol | „Warenkorb (2)“ |
 | **„Blase mit Zahl“** | farbige Blase am Symbol bzw. hinter dem Wort | Blase hinter „Warenkorb“ |
 | **„Punkt ohne Zahl“** | Punkt am Symbol bzw. hinter dem Wort | Blase mit Zahl hinter „Warenkorb“ (ein Punkt im Titel wirkte wie ein Fehlerhinweis) |
@@ -42,8 +44,12 @@ Theme-Einstellungen → **„Warenkorb“** → **„Anzahl im Warenkorb“**. D
 
 Vorlage „Warenkorb“ mit dem Abschnitt **„Warenkorb“** und zwei Blöcken:
 
-- **„Warenkorb: Positionen“**: Artikel mit Bild, Optionen (z. B. „Größe: 500 g“), Abo-Plan, Mengenauswahl und Entfernen. **„Empfohlene Produkte zeigen“** (Standard an) blendet „Passt dazu“ unter den Positionen ein.
-- **„Warenkorb: Übersicht“**: Zwischensumme, Hinweis zu Steuern und Versand, Fortschrittsbalken, Kasse-Button. Einstellungen: **„Bestellnotiz anzeigen“**, **„Dynamische Checkout-Buttons anzeigen“**.
+- **„Warenkorb: Positionen“**: Titel „WARENKORB“ groß, Artikel mit Bild, Optionen (z. B. „Größe: 500 g“), Abo-Plan, Mengenauswahl und Entfernen. **„Empfohlene Produkte zeigen“** (Standard an) blendet „Passt dazu“ unter den Positionen ein.
+- **„Warenkorb: Übersicht“**: Fortschrittsbalken, Zwischensumme groß unter einer kräftigen Linie, Abo-Ersparnis, Hinweis zu Steuern und Versand, **„Zur Kasse →“**. Darunter eine Zeile **„Notiz +“ · „Liefertermin +“ · „Geschenkoptionen +“**: Jede öffnet ihr Feld über der Zeile; eine schon geschriebene Notiz bleibt offen. Einstellungen: **„Bestellnotiz anzeigen“**, **„Dynamische Checkout-Buttons anzeigen“** (unter der Zeile).
+
+Am Computer stehen die Positionen links und die Übersicht rechts als Karte mit dünnem Rahmen, die beim Scrollen stehen bleibt. Am Handy steht die Übersicht unter den Positionen.
+
+**Abo-Ersparnis:** Liegen Abo-Positionen im Warenkorb, zeigen Drawer und Übersicht unter der Zwischensumme eine Zeile „ABO-ERSPARNIS −1,99 €“: die Summe aus Preis ohne Abo minus Abo-Preis, mal Menge. Ohne Abo-Positionen entfällt sie.
 
 **Hinweis zu Steuern und Versand** (Bestellübersicht und Drawer): folgt Ihren Steuereinstellungen und dem Land der Kundschaft. Bei Preisen inklusive Steuern erscheint „Inkl. MwSt. Versand wird an der Kasse berechnet.“, sonst „Steuern und Versand werden an der Kasse berechnet.“ Gibt es eine Versandrichtlinie (Einstellungen → Richtlinien), ist „Versand“ ein Link darauf. Enthält der Warenkorb nur Artikel ohne Versand (z. B. Gutscheine), entfällt der Versandteil. Die Texte ändern Sie unter Onlineshop → Themes → … → **Standard-Theme-Inhalte bearbeiten** (Suche „Steuern“).
 
@@ -51,10 +57,15 @@ Vorlage „Warenkorb“ mit dem Abschnitt **„Warenkorb“** und zwei Blöcken:
 
 | Angabe | Beispiel |
 |---|---|
-| Zeilenpreis, bei Rabatt oder Abo mit durchgestrichenem Normalpreis | ~~19,90 €~~ 17,91 € |
+| Zeilenpreis groß rechts neben der Menge, bei Rabatt oder Abo mit durchgestrichenem Normalpreis darüber | ~~19,90 €~~ 17,91 € |
 | Stückpreis ab Menge 2 | „je 19,90 €“ |
 | Grundpreis | „23,43 €/100 g“ |
-| Abo-Plan mit kurzer Lieferzeitleiste | „Heute · 21.12. · 20.01.“ (siehe [Abo](10-subscriptions.md#6-abo-im-warenkorb)) |
+| Abo-Plan als kleines Etikett in der Leitfarbe, daneben „Abo ändern“ | „LIEFERUNG ALLE 30 TAGE“ (siehe [Abo](10-subscriptions.md#6-abo-im-warenkorb)) |
+| Reichweite und nächste Lieferung bei Abo-Positionen, darunter ein schmaler Füllbalken | „REICHT 30 TAGE · NÄCHSTE: 28.12.“ |
+| Ohne Abo, wenn die Variante einen Plan hat | „IM ABO 1,99 € SPAREN“ |
+| „Entfernen“ als Textlink unter der Menge | |
+
+Der Füllbalken zeigt, wie weit die gelieferte Menge bis zur nächsten Lieferung reicht: voll, wenn sie mindestens bis dahin reicht (Menge 2 reicht doppelt so lange). Dafür braucht das Produkt **Portionen pro Packung** (optional Portionen pro Tag, siehe [Produktdaten](09-product-data.md)); ohne diese Angaben entfallen Balken und „Reicht …“, „Nächste: …“ bleibt.
 
 **Bestand:** Verfolgt Shopify den Bestand einer Variante und ist Überverkauf aus, lässt sich die Menge nicht über den Bestand erhöhen – statt einer Anfrage erscheint sofort „Nur noch 4 Stück verfügbar.“. Ist der Bestand inzwischen gesunken oder die Position ausverkauft, steht über der Menge „Nur noch 2 Stück verfügbar.“ bzw. „Ausverkauft – bitte entfernen, um zur Kasse zu gehen.“. In allen anderen Fällen korrigiert Shopify die Menge, und das Theme zeigt dessen Meldung.
 
@@ -64,7 +75,7 @@ Rabatte, Bestands- und Fehlermeldungen erscheinen in den Statusfarben, die sich 
 
 ### Kasse-Leiste am Handy
 
-Auf der Warenkorbseite steht am Handy ab zwei Positionen eine Leiste mit Zwischensumme und **„Zur Kasse“** am unteren Bildschirmrand, solange die Positionen durchlaufen. Sobald der Kasse-Button der Übersicht ins Bild kommt, verschwindet sie – es stehen nie zwei Kasse-Buttons im Bild. Die Leiste hat keine Einstellung; auf großen Bildschirmen steht die Übersicht ohnehin neben den Positionen.
+Auf der Warenkorbseite steht am Handy eine Leiste mit Zwischensumme und **„Zur Kasse“** am unteren Bildschirmrand, solange die Positionen durchlaufen; bei einer Position steht sie direkt unter ihr, vor Empfehlungen und Gratisprobe – „Zur Kasse“ ist so ohne Scrollen zu sehen. Sobald der Kasse-Button der Übersicht ins Bild kommt, verschwindet sie – es stehen nie zwei Kasse-Buttons im Bild. Die Leiste hat keine Einstellung; auf großen Bildschirmen steht die Übersicht ohnehin neben den Positionen.
 
 ### Geschenkverpackung
 
@@ -75,11 +86,16 @@ Auf der Warenkorbseite erscheint dann ein Schalter „Als Geschenk verpacken (+2
 
 ### Leerer Warenkorb und Suche ohne Treffer
 
-Im Block **Warenkorb: Positionen** (Warenkorbseite) und im Block **Suche: Ergebnisse** (Suchseite) gibt es die Einstellung **Vorschläge, wenn leer**. Wählen Sie eine Kollektion, zum Beispiel „Bestseller“: Ist der Warenkorb leer oder findet die Suche nichts, zeigt der Shop bis zu vier Produkte daraus unter der Überschrift „Beliebt bei anderen“. Ohne Kollektion bleibt es beim Hinweis mit dem Button zum Sortiment.
+Im Block **Warenkorb: Positionen** (Warenkorbseite) und im Block **Suche: Ergebnisse** (Suchseite) gibt es die Einstellung **Vorschläge, wenn leer**. Wählen Sie eine Kollektion, zum Beispiel „Bestseller“:
+
+- **Leerer Warenkorb:** groß „DEIN WARENKORB IST LEER.“, darunter die ersten drei Produkte der Kollektion als Regal (Packungen auf einem Brett, darunter je ein Preisschild mit dem Preis pro Tag bzw. dem Preis) und der Button „Alle Produkte ansehen“. Freigestellte Produktbilder wirken hier am besten, wie im Block [Regal](03-sections-and-blocks.md).
+- **Suche ohne Treffer:** bis zu vier Produkte als Karten unter der Überschrift „Beliebt bei anderen“.
+
+Ohne Kollektion bleibt es beim Hinweis mit dem Button zum Sortiment.
 
 ## Wunschliefertermin
 
-Kundinnen und Kunden wählen im Warenkorb den Tag, an dem sie die Lieferung wünschen. Das Datumsfeld steht in der Seitenleiste unter den Positionen und auf der Warenkorbseite über „Zur Kasse“. Der Termin geht als Warenkorb-Attribut in die Bestellung und steht dort unter „Zusätzliche Details“, im Format JJJJ-MM-TT. Die Shopify-Kasse ändert sich nicht.
+Kundinnen und Kunden wählen im Warenkorb den Tag, an dem sie die Lieferung wünschen. Das Datumsfeld ist eingeklappt: In der Seitenleiste und auf der Warenkorbseite steht unter „Zur Kasse“ **„Liefertermin +“**, ein Klick öffnet das Feld. Ist das Feld Pflicht und noch leer, ist es von Anfang an offen; klickt jemand ohne Termin auf „Zur Kasse“, öffnet es sich mit der Meldung. Der Termin geht als Warenkorb-Attribut in die Bestellung und steht dort unter „Zusätzliche Details“, im Format JJJJ-MM-TT. Die Shopify-Kasse ändert sich nicht.
 
 Theme-Einstellungen → **„Warenkorb“** → **„Wunschliefertermin anzeigen“** (Standard aus). Danach erscheinen:
 
@@ -114,7 +130,7 @@ Theme-Einstellungen → **„Warenkorb“** → **„Geschenkoptionen anzeigen�
 - **Feld „Geschenknachricht“** mit **„Höchstzahl Zeichen“** (Standard 200). Ein Zähler unter dem Feld zeigt die geschriebenen Zeichen. Anders als die freie Bestellnotiz hat die Nachricht ein Zeichenlimit und einen festen Namen in der Bestellung.
 - **Häkchen „Preise auf dem Lieferschein ausblenden“:** speichert nur den Wunsch, siehe unten.
 
-Im Warenkorb stehen die Geschenkoptionen in einer aufklappbaren Zeile „Geschenkoptionen“. Sie ist zu, solange nichts gewählt ist, und offen, sobald Verpackung, Nachricht oder „Preise ausblenden“ gesetzt sind.
+Im Warenkorb stehen die Geschenkoptionen eingeklappt in der Zeile unter „Zur Kasse“ („Geschenkoptionen +“). Sie sind zu, solange nichts gewählt ist, und offen, sobald Verpackung, Nachricht oder „Preise ausblenden“ gesetzt sind. Ist der Schalter für das Verpackungsprodukt aus dem Block „Warenkorb: Übersicht“ aktiv, steht er auf der Warenkorbseite weiter über „Zur Kasse“.
 
 Unter **„Name des Attributs“** legen Sie je Angabe fest, wie sie in der Bestellung heißt (Standard „Gift wrap“, „Gift message“, „Hide prices“). Ändern Sie die Namen nach dem Start nicht mehr, wenn Lieferschein-Vorlagen, Flow oder Apps sie lesen. Die Häkchen speichern immer „Yes“. Prüfen Sie in Flow und in der Lieferschein-Vorlage deshalb auf „nicht leer“, nicht auf einen bestimmten Wert.
 
@@ -142,7 +158,7 @@ Der Balken zeigt, wie viel bis zum nächsten Vorteil fehlt – etwa Gratisversan
 
 Standard aller Schwellen ist `0` (aus). Eine eingetragene Schwelle bleibt immer sichtbar.
 
-So sieht es im Warenkorb aus: Der Balken reicht bis zur höchsten Stufe, die übrigen Stufen sind als Markierungen eingezeichnet. Darüber steht „Noch 19,79 € bis zur nächsten Stufe: 10 % Rabatt“ (für Stufe 1 „Noch 12,10 € bis zum kostenlosen Versand“), darunter ab zwei Stufen eine Liste mit Betrag und Häkchen für erreichte Stufen. Sind alle erreicht, steht dort „Alle Stufen erreicht“. Mit nur einer Schwelle bleibt es beim einfachen Gratisversand-Hinweis.
+So sieht es im Warenkorb aus: Der Balken (14 px, dünner Rahmen, Füllung in Tinte) reicht bis zur höchsten Stufe, die übrigen Stufen sind als senkrechte Marken eingezeichnet. Darüber steht in der Daten-Schrift „Noch 19,79 € bis zur nächsten Stufe: 10 % Rabatt“ (für Stufe 1 „Noch 12,10 € bis zum kostenlosen Versand“, rechts daneben die Schwelle „49,00 €“), darunter ab zwei Stufen eine Liste mit Betrag und einem Quadrat in der Leitfarbe mit Häkchen für erreichte Stufen. Sind alle erreicht, steht dort „Alle Stufen erreicht“. Mit nur einer Schwelle bleibt es beim einfachen Gratisversand-Hinweis; erreicht steht „Kostenloser Versand“ mit einem Quadrat in der Leitfarbe davor.
 
 **Wichtig:** Das Theme zeigt den Fortschritt nur an. Jeden Vorteil legen Sie selbst in Shopify an:
 
@@ -178,14 +194,14 @@ Proben in keine andere Kollektion legen. Bequem: eine **automatische Kollektion*
 **So sieht es aus:**
 
 - **Unter der Schwelle** zeigt der [Fortschrittsbalken](#fortschrittsbalken-mit-stufen) die Stufe „Gratisprobe“ und „Noch 12,10 € bis zur Gratisprobe“ – ein eigener Hinweis entfällt, damit nichts doppelt steht.
-- **Ab der Schwelle** erscheint „Gratisprobe – Wähle deine Gratisprobe.“ mit den Proben (Bild, Titel, „Gratis“, Button „Wählen“). Eine gewählte Probe ist mit „✓ Gewählt“ und „Entfernen“ markiert. Bei einer erlaubten Probe lässt sie sich mit „Tauschen“ gegen eine andere wechseln.
+- **Ab der Schwelle** erscheint auf Karton das Etikett „GRATISPROBE“ mit „Wähle deine Gratisprobe.“ und den Proben als kleine Kacheln (Bild, Titel, „Gratis“, Button „Wählen“). Eine gewählte Probe ist mit „✓ Gewählt“ und „Entfernen“ markiert. Bei einer erlaubten Probe lässt sie sich mit „Tauschen“ gegen eine andere wechseln.
 - **Fällt der Warenkorb unter die Schwelle** (Menge verringert, Artikel entfernt), entfernt das Theme die Probe und zeigt „Gratisprobe entfernt: Der Bestellwert ohne Proben liegt unter 40,00 €.“ Liegen mehr Proben im Warenkorb als erlaubt oder eine Probe mehrfach, korrigiert es das ohne Hinweis.
 - **Andere Währungen (Märkte):** Die Schwelle wird wie beim Fortschrittsbalken umgerechnet; ohne Kurs bleibt die Auswahl verborgen.
 - **Ohne JavaScript** lassen sich Proben wählen (die Seite lädt neu), aber nicht tauschen, und das automatische Entfernen entfällt. Für eine harte Grenze an der Kasse legen Sie die Rabattaktion mit Mindestbestellwert an (Weg 2 oben).
 
 ## Empfohlene Produkte („Passt dazu“)
 
-Im Warenkorb-Fenster und auf der Warenkorbseite schlägt „Passt dazu“ weitere Produkte vor, jeweils mit „Hinzufügen“. **Theme-Einstellungen → „Warenkorb“ → „Empfohlene Produkte“:**
+Im Warenkorb-Fenster und auf der Warenkorbseite schlägt „Passt dazu“ unter den Positionen auf Karton weitere Produkte vor, jeweils mit „Hinzufügen +“. **Theme-Einstellungen → „Warenkorb“ → „Empfohlene Produkte“:**
 
 | Einstellung | Wirkung |
 |---|---|
@@ -217,6 +233,8 @@ Jedes Produkt steht in einer Zeile mit fester Höhe: Bild, Name, darunter die Va
 
 **„Darstellung“:** **„Zeilen“** (Standard, oben) oder **„Kacheln“** – je Produkt eine Kachel mit Bild (4 : 3), Name in zwei Zeilen, Preis, festem Platz für zwei Optionen und der Menge über die ganze Breite. Alle Kacheln einer Reihe sind gleich hoch; die Spaltenzahl richtet sich nach der Breite (mindestens etwa 144 px je Kachel: am Handy und in einem Drittel der Seite zwei, in der halben Seite drei). Kacheln brauchen mehr Höhe als Zeilen – gut für wenige Produkte mit aussagekräftigen Bildern. Bereits vorhandene Positionen im Warenkorb bleiben erhalten. Ist die Mindestanzahl mit den Einstellungen nicht erreichbar, zeigt der Editor einen Hinweis.
 
+Unter der Liste steht eine Zelle in der Leitfarbe: oben „2 / 3 gewählt“ mit einem schmalen Füllbalken, der sich mit jeder Auswahl füllt (voll ab der Mindestmenge), darunter die Summe der gewählten Produkte groß und der Knopf. Die Summe rechnet mit den Einzelpreisen; den Rabatt zieht Shopify erst im Warenkorb ab. Bis die Mindestmenge erreicht ist, ist der Knopf nur umrandet und gesperrt. Ohne JavaScript bleibt der Balken leer und die Summe entfällt; das Formular funktioniert trotzdem.
+
 ## Mengenstaffel
 
 Block **„Mengenstaffel“** auf der Produktseite, **„Art der Staffel“**:
@@ -243,7 +261,7 @@ Die Auswahl setzt die Menge; den Rabatt berechnet Shopify im Warenkorb („Der M
 
 ## Feste Bundles
 
-Für Bundles, die als eigenes Produkt verkauft werden (z. B. mit der App „Shopify Bundles“), gibt es die Vorlage `product.bundle` mit dem Block **„Set-Inhalt (Bundle)“**. Er listet die enthaltenen Produkte und ihre Mengen und zeigt die Ersparnis gegenüber dem Einzelkauf.
+Für Bundles, die als eigenes Produkt verkauft werden (z. B. mit der App „Shopify Bundles“), gibt es die Vorlage `product.bundle` mit dem Block **„Set-Inhalt (Bundle)“**. Er listet die enthaltenen Produkte und ihre Mengen in Zeilen wie im Set und zeigt die Ersparnis gegenüber dem Einzelkauf in einer Zelle in der Leitfarbe.
 
 Der Block liest die Varianten-Metafelder **„Metafeld: Produkte im Bundle“** (Standard `custom.component_reference`) und **„Metafeld: Mengen“** (Standard `custom.component_quantities`). Ohne diese Daten blendet er sich aus.
 

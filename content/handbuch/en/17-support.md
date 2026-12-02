@@ -9,7 +9,7 @@ Submit your request using the **[support form](https://refillthemes.freshdesk.co
 Please include:
 
 - **Store address**: your `…myshopify.com` address, not only your own domain.
-- **Theme and version**: for example “Refill 0.9.0”. The version is shown with the theme in the admin under **Online Store → Themes**.
+- **Theme and version**: for example “Refill 1.0.0”. The version is shown with the theme in the admin under **Online Store → Themes**.
 - **Description**: what you wanted to do, what you expected and what happened instead. Add a link to the page concerned. If it only happens on phones or in one browser, please say so.
 - **Screenshots** or a short screen recording, ideally with the theme editor open on the block or section concerned.
 

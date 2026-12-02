@@ -9,7 +9,7 @@ Stellen Sie Ihre Anfrage über das **[Support-Formular](https://refillthemes.fre
 Bitte geben Sie an:
 
 - **Shop-Adresse**: Ihre Adresse `…myshopify.com`, nicht nur die eigene Domain.
-- **Theme und Version**: zum Beispiel „Refill 0.9.0“. Die Version steht im Admin unter **Onlineshop → Themes** beim Theme.
+- **Theme und Version**: zum Beispiel „Refill 1.0.0“. Die Version steht im Admin unter **Onlineshop → Themes** beim Theme.
 - **Beschreibung**: Was Sie tun wollten, was Sie erwartet haben und was stattdessen passiert ist. Nennen Sie die betroffene Seite als Link. Tritt der Fehler nur am Handy oder in einem Browser auf, schreiben Sie das dazu.
 - **Screenshots** oder eine kurze Bildschirmaufnahme, am besten mit geöffnetem Theme-Editor beim betroffenen Block oder Abschnitt.
 

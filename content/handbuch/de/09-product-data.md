@@ -17,6 +17,8 @@ Jeder datengetriebene Block arbeitet in drei Stufen:
 | Portionen pro Packung | „Metafeld: Portionen pro Packung“ | `custom.servings_per_container` | Ganzzahl |
 | Portionen pro Tag | „Metafeld: Portionen pro Tag“ | `custom.servings_per_day` | Ganzzahl oder Dezimalzahl |
 | Eigene Badges | „Metafeld: eigene Badges“ | `custom.badge` | Einzeiliger Text oder Liste |
+| Etikett an der Karte (z. B. Brühangabe „90 °C · 3 min“) | „Etikett an der Karte“ = „Metafeld“ → „Metafelder des Etiketts“ | eigene Schlüssel, z. B. `custom.brew_temperature, custom.brew_time` | Einzeiliger Text oder Liste |
+| Abo vorauswählen je Produkt | „Metafeld: Abo vorauswählen“ | `custom.subscription_default` | Wahr oder falsch |
 | Datentafel | Block „Datentafel“ → „Metafeld: Zeilen (Liste von Metaobjekten)“ | `custom.data_table` | Liste von Metaobjekt-Einträgen |
 | Profil-Skalen (Geschmack, Textur, Löslichkeit …) | „Metafeld: Profil-Skalen“ bzw. Block „Profil-Skalen“ → „Metafeld (namespace.key)“ | `custom.profile` | JSON, Liste von einzeiligen Texten oder mehrzeiliger Text |
 | Datentafel | Block „Datentafel“ → „Metafeld: Zeilen (Liste von Metaobjekten)“ | `custom.supplement_facts` | Liste von Metaobjekt-Einträgen |
@@ -69,9 +71,30 @@ So richten Sie es ein:
 
 **Bezeichnung der Portion:** Theme-Einstellungen → „Produktdaten“ → **„Bezeichnung der Portion“** („Tagesdosis“, „Portion“, „Tasse“, „Anwendung“, „Fütterung“). Passt keiner der Begriffe, wählen Sie **„Eigener Text“** und tragen unter **„Eigene Bezeichnung“** z. B. „Riegel“ ein. Den Text übersetzen Sie für weitere Sprachen mit der App „Translate & Adapt“.
 
-**Varianten mit unterschiedlicher Packungsgröße** (500 g / 1 kg): Legen Sie `custom.servings_per_container` zusätzlich als **Varianten-Metafeld** mit demselben Schlüssel an (Einstellungen → Metafelder und Metaobjekte → **Varianten**). Die Produktseite rechnet dann je Variante. Auf Produktkarten erscheint der Preis pro Tag nur, wenn alle Varianten denselben Preis haben; Karten rechnen mit dem Produkt-Metafeld.
+**Varianten mit unterschiedlicher Packungsgröße** (500 g / 1 kg): Legen Sie `custom.servings_per_container` zusätzlich als **Varianten-Metafeld** mit demselben Schlüssel an (Einstellungen → Metafelder und Metaobjekte → **Varianten**) und tragen Sie die Portionen **bei jeder Variante** ein. Alle Stellen – Produktkarte, Regal, Mega-Menü, Kennzahlen, Etikett-Tafel, Füllbalken, Kaufoptionen, Rechner, Warenkorb und Produktvergleich – folgen derselben Regel:
+
+1. Hat die Variante eigene Portionen, gelten diese.
+2. Sonst gelten die Portionen des Produkts, aber nur, wenn alle Varianten denselben Preis haben (z. B. Geschmäcker einer Größe) oder wenn es die **erste** Variante ist – die Portionen am Produkt gehören zur ersten Variante.
+3. Sonst zeigt das Theme für diese Variante **keine** Reichweite und keinen Preis pro Tag, statt mit den Portionen einer anderen Packung falsch zu rechnen (z. B. 500 g mit den 100 Portionen von 300 g).
+
+Den Preis pro Tag bzw. Portion rechnet überall dieselbe Formel: Preis ÷ Portionen pro Packung, bei „Preis pro“ = „Tag“ mal Portionen pro Tag, auf ganze Cent gerundet. Produktkarte und Produktvergleich nehmen die günstigste Variante, Regal und leerer Warenkorb die gewählte bzw. erste verfügbare, die Produktseite die gewählte Variante. Wechselt die Kundin die Größe, aktualisiert die Produktseite auch die „Portionen pro Packung“ jeder Datentafel ohne Neuladen.
 
 **Zusätzliche Kennzahlen:** Im Block „Kennzahlen“ ergänzen Sie unter **„Zusätzliche Kennzahl 1“** und **„Zusätzliche Kennzahl 2“** je **„Bezeichnung“** und **„Wert (z. B. 3/5 für eine Skala)“**. Verbinden Sie den Wert über das Symbol für dynamische Quellen mit einem Metafeld, damit jedes Produkt seinen eigenen Wert zeigt. Ein Wert wie „3/5“ (3 bis 10 Stufen) erscheint als Balken.
+
+### Reichweite in Portionen statt Tagen
+
+Für Produkte, die man nicht nach Tagen verbraucht – Tee, Kaffee, Gewürze –, zählt die Reichweite besser in Portionen: **Theme-Einstellungen → „Produktdaten“ → „Reichweite zählen in“** → **„Portionen“** (Standard „Tage“). Dann zeigen alle Stellen, die bisher „Reicht 30 Tage“ zeigten, die Portionen je Packung mit der **„Bezeichnung der Portion“** in der Mehrzahl:
+
+| Stelle | Tage (Standard) | Portionen |
+|---|---|---|
+| Reichweiten-Strich der Produktkarte und Hervorhebung im Mega-Menü | „Reicht · 30 Tage“, Strich voll ab 100 Tagen | „Ergibt · 50 Tassen“, Strich voll ab 100 Portionen |
+| Etikett-Tafel | „Eine Packung reicht · 30 Tage“ | „Eine Packung ergibt · 50 Tassen“ |
+| Füllbalken (Quelle „Produkt“) | Höchstwert Intervall, Füllung Reichweite: voll „Nachschub an Tag 21“, reicht die Packung kürzer „15 Tage Vorrat“ mit Lücke bis „Tag 21: nächste Lieferung“ | Höchstwert Portionen je Intervall (Intervall × Portionen pro Tag), Füllung Portionen der Packung: voll „8 Tassen übrig“, mit Lücke „12 Tassen je Packung“; ohne Portionen pro Tag voll, „50 Tassen je Packung“ |
+| Kennzahlen | „Reicht · 30 Tage – bis …“ | „Ergibt · 50 Tassen“ (ohne Datum) |
+| Kaufoptionen (Füllbalken beim Abo) | Höchstwert Intervall, Füllung Reichweite | Höchstwert Portionen je Intervall (Intervall × Portionen pro Tag), Füllung Portionen der Packung, „50 Tassen je Packung“ |
+| Warenkorb (Abo-Position) | „Reicht 60 Tage“ | „Ergibt 100 Tassen“ (Portionen × Menge) |
+
+**Portionen pro Tag:** Kaufoptionen und Warenkorb brauchen für ihren Balken das Metafeld `custom.servings_per_day` (ohne Wert entfällt der Balken; die Texte bleiben). Wie viele Tassen jemand am Tag trinkt, ist eine Annahme – tragen Sie einen üblichen Wert ein (bei Tee z. B. 2). Derselbe Wert wählt auch das passende Abo-Intervall vor. „Preis pro“ bleibt davon unabhängig (z. B. „Preis pro Tasse“). Reichweitenrechner und Produktvergleich rechnen weiter in Tagen.
 
 ## Datentafel einrichten
 
@@ -124,6 +147,8 @@ Außer bei Nahrungsergänzung ist die dritte Spalte optional: Haben die Zeilen k
 
 Hat das Metafeld einen anderen Typ als erwartet, zeigt der Editor einen Hinweis und das Theme nutzt die Eingabe aus dem Block.
 
+**Aussehen:** Die Datentafel sieht aus wie die Etikett-Tafel: Titel groß in der Überschriften-Schrift über einem dicken Balken, darunter die Portion in der Daten-Schrift, Zeilen auf feinen Linien, Werte rechts groß in der Überschriften-Schrift, „davon“-Zeilen eingerückt, unten eine kräftige Linie und die Fußnote. **„Fläche“**: „Etikett (Leitfarbe)“ (Standard) oder „Papier mit Rahmen“ (weiß mit kräftigem Rahmen). Stehen auf einer Seite mehrere Tafeln, wählen Sie für alle außer einer „Papier mit Rahmen“ – die Leitfarbe markiert je Bildschirm nur eine Sache. Auf dem Farbschema „Etikett“ (Schema 5) wird die Tafel automatisch hell. Die Theme-Einstellung **„Stil“ → „Etikett“** gilt auch hier: „Banderole“ mit zweitem Rahmen und Doppellinien, „Klarglas“ hell mit der Leitfarbe nur auf der Titelzeile.
+
 ## Inhaltsstoffe
 
 Der Block **„Inhaltsstoffe: Im Fokus“** zeigt Hauptinhaltsstoffe mit Bild, Form, Herkunft und Beschreibung.
@@ -158,6 +183,8 @@ Neben „Ausverkauft“, „Angebot“ und „Abo −10 %“ zeigen Karten bis z
 - **Produkt-Tag** in der Form `badge:Neu` – das Tag `badge:Neu` erzeugt das Badge „Neu“.
 - **Metafeld** aus **„Metafeld: eigene Badges“** (Standard `custom.badge`), Einzeiliger Text oder Liste von Texten.
 
+**Etikett an der Karte statt Abo-Rabatt:** Unter **„Etikett an der Karte“** wählen Sie, was im ersten Etikett links oben steht: **„Abo-Rabatt“** (Standard, „Abo −15 %“ an Produkten mit Abo-Plänen) oder **„Metafeld“**. Bei „Metafeld“ tragen Sie unter **„Metafelder des Etiketts“** bis zu drei Produkt-Metafelder durch Komma getrennt ein, z. B. `custom.brew_temperature, custom.brew_time` – die Karte zeigt dann „90 °C · 3 min“. Produkte ohne Wert (z. B. Gewürze ohne Brühangabe) tragen kein Etikett; „Ausverkauft“ geht weiter vor. Der Abo-Rabatt steht dann nur noch in den Kaufoptionen.
+
 **„Stil eigener Badges“**: „Neutral (Rahmen)“ oder „Akzentfarbe“. Einzelne Badges färben Sie unter **„Badge-Farben“** eigens ein, siehe [Kollektionen und Produktkarten](05-collections.md#badges).
 
 ## Profil-Skalen
@@ -179,6 +206,8 @@ Werte sind Zahlen mit Komma oder Punkt (halbe Stufen füllen ein Kästchen zur H
 
 **Auf Produktkarten:** Theme-Einstellungen → „Produktdaten“ → „Produktkarten“ → **„Profil-Skalen in Produktkarten zeigen“**: bis zu drei Eigenschaften aus demselben Metafeld als einzeilige Skala unter den Kennzahlen (Kollektionen, Suche, Produktlisten).
 
+**Aussehen:** Jede Eigenschaft steht auf einer feinen Linie in Tinte; Kästchen sind eckig, erreichte Stufen gefüllt in Tinte, leere mit feinem Rand. Die Leitfarbe kommt hier nicht vor.
+
 Skalen beschreiben Eigenschaften, keine Wirkung. Schreiben Sie keine Gesundheits- oder Wirkversprechen in Bezeichnungen oder Hinweise.
 
 ## Siegel und Prüfbericht
@@ -189,7 +218,7 @@ Skalen beschreiben Eigenschaften, keine Wirkung. Schreiben Sie keine Gesundheits
 
 ## Anwendung und Zubereitung
 
-Block **„Anwendung“**: Schritte aus `custom.usage` (Mehrzeiliger Text, eine Zeile = ein Schritt) oder aus **„Schritte (wenn kein Metafeld befüllt ist)“**. Unter **„Kennwerte“** stehen **„Temperatur“**, **„Zeit“** und **„Menge“**, z. B. „85 °C · 3 min · 2 g / 250 ml“. Leere Felder entfallen; per dynamischer Quelle lassen sie sich an Metafelder binden.
+Block **„Anwendung“**: Schritte aus `custom.usage` (Mehrzeiliger Text, eine Zeile = ein Schritt) oder aus **„Schritte (wenn kein Metafeld befüllt ist)“**. Unter **„Kennwerte“** stehen **„Temperatur“**, **„Zeit“** und **„Menge“**, z. B. „85 °C · 3 min · 2 g / 250 ml“. Leere Felder entfallen; per dynamischer Quelle lassen sie sich an Metafelder binden. Die Kennwerte stehen als Spalten mit feinen Linien, groß in der Überschriften-Schrift (lange Werte werden kleiner oder brechen um); die Schritte ebenso als Spalten mit großer Nummer und dem Text darunter, am Handy untereinander.
 
 ## Weitere Inhalte aus Metafeldern
 

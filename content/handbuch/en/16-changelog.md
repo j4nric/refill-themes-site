@@ -2,9 +2,311 @@
 
 Versions follow semantic versioning. From version 1.0.0 on, settings and block types are never renamed, removed or changed in meaning, only added – your customizations are kept when you update. Until then, every change that can alter the look of an existing store is listed here under **“Please check”** or **“Changed”**, with the step that restores the previous look.
 
+## 1.0.0 – December 2026
+
+First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
+
+### December 2, 2026 – States in motion
+
+**New**
+- **Loading as a bar** when a motion character is chosen: filtering, sorting, paging, “Load more”, quick view, product finder, recommendations and cart show a bar at the top edge; the area stays readable (before, it faded). See [Animation](08-animation.md#motion-character).
+- **Images, dialogs, videos, sticky buy bar, “Back to top” and announcement bar** move per motion character: the placeholder gives way when an image loads, one gesture for opening and closing all dialogs, a transition from the still image into the video, the bars appear and disappear, messages change as a line.
+
+**Please check**
+- With “Standard (as before)” nothing changes. Recommendations and cart recommendations now tell screen readers that they are loading (aria-busy); this is only visible with a motion character.
+
+### December 2, 2026 – Numbers in motion
+
+**New**
+- **Numbers roll** when a motion character is chosen: price, unit price, supply and price per day when the size or purchase option changes, quantity tier totals, subtotal and line price in the cart, the countdown and the number in the quantity field. Delivery date, pickup and stock change as a line, and the chosen quantity tier snaps into place. See [Animation](08-animation.md#motion-character).
+- **The quantity field shows its limits** (in every motion character): at the smallest quantity “−” is locked, at the largest “+”. In the cart “−” stays available (it removes the item).
+
+**Please check**
+- With a motion character, changing the size loads without fading the page (the numbers move by themselves). With “Standard (as before)” this is unchanged; only the lock in the quantity field is added there.
+
+### December 2, 2026 – Feedback when buying
+
+**New**
+- **The buy button confirms by itself** when a motion character is chosen: on the product card, the product page and in the sticky buy bar it briefly shows a check mark and “Added” on the lead color after adding – only once the store has accepted the item. The cart counter rolls to the new number, the drawer builds up its lines and marks the new one “Just added”, the subtotal rolls. Contact form and newsletter show errors and success in the motion character. See [Animation](08-animation.md#motion-character).
+
+**Please check**
+- Stores on the motion character “Standard (as before)” are not affected. With a character, the cart reloads after a change without fading the page (counter and drawer move by themselves). If you don't want the confirmation: set “Motion character” to “Standard (as before)”.
+
+### December 2, 2026 – Signature elements in motion
+
+**New**
+- **Shelf, facts panel, fill bars, stars and scales build up** when a motion character is chosen: the shelf sets board, packs, price tags and finally the gap one after another, the facts panel is drawn open and its main value counts up, the fill bar grows and moves to the new level when the plan, size or quantity changes, stars and scales fill. See [Animation](08-animation.md#motion-character).
+
+**Changed**
+- With a motion character, key figures, timelines, routine steps and benefits appear entry by entry instead of fading in; body text and small headings outside sections (product page, blog) come out of an edge instead of being drawn open. On product, cart and blog pages these elements now also build up when only “Reveal sections” is on.
+
+**Please check**
+- Stores on the motion character “Standard (as before)” are not affected. If you chose a character and want no motion on the product page: turn off “Reveal sections” and set “Text animation” to “Headings only” or “Off”.
+
+### December 2, 2026 – Motion character
+
+**New**
+- **“Motion character”** (Theme settings → “Animation”): gives scroll motion the feel of the style – “Cut – sharp and fast” (Label), “Calm” (Counter) or “Soft” (Flacon). Sections build up in a fixed order (heading, main element, text and button), headings line by line, text is never shown half-transparent (except with “Soft”), product cards rise row by row, in the comparison table only the highlight draws in, and the footer builds up too. A section is complete after about one second. See [Animation](08-animation.md#motion-character).
+
+**Please check**
+- Your store stays on “Standard (as before)” after the update; nothing changes until you choose a character. The styles (presets) come with their character: installing a style gives you its character. In the Flacon style, “Intensity” is now “Normal” instead of “Expressive” (the “Soft” character is already slower). To keep the previous behavior: set “Motion character” to “Standard (as before)”.
+
+### December 1, 2026 – Main menu at medium window widths
+
+**Fixed**
+- **Main menu on one line:** between about 1,150 and 1,440 px window width (e.g. 1,280 px), a menu with six items next to the logo, country/language, search, account and cart wrapped onto a second line. Now the items first move closer together and the text shrinks smoothly (never below 14 px) before the menu wraps. At 1,440 px and wider nothing changes. Nothing gets larger than before – a menu that fitted on one line still does.
+- **Current menu item (“Underline on hover” link style):** the arrow now sits inside the lead-color label instead of sticking out to the right, and the item's text sits on one line with the other items (before: slightly higher). The label reaches to the middle of the gap to its neighbor.
+
+### December 1, 2026 – Sorting, savings calculator, facts table, menu
+
+**Fixed**
+- **Facts table when switching sizes:** “Servings per pack” in every facts table now follows the selected size without reloading the page – also with several facts tables on one page. Before, the value of the starting size stayed.
+- **Highlighted menu items on dark and yellow color schemes** (schemes 4 and 5 of all styles): without a color of your own they now use the surface's text color on highlighted surfaces – the mega menu on hover and the active link, the badge in the “Filled (like buttons)” link style – instead of the accent color (before: yellow on yellow in scheme 4). A brand color or custom color you picked stays.
+- **Theme editor:** with a different “Default sorting” in the “Collection: product list” block, the preview no longer reloads to the sorted address; it shows the collection's own sorting. Nothing changes in your store.
+
+**Changed**
+- **Note on “Default sorting”:** now recommends setting the sorting on the collection in the admin and says why: Shopify's robots.txt blocks sorted addresses for search engines, so the collection can drop out of search results. If you use a different sorting in the block: set the sorting on the collection (Products › Collections › collection › Sort) and choose “As set in the collection” in the block.
+- **Savings calculator:** the note below the result (“Show estimate note”) now also says that packs beyond your subscription deliveries are counted at the one-time price. The calculation itself is unchanged.
+
+### December 1, 2026 – Prices with your own money format everywhere
+
+**Fixed**
+- **Prices with HTML in the money format** (e.g. `<span class=money>${{amount}}</span>` for currency apps): texts with an amount in them now show the price correctly too – “From …” on cards, in search, on hotspots, reels and in the product comparison, price per day and unit price, per-item prices (quantity tiers, quantity price breaks), “You save … per delivery”, bundle savings, in the cart “… each”, “Subscribe and save …”, “… more for free shipping” and the other tiers, gift wrap, and the original value on the gift card. Before, the tags showed as text there (“<span class=money>…”). Product names and your own tier names are still shown as text.
+
+**Please check**
+- These texts have new keys ending in `_html` (e.g. `products.card.from_price_html` instead of `products.card.from_price`), same wording. If you changed one of them under Online Store → Themes → … → **Edit default theme content**, enter your version for the new key. The old keys are kept.
+
+### December 1, 2026 – Review: installation, prices with your own money format, Mortar preset
+
+**Fixed**
+- **Prices with HTML in the money format** (Shopify admin: Settings › General › Store currency › Change formatting, e.g. `<span class=money>${{amount}}</span>` for currency apps): shelf tags, the shelf in the empty cart and the footer of the facts label now show the price correctly. Before, the tags showed as text on the tag (“<span class=money>…”). Your own text on tags and in the footer is still shown as text.
+- **Home page after installing** (all three presets): packs on the shelf no longer have a fixed tag – once you choose products, every pack shows its price per day or price from the product data. Before, one of four packs had a fixed example price that stayed even after you chose a product. Example prices on the home page are now all placeholders (“$0.00”).
+
+**Changed**
+- **Mortar preset:** “Card tag” is set to “Subscription discount” instead of “Metafield”. The brewing details came from metafields (`custom.brew_temperature`, `custom.brew_time`) that a new store doesn't have, so cards showed no tag. To show brewing details: Theme settings › Product data › Card tag: “Metafield”, then enter your own metafields under “Tag metafields”. Existing stores keep their saved setting.
+- **Example text of new blocks without a currency symbol:** the gap on the shelf suggests “0.81 a day”, a new row of the facts label “0.90” (before “€0.81 a day” and “€0.90”, also in stores selling in dollars or pounds). Saved text stays.
+
+### December 1, 2026 – Review: search engine data, header, long values, loading
+
+**Fixed**
+- **Product price in search engines:** the structured data now lists only the one-time price for each variant. Before, subscription prices were listed as equal offers, and Google could show the subscription price as the product price. Subscription-only products list the price of the first plan.
+- **Products with many variants:** the structured data lists at most the first 25 variants (admin order) and sits at the end of the page instead of in the head before the stylesheets. Before, 50 variants with three subscription plans added about 300 kB that loaded before the first paint.
+- **Header on dark and yellow color schemes** (scheme 4 and 5 of all styles): text on highlighted areas – menu style “Filled (like buttons)” on hover and when open, the active link in the mega menu, search suggestions, country selector and “Next” in the mobile menu – is now readable (before white on yellow). Tiles in the mobile menu: the title uses the lead color only where it stands out enough, otherwise the tile’s text color; the description text is easier to read.
+- **Long values in the facts label and the shelf:** a long value in the large last row of the facts label (e.g. “1 234,56 Kč”) no longer sticks out of the label, and the label next to it is no longer split into single letters. Values on shelf tags and in the gap never get smaller than 14 px (before down to about 6 px); if there is not enough room, they wrap to two lines.
+
+**Please check**
+- **Shelf on phones:** long tag values like “€0.81 a day” now show at 14 px on two lines instead of tiny on one. Shorter values (“€0.81”) stay on one line. For one line, shorten the text under “Price tag” › “Value” of the pack or gap.
+- **Long values in the last row of the facts label** appear slightly smaller than before so they fit in any heading font. Short values like “€0.81” are unchanged.
+
+### December 1, 2026 – Review: compare-at price, subscription discount, checkout, servings per size
+
+**Fixed**
+- **Compare-at price on subscription products:** the “One-time purchase” row of the purchase options now shows the variant’s compare-at price struck through next to the price. Before, it was missing on the product page because the price row is hidden on subscription products.
+- **Subscription discount in percent is the same everywhere:** for plans with price stages (“10%, 15% from the 4th delivery”), product card, product page, cart and product comparison now all show the discount from the first delivery (−10%). Before, card and comparison showed the highest stage and the cart the last one.
+- **“Check out” in the cart drawer right after changing a quantity:** the new quantity now reaches the cart before checkout opens. Before, it could get lost if “Check out” was clicked within half a second of “+” or “−”.
+- **Servings per size:** data table, structured data for search engines and the metrics row of the product card show the servings of the selected size (variant metafield) instead of the product’s servings for every size. As everywhere: if a larger pack has no metafield of its own, no number is shown rather than a wrong one.
+- **Servings per day as a decimal** (metafield type “Decimal”, e.g. 2.0, with “Count reach in: Servings”): fill bars show whole numbers (“40 cups left”), before “40.0 cups left”.
+
+**Changed**
+- **Price per day on product cards with “Preselect subscription”:** when the card shows the subscription price, “… per day” is calculated with it too (also after a size change on the card). Before, the subscription price stood next to a price per day based on the one-time price.
+
+### December 1, 2026 – Review: quick add, cart, fill bar, text areas
+
+**Fixed**
+- **Double click on “Add to cart”** (product card, quick view, “Goes well with”, hotspots, video reels, product comparison): adds only one item. A second click while the item is being added is ignored – as on the product page.
+- **Quantity in the cart:** clearing the quantity field right after pressing “+” could remove the line by accident. Now only the counted quantity is sent; an empty field changes nothing.
+- **Fill bar with text** (“Fill bar” block, facts label, purchase options, timeline, calculator): if the filled part is shorter than the text, the overflowing part now uses the text color on the background instead of the lead color – before it was hard to read and invisible on dark color schemes.
+
+**Changed**
+- **Quick add on product cards with “Preselect subscription”:** when “Add to cart” adds the subscription, the card now shows the subscription price (one-time price struck through) and the button reads “Subscribe” – before, it showed the one-time price although the subscription was added. Also after changing the size on the card. Unchanged without “Preselect subscription”.
+- **Multi-line text fields** (contact form, order note, gift message) with “Layout” › “Corners” › “Input fields”: “Pill” (Pumice style): rounded by at most 20 px instead of oval; single-line fields stay pills. Other settings are unchanged.
+
+### December 1, 2026 – Numbers after a change (review M2, M3, M4, M7)
+
+**Fixed**
+- **Card with size picker:** after a click on another size, the supply bar and the price per day show the values of that size (Magnesium “180”: “Lasts 45 days”, €0.78 per day) instead of those of the starting size. If a size has no servings, both disappear until a size with values is chosen.
+- **Facts label and “Fill bar” block** use the subscription plan the customer picks (“45 days’ supply”, “Day 60: next delivery”) instead of always the preselected plan; the facts label’s “With subscription” row shows the price of the chosen plan. Without a choice the preselected plan applies as before; a facts label with a fixed product keeps it.
+- **Fill bar and facts label after a size change:** now appear even if the starting size has no values (before, only after reloading the page).
+- **Cart, “Lasts … days” for several packs:** multiplies by the quantity first and rounds down afterwards (two packs of 45 servings at 2 a day: 45 days, before 44).
+### December 1, 2026 – Code review: quantity, calculators, quick view, header, focus
+
+**Changed**
+- **Quantity after a variant change:** if the new variant has a minimum quantity, an increment or little stock left, the entered quantity adjusts (e.g. 4 → 6 with a minimum of 6, 6 → 2 with 2 in stock) and screen readers hear the note. Before, the old quantity stayed and the purchase failed.
+- **Supply calculator:** the recommended delivery interval is calculated in whole days, like the supply shown and the preselection in the purchase options. Example 77 servings, 3 a day: calculator and purchase options now both recommend 14 days (before, the calculator recommended 4 weeks).
+- **Savings calculator:** “Subscription” counts only as many subscription deliveries as the plan delivers in a year (365 days ÷ delivery interval); what the plan does not deliver counts at the one-time price. Example pack lasts 22 days, plan every 30 days, €24.90, −10 %: savings €29.88 instead of €42.33. The one-time purchase is still based on usage.
+- **Quick view:** if two products are clicked quickly one after the other, the quick view shows the last one clicked, and focus returns to that button on close.
+- **Header “Show on scroll up”:** while keyboard focus is in the header, it no longer hides when scrolling down; if focus moves into the hidden header, it appears.
+- **Focus ring on lead-color areas:** in color schemes 4 and 5 the focus ring was invisible on lead-color areas (mega menu highlight, mobile menu head, facts label, calculator result, popup and age check head, highlighted column in the comparison). It now uses the text color of the area.
+
+### December 1, 2026 – Phase 10: price per unit, cards, journal, shelf, “Often bought together”
+
+**Changed**
+- **Price per unit below one cent:** if the price per day or per serving rounds to €0.00 (e.g. drops or tabs in large packs), the card, shelf, key figures, facts label and product comparison leave it out instead of showing “€0.00 per day”. The facts label then shows the price per day without the subscription row.
+- **Rating on narrow cards** (two columns on phones): the number of reviews (“(128)”) is hidden so stars and price per day take two lines instead of three. Screen readers still hear the number.
+- **Blog posts “First post double width”:** on phones (one column) the first post uses the same title style as the others; the large heading appears only when it is wider than the others.
+- **Facts table in columns:** ends with its content instead of stretching to the height of the neighbouring column.
+- **Shelf gap:** the lines above and below the value keep a distance from the dashed frame; with long words their font gets slightly smaller instead of breaking the word.
+- **“Often bought together” and “Shop the look”:** if a row’s variant buttons do not fit its width, the row shows the dropdown instead of cutting values off. “Build a set” is unchanged.
+
 ## 0.9.0 – November 2026
 
 First complete version of all pages and core features.
+
+### November 30, 2026 – Visual review: line breaks, tags, header
+
+**New**
+- **Theme settings → “Product data” → “Price on the card”:** “Lowest-priced variant” (default, as before) or “Preselected variant” – price, supply and price per unit of the variant that “Add to cart” adds. See [Collections](05-collections.md#price-on-the-card). The Refill and Mortar presets use “Preselected variant” (new installs only).
+
+**Changed**
+- **Card subscription tag:** if the plans have different discounts, the tag shows the discount of the preselected plan (“Subscribe −10%”), or “Subscribe up to −15%” without a preselection – before, always the highest (“Subscribe −15%”), even when the preselected plan gives 10%.
+- **Quick add on narrow cards:** a short form (e.g. German “Dazu +”) when the full label does not fit on one line (screen readers hear the full label).
+- **Shelf:** the gap text no longer breaks words; the font follows the longest word, and if the space is not enough the gap grows taller (board and tags stay on one line). A tag value stays on one line and gets smaller when it is long.
+- **Heading with a link in a “side by side” group** (e.g. “Bestsellers” with “All products →”): if the longest word does not fit next to the link, the link moves below instead of the word being broken.
+- **Timeline “Steps”** on phones: the time column is as wide as the longest entry (“Anytime”); words are not broken.
+- **Savings calculator** in narrow columns: one-time and subscription side by side, the saving below across the full width.
+- **Facts label:** the value of the last row never wraps and is smaller in narrow labels.
+- **Purchase options:** marks under the fill bar on two lines in narrow columns (today and next delivery on top, arrival below).
+- **Product page with purchase options:** price per unit, calculator results and the “Often bought together” total on card stock instead of the lead color – one lead-color surface per screen. See [Product page](06-product-page.md#one-lead-color-surface-per-screen).
+- **Cart page on phones:** the bar with subtotal and “Checkout” appears from one item on, right below it.
+- **Back to top** on phones: only appears when scrolling up and no longer covers cards while reading. Unchanged on desktop.
+- **Header on phones:** cart field on one line and slightly narrower, smaller gaps – longer wordmarks like “Kessel & Blatt” stay on one line.
+- **Quick search on phones:** price below the name instead of next to it (it was cut off).
+
+**Please check:** a shelf gap with long texts is now taller than the packs. Shorter texts keep it at pack height.
+
+### November 30, 2026 – One scale for fill bars, one rule for servings
+
+**Changed**
+- **Fill bars from product data** (facts label, “Fill bar” block with source “Product”, supply calculator): the same scale as the purchase options and the cart – the whole bar is the subscription interval, the fill is the supply. If the pack runs out before the interval, a gap remains (“22 days’ supply”, mark “Day 30: next delivery”); before, it said “Refill on day 22” although delivery comes on day 30.
+- **Servings with several pack sizes:** every place now applies the product's servings only to variants with the same price or to the first variant. A larger pack without its own variant metafield shows no supply and no price per day instead of a wrong value. The product comparison now shows “Price per” with differing prices too (cheapest variant, like the card).
+
+**Please check:** products with several sizes – fill in `custom.servings_per_container` for every variant (see [Product data](09-product-data.md#key-figures-serving-price-per-day-supply-duration)).
+
+### November 30, 2026 – Italic highlight, supply in servings, card tag from metafields, subscription per product
+
+All four settings are new and default to the previous behavior; existing stores look and calculate the same. The Mortar preset uses them.
+
+**New**
+- **Theme settings → “Typography” → “Highlight style”:** “Marker” (default) or “Italic” – words in `[[…]]` in italics in the heading font, without a stroke. See [Highlighting text](03-sections-and-blocks.md#highlighting-text).
+- **Theme settings → “Product data” → “Count reach in”:** “Days” (default) or “Servings” – card, mega menu, facts label, fill bar, key figures, purchase options and cart then show “Makes 50 cups” instead of “Lasts 30 days”. See [Product data](09-product-data.md#supply-in-servings-instead-of-days).
+- **“Card tag”:** “Subscription discount” (default) or “Metafield” with **“Tag metafields”**, e.g. brewing details “90 °C · 3 min”. See [Badges on product cards](09-product-data.md#badges-on-product-cards).
+- **“Metafield: preselect subscription”** (default `custom.subscription_default`, true or false): “Preselect subscription” per product. See [Subscriptions](10-subscriptions.md#3-preselect-subscription).
+
+### November 30, 2026 – flacon style: Pumice preset
+
+Applies to new installs with the Pumice preset; existing stores keep their settings and templates.
+
+**Changed**
+- **Theme settings:** “Compare” checkbox and profile scales on product cards off (compare from the product page), cart as “Drawer” instead of “Notification”, cart count “Automatic” (“Cart · 2”), text-link button underlined in ink instead of a tinted fill.
+- **Home page:** shelf hero with a gap, facts label with fill bar, benefits bar, bestsellers, product finder, comparison, refill-plan timeline, “Raw materials in focus”, volume offer (switched off), FAQ, blog posts – see [Presets](02-presets.md).
+- **Templates:** collection with four columns in 20 : 21, header with product count and no image, subcollections; product grids in 20 : 21; square product images; key figures below the product title; no dividers between sections; 404 page with a shelf; header with a rule, footer in fir green.
+
+### November 30, 2026 – label style: Refill preset
+
+Applies to new installs with the Refill preset; existing stores keep their settings and templates.
+
+**Changed**
+- **“Compare” checkbox** only appears on the product page in Refill (Theme settings → “Product data” → “‘Compare’ checkbox on product cards” off), so the cards stay short. **Cart count** “Automatic” (“Cart · 2”).
+- **Templates:** collection with four columns in 20 : 21, header with product count and no image; product grids in 20 : 21; no dividers between the product page sections; 404 page on paper with a shelf; sticky header in the colors of the color scheme; key figures on the subscription page as cells.
+
+### November 30, 2026 – label style: search, blog, pages
+
+**New**
+- **“Search: header”:** large search field with button, after a search tabs “All”, “Products”, “Pages”, “Articles”; without results the title “No results for …” in large type. New setting **“Show title”** (default on) – off shows only the search field, e.g. on the 404 page.
+- **“Search: results”:** suggestions as chips when there are no results; new setting **“Suggestions without results (menu)”** (empty: the store’s product types).
+- **“Blog posts” → “Layout” “First post double width”.** The default stays “Grid”.
+- **“Blog post: content” → “Show reading time”** (default off). **“FAQ” → “Size”** of the heading (default “Medium” as before). **“Shelf” → “Collection”:** without packs of its own, the first three products of a collection.
+
+**Changed**
+- **Search results:** products as cards on top, pages and articles below as rows (previously mixed in the grid).
+- **Blog cards** with a fine frame, date and category (first tag) in the data font, title in bold body font; the first post with “First post large” has a large title in the heading font. Topic filters as chips, the current topic in ink.
+- **Blog post and page:** large title with a line for blog, date and author above it; subheadings in the text in bold body font instead of the heading font; quotes with a bar on the left; tables with a heavy line on top.
+- **Contact form:** name and email always stacked; confirmation as a line with a filled square.
+- **Gift card** as a facts label in the lead color (follows theme settings › Style › “Label”), large amount, QR code on a light field.
+
+**Please check**
+- **Password page:** the block’s “Heading” now appears as a small label above the store name; the store name is the large main heading (with a logo for screen readers only). Ideally shorten long headings to two or three words (“Opening soon”).
+
+### November 30, 2026 – label style: special features
+
+**New**
+- **“Comparison row” → content “Supply (days per pack)”.** In the product comparison the best value per row gets a small label: “Lowest” for price per day or serving and for the unit price, “Lasts longest” for supply. See [Product comparison](05-collections.md#product-comparison).
+
+**Changed**
+- **Product finder:** label line, “Question 1 of 3” with a thin fill bar and the large heading on the left, the answers as rows with a checkbox on the right (description as keywords on the right); selected in the lead color with a filled box. The “Product finder” section template starts on color scheme 2 (card).
+- **Product comparison:** heavy line above the table, rows with ink lines; highlighted differences in card surface and bold instead of the selection color; the “Highlight differences” switch is a square box.
+- **Store locator:** search field and “Near me” in one row, selected features in ink, locations as rows with the distance large on the right, map with a frame. **Events:** date as a cell on the left (large day, small month), calendar with lines, today with a strong border, days with events marked with a square in the lead color; selected view and type in ink.
+- **Origin map:** outline as a line on card, square points, the selected point in the lead color. **Video reels:** tiles with a frame, play button and full-screen buttons as ink squares. **Quick order:** total as a sticky row with a large amount, compact quantity fields. **Scroll story:** slide headings large (5xl).
+- **Accessibility panel:** button as an ink square, toggles as rows with checkboxes. **“High contrast”** shows buttons in black and selection in yellow (previously blue) and now also covers the lead color, lines and body text of dark color schemes.
+- **Image with hotspots:** text of the shown entry on the lead color in the matching text color.
+
+**Please check**
+- **“Window” → “Placed content” → “Panel behind the text”:** the new default is **“Solid”** (previously “None”) so text doesn’t sit freely on the image. It applies to content without a saved value; choose “None” to keep the previous look (e.g. on a color or pattern background).
+
+### November 30, 2026 – label style: data blocks
+
+**Changed**
+- **Facts table** in the lead color like the facts label: large title above a bar, large values on the right, heavy line at the bottom. New setting **“Surface”** (“Label (lead color)” or “Paper with frame”). See [Product data](09-product-data.md#setting-up-the-facts-table).
+- **Counter bar:** values in the heading font. New setting **“Style”**: “Lines” as before or “Framed cells”, plus “Last cell in the lead color”. Newly added counter bars start with cells.
+- **Usage:** key values (temperature, time, amount) and steps as columns with a large number. **Supply calculator:** the supply as a cell in the lead color with a fill bar below. **Savings calculator:** savings as a cell in the lead color; the amounts stay large in narrow columns.
+- **Mandatory information** and **Product safety:** label on the left, information on the right, thin lines in between (content and logic unchanged). **Ingredient glossary:** letter bar as cells, entries as rows with a large name; **profile** as a list like the mandatory information. **Profile scales:** lines in ink.
+
+**Please check**
+- **Facts table:** existing tables now appear in the lead color. Restore the previous look (light background with frame) with “Surface” → “Paper with frame”; this is also recommended when a page has several tables.
+- **Counter bar:** the new default for “Label” is **“Above the value”** (previously “Below the value”). It applies to bars without a saved value; choose “Below the value” to keep the previous look.
+
+### November 30, 2026 – label style: homepage section blocks
+
+**New**
+- **“Benefit list (USPs)” → “Style”:** “Bar with squares” and “Bar with icons” – all benefits in one row between rules, two by two on mobile. The default stays “List”.
+- **“Timeline” → “Style” “Steps”** (large point in time, steps side by side) and **“Show fill bar above the entries”** with fill, maximum, text and two marks. The default stays “Line with dots” without a bar.
+- **“Ingredients: spotlight” → “Columns”** (Automatic, 2, 3, 4) and **“Countdown” → “Style” “Number boxes”.** Defaults unchanged.
+- **Section template “Facts label”** (heading and text on the left, label on the right). The templates “Introduction”, “Benefits with icons”, “FAQ”, “Comparison table”, “Timeline”, “Countdown”, “Ingredient spotlight”, “Product grid”, “Scrolling text”, “Logo list” and “Window view: image” have a new layout, see [Section templates](03-sections-and-blocks.md#section-templates). Existing sections do not change.
+
+**Changed**
+- **“Ingredients: spotlight”:** form and source sit above the name, the name large in the heading font.
+- **“Comparison table”:** cells aligned left, values in the body font. **“Badges and certificates”:** badges as adjoining cells.
+- **“Collection list”:** collection name in the heading font. **“Reorder”:** title as a small label line with order number and date.
+- **“Video”:** play button as an ink box with the triangle in the lead color. **“Shoppable image”:** number in the dot in the lead color, card without shadow. **“Logo list”:** rule above and below the logos. **“Newsletter”:** field and button in one row without a gap.
+- **“Group: stacked” inside “Columns”:** “Vertical alignment” now works (centered or bottom within the row).
+- **Fill bar on scheme 5 (lead color):** the text in the bar uses the lead color instead of ink (it was unreadable on the ink fill).
+
+**Please check**
+- **“Scrolling text”** now uses the heading font in capitals, large, with “●” between messages (previously small in the data font). There is no setting for the previous look; shorter messages work best.
+- **“Quote”:** body font instead of heading font, no rule on the left; sizes S to XL are one step larger each (M equals the former L).
+- **“Popup”:** if the first block is a “Heading”, it becomes a full-width header in the lead color. If you do not want that, put a “Text” block first. **“Age verification”:** header in the lead color, “Yes” and “No” equally wide.
+
+### November 30, 2026 – label style: cart
+
+**Changed**
+- **Cart drawer and cart page:** large header “CART · 2”, items with a subscription label, “Change subscription” next to it and a line “Lasts 30 days · Next: 12/28” with a narrow fill bar (instead of the short delivery timeline), large price next to the quantity, “Remove” as a text link. Large subtotal below a heavy rule, subscription savings as a separate line, “Checkout →” across the full width. On computers the drawer is 480 px wide. See [Cart and checkout](07-cart-and-checkout.md#cart-drawer).
+- **Preferred delivery date, gift options and order note** are collapsed in one line below “Checkout” and open on click (a required date stays open while it is missing). Settings are unchanged.
+- **“Subscribe and save”** on items without a subscription now names the saving in money (“Subscribe and save €1.99”) instead of a percentage.
+
+**Please check**
+- **Empty cart:** the collection under “Suggestions when empty” (“Cart: items” block) now appears as a shelf with three products instead of four product cards. Cut-out product images look best there. Search without results still shows cards.
+
+### November 30, 2026 – label style: product page building blocks
+
+**Changed**
+- **“Often bought together”:** square checkboxes; the total stands large in a cell in the lead color next to or below the list, together with the button. See [Product page](06-product-page.md#often-bought-together).
+- **“Build a set”:** below the list a cell in the lead color with “2 / 3 selected”, a fill bar, the total of the selected products and the button. **“Set contents (bundle)”:** rows like the set, saving in the lead color. See [Build a set](07-cart-and-checkout.md#build-a-set).
+- **“Routine with products”:** large step numbers in the heading font, products as rows instead of small cards.
+- **Quick view:** a full-width sheet from the bottom on phones, wider with the gallery on the left on desktop.
+- **“Product recommendations” and “Recently viewed”:** heading as a large section title.
+
+**Please check**
+- **New defaults** (only for newly added blocks and sections; saved settings stay): “Routine with products” → “Button style” is now **Primary** (was Secondary); “Product recommendations” section → “Color scheme” is now **Scheme 2** (was Scheme 1). To restore the previous look, choose the old value.
+
+### November 30, 2026 – “Etikett” style: product card and collection
+
+**Changed**
+- **Product cards** with a border, the name on two fixed lines, a rating | price-per-day line and a foot with a large price and “Add to cart +”; the whole foot is the button ([Product cards](05-collections.md#product-cards)). Price per day now also for products with several pack sizes.
+- **Collection page:** header with a large title and the count as a label, subcollections as a scrollable row of chips, filter bar between lines, filter values as checkbox rows, fill bar above “Load more”, comparison bar on ink.
+
+**Please check**
+- **New defaults** (apply to blocks without a saved value): “Image aspect ratio” 20 : 21 instead of 1 : 1 in “Collection: product list” and “Products from collection”; “Columns on large screens” 4 instead of 3 in “Collection: product list”; color scheme of the **promo tile** Scheme 5 instead of Scheme 2.
+- **Promo tiles:** at most one per twelve products. If two sit closer together, the second is hidden in the store (with a hint in the editor).
 
 ### November 29, 2026 – filled accents
 

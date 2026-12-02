@@ -5,8 +5,10 @@ Refill has a slide-out cart (drawer) and a cart page. Both show the same content
 ## Cart drawer
 
 - Opens when customers add a product to the cart or click the cart icon.
-- Contains items with quantity selector, subscription switch per item, the progress bar and “Goes well with”.
+- Layout from top to bottom: header “CART · 2” with a close cross, progress bar, items, free sample and “Goes well with” (on card), and at the bottom the footer with subtotal, subscription savings, tax note and **“Checkout →”** across the full width.
+- Below “Checkout” there is one line in the data font: **“Delivery date +”** and **“Gift options +”** (when turned on, see [Preferred delivery date](#preferred-delivery-date) and [Gift options](#gift-options)) and **“View cart”**. A click opens the field at the top of the footer, above the subtotal; only one is open at a time. This keeps “Checkout” visible on phones without scrolling with one item.
 - With many items only the list scrolls; subtotal and “Checkout” stay at the bottom. Long product titles take up at most three lines.
+- On phones the drawer fills the screen; on computers it is 480 px wide.
 - Closes with Escape, a click outside or the close button; focus returns to where it came from.
 - Without JavaScript, the cart icon leads to the cart page.
 
@@ -19,7 +21,7 @@ Theme settings → **“Cart”** → **“Cart type”** sets what happens afte
 | Option | After “Add to cart” | Cart icon |
 |---|---|---|
 | **“Drawer”** (default) | The drawer opens. | opens the drawer |
-| **“Notification”** | “Added to cart” briefly appears below the header with the product name, “View cart” and “Checkout”. Customers keep shopping without interruption; the notification closes with Escape, a click outside or the close button. | opens the drawer |
+| **“Notification”** | A card appears at the top right below the header with the label “Added to cart”, the product name, “Cart” and “Checkout”. Customers keep shopping without interruption; the notification closes with Escape, a click outside or the close button. | opens the drawer |
 | **“Page”** | The cart page opens. | links to the cart page, no drawer |
 
 With “Notification”, screen readers hear “Added to cart: product name”; focus stays on the buy button. Without JavaScript every purchase leads to the cart page. On landing pages (“Landing” template, header without drawer) the cart page always opens.
@@ -31,7 +33,7 @@ Theme settings → **“Cart”** → **“Cart count”**. The style applies to
 
 | Style | Header | Drawer title and cart page |
 |---|---|---|
-| **“Automatic”** (default, as before) | “CART (2)” next to text, bubble on the icon (mobile) | “CART (2)”; page: label “2 items” on the right |
+| **“Automatic”** (default) | “Cart · 2” as a dark field | drawer: “CART · 2”; page: label “2 items” on the right |
 | **“In brackets (2)”** | “(2)” after the word or icon | “Cart (2)” |
 | **“Bubble with number”** | colored bubble on the icon or after the word | bubble after “Cart” |
 | **“Dot without number”** | dot on the icon or after the word | bubble with number after “Cart” (a dot in the title looked like an error marker) |
@@ -43,8 +45,12 @@ Theme settings → **“Cart”** → **“Cart count”**. The style applies to
 
 The “Cart” template with the **“Cart”** section and two blocks:
 
-- **“Cart: items”**: items with image, options (for example “Size: 500 g”), subscription plan, quantity selector and remove. **“Show recommended products”** (on by default) adds “Goes well with” below the items.
-- **“Cart: summary”**: subtotal, tax and shipping note, progress bar, checkout button. Settings: **“Show order note”**, **“Show dynamic checkout buttons”**.
+- **“Cart: items”**: large “CART” title, items with image, options (for example “Size: 500 g”), subscription plan, quantity selector and remove. **“Show recommended products”** (on by default) adds “Goes well with” below the items.
+- **“Cart: summary”**: progress bar, large subtotal below a heavy rule, subscription savings, tax and shipping note, **“Checkout →”**. Below it a line **“Order note +” · “Delivery date +” · “Gift options +”**: each opens its field above the line; an order note that has already been written stays open. Settings: **“Show order note”**, **“Show dynamic checkout buttons”** (below the line).
+
+On computers the items sit on the left and the summary on the right as a card with a thin border that stays in place while scrolling. On phones the summary sits below the items.
+
+**Subscription savings:** if the cart contains subscription items, the drawer and the summary show a line “SUBSCRIPTION SAVINGS −€1.99” below the subtotal: the price without subscription minus the subscription price, times the quantity, added up. Without subscription items it is left out.
 
 **Tax and shipping note** (cart summary and drawer): follows your tax settings and the customer's country. With tax-inclusive prices it reads “Taxes included. Shipping calculated at checkout.”, otherwise “Taxes and shipping calculated at checkout.” If you have a shipping policy (Settings → Policies), “Shipping” links to it. If the cart only contains items without shipping (for example gift cards), the shipping part is left out. You can change the wording under Online Store → Themes → … → **Edit default theme content** (search for “taxes”).
 
@@ -52,10 +58,15 @@ The “Cart” template with the **“Cart”** section and two blocks:
 
 | Detail | Example |
 |---|---|
-| Line price, with the regular price struck through for discounts or subscriptions | ~~€19.90~~ €17.91 |
+| Line price, large, to the right of the quantity, with the regular price struck through above it for discounts or subscriptions | ~~€19.90~~ €17.91 |
 | Unit price from quantity 2 | “€19.90 each” |
 | Unit price per measure | “€23.43/100 g” |
-| Subscription plan with a short delivery timeline | “Today · Dec 21 · Jan 20” (see [Subscriptions](10-subscriptions.md#6-subscriptions-in-the-cart)) |
+| Subscription plan as a small label in the lead color, with “Change subscription” next to it | “DELIVER EVERY 30 DAYS” (see [Subscriptions](10-subscriptions.md#6-subscriptions-in-the-cart)) |
+| Supply and next delivery for subscription items, with a narrow fill bar below | “LASTS 30 DAYS · NEXT: 12/28” |
+| Without a subscription, if the variant has a plan | “SUBSCRIBE AND SAVE €1.99” |
+| “Remove” as a text link below the quantity | |
+
+The fill bar shows how far the delivered quantity lasts until the next delivery: full if it lasts at least that long (quantity 2 lasts twice as long). This needs **servings per pack** on the product (optionally servings per day, see [Product data](09-product-data.md)); without them the bar and “Lasts …” are left out, “Next: …” stays.
 
 **Stock:** If Shopify tracks a variant's inventory and overselling is off, the quantity can't be raised above stock – instead of a request, “Only 4 items available.” appears right away. If stock has dropped in the meantime or the item is sold out, the line shows “Only 2 items available.” or “Sold out – please remove it to check out.” above the quantity. In all other cases Shopify corrects the quantity and the theme shows its message.
 
@@ -65,7 +76,7 @@ Discounts, stock and error messages use the status colors, which adapt to the co
 
 ### Checkout bar on phones
 
-On the cart page on phones, a bar with the subtotal and **“Checkout”** sticks to the bottom of the screen from two items on, while the items scroll past. As soon as the summary's checkout button comes into view, the bar disappears – there are never two checkout buttons on screen. The bar has no setting; on large screens the summary already sits next to the items.
+On the cart page on phones, a bar with the subtotal and **“Checkout”** sticks to the bottom of the screen while the items scroll past; with one item it sits right below it, before recommendations and the free sample – so “Checkout” is visible without scrolling. As soon as the summary's checkout button comes into view, the bar disappears – there are never two checkout buttons on screen. The bar has no setting; on large screens the summary already sits next to the items.
 
 ### Gift wrap
 
@@ -76,11 +87,16 @@ The cart page then shows a toggle “Gift wrap (+€2.50)” that adds or remove
 
 ### Empty cart and search without results
 
-The **Cart: items** block (cart page) and the **Search: results** block (search page) have a setting **Suggestions when empty**. Pick a collection, for example “Bestsellers”: when the cart is empty or a search finds nothing, the store shows up to four products from it under “Popular right now”. Without a collection, only the message and the button to all products appear.
+The **Cart: items** block (cart page) and the **Search: results** block (search page) have a setting **Suggestions when empty**. Pick a collection, for example “Bestsellers”:
+
+- **Empty cart:** a large “YOUR CART IS EMPTY.”, below it the first three products of the collection as a shelf (packs on a board, each with a price tag showing the price per day or the price) and the button “Browse all products”. Cut-out product images look best here, as in the [Shelf](03-sections-and-blocks.md) block.
+- **Search without results:** up to four products as cards under “Popular right now”.
+
+Without a collection, only the message and the button to all products appear.
 
 ## Preferred delivery date
 
-Customers choose the day they would like their delivery in the cart. The date field sits below the items in the drawer and above “Checkout” on the cart page. The date is saved to the order as a cart attribute and appears there under “Additional details”, in the format YYYY-MM-DD. Shopify checkout is not changed.
+Customers choose the day they would like their delivery in the cart. The date field is collapsed: in the drawer and on the cart page, **“Delivery date +”** sits below “Checkout”, and a click opens the field. If the field is required and still empty, it is open from the start; if someone clicks “Checkout” without a date, it opens with the message. The date is saved to the order as a cart attribute and appears there under “Additional details”, in the format YYYY-MM-DD. Shopify checkout is not changed.
 
 Theme settings → **“Cart”** → **“Show preferred delivery date”** (off by default). Then these settings appear:
 
@@ -115,7 +131,7 @@ Theme settings → **“Cart”** → **“Show gift options”** (off by defaul
 - **“Gift message” field** with **“Maximum characters”** (default 200). A counter below the field shows the characters written. Unlike the free-form order note, the message has a character limit and a fixed name on the order.
 - **“Hide prices on the packing slip” checkbox:** only saves the request, see below.
 
-In the cart the gift options sit in a collapsible row “Gift options”. It is closed while nothing is chosen and open as soon as wrapping, a message or “Hide prices” is set.
+In the cart the gift options are collapsed in the line below “Checkout” (“Gift options +”). They are closed while nothing is chosen and open as soon as wrapping, a message or “Hide prices” is set. If the gift wrap product toggle from the “Cart: summary” block is active, it stays above “Checkout” on the cart page.
 
 Under **“Attribute name”** you set how each choice is named on the order (defaults “Gift wrap”, “Gift message”, “Hide prices”). Don’t change the names after launch if packing slip templates, Flow or apps read them. The checkboxes always save “Yes”. So in Flow and in the packing slip template, check for “not empty”, not for a specific value.
 
@@ -143,7 +159,7 @@ The bar shows how much is left until the next reward – for example free shippi
 
 All thresholds default to `0` (off). A threshold you have entered always stays visible.
 
-In the cart, the bar runs up to the highest tier with markers for the others. Above it a line reads “€19.79 more for the next reward: 10% off” (for tier 1, “€12.10 more for free shipping”); with two or more tiers a list below shows each amount, with a check mark once reached. When everything is reached, it says “All rewards reached”. With a single threshold, it stays the simple free shipping note.
+In the cart, the bar (14 px, thin border, ink fill) runs up to the highest tier with vertical markers for the others. Above it a line in the data font reads “€19.79 more for the next reward: 10% off” (for tier 1, “€12.10 more for free shipping”, with the threshold “€49.00” on the right); with two or more tiers a list below shows each amount, with a check mark on a square in the lead color once reached. When everything is reached, it says “All rewards reached”. With a single threshold, it stays the simple free shipping note; once reached it reads “Free shipping” with a square in the lead color in front.
 
 **Important:** the theme only shows progress. You set up each reward in Shopify yourself:
 
@@ -179,14 +195,14 @@ Don’t add samples to other collections. Convenient: an **automated collection*
 **What customers see:**
 
 - **Below the threshold** the [progress bar](#progress-bar-with-tiers) shows the tier “Free sample” and “€12.10 away from a free sample” – there is no separate notice, so nothing appears twice.
-- **From the threshold** “Free sample – Choose your free sample.” appears with the samples (image, title, “Free”, button “Choose”). A chosen sample is marked “✓ Selected” with “Remove”. With one sample allowed, “Swap” exchanges it for another.
+- **From the threshold** the label “FREE SAMPLE” appears on card with “Choose your free sample.” and the samples as small tiles (image, title, “Free”, button “Choose”). A chosen sample is marked “✓ Selected” with “Remove”. With one sample allowed, “Swap” exchanges it for another.
 - **If the cart drops below the threshold** (quantity reduced, item removed), the theme removes the sample and shows “Free sample removed: the order value without samples is below €40.00.” If there are more samples than allowed or a sample twice, it corrects this without a notice.
 - **Other currencies (markets):** the threshold is converted like the progress bar; without an exchange rate the selection stays hidden.
 - **Without JavaScript** samples can be chosen (the page reloads), but not swapped, and automatic removal does not happen. For a hard limit at checkout, set up the automatic discount with a minimum order value (option 2 above).
 
 ## Recommended products (“Goes well with”)
 
-In the cart drawer and on the cart page, “Goes well with” suggests more products, each with “Add”. **Theme settings → “Cart” → “Recommended products”:**
+In the cart drawer and on the cart page, “Goes well with” suggests more products below the items on card, each with “Add +”. **Theme settings → “Cart” → “Recommended products”:**
 
 | Setting | Effect |
 |---|---|
@@ -218,6 +234,8 @@ Each product sits in a row of fixed height: image, name, below it the variants, 
 
 **“Display”:** **“Rows”** (default, above) or **“Tiles”** – one tile per product with image (4 : 3), name on two lines, price, a fixed area for two options and the quantity across the full width. All tiles in a row are the same height; the number of columns follows the width (at least about 144 px per tile: two on mobile and in a third of the page, three in half the page). Tiles need more height than rows – good for a few products with strong images. Items already in the cart are kept. If the minimum cannot be reached with the settings, the editor shows a note.
 
+Below the list is a cell in the lead color: at the top “2 / 3 selected” with a narrow fill bar that fills with each choice (full at the minimum), below it the total of the selected products in large type and the button. The total uses the regular prices; Shopify deducts the discount in the cart. Until the minimum is reached, the button is outlined and disabled. Without JavaScript the bar stays empty and the total is hidden; the form still works.
+
 ## Quantity tiers
 
 **“Quantity tiers”** block on the product page, **“Tier type”**:
@@ -244,7 +262,7 @@ The selection sets the quantity; Shopify calculates the discount in the cart (�
 
 ## Fixed bundles
 
-For bundles sold as their own product (e.g. with the “Shopify Bundles” app), there is the `product.bundle` template with the **“Set contents (bundle)”** block. It lists the included products and their quantities and shows the saving compared to buying them separately.
+For bundles sold as their own product (e.g. with the “Shopify Bundles” app), there is the `product.bundle` template with the **“Set contents (bundle)”** block. It lists the included products and their quantities in rows like the set and shows the saving compared to buying them separately in a cell in the lead color.
 
 The block reads the variant metafields **“Metafield: products in the bundle”** (default `custom.component_reference`) and **“Metafield: quantities”** (default `custom.component_quantities`). Without this data it is hidden.
 

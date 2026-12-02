@@ -42,6 +42,8 @@ The template contains the page content and an “Ingredients A–Z” section wi
 | “Ingredient: profile” | “Ingredient handle”, “Show image” | On glossary pages the current entry is used automatically; elsewhere enter the entry's handle (Content → Metaobjects → Ingredient → entry → “Handle”, for example `magnesium`). |
 | “Ingredient: products” | “Heading” (`[name]` is replaced by the name), “Ingredient handle”, “Products from collection”, “Number of products” | Finds products via `custom.key_ingredients` and the facts table rows (`ingredient` field). |
 
+**Look:** The glossary shows a bar of initial letters as adjoining cells at the top (from five letters on), then the entries for each letter as rows on thin lines – the name large in the heading font, the form small in the data font next to it. The profile shows its details like the mandatory information: heavy line on top, label on the left, value on the right.
+
 > **Why a handle instead of a picker?** The Shopify Theme Store only allows metaobject pickers for Shopify's standard definitions. “Ingredient” is a custom definition, so you enter the handle as text.
 
 **Limit of “Ingredient: products”:** the block searches up to 250 products of the selected collection (empty: all products). For larger catalogs, choose a suitable collection under **“Products from collection”**, e.g. “Minerals”.
