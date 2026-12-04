@@ -6,6 +6,18 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 3. Dezember 2026 – Kleine Texte, Marken am Füllbalken, rechts nach links
+
+**Behoben**
+- **Marken unter dem Füllbalken** ragen nicht mehr über den Balken hinaus (z. B. „Tag 21: nächster Beutel“ bei 84 % am Handy). Eine Marke steht jetzt anteilig an ihrer Stelle: am Anfang linksbündig, in der Mitte mittig, am Ende rechtsbündig.
+- **Rundung „20“ (Stil Flakon):** Preisschilder im Regal, Bildkacheln der Größenwahl und die Felder des Verbrauchsrechners schneiden keinen Text mehr an. Schilder und Bildkacheln runden dafür wie Karten statt als Pille, die Felder rücken ihren Text etwas weiter ein.
+- **Kennzahlen:** Bezeichnungen brechen nur noch zwischen Wörtern um, nicht mitten im Wort („APPLICATIO / N“). In schmalen Zellen am Handy steht die Bezeichnung dafür etwas kleiner (nicht unter 11 px).
+- **Verbrauchsrechner:** Passt die Bezeichnung des Zahlenfelds („Anzahl Tagesdosen“) nicht neben die Auswahl des Zeitraums, stehen die beiden Felder untereinander, statt die Bezeichnung zu kürzen.
+- **„Häufig zusammen gekauft“:** Der Name des angesehenen Produkts steht ganz da; „Dieser Artikel“ steht jetzt neben der Variante statt vor dem Namen.
+- Mit einer Handschrift der Bewegung: Rollende Preise stehen in Sprachen mit Schreibrichtung rechts nach links in der richtigen Reihenfolge, und nach einem Klick auf eine Sprungmarke erscheinen die weiter unten liegenden Abschnitte wieder mit ihrer Bewegung.
+
+**Geändert**
+- **Fixierte Kaufleiste am Handy:** Die Kaufart („90 Kapseln · Alle 30 Tage · 10 % Rabatt“) steht jetzt über die ganze Breite der Leiste, Preis und Knopf darunter. Bisher stand sie gekürzt neben dem Knopf („90 KAPSELN · ALLE 30…“). Die Leiste wird dadurch etwa 15 px höher. Am Desktop bleibt sie unverändert.
 ### 3. Dezember 2026 – Kompakte Produktkarte zeigt den Abo-Preis
 
 **Geändert**

@@ -6,6 +6,18 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 3, 2026 – Small texts, fill bar marks, right to left
+
+**Fixed**
+- **Marks below the fill bar** no longer run past the bar (e.g. “Day 21: next bag” at 84% on phones). A mark now sits proportionally at its position: left-aligned at the start, centered in the middle, right-aligned at the end.
+- **Corner radius “20” (style Flakon):** price tags on the shelf, image tiles of the size picker and the fields of the supply calculator no longer cut off text. Tags and image tiles are rounded like cards instead of as a pill, the fields indent their text a little further.
+- **Key figures:** labels only break between words, no longer in the middle of a word (“APPLICATIO / N”). In narrow cells on phones the label is slightly smaller for that (not below 11 px).
+- **Supply calculator:** if the label of the number field (“Number of daily doses”) does not fit next to the period selector, the two fields stack instead of shortening the label.
+- **“Frequently bought together”:** the name of the product being viewed is shown in full; “This item” now sits next to the variant instead of before the name.
+- With a motion character: rolling prices keep the right digit order in right-to-left languages, and after clicking a jump link the sections further down appear with their motion again.
+
+**Changed**
+- **Sticky buy bar on phones:** the purchase type (“90 capsules · Every 30 days · 10% off”) now spans the full width of the bar, with price and button below. Before, it was shortened next to the button (“90 CAPSULES · EVERY 30…”). The bar gets about 15 px taller. On desktop it is unchanged.
 ### December 3, 2026 – Compact product card shows the subscription price
 
 **Changed**
