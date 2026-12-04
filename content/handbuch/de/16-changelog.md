@@ -6,6 +6,33 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 4. Dezember 2026 – Animationstempo, schnelle Rückmeldungen
+
+**Neu**
+- **„Animationstempo“** (Theme-Einstellungen › Animation): „Langsam“, „Mittel“ oder „Schnell“ für alles, was beim
+  Scrollen erscheint, und den Seitenübergang. „Mittel“ ist das bisherige Tempo und der Standard – Ihr Shop sieht nach dem
+  Update aus wie vorher. „Schnell“ braucht etwa halb so lange, „Langsam“ etwa anderthalbmal so lange.
+
+**Geändert** (nur mit einer Handschrift; „Standard (wie bisher)“ bleibt bis auf das Animationstempo unverändert)
+- **Rückmeldungen wieder so schnell wie vor der Verdopplung,** unabhängig vom Animationstempo: Bestätigung im Kaufknopf,
+  Warenkorb-Zähler, rollende Preise beim Wechsel von Plan, Größe oder Menge, Lieferangaben, Füllbalken beim Wechsel,
+  Mengenstaffel, Kaufleiste und „Nach oben“, Reiter, Karussell, Rechner sowie Fehler und Erfolg in Kontaktformular und
+  Newsletter.
+- **„In den Warenkorb“:** Der Knopf wird beim Warten nicht mehr grau, ein kleiner Balken zeigt, dass der Shop arbeitet.
+  Die Seitenleiste zeigt den Artikel sofort (die Zeilen bauen sich nicht mehr nacheinander auf), die Zwischensumme rollt
+  sofort.
+- **Sterne** erscheinen zusammen mit der Zahl und füllen sich gleich danach in einem Zug (vorher stand die Zahl kurz neben
+  leeren oder halb gefüllten Sternen).
+- **Keine Animation dauert länger als 4 Sekunden** vom Erscheinen bis zum fertigen Zustand.
+
+**Behoben** (nur mit einer Handschrift)
+- Rahmen der Etikett-Tafel und Schilder im Regal waren erst Sekunden nach dem Ende der Bewegung vollständig.
+- Mehrzeilige Überschriften lagen beim Aufbau kurz über dem Inhalt darunter (z. B. dem Füllbalken der Zeitleiste); in
+  Safari sprangen Überschriften außerhalb der Abschnitte beim Aufbau in der Höhe.
+- Warenkorb: Nach einer Mengenänderung rückte die Zeile (das Schild „Gerade hinzugefügt“ verschwand, ab zwei Stück kam
+  „je …“ dazu, in Safari sprang die Zeile am Ende des Rollens). Das Schild bleibt, solange die Seitenleiste offen ist; „je
+  …“ steht jetzt rechts neben „Entfernen“.
+
 ### 3. Dezember 2026 – Kleine Texte, Marken am Füllbalken, rechts nach links
 
 **Behoben**
@@ -18,16 +45,19 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 
 **Geändert**
 - **Fixierte Kaufleiste am Handy:** Die Kaufart („90 Kapseln · Alle 30 Tage · 10 % Rabatt“) steht jetzt über die ganze Breite der Leiste, Preis und Knopf darunter. Bisher stand sie gekürzt neben dem Knopf („90 KAPSELN · ALLE 30…“). Die Leiste wird dadurch etwa 15 px höher. Am Desktop bleibt sie unverändert.
+
 ### 3. Dezember 2026 – Kompakte Produktkarte zeigt den Abo-Preis
 
 **Geändert**
 - **Produktkarten ohne Variantenwahl** (Schalter „Variantenwahl auf der Karte“ des Abschnitts aus oder Theme-Einstellung „Varianten auf der Karte wählen“ aus) bei Produkten mit mehreren Varianten: Ist „Abo vorauswählen“ an oder gibt es das Produkt nur im Abo, zeigt die Karte jetzt den Abo-Preis (Einmalpreis durchgestrichen, Grundpreis und Preis pro Tag bzw. Portion zum Abo-Preis) – denselben Betrag, den die Schnellansicht nach „In den Warenkorb“ zeigt. Bisher stand auf der Karte der Einmalpreis (z. B. 10,90 €), in der Schnellansicht dann das vorausgewählte Abo zu 9,27 €. Der Knopf heißt weiter „In den Warenkorb“, weil er nur die Schnellansicht öffnet. Karten mit „ab …“-Preis bleiben unverändert. Bisheriges Aussehen: „Abo vorauswählen“ ausschalten (Theme-Einstellungen › Produktdaten oder Metafeld des Produkts); dann zeigen Karte und Schnellansicht den Einmalpreis.
+
 ### 3. Dezember 2026 – Rollende Preise und Kaufformular
 
 **Behoben**
 - Rollende Preise zeigten mit einer Handschrift kurz falsche Zeichen: ein doppeltes Währungszeichen („€€8.42“), wenn ein Preis eine Stelle dazubekommt, und auf Produktkarten mit Größenwahl Buchstaben statt des Preises. Auch wenn der Shop während des Rollens noch einmal antwortet, rollt der Preis jetzt sauber auf den neuen Betrag.
 - Beim Wechsel des Plans brach die rollende Zahl im Kaufknopf nach einem Bruchteil einer Sekunde ab und sprang auf den neuen Preis, weil das Kaufformular bei jeder Antwort des Shops neu aufgebaut wurde. Es bleibt jetzt stehen, nur Geändertes wird nachgeführt.
 - Wer direkt nach dem Wechsel von Plan oder Größe die Menge erhöhte, eine Stufe der Mengenstaffel wählte oder den Empfänger eines Gutscheins eintrug, verlor diese Eingabe, sobald der Shop antwortete (im Warenkorb landete dann die alte Menge). Die Eingaben bleiben jetzt erhalten.
+
 ### 3. Dezember 2026 – Überfahren und Schließen wieder schnell, Korrekturen
 
 **Geändert** (nur mit einer Handschrift; „Standard (wie bisher)“ bleibt unverändert)
@@ -38,6 +68,7 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - Überschriften außerhalb der Abschnitte (z. B. Produktseite, Blogbeitrag) wurden beim Erscheinen kurz durchsichtig; sie schieben jetzt nur aus der Kante, wie in den Abschnitten.
 - Land- und Sprachwahl in älteren Browsern (Safari 16.4 bis 16.x, Firefox 115 bis 124): Die geöffnete Liste blieb bei „Ruhig“ und „Weich“ unsichtbar und saß bei „Schnitt“ zu hoch. Dort öffnet sie jetzt ohne Bewegung.
 - „Mehr laden“ und Knöpfe der Schnellansicht mit „Hover und Buttons“: Wer während des Ladens mit der Maus darauf stand, konnte die Beschriftung nicht lesen (Schrift in der Farbe des Grunds). Der Knopf behält jetzt seine Hover-Farbe, der Ladebalken läuft darüber.
+
 ### 3. Dezember 2026 – Schnellkauf mit Abo in Markierungen, Reels und Vergleich
 
 **Behoben**
@@ -45,6 +76,7 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 
 **Geändert**
 - Vorlage „Kollektion mit Kollektionsbild im Kopf“ (`collection.featured`): Standard-Sortierung „Wie in der Kollektion festgelegt“ statt „Preis, niedrig nach hoch“. Die Vorlage leitet nach der Installation nicht mehr auf eine sortierte Adresse weiter (zusätzliche Seitenanfrage, für Suchmaschinen gesperrt). Eine andere Reihenfolge stellen Sie am besten an der Kollektion in der Verwaltung ein (Produkte › Kollektionen › Kollektion › Sortieren).
+
 ### 3. Dezember 2026 – Karten und Suche zeigen dieselbe Packung
 
 **Behoben**
@@ -224,6 +256,7 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Etikett-Tafel und Block „Füllbalken“** rechnen mit dem Abo-Plan, den die Kundin wählt („22 Tage Vorrat“, „Tag 60: nächste Lieferung“), statt immer mit dem vorausgewählten Plan; die Zeile „Im Abo“ der Tafel zeigt den Preis des gewählten Plans. Ohne Wahl gilt wie bisher der vorausgewählte Plan; eine Tafel mit fest gewähltem Produkt bleibt dabei.
 - **Füllbalken und Etikett-Tafel nach einem Größenwechsel:** erscheinen jetzt auch, wenn die Startgröße keine Werte hat (vorher erst nach dem Neuladen).
 - **Warenkorb, „Reicht … Tage“ bei mehreren Packungen:** rechnet erst die ganze Menge und rundet dann ab (zwei Packungen à 45 Portionen bei 2 am Tag: 45 Tage, vorher 44).
+
 ### 1. Dezember 2026 – Code-Review: Menge, Rechner, Schnellansicht, Kopfzeile, Fokus
 
 **Geändert**
@@ -438,6 +471,7 @@ Gilt für neue Installationen mit der Stilvariante Refill; bestehende Shops beha
 - **Nordform:** Kreis um „buying new“ in „Refill instead of buying new“, Pfeil am Button „View offer“ der Abo-Woche.
 - **Kessel & Blatt:** Schwung unter „origin“ im Aufmacher, schwebender Brief an „The harvest letter“.
 - **OSTRA:** Kreis um „the bottles“, Brief über „News from the bathroom“, Funkeln beim Überfahren von „Discover the range“.
+
 ### 27. November 2026 – Kompakte Produktkarten
 
 **Neu**
@@ -445,6 +479,7 @@ Gilt für neue Installationen mit der Stilvariante Refill; bestehende Shops beha
 
 **Geändert**
 - **Theme-Einstellung „Varianten auf der Karte wählen“ aus:** Der Knopf auf Karten mit mehreren Varianten heißt jetzt „In den Warenkorb“ statt „Optionen wählen“ und öffnet wie bisher die Schnellansicht. Bei Produkten nur im Abo mit Optionszeilen bleibt „Optionen wählen“.
+
 ### 27. November 2026 – Text-Animation
 
 **Neu**
@@ -456,6 +491,7 @@ Gilt für neue Installationen mit der Stilvariante Refill; bestehende Shops beha
 
 **Bitte prüfen**
 - **Mehr Überschriften bauen sich auf** (Text-Animation ab „Nur Überschriften“): Es gilt eine Regel für alle Seiten – was beim Laden schon zu sehen ist, bleibt ruhig, was später ins Bild scrollt, baut sich auf ([Was sich aufbaut](08-animation.md#was-sich-aufbaut)). Neu dabei sind Überschriften auf Produkt- und Kollektionsseiten außerhalb von „Abschnitt“-Sections (z. B. Rechner, Zeitleiste, „Passt dazu“), Überschriften der Ebene „H3“ und die kleine Überschrift (Label) über einer Überschrift, die bisher erst mit „Alle Texte“ einblendete. Text und Akzente starten jetzt an derselben Stelle wie die Überschrift (etwas früher als bisher). Wer weniger Bewegung möchte, wählt „Text-Animation“ → „Aus“ oder eine langsamere bzw. schnellere „Geschwindigkeit der Textanimation“.
+
 ### 27. November 2026 – Kleinigkeiten und Einstellungen (Händler-Rückmeldung)
 
 **Neu**
@@ -469,6 +505,7 @@ Gilt für neue Installationen mit der Stilvariante Refill; bestehende Shops beha
 
 **Geändert**
 - **Variantenwahl „Bilder (Variantenbilder)“** (Hervorgehobenes Produkt, Produktseite): Die Bildkacheln stehen in einem Raster mit etwas kleinerem Abstand; am Handy vier Bilder in einer Zeile, gleich groß. Am Desktop bleiben die Kacheln so groß wie bisher.
+
 ### 27. November 2026 – Section „Durchblick“
 
 **Neu**
@@ -476,6 +513,7 @@ Gilt für neue Installationen mit der Stilvariante Refill; bestehende Shops beha
 
 **Demo-Shops**
 - **OSTRA:** Startseite mit einem „Durchblick“ auf die Nachfüllstation nach dem Abschnitt „Three steps to a full bottle“.
+
 ### 27. November 2026 – Gleich hohe Produktzeilen
 
 **Geändert**
@@ -490,6 +528,7 @@ Gilt für neue Installationen mit der Stilvariante Refill; bestehende Shops beha
 
 **Demo-Shops**
 - **OSTRA:** „Everything on the shelf“ auf der Startseite zeigt die Produkte als Kacheln. Nordform (Set auf der Abo-Seite) bleibt bei Zeilen.
+
 ### 28. November 2026 – Scrollleisten, Ankündigung, Kopfzeile
 
 **Neu**
@@ -531,6 +570,7 @@ Gilt für neue Installationen mit der Stilvariante Refill; bestehende Shops beha
 - **Ankündigungsleiste am Handy:** Text, Pfeil, Gutscheincode und Kopierknopf stehen mittig, auch wenn die Meldung umbricht; der Code beginnt in einer neuen Zeile nicht mehr eingerückt, der Pfeil bricht nie allein um. Code und Knopf sind etwas schmaler, damit eine Meldung mit Code meist in zwei Zeilen passt. Mehrere Meldungen lassen sich endlos wischen – nach der letzten kommt wieder die erste und umgekehrt –, zwei kleine Pfeile links und rechts blättern ebenso (auch ohne Wischgeste bedienbar). Keine automatische Bewegung. Am Desktop bleibt die Leiste unverändert.
 - **Theme-Editor, „Hinweise „Nur im Editor sichtbar“ zeigen“ aus:** Blöcke ohne Inhalt (z. B. „Kaufoptionen“ bei einem Produkt ohne Abo-Pläne, „Info-Popup“ ohne Inhalt, „Kennzahlen“ ohne Werte) lassen keinen leeren Abstand mehr in der Vorschau – sie sieht aus wie der Shop. Der Hinweis „Erscheint, wenn das Produkt Abo-Pläne hat“ der Kaufoptionen folgt jetzt ebenfalls dieser Einstellung.
 - **Demo Nordform:** kürzere Ankündigung „Abo-Woche: 5 % extra aufs erste Abo“.
+
 ### 27. November 2026 – Abo im Warenkorb ändern, Plannamen übersetzen
 
 **Neu**
