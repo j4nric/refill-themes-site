@@ -77,6 +77,7 @@ Where the option rows take up too much room – say, in a narrow row on the home
 
 - The card shows no option rows and is shorter. Swatches (if “Show color swatches” is on) stay as a small preview.
 - For products with several variants, **“Add to cart”** opens **quick view** as a dialog: image, price, the same option rows, subscription choice and quantity, in the order of the product page (without the facts table). On phones it slides up from the bottom as a full-width sheet; on desktop it sits in the center with the gallery on the left and the buy area on the right. Focus moves into the dialog to the first option row; Escape, the × or a click outside close it, and focus returns to the card’s button. After adding, the dialog closes and the cart opens.
+- If quick view preselects a subscription (“Preselect subscription” on, or a subscription-only product), the card already shows its price (one-time price struck through, unit price and price per day or serving at the subscription price) – the same amount quick view shows next. The button still reads “Add to cart”, because it only opens quick view. With “From …” in front of the price (several sizes, “Price on the card”: lowest-priced variant), the card keeps the one-time price.
 - For products with a single variant, the button adds straight to the cart.
 - Without JavaScript, the button links to the product page.
 - The button only appears with “Quick add on product cards”.

@@ -77,6 +77,7 @@ Wo die Optionszeilen zu viel Platz brauchen – etwa in einer schmalen Reihe auf
 
 - Die Karte zeigt keine Optionszeilen und ist dadurch kürzer. Farbfelder (falls „Farbfelder anzeigen“ an ist) bleiben als kleine Vorschau.
 - **„In den Warenkorb“** öffnet bei Produkten mit mehreren Varianten die **Schnellansicht** als Dialog: Bild, Preis, dieselben Optionszeilen, Abo-Auswahl und Menge, in der Reihenfolge der Produktseite (ohne Datentafel). Am Handy schiebt sie sich als Blatt über die volle Breite von unten ins Bild, am Desktop steht sie mittig mit Galerie links und Kaufbereich rechts. Der Fokus springt in den Dialog auf die erste Optionszeile; Escape, das × oder ein Klick daneben schließen ihn, danach steht der Fokus wieder auf dem Knopf der Karte. Nach dem Hinzufügen schließt sich der Dialog und der Warenkorb öffnet sich.
+- Wählt die Schnellansicht ein Abo vor („Abo vorauswählen“ an oder Produkt nur im Abo), zeigt die Karte schon dessen Preis (Einmalpreis durchgestrichen, Grundpreis und Preis pro Tag bzw. Portion zum Abo-Preis) – denselben Betrag wie danach die Schnellansicht. Der Knopf heißt trotzdem „In den Warenkorb“, weil er nur die Schnellansicht öffnet. Steht „ab …“ vor dem Preis (mehrere Größen, „Preis auf der Karte“: günstigste Variante), bleibt es beim Einmalpreis.
 - Bei Produkten mit nur einer Variante legt der Knopf direkt in den Warenkorb.
 - Ohne JavaScript führt der Knopf auf die Produktseite.
 - Der Knopf erscheint nur mit „Schnellkauf auf Produktkarten“.

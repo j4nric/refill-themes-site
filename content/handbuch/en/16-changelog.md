@@ -6,6 +6,10 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 3, 2026 – Compact product card shows the subscription price
+
+**Changed**
+- **Product cards without variant selection** (section switch “Variant selection on the card” off or theme setting “Choose variants on the card” off) for products with several variants: with “Preselect subscription” on, or for subscription-only products, the card now shows the subscription price (one-time price struck through, unit price and price per day or serving at the subscription price) – the same amount the quick view shows after “Add to cart”. Before, the card showed the one-time price (e.g. €10.90) and the quick view then the preselected subscription at €9.27. The button still reads “Add to cart”, because it only opens the quick view. Cards with a “From …” price are unchanged. Previous look: turn off “Preselect subscription” (Theme settings › Product data, or the product's metafield); card and quick view then show the one-time price.
 ### December 3, 2026 – Rolling prices and purchase form
 
 **Fixed**

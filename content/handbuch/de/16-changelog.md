@@ -6,6 +6,10 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 3. Dezember 2026 – Kompakte Produktkarte zeigt den Abo-Preis
+
+**Geändert**
+- **Produktkarten ohne Variantenwahl** (Schalter „Variantenwahl auf der Karte“ des Abschnitts aus oder Theme-Einstellung „Varianten auf der Karte wählen“ aus) bei Produkten mit mehreren Varianten: Ist „Abo vorauswählen“ an oder gibt es das Produkt nur im Abo, zeigt die Karte jetzt den Abo-Preis (Einmalpreis durchgestrichen, Grundpreis und Preis pro Tag bzw. Portion zum Abo-Preis) – denselben Betrag, den die Schnellansicht nach „In den Warenkorb“ zeigt. Bisher stand auf der Karte der Einmalpreis (z. B. 10,90 €), in der Schnellansicht dann das vorausgewählte Abo zu 9,27 €. Der Knopf heißt weiter „In den Warenkorb“, weil er nur die Schnellansicht öffnet. Karten mit „ab …“-Preis bleiben unverändert. Bisheriges Aussehen: „Abo vorauswählen“ ausschalten (Theme-Einstellungen › Produktdaten oder Metafeld des Produkts); dann zeigen Karte und Schnellansicht den Einmalpreis.
 ### 3. Dezember 2026 – Rollende Preise und Kaufformular
 
 **Behoben**
