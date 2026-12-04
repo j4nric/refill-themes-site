@@ -2,7 +2,7 @@
  "slug": "product-safety",
  "kind": "block",
  "source": "blocks/product-safety.liquid",
- "source_sha1": "383910fb4135",
+ "source_sha1": "b36f5487cbab",
  "accepts_blocks": false,
  "en": {
   "name": "Product safety",

@@ -24,7 +24,7 @@ Diese Angaben erscheinen im Block **„Produktsicherheit“** und in den **„Pf
 
 ## 2. Block „Pflichtangaben“
 
-Der Block bündelt die vor dem Kauf üblichen Angaben in einem aufklappbaren Bereich der Produktseite. **„Produktart“** bestimmt Bezeichnungen und die Prüfliste:
+Der Block bündelt die vor dem Kauf üblichen Angaben in einem aufklappbaren Bereich der Produktseite. Geöffnet steht eine Liste unter einer kräftigen Linie: links die Bezeichnung in der Daten-Schrift, rechts die Angabe, dazwischen feine Linien (am Handy steht die Bezeichnung über der Angabe; der Block „Produktsicherheit“ sieht gleich aus). Setzen Sie beide Blöcke auf Papier oder Karton (Farbschema 1 oder 2), nie auf ein dunkles oder farbiges Feld. **„Produktart“** bestimmt Bezeichnungen und die Prüfliste:
 
 | Produktart | Angaben und Bezeichnungen |
 |---|---|

@@ -2,7 +2,7 @@
  "slug": "collection-header",
  "kind": "block",
  "source": "blocks/collection-header.liquid",
- "source_sha1": "d0ac11632e69",
+ "source_sha1": "e635a8fca17b",
  "accepts_blocks": false,
  "en": {
   "name": "Collection: header",

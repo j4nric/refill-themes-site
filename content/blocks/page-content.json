@@ -2,7 +2,7 @@
  "slug": "page-content",
  "kind": "block",
  "source": "blocks/page-content.liquid",
- "source_sha1": "405918428673",
+ "source_sha1": "21899a43403e",
  "accepts_blocks": false,
  "en": {
   "name": "Page: content",

@@ -80,15 +80,18 @@ Einzelne Menüpunkte, etwa „Sale“ oder „Neu“, heben Sie farbig hervor. B
 - **„Menüpunkte“**: Titel oder Handles, durch Komma getrennt, z. B. `Sale, Neu`. Gilt auf allen Ebenen, am Desktop und im mobilen Menü.
 - **„Farbe der Hervorhebung“**: „Akzent des Farbschemas“, eine Markenfarbe oder „Eigene Farbe“ (Standard; dann **„Farbe“**, leer = Akzentfarbe des Farbschemas).
 - **„Stil hervorgehobener Menüpunkte“**: „Farbe“ (Standard: der Text steht in der Farbe), „Unterstrichen“, „Gestrichelt unterstrichen“ oder „Fett“. Bei den drei letzten bleibt der Text in der Textfarbe, die Linie hat die gewählte Farbe. So unterscheiden Kundinnen und Kunden hervorgehobene Punkte von der aktuellen Seite, die beim Link-Stil „Text“ ebenfalls in der Akzentfarbe steht.
+- Auf hinterlegten Flächen (Mega-Menü beim Überfahren und aktiver Link, Menüstil „Fläche“) stehen Text, Linie und Badge ohne eigene Farbe in der Textfarbe der Fläche, damit sie in jedem Farbschema lesbar bleiben. Eine gewählte Marken- oder eigene Farbe bleibt auch dort.
 - **„Badge-Text“**: optional, z. B. „Neu“; erscheint als kleines Badge mit Rahmen neben dem Menüpunkt.
 
 ### Darstellung am Desktop
 
-Block „Menü“ → **„Darstellung (Desktop)“**: **„Link-Stil“** („Text (Akzentfarbe beim Überfahren)“, „Unterstrichen beim Überfahren“, „Fläche (wie Buttons)“), **„Abstand zwischen Menüpunkten“**, **„Schriftgröße“**, **„Großbuchstaben“** und **„Pfeile bei Untermenüs zeigen“**. Hat das Menü mehr Punkte, als in eine Zeile passen, bricht es in eine zweite Zeile um.
+Block „Menü“ → **„Darstellung (Desktop)“**: **„Link-Stil“** („Text (Akzentfarbe beim Überfahren)“, „Unterstrichen beim Überfahren“, „Fläche (wie Buttons)“), **„Abstand zwischen Menüpunkten“**, **„Schriftgröße“**, **„Großbuchstaben“** und **„Pfeile bei Untermenüs zeigen“**. Die **„Schriftgröße“** „Mittel“ (Standard) ist 16 px, „Groß“ 18 px; „Groß“ passt bei 1.440 px Fensterbreite für etwa vier Punkte neben Suche, Konto, Warenkorb und Land/Sprache. Wird es eng (kleinere Fenster, breites Logo, viele Aktionen), rücken die Punkte zuerst enger zusammen und die Schrift wird bis auf 14 px kleiner; erst wenn das nicht reicht, bricht das Menü in eine zweite Zeile um. Ein Menüpunkt wird dabei nie im Wort getrennt.
 
 ## Mobiles Menü
 
 Auf dem Handy öffnet das Menü-Symbol eine Liste. Der **Text** eines Menüpunkts führt zu seiner Seite, der **Pfeil** daneben öffnet das Untermenü als eigene Ebene. Oben in der Ebene stehen **„Zurück“** und der Titel des Übermenüs als Link; Escape geht ebenfalls eine Ebene zurück. Die dritte Ebene funktioniert genauso. Ohne JavaScript klappen die Untermenüs in der Liste auf.
+
+Unter 990 px Breite zeigt die Kopfzeile nur Logo, Menü-Symbol und Warenkorb (mit Wort und Anzahl). **Konto** und **Suche** stehen dann als Textzeile am Ende des mobilen Menüs, über Land und Sprache; das Konto nur, wenn Kundenkonten aktiv sind. „Suche“ öffnet die Schnellsuche mit Vorschlägen (ohne JavaScript die Suchseite).
 
 ### Bilder im mobilen Menü
 

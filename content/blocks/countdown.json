@@ -2,7 +2,7 @@
  "slug": "countdown",
  "kind": "block",
  "source": "blocks/countdown.liquid",
- "source_sha1": "9ad2c1dad093",
+ "source_sha1": "5afd330bb2e2",
  "accepts_blocks": false,
  "en": {
   "name": "Countdown",
@@ -14,6 +14,22 @@
     "label": "Label",
     "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
     "default": "Offer ends in"
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Style",
+    "default": "text",
+    "options": [
+     {
+      "value": "text",
+      "label": "Numbers with unit"
+     },
+     {
+      "value": "cells",
+      "label": "Number boxes"
+     }
+    ]
    },
    {
     "type": "select",
@@ -235,6 +251,22 @@
     "label": "Label",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Angebot endet in"
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "default": "text",
+    "options": [
+     {
+      "value": "text",
+      "label": "Zahlen mit Einheit"
+     },
+     {
+      "value": "cells",
+      "label": "Zahlenfelder"
+     }
+    ]
    },
    {
     "type": "select",

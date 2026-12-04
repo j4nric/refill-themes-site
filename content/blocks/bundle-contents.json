@@ -2,7 +2,7 @@
  "slug": "bundle-contents",
  "kind": "block",
  "source": "blocks/bundle-contents.liquid",
- "source_sha1": "99d182a9ed36",
+ "source_sha1": "a7436a17d5bd",
  "accepts_blocks": false,
  "en": {
   "name": "Set contents (bundle)",

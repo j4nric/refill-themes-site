@@ -38,7 +38,7 @@ Der Block **„Kaufoptionen“** ist in allen Produktvorlagen enthalten. Er ersc
 
 - Abo-Zeilen stehen zuerst, mit Ersparnis in Prozent und als Betrag („Du sparst 1,99 € pro Lieferung“), der Einmalkauf zuletzt.
 - Ein Wechsel aktualisiert Preis, Kennzahlen (Preis pro Tag mit Abo-Preis) und Zeitleiste ohne Neuladen der Seite.
-Einstellungen im Block: **„Lieferzeitleiste anzeigen“** und **„Intervall passend zur Reichweite empfehlen“**.
+Einstellungen im Block: **„Füllbalken mit Lieferterminen anzeigen“** und **„Intervall passend zur Reichweite empfehlen“**.
 
 ### Intervall passend zur Reichweite
 
@@ -65,33 +65,35 @@ Die Vorlage `product.subscription` stellt die Kaufoptionen direkt unter den Prei
 
 Wenn ein Produkt in der App als „nur im Abo erhältlich“ eingerichtet ist, ist der erste Plan immer gewählt.
 
+**Je Produkt abweichend:** Mit dem Produkt-Metafeld aus **„Metafeld: Abo vorauswählen“** (Standard `custom.subscription_default`, Typ **Wahr oder falsch**) legen Sie für einzelne Produkte fest, ob das Abo vorausgewählt ist – unabhängig von der Theme-Einstellung. Ohne Wert gilt die Theme-Einstellung. Beispiel Teeshop: „Abo vorauswählen“ an, bei den Gewürzen das Metafeld auf „falsch“ – Tee öffnet im Abo, Gewürze im Einmalkauf. Das Metafeld gilt überall, wo die Einstellung wirkt: Links, Schnellkauf auf der Karte, Schnellansicht und Produktseite.
+
 ## 4. Lieferzeitleiste
 
-Bei gewähltem Abo zeigt die Zeitleiste „Nächste Lieferungen“ als Punkte auf einer Linie:
+Bei gewähltem Abo zeigt ein Füllbalken unter den Kaufart-Zeilen, wie weit eine Packung im Lieferintervall reicht (dieselbe Skala haben Etikett-Tafel, Block „Füllbalken“, Reichweitenrechner und Warenkorb): Der ganze Balken ist das Intervall (z. B. 30 Tage), die Füllung die Reichweite der Packung (z. B. „30 Tage Vorrat“; reicht sie kürzer, bleibt der Rest leer). Ohne Portionsangabe ist der Balken voll und nennt das Intervall („Lieferung alle 30 Tage“). Mit „Reichweite zählen in: Portionen“ rechnet der Balken in Portionen („50 Tassen je Packung“) und braucht dafür die Portionen pro Tag, siehe [Produktdaten](09-product-data.md#reichweite-in-portionen-statt-tagen). Darunter stehen drei Marken:
 
 | Punkt | Beispiel | Woher |
 |---|---|---|
-| Heute | „Heute – Bestellt“ | – |
-| Erste Lieferung | „bis 25.11. – Bei dir“ | dasselbe Datum wie im Block „Lieferdatum“ (Bestellschluss, Bearbeitungszeit, Laufzeit, Lieferzeit des Produkts), siehe [Produktseite](06-product-page.md#lieferdatum) |
-| Folgelieferungen | „26.12. – 2. Lieferung“, „25.1. – 3. Lieferung“ | Bestelltag plus Intervall des gewählten Plans – wie die Abo-App die Folgebestellungen auslöst und genauso wie im Warenkorb |
+| Heute | „Heute“ | – |
+| Erste Lieferung | „bis 25.11. · Bei dir“ | dasselbe Datum wie im Block „Lieferdatum“ (Bestellschluss, Bearbeitungszeit, Laufzeit, Lieferzeit des Produkts), siehe [Produktseite](06-product-page.md#lieferdatum) |
+| Nächste Lieferung | „26.12. · 2. Lieferung“ | Bestelltag plus Intervall des gewählten Plans – wie die Abo-App die Folgebestellungen auslöst und genauso wie im Warenkorb |
 
-Darunter steht „Danach alle 30 Tage. Ändern oder kündigen im Kundenkonto.“ Steht kein Block „Lieferdatum“ auf der Seite, zählt die Zeitleiste die Lieferungen ab heute. Die Termine sind eine Vorschau aus dem Intervall des Plans; maßgeblich sind die Termine der Abo-App. Ohne JavaScript zeigt die Zeitleiste die Termine ab heute.
+Darunter steht „Danach alle 30 Tage. Ändern oder kündigen im Kundenkonto.“ Steht kein Block „Lieferdatum“ auf der Seite, entfällt „Bei dir“. Die Termine sind eine Vorschau aus dem Intervall des Plans; maßgeblich sind die Termine der Abo-App. Ohne JavaScript zeigt der Balken „Heute“ und die nächste Lieferung ab heute; die Kaufart-Zeilen bleiben wählbar.
 
 ## 5. Abo auf Produktkarten
 
-Produktkarten von Abo-Produkten zeigen das Badge „Abo −10 %“ mit der höchsten prozentualen Ersparnis der Pläne.
+Produktkarten von Abo-Produkten zeigen das Badge „Abo −10 %“ mit der höchsten prozentualen Ersparnis der Pläne. Bei einem Plan mit Preisstufen („10 %, ab der 4. Lieferung 15 %“) zählt der Rabatt ab der ersten Lieferung (10 %) – so auch in den Kaufoptionen, im Warenkorb und im Produktvergleich.
 
 Ist **„Schnellkauf auf Produktkarten“** aktiv, gilt:
 
-- Produkte **ohne** Varianten landen direkt im Warenkorb – bei aktivem „Abo vorauswählen“ mit dem ersten Abo-Plan, sonst als Einmalkauf.
+- Produkte **ohne** Varianten landen direkt im Warenkorb – bei aktivem „Abo vorauswählen“ mit dem ersten Abo-Plan, sonst als Einmalkauf. Mit Abo zeigt die Karte den Abo-Preis, den Einmalpreis durchgestrichen, und der Knopf heißt „Im Abo dazu“; wählt die Kundin auf der Karte eine Größe ohne Abo, gilt dort wieder der Einmalkauf.
 - Produkte **mit** Varianten: Mit **„Varianten auf der Karte wählen“** wählen Kunden Geschmack oder Packungsgröße direkt auf der Karte, der Knopf legt die Variante mit dem ersten Abo-Plan in den Warenkorb (bei aktivem „Abo vorauswählen“). Produkte mit weiteren Optionen oder nur im Abo öffnen die Schnellansicht, in der Kunden Variante und Kaufoption wählen. Siehe [Kollektionen und Produktkarten](05-collections.md#varianten-auf-der-karte).
 
 ## 6. Abo im Warenkorb
 
-- Abo-Positionen zeigen den Namen des Plans und darunter eine kurze Lieferzeitleiste mit den nächsten Terminen und ihrer Bedeutung, z. B. „Heute – Bestellt · 26.12. – 2. Lieferung · 25.1. – 3. Lieferung“. Die Termine rechnen wie auf der Produktseite ab dem Bestelltag (ohne erkennbares Intervall entfällt die Leiste).
+- Abo-Positionen zeigen den Namen des Plans als kleines Etikett und darunter die Reichweite mit der nächsten Lieferung, z. B. „Reicht 30 Tage · Nächste: 28.12.“, mit einem schmalen Füllbalken: voll, wenn die gelieferte Menge bis zur nächsten Lieferung reicht. Die nächste Lieferung rechnet wie auf der Produktseite ab dem Bestelltag plus Intervall (ohne erkennbares Intervall entfällt sie, ohne Portionen pro Packung entfallen Reichweite und Balken).
 - Der Preis ohne Abo steht durchgestrichen neben dem Abo-Preis, damit die Ersparnis sichtbar bleibt.
-- **Abo ändern:** Unter dem Plannamen einer Abo-Position öffnet „Abo ändern“ dieselbe Liste wie beim Wechsel zum Abo, mit allen Plänen der Variante und „Einmalkauf“ (nicht bei Produkten, die es nur im Abo gibt); der aktuelle Plan ist gewählt, „Übernehmen“ stellt um. Ohne JavaScript führt „Abo ändern“ zur Produktseite.
-- Positionen **ohne** Abo, deren Produkt einen Plan hat, bieten einen Wechsel an: kurz mit Symbol „Im Abo 10 % sparen“ bzw. „Als Abo bestellen“. Hat die Variante einen Plan, stellt ein Klick die Position darauf um (den Plannamen hören nur Screenreader). Bei mehreren Plänen öffnet der Hinweis eine Liste der Pläne mit Planname und Ersparnis (der erste ist gewählt, lange Namen brechen um und bleiben am Handy ganz lesbar), „Übernehmen“ stellt um; unterscheiden sich die Ersparnisse, heißt der Hinweis „Im Abo bis zu 15 % sparen“. Ohne JavaScript führt er zur Produktseite.
+- **Abo ändern:** Neben dem Plannamen einer Abo-Position öffnet „Abo ändern“ darunter dieselbe Liste wie beim Wechsel zum Abo (Zeilen mit Kästchen), mit allen Plänen der Variante und „Einmalkauf“ (nicht bei Produkten, die es nur im Abo gibt); der aktuelle Plan ist gewählt, „Übernehmen“ stellt um. Danach steht der Tastaturfokus wieder auf „Abo ändern“. Ohne JavaScript führt „Abo ändern“ zur Produktseite.
+- Positionen **ohne** Abo, deren Produkt einen Plan hat, bieten einen Wechsel an: als Textlink „Im Abo 1,99 € sparen“ (die Ersparnis für die Menge der Position; wo Shopify den Abo-Preis nicht nennt, „Im Abo 10 % sparen“) bzw. „Als Abo bestellen“. Hat die Variante einen Plan, stellt ein Klick die Position darauf um (den Plannamen hören nur Screenreader). Bei mehreren Plänen öffnet der Hinweis eine Liste der Pläne mit Planname und Ersparnis (der erste ist gewählt, lange Namen brechen um und bleiben am Handy ganz lesbar), „Übernehmen“ stellt um; unterscheiden sich die Ersparnisse, heißt der Hinweis „Im Abo bis zu 2,98 € sparen“. Ohne JavaScript führt er zur Produktseite.
 - Dynamische Checkout-Buttons (PayPal, Apple Pay, Shop Pay) sind auf Produktseiten mit Abo ausgeblendet, weil sie Abos nicht abbilden.
 
 ## 7. Kundenportal verlinken
@@ -117,12 +119,14 @@ Zwei Blöcke für die Produktseite helfen beim Entscheiden fürs Abo. Beide rech
 Kunden tragen ihren Verbrauch ein (Zahl und „pro Tag“ oder „pro Woche“) und sehen sofort:
 
 - **Reicht etwa:** wie lange eine Packung der gewählten Variante reicht (Portionen pro Packung ÷ Verbrauch).
-- **Passendes Abo-Intervall:** der Abo-Plan mit dem längsten Lieferintervall, das der Vorrat noch abdeckt (wie die Empfehlung in den Kaufoptionen, mit etwa 10 % Spielraum). Ist jedes Intervall länger als der Vorrat, erscheint das kürzeste mit einem Hinweis.
+- **Passendes Abo-Intervall:** der Abo-Plan mit dem längsten Lieferintervall, das der Vorrat noch abdeckt (wie die Empfehlung in den Kaufoptionen, mit etwa 10 % Spielraum; gerechnet mit ganzen Tagen wie die angezeigte Reichweite, damit Rechner und Kaufoptionen denselben Plan empfehlen). Ist jedes Intervall länger als der Vorrat, erscheint das kürzeste mit einem Hinweis.
 - **„Dieses Intervall wählen“** wählt den Plan im Block „Kaufoptionen“; Preis, Kennzahlen und Lieferzeitleiste ändern sich wie bei einer Auswahl von Hand.
 
 Der Startwert ist „Portionen pro Tag“ aus den Produktdaten. Das Eingabefeld heißt passend zur Theme-Einstellung **„Bezeichnung der Portion“**, z. B. „Anzahl Tagesdosen“, „Anzahl Tassen“ oder „Anzahl Anwendungen“.
 
 Einstellungen: **Überschrift** (leer: „Wie lange reicht das?“), **Text**, **Verbrauch eingeben pro** Tag oder Woche (Voreinstellung, Kunden können wechseln), **Bezeichnung des Eingabefelds** (leer: automatisch), **Passendes Abo-Intervall empfehlen**. Ohne Abo-Pläne zeigt der Block nur die Reichweite.
+
+Die Reichweite steht als Ergebnis in einer Zelle in der Leitfarbe. Darunter zeigt ein Füllbalken mit derselben Skala wie die Kaufoptionen, ob die Packung bis zur nächsten Lieferung des empfohlenen Abos reicht: Der ganze Balken ist das Intervall, die Füllung die Reichweite. Reicht die Packung, ist er voll („Nachschub an Tag 30“); reicht sie kürzer, bleibt die Lücke leer („22 Tage Vorrat“, Marke „Tag 30: nächste Lieferung“). Ohne Empfehlung ist er voll („45 Tage Vorrat“). Balken und Werte folgen jeder Eingabe.
 
 Auch im Block **„Hervorgehobenes Produkt“** verfügbar: **„Reichweitenrechner anzeigen“** (Standard aus).
 
@@ -132,11 +136,11 @@ Vergleicht Abo und Einzelkauf, hochgerechnet auf ein Jahr:
 
 - **Packungen** im Jahr: 365 Tage ÷ Reichweite, gerundet.
 - **Einzelkauf:** Packungen × Preis der gewählten Variante.
-- **Im Abo:** dieselben Packungen zum Preis des passenden Plans. Staffelt die Abo-App den Rabatt (z. B. „erste 3 Lieferungen −20 %, danach −10 %“), rechnet der Block jede Stufe mit.
-- **Ersparnis:** die Differenz. Ohne Preisvorteil entfallen die drei Beträge.
+- **Im Abo:** dieselben Packungen; so viele davon zum Preis des passenden Plans, wie der Plan im Jahr liefert (365 Tage ÷ Lieferintervall, gerundet), den Rest zum Einzelpreis. Beispiel: Packung reicht 22 Tage, Plan liefert alle 30 Tage – 17 Packungen im Jahr, davon 12 im Abo und 5 einzeln. Staffelt die Abo-App den Rabatt (z. B. „erste 3 Lieferungen −20 %, danach −10 %“), rechnet der Block jede Stufe mit.
+- **Ersparnis:** die Differenz, als Ergebnis in einer Zelle in der Leitfarbe. Ohne Preisvorteil entfallen die drei Beträge.
 - **Weniger Verpackung** (optional): Gramm Verpackung, die eine Packung gegenüber dem Neukauf spart, × Packungen. Quelle: ein Zahlen-Metafeld (Einstellung **„Metafeld: gesparte Verpackung je Packung (g)“**, z. B. `custom.packaging_saved`; Varianten-Metafeld vor Produkt-Metafeld, so gilt der Wert nur für den Nachfüllbeutel) oder ein fester Wert.
 
-Einstellungen: **Überschrift** (leer: „Abo oder Einzelkauf?“), **Text**, **Verbrauch eingeben lassen**, **Verbrauch eingeben pro**, **Bezeichnung des Eingabefelds**, **Hinweis zur Schätzung anzeigen** („Schätzung … ohne Versandkosten“), dazu die Verpackungsangaben.
+Einstellungen: **Überschrift** (leer: „Abo oder Einzelkauf?“), **Text**, **Verbrauch eingeben lassen**, **Verbrauch eingeben pro**, **Bezeichnung des Eingabefelds**, **Hinweis zur Schätzung anzeigen** („Schätzung … ohne Versandkosten. Packungen über die Abo-Lieferungen hinaus sind zum Einzelpreis gerechnet.“), dazu die Verpackungsangaben.
 
 **Zusammenspiel:** Stehen beide Blöcke auf einer Seite, teilen sie den Verbrauch – eine Eingabe im Reichweitenrechner rechnet auch die Ersparnis neu. Schalten Sie dann im Ersparnisrechner **„Verbrauch eingeben lassen“** aus, damit es nur ein Eingabefeld gibt (so in den mitgelieferten Produktvorlagen).
 
@@ -156,7 +160,7 @@ Einstellungen: **Überschrift** (leer: „Abo oder Einzelkauf?“), **Text**, **
 | Kein „Passendes Abo-Intervall“ | Intervall im Plan-Namen bzw. der ersten Option als Zahl plus Tag/Woche/Monat benennen (Abschnitt 1). |
 | „Dieses Intervall wählen“ fehlt | Der Block „Kaufoptionen“ muss auf derselben Seite (bzw. im selben „Hervorgehobenen Produkt“) stehen. |
 | Kaufoptionen erscheinen nicht | Plan in der Abo-App dem Produkt zuordnen; Block „Kaufoptionen“ in der Produktvorlage prüfen. |
-| Keine Lieferzeitleiste | „Lieferzeitleiste anzeigen“ aktivieren; Intervall im Plan-Namen bzw. der ersten Option als Zahl plus Tag/Woche/Monat benennen. |
+| Kein Füllbalken | „Füllbalken mit Lieferterminen anzeigen“ aktivieren; Intervall im Plan-Namen bzw. der ersten Option als Zahl plus Tag/Woche/Monat benennen. |
 | Preis pro Tag fehlt im Abo | Portionen-Metafelder befüllen, siehe [Produktdaten](09-product-data.md). |
 | Plannamen englisch auf der deutschen Seite | Plan in der Abo-App ohne Änderung speichern (erzeugt die Übersetzungen) oder „Abo-Pläne mit eigenem Text benennen“ einschalten, siehe [Plannamen in der Sprache des Shops](#plannamen-in-der-sprache-des-shops). Checkout und Bestellbestätigung ändert nur der erste Weg. |
 | Link „Abos verwalten“ fehlt | Kundenkonten aktivieren, Link im Menü „Customer account main menu“ eintragen (Abschnitt 7), als Kunde anmelden. |

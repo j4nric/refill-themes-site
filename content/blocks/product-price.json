@@ -2,7 +2,7 @@
  "slug": "product-price",
  "kind": "block",
  "source": "blocks/product-price.liquid",
- "source_sha1": "69121b4ae361",
+ "source_sha1": "242edb41075e",
  "accepts_blocks": false,
  "en": {
   "name": "Price",
@@ -13,6 +13,13 @@
     "id": "show_tax_note",
     "label": "Show tax and shipping note",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "hide_with_plans",
+    "label": "Show notes only for subscription products",
+    "info": "When the selected variant offers a subscription, the price appears in every purchase option row and in the buy button. The large price is then hidden; the tax and shipping note stays. Without a subscription the price appears as usual.",
+    "default": false
    },
    {
     "type": "checkbox",
@@ -83,6 +90,13 @@
     "id": "show_tax_note",
     "label": "Hinweis zu Steuern und Versand anzeigen",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "hide_with_plans",
+    "label": "Bei Abo-Produkten nur Hinweise zeigen",
+    "info": "Bietet die gewählte Variante ein Abo an, steht der Preis in jeder Zeile der Kaufoptionen und im Kaufknopf. Der große Preis entfällt dann, der Hinweis zu Steuern und Versand bleibt. Ohne Abo erscheint der Preis wie gewohnt.",
+    "default": false
    },
    {
     "type": "checkbox",

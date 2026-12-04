@@ -2,7 +2,7 @@
  "slug": "tabs",
  "kind": "block",
  "source": "blocks/tabs.liquid",
- "source_sha1": "0667ec773e51",
+ "source_sha1": "ae45b61d0975",
  "accepts_blocks": true,
  "en": {
   "name": "Tabs",

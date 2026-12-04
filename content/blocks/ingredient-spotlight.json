@@ -2,7 +2,7 @@
  "slug": "ingredient-spotlight",
  "kind": "block",
  "source": "blocks/ingredient-spotlight.liquid",
- "source_sha1": "2fe4b837452c",
+ "source_sha1": "119dfe57793e",
  "accepts_blocks": true,
  "en": {
   "name": "Ingredients: spotlight",
@@ -20,6 +20,31 @@
     "id": "show_rules",
     "label": "Line above each ingredient",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "columns",
+    "label": "Columns",
+    "info": "Fixed number on wide screens, two on mobile. “Automatic”: as many as fit.",
+    "default": "auto",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Automatic"
+     },
+     {
+      "value": "2",
+      "label": "2"
+     },
+     {
+      "value": "3",
+      "label": "3"
+     },
+     {
+      "value": "4",
+      "label": "4"
+     }
+    ]
    },
    {
     "type": "header",
@@ -54,6 +79,31 @@
     "id": "show_rules",
     "label": "Linie über jedem Inhaltsstoff",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "columns",
+    "label": "Spalten",
+    "info": "Feste Zahl auf breiten Bildschirmen, am Handy zwei. „Automatisch“: so viele, wie Platz ist.",
+    "default": "auto",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Automatisch"
+     },
+     {
+      "value": "2",
+      "label": "2"
+     },
+     {
+      "value": "3",
+      "label": "3"
+     },
+     {
+      "value": "4",
+      "label": "4"
+     }
+    ]
    },
    {
     "type": "header",

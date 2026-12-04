@@ -47,7 +47,7 @@ Refill beschreibt Produkte für Suchmaschinen und KI-Einkaufsassistenten (z. B. 
 
 | Seite | Daten |
 |---|---|
-| Produkt | Produktgruppe mit allen Varianten, Preis und Verfügbarkeit, GTIN aus dem Barcode der Variante (nur gültige Längen), Größe/Farbe aus Optionsnamen, Grundpreis, Abo-Angebote je Plan, Zeilen der Datentafel als Produkteigenschaften, Bewertungen aus den Standard-Metafeldern `reviews.rating` und `reviews.rating_count` (von Bewertungs-Apps befüllt), Herkunftsland, Material und Zielgruppe aus optionalen Metafeldern |
+| Produkt | Produktgruppe mit bis zu 25 Varianten (in der Reihenfolge der Verwaltung), je Variante ein Angebot zum Einmalpreis (bei reinen Abo-Produkten der erste Plan), Verfügbarkeit, GTIN aus dem Barcode der Variante (nur gültige Längen), Größe/Farbe aus Optionsnamen, Grundpreis, Zeilen der Datentafel als Produkteigenschaften, Bewertungen aus den Standard-Metafeldern `reviews.rating` und `reviews.rating_count` (von Bewertungs-Apps befüllt), Herkunftsland, Material und Zielgruppe aus optionalen Metafeldern |
 | Startseite | Organisation (Name, Firmenname, Logo, Beschreibung, Kontakt, optional Adresse und USt-IdNr., Social-Media-Profile) und Website mit Suchfunktion |
 | Kollektion, Produkt, Beitrag | Brotkrumen-Pfad |
 | Beitrag | Blogbeitrag (Überschrift, Beschreibung, Beitragsbild, Autor, Veröffentlichungs- und Änderungsdatum, Herausgeber mit Logo, Schlagwörter) |

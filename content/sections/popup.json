@@ -2,7 +2,7 @@
  "slug": "popup",
  "kind": "section",
  "source": "sections/popup.liquid",
- "source_sha1": "ce3ead80c3ab",
+ "source_sha1": "7429b9c90e4a",
  "accepts_blocks": true,
  "en": {
   "name": "Popup",

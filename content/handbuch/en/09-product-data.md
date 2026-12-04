@@ -17,6 +17,8 @@ Every data-driven block works in three steps:
 | Servings per pack | “Metafield: servings per pack” | `custom.servings_per_container` | Integer |
 | Servings per day | “Metafield: servings per day” | `custom.servings_per_day` | Integer or decimal |
 | Custom badges | “Metafield: custom badges” | `custom.badge` | Single line text or list |
+| Card tag (e.g. brewing “90 °C · 3 min”) | “Card tag” = “Metafield” → “Tag metafields” | your own keys, e.g. `custom.brew_temperature, custom.brew_time` | Single line text or list |
+| Preselect subscription per product | “Metafield: preselect subscription” | `custom.subscription_default` | True or false |
 | Facts table | “Facts table” block → “Metafield: rows (list of metaobjects)” | `custom.data_table` | List of metaobject entries |
 | Profile scales (taste, texture, solubility …) | “Metafield: profile scales” or block “Profile scales” → “Metafield (namespace.key)” | `custom.profile` | JSON, list of single line texts or multi-line text |
 | Facts table | “Facts table” block → “Metafield: rows (list of metaobjects)” | `custom.supplement_facts` | List of metaobject entries |
@@ -69,9 +71,30 @@ To set it up:
 
 **Serving label:** Theme settings → “Product data” → **“Serving label”** (“Daily dose”, “Serving”, “Cup”, “Application”, “Feeding”). If none of these fits, choose **“Custom text”** and enter, for example, “Bar” under **“Custom label”**. Translate the text for other languages with the Translate & Adapt app.
 
-**Variants with different pack sizes** (500 g / 1 kg): also create `custom.servings_per_container` as a **variant metafield** with the same key (Settings → Metafields and metaobjects → **Variants**). The product page then calculates per variant. On product cards, the price per day only appears when all variants have the same price; cards use the product metafield.
+**Variants with different pack sizes** (500 g / 1 kg): also create `custom.servings_per_container` as a **variant metafield** with the same key (Settings → Metafields and metaobjects → **Variants**) and fill in the servings **for every variant**. Every place – product card, shelf, mega menu, key figures, facts label, fill bar, purchase options, calculators, cart and product comparison – follows the same rule:
+
+1. If the variant has its own servings, they apply.
+2. Otherwise the product's servings apply, but only if all variants have the same price (e.g. flavors of one size) or for the **first** variant – the product's servings belong to the first variant.
+3. Otherwise the theme shows **no** supply and no price per day for that variant instead of calculating wrongly with the servings of another pack (e.g. 500 g with the 100 servings of 300 g).
+
+The price per day or serving uses the same formula everywhere: price ÷ servings per pack, with “Price per” = “Day” times servings per day, rounded to whole cents. Product cards and the product comparison use the cheapest variant, the shelf and the empty cart the selected or first available one, the product page the selected variant. When a customer switches the size, the product page also updates the “Servings per pack” of every facts table without reloading.
 
 **Additional key figures:** In the “Key figures” block, add a **“Label”** and **“Value (e.g. 3/5 for a scale)”** under **“Additional figure 1”** and **“Additional figure 2”**. Connect the value to a metafield with the dynamic source icon so each product shows its own value. A value like “3/5” (3 to 10 steps) is shown as a bar.
+
+### Supply in servings instead of days
+
+For products that are not used up by the day – tea, coffee, spices – supply reads better in servings: **Theme settings → “Product data” → “Count reach in”** → **“Servings”** (default “Days”). Every place that showed “Lasts 30 days” then shows the servings per pack, named after **“Serving label”** in the plural:
+
+| Place | Days (default) | Servings |
+|---|---|---|
+| Supply bar on product cards and the mega menu feature | “Lasts · 30 days”, bar full from 100 days | “Makes · 50 cups”, bar full from 100 servings |
+| Facts label | “One pack lasts · 30 days” | “One pack makes · 50 cups” |
+| Fill bar (source “Product”) | Maximum = interval, fill = supply: full “Refill on day 21”; if the pack runs out sooner “15 days’ supply” with a gap up to “Day 21: next delivery” | Maximum = servings per interval (interval × servings per day), fill = servings per pack: full “8 cups left”, with a gap “12 cups per pack”; without servings per day full, “50 cups per pack” |
+| Key figures | “Lasts · 30 days – until …” | “Makes · 50 cups” (no date) |
+| Purchase options (fill bar with a subscription) | Maximum = interval, fill = supply | Maximum = servings per interval (interval × servings per day), fill = servings of the pack, “50 cups per pack” |
+| Cart (subscription line) | “Lasts 60 days” | “Makes 100 cups” (servings × quantity) |
+
+**Servings per day:** Purchase options and cart need the `custom.servings_per_day` metafield for their bar (without a value the bar is hidden; the text stays). How many cups someone drinks a day is an assumption – enter a typical value (for tea e.g. 2). The same value also preselects the matching subscription interval. “Price per” is independent of this (e.g. “Price per cup”). The supply calculator and the product comparison keep counting days.
 
 ## Setting up the facts table
 
@@ -124,6 +147,8 @@ Except for supplements, the third column is optional: if the rows have no values
 
 If the metafield has a different type than expected, the editor shows a note and the theme uses the input from the block.
 
+**Look:** The facts table looks like the facts label: a large title in the heading font above a thick bar, the serving in the data font below, rows on thin lines, values large on the right in the heading font, “of which” rows indented, a heavy line and the footnote at the bottom. **“Surface”**: “Label (lead color)” (default) or “Paper with frame” (white with a heavy frame). If a page has several tables, choose “Paper with frame” for all but one – the lead color marks only one thing per screen. On the “Label” color scheme (scheme 5) the table turns light automatically. The theme setting **“Style” → “Label”** applies here too: “Band” with an inner frame and double lines, “Clear” light with the lead color only on the title row.
+
 ## Ingredients
 
 The **“Ingredients: spotlight”** block shows key ingredients with image, form, source and description.
@@ -158,6 +183,8 @@ Besides “Sold out”, “Sale” and “Subscribe −10 %”, cards show up to
 - **Product tag** in the form `badge:New` – the tag `badge:New` creates the badge “New”.
 - **Metafield** from **“Metafield: custom badges”** (default `custom.badge`), single line text or a list of texts.
 
+**Card tag instead of the subscription discount:** Under **“Card tag”** you choose what the first tag in the top left corner shows: **“Subscription discount”** (default, “Subscribe −15%” on products with subscription plans) or **“Metafield”**. With “Metafield”, enter up to three product metafields separated by commas under **“Tag metafields”**, e.g. `custom.brew_temperature, custom.brew_time` – the card then shows “90 °C · 3 min”. Products without a value (e.g. spices without brewing details) get no tag; “Sold out” still takes precedence. The subscription discount then only appears in the purchase options.
+
 **“Custom badge style”**: “Neutral (outline)” or “Accent color”. To give individual badges their own colors, use **“Badge colors”**, see [Collections and product cards](05-collections.md#badges).
 
 ## Profile scales
@@ -179,6 +206,8 @@ Values are numbers with a comma or point (half steps fill half a box) or fractio
 
 **On product cards:** theme settings → “Product data” → “Product cards” → **“Show profile scales on product cards”**: up to three properties from the same metafield as one-line scales below the key figures (collections, search, product lists).
 
+**Look:** Each property sits on a thin ink line; boxes are square, reached steps filled in ink, empty ones with a thin border. The lead color is not used here.
+
 Scales describe properties, not effects. Do not put health or efficacy claims into labels or notes.
 
 ## Trust badges and lab report
@@ -189,7 +218,7 @@ Scales describe properties, not effects. Do not put health or efficacy claims in
 
 ## Usage
 
-**“Usage”** block: steps from `custom.usage` (multi-line text, one line = one step) or from **“Steps (if the metafield is empty)”**. Under **“Key values”** are **“Temperature”**, **“Time”** and **“Amount”**, e.g. “85 °C · 3 min · 2 g / 250 ml”. Empty fields are hidden; you can connect them to metafields with dynamic sources.
+**“Usage”** block: steps from `custom.usage` (multi-line text, one line = one step) or from **“Steps (if the metafield is empty)”**. Under **“Key values”** are **“Temperature”**, **“Time”** and **“Amount”**, e.g. “85 °C · 3 min · 2 g / 250 ml”. Empty fields are hidden; you can connect them to metafields with dynamic sources. The key values appear as columns with thin lines, large in the heading font (long values get smaller or wrap); the steps also appear as columns with a large number and the text below, stacked on mobile.
 
 ## More content from metafields
 

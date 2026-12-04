@@ -2,7 +2,7 @@
  "slug": "collection-list",
  "kind": "block",
  "source": "blocks/collection-list.liquid",
- "source_sha1": "f9492364b719",
+ "source_sha1": "59886c5329d3",
  "accepts_blocks": false,
  "en": {
   "name": "Collection list",

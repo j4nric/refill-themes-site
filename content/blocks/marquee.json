@@ -2,7 +2,7 @@
  "slug": "marquee",
  "kind": "block",
  "source": "blocks/marquee.liquid",
- "source_sha1": "fc57cc66cbdb",
+ "source_sha1": "47283b0f5e2f",
  "accepts_blocks": false,
  "en": {
   "name": "Scrolling text",

@@ -1,0 +1,177 @@
+{
+ "slug": "facts-label",
+ "kind": "block",
+ "source": "blocks/facts-label.liquid",
+ "source_sha1": "64dc4b92a4f1",
+ "accepts_blocks": true,
+ "en": {
+  "name": "Facts label",
+  "category": "Product: content",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Four numbers at a glance: serving, supply, price per day and subscription price. With “Product”, from the product data; otherwise your own rows."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Title",
+    "default": "Refill facts"
+   },
+   {
+    "type": "text",
+    "id": "caption",
+    "label": "Line below the title",
+    "info": "Empty: product · variant · price."
+   },
+   {
+    "type": "select",
+    "id": "source",
+    "label": "Source",
+    "default": "product",
+    "options": [
+     {
+      "value": "product",
+      "label": "Product"
+     },
+     {
+      "value": "custom",
+      "label": "Custom rows"
+     }
+    ]
+   },
+   {
+    "type": "product",
+    "id": "product",
+    "label": "Product",
+    "info": "Empty: the product of the page."
+   },
+   {
+    "type": "checkbox",
+    "id": "show_fill",
+    "label": "Show fill bar",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Product"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "fill_label",
+    "label": "Text in the bar",
+    "info": "Empty: automatic with “Product”, e.g. “Refill on day 30”.",
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Product"
+     },
+     "and",
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "example_note",
+    "label": "Note in the footer",
+    "info": "Appears with custom rows or a fixed product.",
+    "default": "Example"
+   }
+  ]
+ },
+ "de": {
+  "name": "Etikett-Tafel",
+  "category": "Produkt: Inhalte",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Vier Zahlen auf einen Blick: Portion, Reichweite, Preis pro Tag und Preis im Abo. Mit „Produkt“ aus den Produktdaten, sonst eigene Zeilen."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Titel",
+    "default": "Refill-Fakten"
+   },
+   {
+    "type": "text",
+    "id": "caption",
+    "label": "Zeile unter dem Titel",
+    "info": "Leer: Produkt · Variante · Preis."
+   },
+   {
+    "type": "select",
+    "id": "source",
+    "label": "Quelle",
+    "default": "product",
+    "options": [
+     {
+      "value": "product",
+      "label": "Produkt"
+     },
+     {
+      "value": "custom",
+      "label": "Eigene Zeilen"
+     }
+    ]
+   },
+   {
+    "type": "product",
+    "id": "product",
+    "label": "Produkt",
+    "info": "Leer: das Produkt der Seite."
+   },
+   {
+    "type": "checkbox",
+    "id": "show_fill",
+    "label": "Füllbalken zeigen",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Produkt"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "fill_label",
+    "label": "Text im Balken",
+    "info": "Leer: bei „Produkt“ automatisch, z. B. „Nachschub an Tag 30“.",
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Produkt"
+     },
+     "and",
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "example_note",
+    "label": "Hinweis in der Fußzeile",
+    "info": "Erscheint bei eigenen Zeilen oder einem fest gewählten Produkt.",
+    "default": "Beispiel"
+   }
+  ]
+ }
+}

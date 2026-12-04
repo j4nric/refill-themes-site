@@ -2,7 +2,7 @@
  "slug": "featured-product",
  "kind": "block",
  "source": "blocks/featured-product.liquid",
- "source_sha1": "b20766e0135e",
+ "source_sha1": "587a596996bc",
  "accepts_blocks": true,
  "en": {
   "name": "Featured product",
@@ -133,7 +133,7 @@
    {
     "type": "checkbox",
     "id": "show_vendor",
-    "label": "Show brand",
+    "label": "Show label line",
     "default": true,
     "visible_if": [
      {
@@ -365,7 +365,7 @@
    {
     "type": "checkbox",
     "id": "show_vendor",
-    "label": "Marke anzeigen",
+    "label": "Etikett-Zeile anzeigen",
     "default": true,
     "visible_if": [
      {

@@ -2,7 +2,7 @@
  "slug": "usage-guide",
  "kind": "block",
  "source": "blocks/usage-guide.liquid",
- "source_sha1": "4ce7c2fdc30a",
+ "source_sha1": "2582d7a93e73",
  "accepts_blocks": false,
  "en": {
   "name": "Usage",

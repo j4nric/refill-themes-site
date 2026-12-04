@@ -2,7 +2,7 @@
  "slug": "image-banner",
  "kind": "block",
  "source": "blocks/image-banner.liquid",
- "source_sha1": "0c6b28e6b5d7",
+ "source_sha1": "3ba5bad232d4",
  "accepts_blocks": true,
  "en": {
   "name": "Image with text",

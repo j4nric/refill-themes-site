@@ -2,7 +2,7 @@
  "slug": "product-details",
  "kind": "block",
  "source": "blocks/product-details.liquid",
- "source_sha1": "4dd1ff3eae44",
+ "source_sha1": "36c5b9019f28",
  "accepts_blocks": false,
  "en": {
   "name": "Metafield collapsible",

@@ -783,7 +783,7 @@
    "slug": "_header-menu",
    "kind": "block",
    "source": "blocks/_header-menu.liquid",
-   "source_sha1": "c50f72f23037",
+   "source_sha1": "deb6326316d1",
    "accepts_blocks": true,
    "en": {
     "name": "Menu",
@@ -2809,7 +2809,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "aef5dfb88fe4",
+   "source_sha1": "43d2d6afa64b",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",

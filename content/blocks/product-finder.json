@@ -2,7 +2,7 @@
  "slug": "product-finder",
  "kind": "block",
  "source": "blocks/product-finder.liquid",
- "source_sha1": "f34ee1650928",
+ "source_sha1": "80e552f6609c",
  "accepts_blocks": true,
  "en": {
   "name": "Product finder",

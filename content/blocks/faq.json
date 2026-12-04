@@ -2,7 +2,7 @@
  "slug": "faq",
  "kind": "block",
  "source": "blocks/faq.liquid",
- "source_sha1": "68af331212ab",
+ "source_sha1": "37e01619d03f",
  "accepts_blocks": true,
  "en": {
   "name": "FAQ",
@@ -14,6 +14,29 @@
     "label": "Heading",
     "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
     "default": "Frequently asked questions"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Size",
+    "default": "2xl",
+    "options": [
+     {
+      "value": "2xl",
+      "label": "Medium"
+     },
+     {
+      "value": "4xl",
+      "label": "Extra large"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "select",
@@ -64,6 +87,29 @@
     "label": "Überschrift",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Häufige Fragen"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Größe",
+    "default": "2xl",
+    "options": [
+     {
+      "value": "2xl",
+      "label": "Mittel"
+     },
+     {
+      "value": "4xl",
+      "label": "Sehr groß"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "select",

@@ -47,7 +47,7 @@ Refill describes products for search engines and AI shopping assistants (e.g. Ch
 
 | Page | Data |
 |---|---|
-| Product | Product group with all variants, price and availability, GTIN from the variant barcode (valid lengths only), size/color from option names, unit price, subscription offers per plan, facts table rows as product properties, ratings from the standard metafields `reviews.rating` and `reviews.rating_count` (filled by review apps), country of origin, material and audience from optional metafields |
+| Product | Product group with up to 25 variants (in admin order), one offer per variant at the one-time price (the first plan for subscription-only products), availability, GTIN from the variant barcode (valid lengths only), size/color from option names, unit price, facts table rows as product properties, ratings from the standard metafields `reviews.rating` and `reviews.rating_count` (filled by review apps), country of origin, material and audience from optional metafields |
 | Home page | Organization (name, legal name, logo, description, contact, optional address and VAT ID, social media profiles) and website with search |
 | Collection, product, article | Breadcrumb path |
 | Article | Blog post (headline, description, featured image, author, published and modified dates, publisher with logo, tags) |

@@ -643,6 +643,32 @@
    ]
   }
  },
+ "facts-label": {
+  "de": {
+   "lead": "Eine Tafel im Stil eines Produktetiketts: Portion, Reichweite, Preis pro Tag und Preis im Abo auf einen Blick.",
+   "tips": [
+    "Mit Quelle „Produkt“ rechnet die Tafel alles aus den Produktdaten; ohne gewähltes Produkt nimmt sie das Produkt der Seite.",
+    "Mit „Eigene Zeilen“ legen Sie die Zeilen selbst als Blöcke an, etwa für eine Landingpage. Der Hinweis in der Fußzeile kennzeichnet sie dann als Beispiel."
+   ],
+   "more": [
+    "product-data",
+    "kennzahlen-portion-preis-pro-tag-reichweite",
+    "Kennzahlen einrichten"
+   ]
+  },
+  "en": {
+   "lead": "A panel styled like a product label: serving, supply, price per day and subscription price at a glance.",
+   "tips": [
+    "With source “Product”, the panel works everything out from the product data; without a chosen product it uses the product of the page.",
+    "With “Custom rows”, you add the rows yourself as blocks, for example on a landing page. The note in the footer then marks them as an example."
+   ],
+   "more": [
+    "product-data",
+    "key-figures-serving-price-per-day-supply-duration",
+    "Setting up key figures"
+   ]
+  }
+ },
  "faq": {
   "de": {
    "lead": "Fragen und Antworten zum Aufklappen. Suchmaschinen erkennen sie als FAQ.",
@@ -692,6 +718,32 @@
     "product-page",
     "featured-product",
     "Featured product"
+   ]
+  }
+ },
+ "fill-bar": {
+  "de": {
+   "lead": "Ein Balken, der zeigt, wie lange eine Packung reicht und wann die nächste Lieferung kommt.",
+   "tips": [
+    "Mit Quelle „Produkt“ rechnet der Balken aus Portionen und Abo-Intervall der gewählten Variante und ändert sich beim Wechsel der Variante mit.",
+    "Mit „Eigene Werte“ legen Sie Füllstand, Höchstwert und die drei Marken selbst fest, etwa für eine Erklärseite zum Abo."
+   ],
+   "more": [
+    "subscriptions",
+    "reichweitenrechner-wie-lange-reicht-das",
+    "Reichweitenrechner"
+   ]
+  },
+  "en": {
+   "lead": "A bar that shows how long a pack lasts and when the next delivery arrives.",
+   "tips": [
+    "With source “Product”, the bar works it out from the servings and subscription interval of the selected variant and follows a variant change.",
+    "With “Custom values”, you set the fill level, maximum and the three marks yourself, for example on a page that explains the subscription."
+   ],
+   "more": [
+    "subscriptions",
+    "supply-calculator-how-long-does-it-last",
+    "Supply calculator"
    ]
   }
  },
@@ -1800,6 +1852,34 @@
     "collections",
     "search-page",
     "The search page"
+   ]
+  }
+ },
+ "shelf": {
+  "de": {
+   "lead": "Packungen nebeneinander auf einem Brett, darunter je ein Preisschild. Gut als Blickfang im Aufmacher der Startseite.",
+   "tips": [
+    "Lassen Sie den Wert eines Preisschilds leer, rechnet das Theme den Preis pro Einheit aus den Produktdaten, im Geldformat Ihres Shops. So passen die Schilder zu den Preisen auf den Karten.",
+    "Eine „Lücke“ zeigt an ihrer Stelle ein Beispiel mit hervorgehobenem Schild. Den Hinweis über dem Regal sehen Kunden nur, wenn eine Lücke im Regal steht.",
+    "Ohne eigene Packungen stehen die ersten drei Produkte der gewählten Kollektion auf dem Brett, etwa auf der 404-Seite."
+   ],
+   "more": [
+    "product-data",
+    "kennzahlen-portion-preis-pro-tag-reichweite",
+    "Kennzahlen einrichten"
+   ]
+  },
+  "en": {
+   "lead": "Packs side by side on a shelf board, each with a price tag below. Works well as an eye-catcher in the home page hero.",
+   "tips": [
+    "Leave the value of a price tag empty and the theme works out the price per unit from the product data, in your store’s money format. That way the tags match the prices on the cards.",
+    "A “Gap” shows an example in its place with a highlighted tag. Customers only see the note above the shelf when there is a gap on the shelf.",
+    "Without packs of its own, the shelf shows the first three products of the chosen collection, for example on the 404 page."
+   ],
+   "more": [
+    "product-data",
+    "key-figures-serving-price-per-day-supply-duration",
+    "Setting up key figures"
    ]
   }
  },

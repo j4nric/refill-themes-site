@@ -2,7 +2,7 @@
  "slug": "window",
  "kind": "section",
  "source": "sections/window.liquid",
- "source_sha1": "bf18d9f3e689",
+ "source_sha1": "7ff73335b153",
  "accepts_blocks": true,
  "en": {
   "name": "Window view",
@@ -985,7 +985,7 @@
    "slug": "_window-item",
    "kind": "block",
    "source": "blocks/_window-item.liquid",
-   "source_sha1": "3b55c9110293",
+   "source_sha1": "e476c6c3c905",
    "accepts_blocks": true,
    "en": {
     "name": "Placed content",
@@ -1182,7 +1182,7 @@
       "id": "panel",
       "label": "Panel behind the text",
       "info": "“Solid” guarantees contrast, even on busy images.",
-      "default": "none",
+      "default": "solid",
       "options": [
        {
         "value": "none",
@@ -1204,15 +1204,6 @@
       "label": "Panel color scheme",
       "default": "scheme-1",
       "visible_if": [
-       {
-        "setting": "panel",
-        "label": "Panel behind the text",
-        "op": "is_not",
-        "value": "None"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
        {
         "setting": "panel",
         "label": "Panel behind the text",
@@ -1418,7 +1409,7 @@
       "id": "panel",
       "label": "Fläche hinter dem Text",
       "info": "„Deckend“ sorgt sicher für Kontrast, auch auf unruhigen Bildern.",
-      "default": "none",
+      "default": "solid",
       "options": [
        {
         "value": "none",
@@ -1446,15 +1437,6 @@
         "op": "is_not",
         "value": "Keine"
        }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "panel",
-        "label": "Fläche hinter dem Text",
-        "op": "is_not",
-        "value": "Keine"
-       }
       ]
      }
     ]
@@ -1467,9 +1449,7 @@
  "theme_blocks": false,
  "where": {
   "group": null,
-  "templates": [
-   "index"
-  ],
+  "templates": [],
   "demo_disabled": false,
   "enabled_on": null,
   "has_preset": true

@@ -2,7 +2,7 @@
  "slug": "counter-bar",
  "kind": "block",
  "source": "blocks/counter-bar.liquid",
- "source_sha1": "5876da5e9ffe",
+ "source_sha1": "138123790138",
  "accepts_blocks": true,
  "en": {
   "name": "Counter bar",
@@ -11,6 +11,46 @@
    {
     "type": "paragraph",
     "content": "Key figures without a product, e.g. customers, shipping time or years in business. Values in the entries below."
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Style",
+    "default": "rule",
+    "options": [
+     {
+      "value": "rule",
+      "label": "Lines"
+     },
+     {
+      "value": "cells",
+      "label": "Framed cells"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "highlight_last",
+    "label": "Last cell in the lead color",
+    "info": "Use the lead color only once per screen. On a color scheme in the lead color the cell appears light.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Framed cells"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Framed cells"
+     }
+    ]
    },
    {
     "type": "select",
@@ -40,7 +80,7 @@
     "type": "select",
     "id": "label_position",
     "label": "Label",
-    "default": "below",
+    "default": "above",
     "options": [
      {
       "value": "above",
@@ -120,6 +160,46 @@
    },
    {
     "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "default": "rule",
+    "options": [
+     {
+      "value": "rule",
+      "label": "Linien"
+     },
+     {
+      "value": "cells",
+      "label": "Zellen mit Rahmen"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "highlight_last",
+    "label": "Letzte Zelle in der Leitfarbe",
+    "info": "Nutzen Sie die Leitfarbe nur einmal je Bildschirm. Auf einem Farbschema in der Leitfarbe erscheint die Zelle hell.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Zellen mit Rahmen"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Zellen mit Rahmen"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "size",
     "label": "Größe der Werte",
     "default": "2xl",
@@ -146,7 +226,7 @@
     "type": "select",
     "id": "label_position",
     "label": "Beschriftung",
-    "default": "below",
+    "default": "above",
     "options": [
      {
       "value": "above",

@@ -34,7 +34,7 @@ Alt-Texte und Kontraste prüfen Sie vor dem Start anhand der Liste [Vor dem Star
 Unter **Theme-Einstellungen → „Bedienhilfen“** schalten Sie mit **„Bedienhilfen-Panel anzeigen“** einen schwebenden Button ein (standardmäßig aus). Er öffnet ein Panel, in dem Besucher die Darstellung für sich anpassen:
 
 - **Schriftgröße** in vier Stufen (100 bis 150 %),
-- **Hoher Kontrast** (Schwarz auf Weiß, mindestens 7 : 1),
+- **Hoher Kontrast** (Schwarz auf Weiß, mindestens 7 : 1; Auswahl und Etiketten in Gelb mit Schwarz),
 - **Zeilen- und Buchstabenabstand**, **Gut lesbare Schrift** (Systemschrift), **Links unterstreichen**,
 - **Fokus deutlich hervorheben**, **Lesemaske** und **Bewegung reduzieren** (Animationen, Seitenübergänge, Laufband und automatisch startende Videos aus).
 

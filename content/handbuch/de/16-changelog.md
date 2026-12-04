@@ -2,9 +2,391 @@
 
 Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Block-Typen nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert, nur ergänzt – Ihre Anpassungen bleiben bei Updates erhalten. Bis dahin steht jede Änderung, die das Aussehen eines bestehenden Shops verändern kann, hier unter **„Bitte prüfen“** bzw. **„Geändert“**, mit dem Schritt, der das bisherige Aussehen zurückholt.
 
+## 1.0.0 – Dezember 2026
+
+Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
+
+### 3. Dezember 2026 – Rollende Preise und Kaufformular
+
+**Behoben**
+- Rollende Preise zeigten mit einer Handschrift kurz falsche Zeichen: ein doppeltes Währungszeichen („€€8.42“), wenn ein Preis eine Stelle dazubekommt, und auf Produktkarten mit Größenwahl Buchstaben statt des Preises. Auch wenn der Shop während des Rollens noch einmal antwortet, rollt der Preis jetzt sauber auf den neuen Betrag.
+- Beim Wechsel des Plans brach die rollende Zahl im Kaufknopf nach einem Bruchteil einer Sekunde ab und sprang auf den neuen Preis, weil das Kaufformular bei jeder Antwort des Shops neu aufgebaut wurde. Es bleibt jetzt stehen, nur Geändertes wird nachgeführt.
+- Wer direkt nach dem Wechsel von Plan oder Größe die Menge erhöhte, eine Stufe der Mengenstaffel wählte oder den Empfänger eines Gutscheins eintrug, verlor diese Eingabe, sobald der Shop antwortete (im Warenkorb landete dann die alte Menge). Die Eingaben bleiben jetzt erhalten.
+### 3. Dezember 2026 – Überfahren und Schließen wieder schnell, Korrekturen
+
+**Geändert** (nur mit einer Handschrift; „Standard (wie bisher)“ bleibt unverändert)
+- **Überfahren, Schließen und Laden laufen wieder so schnell wie vor der Verdopplung:** Karten beim Überfahren und die Hover-Fläche der Knöpfe („Ruhig“ 384 ms statt 768 ms, „Weich“ 510 ms statt 1020 ms, Knöpfe bei „Schnitt“ 180 ms), das Schließen von Newsletter-Popup, Altersabfrage, Info-Popup, Schnellansicht und Land/Sprache („Schnitt“ 261 ms, „Ruhig“ 420 ms, „Weich“ 520 ms) und der Ladebalken (ein Umlauf halb so lang). Sie antworten auf eine Eingabe und werden darum nicht verdoppelt. Das Öffnen der Dialoge und alle anderen Gesten bleiben doppelt so lang.
+
+**Behoben** (nur mit einer Handschrift)
+- Drucken: Überschriften, Absätze, Bilder und Videos weiter unten auf der Seite fehlten im Ausdruck, wenn man vorher nicht bis ans Ende gescrollt hatte.
+- Überschriften außerhalb der Abschnitte (z. B. Produktseite, Blogbeitrag) wurden beim Erscheinen kurz durchsichtig; sie schieben jetzt nur aus der Kante, wie in den Abschnitten.
+- Land- und Sprachwahl in älteren Browsern (Safari 16.4 bis 16.x, Firefox 115 bis 124): Die geöffnete Liste blieb bei „Ruhig“ und „Weich“ unsichtbar und saß bei „Schnitt“ zu hoch. Dort öffnet sie jetzt ohne Bewegung.
+- „Mehr laden“ und Knöpfe der Schnellansicht mit „Hover und Buttons“: Wer während des Ladens mit der Maus darauf stand, konnte die Beschriftung nicht lesen (Schrift in der Farbe des Grunds). Der Knopf behält jetzt seine Hover-Farbe, der Ladebalken läuft darüber.
+### 3. Dezember 2026 – Schnellkauf mit Abo in Markierungen, Reels und Vergleich
+
+**Behoben**
+- **Produkte nur im Abo:** Markierungen („Bild mit Markierungen“), Video-Reels und der Produktvergleich zeigen im Schnellkauf jetzt den Abo-Preis (Einmalpreis durchgestrichen) und den Knopf „Im Abo dazu“ – wie die Produktkarte. Bisher standen dort Einmalpreis und „In den Warenkorb“, im Warenkorb lag aber das Abo zum Abo-Preis (z. B. 24,90 € angezeigt, 22,41 € im Warenkorb). Im Produktvergleich folgen Grundpreis, Preis pro Tag bzw. Portion und das Etikett „Günstigster“ dem Abo-Preis. Produkte mit Einmalkauf und Produkte mit mehreren Varianten („Optionen wählen“) bleiben unverändert.
+
+**Geändert**
+- Vorlage „Kollektion mit Kollektionsbild im Kopf“ (`collection.featured`): Standard-Sortierung „Wie in der Kollektion festgelegt“ statt „Preis, niedrig nach hoch“. Die Vorlage leitet nach der Installation nicht mehr auf eine sortierte Adresse weiter (zusätzliche Seitenanfrage, für Suchmaschinen gesperrt). Eine andere Reihenfolge stellen Sie am besten an der Kollektion in der Verwaltung ein (Produkte › Kollektionen › Kollektion › Sortieren).
+### 3. Dezember 2026 – Karten und Suche zeigen dieselbe Packung
+
+**Behoben**
+- **Reichweite auf der Karte passt zum Preis:** Zeigt eine Produktkarte den Abo-Preis einer Größe (Abo vorausgewählt), stehen Reichweite und Kennzahlen jetzt ebenfalls für diese Größe. Vorher kamen sie bei Produkten mit einer günstigeren Größe ohne Abo (z. B. Reisegröße) von dieser, etwa „12 Tage“ neben dem Preis der großen Flasche.
+- **Suchvorschläge folgen „Preis auf der Karte“:** Steht die Einstellung auf „Vorausgewählte Variante“, zeigen Schnellsuche und Vorschläge im Kopf deren Preis und Grundpreis wie die Karten, nicht mehr „ab …“ der günstigsten Größe (z. B. einer Probe).
+- Der Knopf „In den Warenkorb“ einer Karte ohne Größenwahl zeigt in schmalen Karten jetzt auch bei vorausgewähltem Abo die Kurzform („Dazu +“), wie die anderen Karten derselben Reihe.
+- Startseite nach der Installation: Beispielbeträge stehen ohne Währungszeichen („0.00 a day“ statt „$0.00 a day“).
+
+### 3. Dezember 2026 – Preise rollen überall
+
+**Geändert** (nur mit einer Handschrift; „Standard (wie bisher)“ bleibt unverändert)
+- **Jeder Preis, der sich ändert, rollt:** nicht mehr nur auf der Produktseite und im Warenkorb, sondern auch bei „Häufig zusammen gekauft“ (auch wenn Sie oben eine andere Größe wählen), in der Routine, im Bundle, in Schnellansicht und Schnellbestellung, auf Produktkarten mit Größenwahl, im Fortschritt bis zum Gratisversand und in den Rechnern. Alle Beträge eines Wechsels rollen gleichzeitig; neu erscheinende Preise stehen sofort da. Bei „Bewegung reduzieren“ und im Theme-Editor wechseln sie ohne Bewegung, Screenreader lesen wie bisher den echten Betrag.
+- Behoben: „Häufig zusammen gekauft“ folgte einer anderen Größe im Produktformular nicht immer (Preis der eigenen Zeile und Summe blieben stehen).
+
+### 3. Dezember 2026 – Kaufbereich klappt auf, Bewegung doppelt so lang
+
+**Bitte prüfen** (nur mit einer Handschrift; „Standard (wie bisher)“ bleibt unverändert)
+- **Alle Gesten der Handschrift dauern doppelt so lang** (vorläufig, die Abnahme steht noch aus): Abschnitte, Regal, Tafel, Füllbalken, rollende Zahlen (Etikett 560 ms statt 280 ms), Zeilenwechsel, Bestätigung im Kaufknopf, Dialoge, Kaufleiste, Bilder, Videos, Karten, Reiter, Karussell und Seitenübergang. Ein Abschnitt steht bei „Schnitt“ nach etwa 1,8 s statt 0,9 s. Das Überfahren von Karten und die Hover-Fläche der Knöpfe gehören zur Handschrift und dauern ebenfalls doppelt so lang; andere Hover-Effekte (Links, Felder), Fokus und Wartezeiten (Antwort des Shops, Senden einer Mengenänderung, wie lange „Hinzugefügt“ stehen bleibt) bleiben gleich. Eine Einstellung für die bisherige Länge gibt es nicht; „Intensität: Dezent“ kürzt um gut ein Siebtel, „Standard (wie bisher)“ schaltet die Handschrift ganz ab.
+
+**Geändert**
+- Mit einer Handschrift: Beim Wechsel zwischen Einmalkauf und Plan klappen Füllbalken und Hinweis zur Reichweite direkt nach dem Klick auf bzw. zu, statt zu springen. Steht der Kaufknopf am unteren Rand, rollt die Seite mit, damit er im Bild bleibt. Bei „Bewegung reduzieren“ wechselt der Bereich sofort.
+
+**Behoben**
+- Die Kaufleiste folgt dem Kaufknopf auch auf langsamen Geräten, während der Kaufbereich auf- oder zuklappt: Sie blieb dort manchmal über dem sichtbaren Knopf stehen oder erschien nicht, obwohl der Knopf das Bild verlassen hatte.
+
+### 3. Dezember 2026 – Planwechsel sofort
+
+**Geändert**
+- **Ein anderer Plan wirkt sofort:** Preis im Kaufknopf, Preis und Kaufart in der fixierten Kaufleiste, Preisangabe, Füllbalken und Hinweis zur Reichweite zeigen den neuen Plan direkt nach dem Klick, ohne auf den Server zu warten. Der Abgleich mit dem Shop läuft danach im Hintergrund. Klickt man schnell mehrmals, gilt der letzte Klick.
+- Die fixierte Kaufleiste bleibt beim Wechsel von Plan oder Größe stehen und fährt nicht neu herein.
+- Kennzahlen springen nach einem Wechsel nicht mehr kurz in eine größere Schrift.
+- Mit einer Handschrift: Der Füllbalken fährt ohne Zwischenstand auf den neuen Stand. Zahlen rollen gleichmäßiger und gut sichtbar (Etikett 280 ms), auch beim Wechsel von Plan zu Plan; sie starten, sobald die neue Angabe gezeichnet ist.
+
+### 2. Dezember 2026 – Größen- und Planwechsel ohne Stocken
+
+**Geändert** (in jeder Animations-Einstellung, auch „Standard (wie bisher)“)
+- **Wechsel von Größe oder Plan auf der Produktseite stockt kaum noch:** Die neuen Preise und Angaben werden eingesetzt, ohne dass der Browser die ganze Seite mehrmals neu berechnen muss. Auf schwächeren Handys steht die Seite dabei deutlich kürzer still als vorher.
+- Der Fokus bleibt auf der gewählten Größe bzw. dem gewählten Plan (dasselbe Bedienelement); die Ansage von Preis und Verfügbarkeit bleibt unverändert. Die fixierte Kaufleiste verschwindet beim Wechsel nicht mehr kurz.
+- Ersetzt werden nur noch Angaben, die sich wirklich ändern; alles andere bleibt unberührt. Geöffnete Pflichtangaben bleiben beim Wechsel geöffnet, und mit einer Animations-Handschrift rollt auch der Preis in der sichtbaren Kaufleiste.
+
+### 2. Dezember 2026 – Zahlen und Bilder ruhiger
+
+**Geändert** (nur mit einer Handschrift; „Standard (wie bisher)“ bleibt unverändert)
+- **Größen- und Planwechsel flüssiger:** Die rollenden Zahlen kosten kaum noch Rechenzeit, die Seite stockt beim Wechsel nicht mehr wegen der Bewegung. Alle Zahlen eines Wechsels rollen gleichzeitig und stehen nach spätestens einer halben Sekunde; Zahlen außerhalb des sichtbaren Bereichs stehen sofort. Kennzahlen behalten beim Rollen ihre Größe, der Kaufbereich seine Höhe.
+- **Bilder ohne Nachfedern:** Bei „Schnitt“ wird das Bild einer Produktkarte (und einer Zeile in der Warenkorb-Seitenleiste) in einem Zug von unten aufgedeckt statt hineingestellt und abgefedert. Nachladende Bilder erscheinen bei „Schnitt“ in einem Zug statt in Stufen und nur dann mit Bewegung, wenn sie beim Laden im sichtbaren Bereich liegen. Dialoge und die Packungen im Regal setzen weiter kurz auf.
+
+### 2. Dezember 2026 – Karten, Seitenwechsel, Reiter, Rechner, Karussell und Aufmacher
+
+**Neu**
+- Mit einer Handschrift und „Hover und Buttons“ **antworten Karten und Kacheln beim Überfahren** („Schnitt“ springt in den Versatz, „Ruhig“ und „Weich“ heben sich leicht); die Hover-Fläche der Buttons läuft je Handschrift ein, die Pfeile des Karussells geben beim Drücken nach. Siehe [Animation](08-animation.md#handschrift).
+- **Seitenübergang je Handschrift:** harter Schnitt („Schnitt“), die neue Seite hebt sich an („Ruhig“) oder blendet leicht vergrößert ein („Weich“). Das Produktbild wandert weiter in die Galerie.
+- **Reiter, Rechner und Karussell** bewegen sich je Handschrift: Die Linie wandert zum neuen Reiter, Ergebnisse der Rechner und die Seitenzahl des Karussells rollen, bei „Schnitt“ springt das Karussell hart und stellt die Folien hinein.
+- **Das Regal im Aufmacher grüßt einmal je Besuch**, kurz nach dem Laden; nichts wird dafür versteckt.
+
+**Bitte prüfen**
+- Mit „Standard (wie bisher)“ ändert sich nichts. Mit einer Handschrift zählt bei „Seitenübergang“ nur noch „Kein Übergang“; die Art (Überblenden, Aufsteigen, Seitlich schieben) bestimmt die Handschrift. Im Stil Pumice ist „Hover und Buttons“ jetzt an (gilt für neue Installationen; Ihre gespeicherte Einstellung bleibt).
+
+### 2. Dezember 2026 – Zustände in Bewegung
+
+**Neu**
+- **Laden als Balken**, wenn eine Handschrift gewählt ist: Filtern, Sortieren, Blättern, „Mehr laden“, Schnellansicht, Produktfinder, Empfehlungen und Warenkorb zeigen einen Balken am oberen Rand; der Bereich bleibt lesbar (vorher wurde er blasser). Siehe [Animation](08-animation.md#handschrift).
+- **Bilder, Dialoge, Videos, Kaufleiste, „Nach oben“ und Ankündigungsleiste** bewegen sich je Handschrift: Platzhalter weicht beim Laden, eine Geste für Öffnen und Schließen aller Dialoge, Übergang vom Standbild ins Video, Erscheinen und Verschwinden der Leisten, Meldungen wechseln als Zeile.
+
+**Bitte prüfen**
+- Mit „Standard (wie bisher)“ ändert sich nichts. Empfehlungen und Empfehlungen im Warenkorb melden ihr Nachladen jetzt Screenreadern als „wird geladen“ (aria-busy); sichtbar ist das nur mit einer Handschrift.
+
+### 2. Dezember 2026 – Zahlen in Bewegung
+
+**Neu**
+- **Zahlen rollen**, wenn eine Handschrift gewählt ist: Preis, Grundpreis, Reichweite und Preis pro Tag beim Wechsel von Größe oder Kaufart, Summen der Mengenstaffel, Zwischensumme und Zeilenpreis im Warenkorb, der Countdown und die Zahl im Mengenfeld. Lieferdatum, Abholung und Bestand wechseln als Zeile, die gewählte Stufe der Mengenstaffel rastet ein. Siehe [Animation](08-animation.md#handschrift).
+- **Mengenfeld zeigt seine Grenzen** (in jeder Handschrift): An der kleinsten Menge ist „−“ gesperrt, an der größten „+“. Im Warenkorb bleibt „−“ frei (entfernt den Artikel).
+
+**Bitte prüfen**
+- Mit einer Handschrift lädt der Wechsel der Größe ohne Überblendung der Seite (die Zahlen bewegen sich selbst). Mit „Standard (wie bisher)“ bleibt das unverändert; nur die Sperre im Mengenfeld kommt dort dazu.
+
+### 2. Dezember 2026 – Rückmeldung beim Kaufen
+
+**Neu**
+- **Der Kaufknopf bestätigt selbst**, wenn eine Handschrift gewählt ist: Auf der Produktkarte, der Produktseite und in der Kaufleiste zeigt er nach dem Hinzufügen kurz einen Haken und „Hinzugefügt“ auf der Leitfarbe – erst, wenn der Shop den Artikel angenommen hat. Der Warenkorb-Zähler rollt auf die neue Zahl, die Seitenleiste baut ihre Zeilen auf und markiert die neue mit „Gerade hinzugefügt“, die Zwischensumme rollt. Kontaktformular und Newsletter zeigen Fehler und Erfolg in der Handschrift. Siehe [Animation](08-animation.md#handschrift).
+
+**Bitte prüfen**
+- Shops mit der Handschrift „Standard (wie bisher)“ sind nicht betroffen. Mit einer Handschrift lädt der Warenkorb nach einer Änderung ohne Überblendung der Seite neu (Zähler und Seitenleiste bewegen sich selbst). Wer die Bestätigung nicht möchte: „Handschrift“ auf „Standard (wie bisher)“.
+
+### 2. Dezember 2026 – Leit-Bausteine in Bewegung
+
+**Neu**
+- **Regal, Etikett-Tafel, Füllbalken, Sterne und Skalen bauen sich auf**, wenn eine Handschrift gewählt ist: Das Regal setzt Brett, Packungen, Preisschilder und zuletzt die Lücke nacheinander, die Tafel wird aufgezogen und ihr Hauptwert zählt hoch, der Füllbalken wächst und fährt beim Wechsel von Plan, Größe oder Menge auf den neuen Stand, Sterne und Skalen füllen sich. Siehe [Animation](08-animation.md#handschrift).
+
+**Geändert**
+- Mit einer Handschrift erscheinen Kennzahlen, Zeitleisten, Routine-Schritte und Vorteile Eintrag für Eintrag statt eingeblendet; Fließtext und kleine Überschriften außerhalb von Abschnitten (Produktseite, Blog) kommen aus der Kante statt aufgezogen. Auf Produkt-, Warenkorb- und Blogseiten bauen sich diese Bausteine jetzt auch auf, wenn nur „Abschnitte einblenden“ an ist.
+
+**Bitte prüfen**
+- Shops mit der Handschrift „Standard (wie bisher)“ sind nicht betroffen. Wer eine Handschrift gewählt hat und auf der Produktseite keine Bewegung möchte: „Abschnitte einblenden“ ausschalten und „Text-Animation“ auf „Nur Überschriften“ oder „Aus“ stellen.
+
+### 2. Dezember 2026 – Handschrift der Bewegung
+
+**Neu**
+- **„Handschrift“** (Theme-Einstellungen → „Animation“): gibt der Bewegung beim Scrollen den Charakter des Stils – „Schnitt – hart und schnell“ (Etikett), „Ruhig“ (Kontor) oder „Weich“ (Flakon). Abschnitte bauen sich in fester Reihenfolge auf (Überschrift, Hauptbaustein, Text und Button), Überschriften Zeile für Zeile, Text wird nie halb durchsichtig gezeigt (außer bei „Weich“), Produktkarten steigen reihenweise auf, in der Vergleichstabelle zieht nur die Markierung auf, die Fußzeile baut sich mit auf. Ein Abschnitt steht nach etwa einer Sekunde. Siehe [Animation](08-animation.md#handschrift).
+
+**Bitte prüfen**
+- Ihr Shop bleibt beim Update auf „Standard (wie bisher)“; nichts ändert sich, bis Sie eine Handschrift wählen. Die Stile (Presets) bringen ihre Handschrift mit: Wer einen Stil neu installiert, bekommt sie. Im Stil Flakon steht die „Intensität“ dafür jetzt auf „Normal“ statt „Ausdrucksstark“ (die Handschrift „Weich“ ist schon langsamer). Zurück zum bisherigen Verhalten: „Handschrift“ auf „Standard (wie bisher)“.
+
+### 1. Dezember 2026 – Hauptmenü bei mittleren Fensterbreiten
+
+**Behoben**
+- **Hauptmenü in einer Zeile:** Zwischen etwa 1.150 und 1.440 px Fensterbreite (z. B. 1.280 px) brach ein Menü mit sechs Punkten neben Logo, Land/Sprache, Suche, Konto und Warenkorb in eine zweite Zeile um. Jetzt rücken die Punkte zuerst enger zusammen und die Schrift wird stufenlos kleiner (nie unter 14 px), bevor das Menü umbricht. Bei 1.440 px und breiter bleibt alles wie bisher. Größer als bisher wird nichts – ein Menü, das vorher in eine Zeile passte, passt weiter.
+- **Aktueller Menüpunkt (Link-Stil „Unterstrichen beim Überfahren“):** Der Pfeil steht im Etikett der Leitfarbe statt rechts daneben, und die Schrift des Punkts steht auf einer Linie mit den übrigen Punkten (vorher etwas höher). Das Etikett reicht bis zur Mitte des Abstands zum Nachbarn.
+
+### 1. Dezember 2026 – Sortierung, Ersparnisrechner, Datentafel, Menü
+
+**Behoben**
+- **Datentafel beim Größenwechsel:** „Portionen pro Packung“ folgt jetzt in jeder Datentafel der gewählten Größe, ohne dass die Seite neu lädt – auch mit mehreren Datentafeln auf einer Seite. Vorher blieb der Wert der Startgröße stehen.
+- **Hervorgehobene Menüpunkte auf dunklen und gelben Farbschemata** (Schema 4 und 5 aller Stile): Ohne eigene Farbe stehen sie auf hinterlegten Flächen – Mega-Menü beim Überfahren und aktiver Link, Badge im Link-Stil „Fläche (wie Buttons)“ – jetzt in der Textfarbe der Fläche statt in der Akzentfarbe (vorher in Schema 4 Gelb auf Gelb). Eine gewählte Marken- oder eigene Farbe bleibt.
+- **Theme-Editor:** Mit abweichender „Standard-Sortierung“ im Block „Kollektion: Produktliste“ lädt die Vorschau nicht mehr auf die sortierte Adresse um; sie zeigt die Sortierung der Kollektion. Im Shop bleibt alles wie bisher.
+
+**Geändert**
+- **Hinweis zur „Standard-Sortierung“:** empfiehlt jetzt, die Sortierung in der Verwaltung an der Kollektion zu setzen, und nennt den Grund: Shopify sperrt sortierte Adressen in der robots.txt für Suchmaschinen, die Kollektion kann aus den Suchergebnissen fallen. Wer eine abweichende Sortierung im Block nutzt: Sortierung an der Kollektion setzen (Produkte › Kollektionen › Kollektion › Sortieren) und im Block „Wie in der Kollektion festgelegt“ wählen.
+- **Ersparnisrechner:** Der Hinweis unter dem Ergebnis („Hinweis zur Schätzung anzeigen“) sagt jetzt auch, dass Packungen über die Abo-Lieferungen hinaus zum Einzelpreis gerechnet sind. Die Rechnung selbst ist unverändert.
+
+### 1. Dezember 2026 – Preise mit eigenem Geldformat überall
+
+**Behoben**
+- **Preise mit HTML im Geldformat** (z. B. `<span class=money>${{amount}}</span>` für Währungs-Apps): Auch Texte mit einem Betrag darin zeigen den Preis jetzt richtig – „ab …“ an Karten, in der Suche, an Hotspots, Reels und im Produktvergleich, Preis pro Tag und Grundpreis, Stückpreise (Mengenstaffel, Mengenpreise), „Sie sparen … pro Lieferung“, Set-Ersparnis, im Warenkorb „je …“, „Im Abo … sparen“, „Noch … bis zum kostenlosen Versand“ und die übrigen Stufen, Geschenkverpackung, sowie der ursprüngliche Wert auf dem Gutschein. Vorher standen die Tags dort als Text („<span class=money>…“). Produktnamen und eigene Stufen-Bezeichnungen werden weiter als Text ausgegeben.
+
+**Bitte prüfen**
+- Diese Texte haben neue Schlüssel mit der Endung `_html` (z. B. `products.card.from_price_html` statt `products.card.from_price`), Wortlaut unverändert. Haben Sie einen davon unter Onlineshop → Themes → … → **Standard-Theme-Inhalte bearbeiten** geändert, tragen Sie Ihre Fassung beim neuen Schlüssel ein. Die alten Schlüssel bleiben erhalten.
+
+### 1. Dezember 2026 – Review: Installation, Preise mit eigenem Geldformat, Preset Mortar
+
+**Behoben**
+- **Preise mit HTML im Geldformat** (Shopify-Verwaltung: Einstellungen › Allgemein › Shop-Währung › Formatierung ändern, z. B. `<span class=money>${{amount}}</span>` für Währungs-Apps): Regal-Schilder, das Regal im leeren Warenkorb und die Fußzeile der Etikett-Tafel zeigen den Preis jetzt richtig. Vorher standen die Tags als Text im Schild („<span class=money>…“). Eigene Texte in Schild und Fußzeile werden weiter als Text ausgegeben.
+- **Startseite nach der Installation** (alle drei Presets): Die Packungen im Regal haben kein festes Schild mehr – sobald Sie Produkte wählen, zeigt jede Packung ihren Preis pro Tag bzw. Preis aus den Produktdaten. Vorher hatte eine von vier Packungen einen festen Beispielpreis, der auch nach der Produktwahl stehen blieb. Beispielpreise auf der Startseite sind einheitlich Platzhalter („$0.00“).
+
+**Geändert**
+- **Preset Mortar:** „Etikett an der Karte“ steht auf „Abo-Rabatt“ statt „Metafeld“. Die Brühangabe kam aus Metafeldern (`custom.brew_temperature`, `custom.brew_time`), die ein neuer Shop nicht hat; die Karten blieben dann ohne Etikett. Wer die Brühangabe möchte: Theme-Einstellungen › Produktdaten › Etikett an der Karte: „Metafeld“, unter „Metafelder des Etiketts“ die eigenen Metafelder eintragen. Bestehende Shops behalten ihre gespeicherte Einstellung.
+- **Beispieltexte neuer Blöcke ohne Währungszeichen:** Die Lücke im Regal schlägt „0,81 am Tag“ vor, eine neue Zeile der Etikett-Tafel „0,90“ (vorher „0,81 € am Tag“ und „0,90 €“, auch in Shops mit Dollar oder Pfund). Gespeicherte Texte bleiben.
+
+### 1. Dezember 2026 – Review: Suchmaschinen-Daten, Kopfzeile, lange Werte, Ladezeit
+
+**Behoben**
+- **Produktpreis in Suchmaschinen:** Die strukturierten Daten nennen je Variante nur noch den Einmalpreis. Vorher standen Abo-Preise als gleichrangige Angebote darin, und Google konnte den Abo-Preis als Produktpreis zeigen. Reine Abo-Produkte nennen den Preis des ersten Plans.
+- **Produkte mit sehr vielen Varianten:** Die strukturierten Daten nennen höchstens die ersten 25 Varianten (Reihenfolge in der Verwaltung) und stehen am Ende der Seite statt im Kopf vor den Stylesheets. Vorher ergaben 50 Varianten mit drei Abo-Plänen rund 300 kB, die vor dem ersten Bildaufbau geladen wurden.
+- **Kopfzeile auf dunklen und gelben Farbschemata** (Schema 4 und 5 aller Stile): Text auf hervorgehobenen Flächen – Menüstil „Fläche (wie Buttons)“ beim Zeigen und offen, aktiver Link im Mega-Menü, Suchvorschläge, Länderwahl und „Weiter“ im mobilen Menü – ist jetzt lesbar (vorher weiß auf Gelb). Kacheln im mobilen Menü: Titel in der Leitfarbe nur, wo sie sich genug abhebt, sonst in der Schriftfarbe der Kachel; der Beschreibungstext ist besser lesbar.
+- **Lange Werte in Etikett-Tafel und Regal:** Ein langer Wert in der großen Schlusszeile der Tafel (z. B. „1 234,56 Kč“) ragt nicht mehr aus der Tafel, und die Bezeichnung daneben wird nicht mehr in einzelne Buchstaben zerteilt. Werte auf Regal-Schildern und in der Lücke werden nie kleiner als 14 px (vorher bis etwa 6 px); reicht der Platz nicht, stehen sie zweizeilig.
+
+**Bitte prüfen**
+- **Regal am Handy:** Lange Schild-Werte wie „0,81 € pro Tag“ stehen jetzt in 14 px auf zwei Zeilen statt winzig in einer. Kürzere Werte („0,81 €“) bleiben einzeilig. Wer eine Zeile möchte, kürzt den Text unter „Preisschild“ › „Wert“ der Packung bzw. Lücke.
+- **Lange Werte in der Schlusszeile der Tafel** erscheinen etwas kleiner als vorher, damit sie in jeder Überschriften-Schrift in die Tafel passen. Kurze Werte wie „0,81 €“ sind unverändert.
+
+### 1. Dezember 2026 – Review: Streichpreis, Abo-Rabatt, „Zur Kasse“, Portionen je Größe
+
+**Behoben**
+- **Streichpreis bei Abo-Produkten:** Die Zeile „Einmalkauf“ der Kaufoptionen zeigt den Vergleichspreis der Variante jetzt durchgestrichen neben dem Preis. Vorher fehlte er auf der Produktseite ganz, weil die Preiszeile bei Abo-Produkten entfällt.
+- **Abo-Rabatt in Prozent überall gleich:** Bei Plänen mit Preisstufen („10 %, ab der 4. Lieferung 15 %“) nennen Produktkarte, Produktseite, Warenkorb und Produktvergleich jetzt alle den Rabatt ab der ersten Lieferung (−10 %). Vorher zeigten Karte und Vergleich die höchste Stufe und der Warenkorb die letzte.
+- **„Zur Kasse“ in der Warenkorb-Seitenleiste direkt nach einer Mengenänderung:** Die geänderte Menge kommt jetzt sicher an, bevor der Checkout öffnet. Vorher konnte sie verloren gehen, wenn „Zur Kasse“ in weniger als einer halben Sekunde nach „+“ oder „−“ geklickt wurde.
+- **Portionen je Größe:** Datentafel, strukturierte Daten für Suchmaschinen und die Kennzahlen-Zeile der Produktkarte nennen die Portionen der gewählten Größe (Metafeld der Variante), nicht mehr die des Produkts für jede Größe. Wie überall gilt: Hat eine größere Packung kein eigenes Metafeld, steht dort keine Zahl statt einer falschen.
+- **Portionen pro Tag als Dezimalzahl** (Metafeld „Dezimalzahl“, z. B. 2.0, mit „Reichweite zählen in: Portionen“): Füllbalken zeigen ganze Zahlen („40 Tassen übrig“), vorher „40.0 Tassen übrig“.
+
+**Geändert**
+- **Preis pro Tag auf Produktkarten mit „Abo vorauswählen“:** Zeigt die Karte den Abo-Preis, rechnet auch „… pro Tag“ mit ihm (auch nach einem Größenwechsel auf der Karte). Vorher stand der Abo-Preis neben einem Preis pro Tag zum Einmalpreis.
+
+### 1. Dezember 2026 – Review: Schnellkauf, Warenkorb, Füllbalken, Textfelder
+
+**Behoben**
+- **Doppelklick auf „In den Warenkorb“** (Produktkarte, Schnellansicht, „Passt dazu“, Hotspots, Video-Reels, Produktvergleich): legt nur noch ein Stück hinein. Ein zweiter Klick, solange das Hinzufügen läuft, wird ignoriert – wie auf der Produktseite.
+- **Menge im Warenkorb:** Wer nach „+“ das Mengenfeld sofort leerte, konnte die Position versehentlich entfernen. Jetzt geht nur die gezählte Menge an den Warenkorb, ein leeres Feld ändert nichts.
+- **Füllbalken mit Text** (Block „Füllbalken“, Etikett-Tafel, Kaufoptionen, Zeitleiste, Rechner): Reicht die Füllung nicht für den Text, steht der überstehende Teil jetzt in der Schriftfarbe auf dem Hintergrund statt in der Leitfarbe – vorher war er kaum lesbar, auf dunklen Farbschemata unsichtbar.
+
+**Geändert**
+- **Schnellkauf auf Produktkarten mit „Abo vorauswählen“:** Legt „In den Warenkorb“ das Abo in den Warenkorb, zeigt die Karte jetzt den Abo-Preis (Einmalpreis durchgestrichen) und der Knopf heißt „Im Abo dazu“ – vorher stand dort der Einmalpreis, obwohl das Abo in den Warenkorb kam. Auch nach dem Wechsel der Größe auf der Karte. Ohne „Abo vorauswählen“ unverändert.
+- **Mehrzeilige Textfelder** (Kontaktformular, Bestellnotiz, Geschenknachricht) mit „Layout“ › „Ecken“ › „Eingabefelder“: „Pille“ (Stilvariante Pumice): höchstens 20 px gerundet statt oval; einzeilige Felder bleiben Pillen. Andere Einstellungen sind unverändert.
+
+### 1. Dezember 2026 – Zahlen nach einem Wechsel (Review M2, M3, M4, M7)
+
+**Behoben**
+- **Karte mit Größenwahl:** Nach einem Klick auf eine andere Größe zeigen Reichweiten-Strich und Preis pro Tag die Werte dieser Größe (Magnesium „180“: „Reicht 45 Tage“, 0,78 € pro Tag), nicht mehr die der Startgröße. Hat eine Größe keine Portionen, verschwinden beide Angaben, bis eine Größe mit Werten gewählt ist.
+- **Etikett-Tafel und Block „Füllbalken“** rechnen mit dem Abo-Plan, den die Kundin wählt („22 Tage Vorrat“, „Tag 60: nächste Lieferung“), statt immer mit dem vorausgewählten Plan; die Zeile „Im Abo“ der Tafel zeigt den Preis des gewählten Plans. Ohne Wahl gilt wie bisher der vorausgewählte Plan; eine Tafel mit fest gewähltem Produkt bleibt dabei.
+- **Füllbalken und Etikett-Tafel nach einem Größenwechsel:** erscheinen jetzt auch, wenn die Startgröße keine Werte hat (vorher erst nach dem Neuladen).
+- **Warenkorb, „Reicht … Tage“ bei mehreren Packungen:** rechnet erst die ganze Menge und rundet dann ab (zwei Packungen à 45 Portionen bei 2 am Tag: 45 Tage, vorher 44).
+### 1. Dezember 2026 – Code-Review: Menge, Rechner, Schnellansicht, Kopfzeile, Fokus
+
+**Geändert**
+- **Menge nach Variantenwechsel:** Hat die neue Variante eine Mindestmenge, eine Schrittweite oder nur noch wenig Bestand, passt sich die eingetragene Menge an (z. B. 4 → 6 bei Mindestmenge 6, 6 → 2 bei 2 auf Lager) und Screenreader hören den Hinweis. Vorher blieb die alte Menge stehen und der Kauf scheiterte.
+- **Reichweitenrechner:** Das empfohlene Abo-Intervall wird mit ganzen Tagen gerechnet, wie die angezeigte Reichweite und die Vorauswahl in den Kaufoptionen. Beispiel 77 Portionen, 3 am Tag: Rechner und Kaufoptionen empfehlen jetzt beide 14 Tage (vorher der Rechner 4 Wochen).
+- **Ersparnisrechner:** „Im Abo“ zählt nur so viele Abo-Lieferungen, wie der Plan im Jahr liefert (365 Tage ÷ Lieferintervall); was der Plan nicht liefert, zählt zum Einzelpreis. Beispiel Packung 22 Tage, Plan 30 Tage, 24,90 €, −10 %: Ersparnis 29,88 € statt 42,33 €. Der Einzelkauf rechnet weiter nach Verbrauch.
+- **Schnellansicht:** Klickt man schnell nacheinander zwei Produkte an, zeigt die Schnellansicht das zuletzt geklickte, und beim Schließen kehrt der Fokus zu diesem Knopf zurück.
+- **Kopfzeile „Beim Hochscrollen zeigen“:** Steht der Tastaturfokus in der Kopfzeile, versteckt sie sich beim Herunterscrollen nicht mehr; springt der Fokus in die versteckte Kopfzeile, erscheint sie.
+- **Fokusring auf Leitfarben-Flächen:** In Farbschema 4 und 5 war der Fokusring auf Flächen in der Leitfarbe unsichtbar (Hervorhebung im Mega-Menü, Kopf des mobilen Menüs, Etikett-Tafel, Rechner-Ergebnis, Kopf von Popup und Altersabfrage, hervorgehobene Spalte im Vergleich). Er nimmt dort jetzt die Textfarbe der Fläche.
+
+### 1. Dezember 2026 – Phase 10: Preis pro Einheit, Karten, Journal, Regal, „Häufig zusammen gekauft“
+
+**Geändert**
+- **Preis pro Einheit unter einem Cent:** Rundet der Preis pro Tag bzw. pro Portion auf 0,00 € (z. B. Tropfen oder Tabs in großen Packungen), entfällt die Angabe auf Karte, Regal, Kennzahlen, Etikett-Tafel und im Produktvergleich, statt „0,00 € pro Tag“ zu zeigen. Die Etikett-Tafel zeigt dann den Preis pro Tag ohne Abo-Zeile.
+- **Bewertung in schmalen Karten** (zwei Spalten am Handy): Die Anzahl der Bewertungen („(128)“) ist ausgeblendet, damit Sterne und Preis pro Tag in zwei statt drei Zeilen stehen. Screenreader hören die Anzahl weiterhin.
+- **Blogbeiträge „Erster Beitrag doppelt breit“:** Am Handy (eine Spalte) hat der erste Beitrag denselben Titel-Stil wie die übrigen; die große Überschrift erscheint erst, wenn er breiter ist als die anderen.
+- **Datentafel in Spalten:** Endet mit ihrem Inhalt, statt sich auf die Höhe der Nachbarspalte zu strecken.
+- **Regal, Lücke:** Die Zeilen über und unter dem Wert halten Abstand zum gestrichelten Rahmen; bei langen Wörtern wird ihre Schrift etwas kleiner, statt das Wort zu trennen.
+- **„Häufig zusammen gekauft“ und „Shop the look“:** Passen die Varianten-Schalter einer Zeile nicht in die Breite, steht dort die Auswahlliste, statt dass Werte abgeschnitten werden. „Set zusammenstellen“ bleibt unverändert.
+
 ## 0.9.0 – November 2026
 
 Erste vollständige Fassung aller Seiten und Kernfunktionen.
+
+### 30. November 2026 – Sichtprüfung: Umbrüche, Etiketten, Kopfzeile
+
+**Neu**
+- **Theme-Einstellungen → „Produktdaten“ → „Preis auf der Karte“:** „Günstigste Variante“ (Standard, wie bisher) oder „Vorausgewählte Variante“ – Preis, Reichweite und Preis pro Einheit der Variante, die „In den Warenkorb“ hinzufügt. Siehe [Kollektionen](05-collections.md#preis-auf-der-karte). Die Stilvarianten Refill und Mortar nutzen „Vorausgewählte Variante“ (nur neue Installationen).
+
+**Geändert**
+- **Abo-Etikett der Karte:** Haben die Pläne verschiedene Rabatte, steht der Rabatt des vorausgewählten Plans („Abo −10 %“) bzw. ohne Vorauswahl „Abo bis −15 %“ – vorher immer der höchste („Abo −15 %“), auch wenn der vorausgewählte Plan 10 % gibt.
+- **Schnellkauf in schmalen Karten:** Kurzform „Dazu +“, wenn „In den Warenkorb +“ nicht in eine Zeile passt (Screenreader hören den vollen Text).
+- **Regal:** Der Text der Lücke trennt keine Wörter mehr; die Schrift richtet sich nach dem längsten Wort, und reicht der Platz nicht, wird die Lücke höher (Brett und Schilder bleiben auf einer Linie). Der Wert eines Schilds bleibt einzeilig und wird bei langen Werten kleiner.
+- **Überschrift mit Link in einer Gruppe „nebeneinander“** (z. B. „Bestseller“ mit „Alle Produkte →“): Passt das längste Wort neben dem Link nicht, steht der Link darunter, statt dass das Wort getrennt wird.
+- **Zeitleiste „Schritte“** am Handy: Die Spalte der Zeitpunkte ist so breit wie der längste („Jederzeit“), Wörter werden nicht getrennt.
+- **Ersparnisrechner** in schmalen Spalten: Einmalkauf und Abo nebeneinander, die Ersparnis darunter über die ganze Breite.
+- **Etikett-Tafel:** Der Wert der Schlusszeile bricht nie um und ist in schmalen Tafeln kleiner.
+- **Kaufoptionen:** Marken unter dem Füllbalken in schmalen Spalten zweizeilig (Heute und nächste Lieferung oben, Ankunft darunter).
+- **Produktseite mit Kaufoptionen:** Preis pro Einheit, Rechner-Ergebnisse und die Summe „Häufig zusammen gekauft“ auf Karton statt in der Leitfarbe – eine Leitfarben-Fläche je Bildschirm. Siehe [Produktseite](06-product-page.md#eine-leitfarben-fläche-je-bildschirm).
+- **Warenkorbseite am Handy:** Die Leiste mit Summe und „Zur Kasse“ erscheint schon bei einer Position, direkt unter ihr.
+- **Nach oben** am Handy: erscheint nur beim Hochscrollen und verdeckt beim Lesen keine Karten mehr. Am Desktop wie bisher.
+- **Kopfzeile am Handy:** Warenkorb-Feld einzeilig und etwas schmaler, kleinere Abstände – längere Wortmarken wie „Kessel & Blatt“ bleiben einzeilig.
+- **Schnellsuche am Handy:** Preis unter dem Namen statt rechts daneben (wurde abgeschnitten).
+
+**Bitte prüfen:** Eine Lücke im Regal mit langen Texten ist jetzt höher als die Packungen. Kürzere Texte („Kommt rechtzeitig“, „0,81 € / Tag“) halten sie in der Höhe der Packungen.
+
+### 30. November 2026 – Eine Skala für Füllbalken, eine Regel für Portionen
+
+**Geändert**
+- **Füllbalken aus Produktdaten** (Etikett-Tafel, Block „Füllbalken“ mit Quelle „Produkt“, Reichweitenrechner): dieselbe Skala wie Kaufoptionen und Warenkorb – der ganze Balken ist das Abo-Intervall, die Füllung die Reichweite. Reicht die Packung kürzer als das Intervall, bleibt eine Lücke („22 Tage Vorrat“, Marke „Tag 30: nächste Lieferung“); vorher hieß es „Nachschub an Tag 22“, obwohl erst an Tag 30 geliefert wird.
+- **Portionen bei mehreren Packungsgrößen:** Alle Stellen übertragen die Portionen des Produkts nur noch auf Varianten mit gleichem Preis oder auf die erste Variante. Eine größere Packung ohne eigenes Varianten-Metafeld zeigt keine Reichweite und keinen Preis pro Tag mehr statt eines falschen Werts. Der Produktvergleich zeigt „Preis pro“ jetzt auch bei unterschiedlichen Preisen (günstigste Variante, wie die Karte).
+
+**Bitte prüfen:** Produkte mit mehreren Größen – tragen Sie `custom.servings_per_container` bei jeder Variante ein (siehe [Produktdaten](09-product-data.md#kennzahlen-portion-preis-pro-tag-reichweite)).
+
+### 30. November 2026 – Kursive Hervorhebung, Reichweite in Portionen, Etikett aus Metafeld, Abo je Produkt
+
+Alle vier Einstellungen sind neu und stehen auf dem bisherigen Verhalten; bestehende Shops sehen gleich aus und rechnen gleich. Die Stilvariante Mortar nutzt sie.
+
+**Neu**
+- **Theme-Einstellungen → „Typografie“ → „Darstellung der Hervorhebung“:** „Marker“ (Standard) oder „Kursiv“ – Wörter in `[[…]]` kursiv in der Überschriften-Schrift, ohne Fläche. Siehe [Text hervorheben](03-sections-and-blocks.md#text-hervorheben).
+- **Theme-Einstellungen → „Produktdaten“ → „Reichweite zählen in“:** „Tage“ (Standard) oder „Portionen“ – Karte, Mega-Menü, Etikett-Tafel, Füllbalken, Kennzahlen, Kaufoptionen und Warenkorb zeigen dann „Ergibt 50 Tassen“ statt „Reicht 30 Tage“. Siehe [Produktdaten](09-product-data.md#reichweite-in-portionen-statt-tagen).
+- **„Etikett an der Karte“:** „Abo-Rabatt“ (Standard) oder „Metafeld“ mit **„Metafelder des Etiketts“**, z. B. die Brühangabe „90 °C · 3 min“. Siehe [Badges auf Produktkarten](09-product-data.md#badges-auf-produktkarten).
+- **„Metafeld: Abo vorauswählen“** (Standard `custom.subscription_default`, Wahr oder falsch): „Abo vorauswählen“ je Produkt abweichend. Siehe [Abos](10-subscriptions.md#3-abo-vorauswählen).
+
+### 30. November 2026 – Flakon: Stilvariante Pumice
+
+Gilt für neue Installationen mit der Stilvariante Pumice; bestehende Shops behalten ihre Einstellungen und Vorlagen.
+
+**Geändert**
+- **Theme-Einstellungen:** Häkchen „Vergleichen“ und Profil-Skalen auf den Produktkarten aus (Vergleich über die Produktseite), Warenkorb als „Seitenleiste“ statt „Hinweis“, Warenkorb-Zähler „Automatisch“ („Warenkorb · 2“), Textlink-Knopf unterstrichen in Tinte statt getönter Fläche.
+- **Startseite:** Regal-Aufmacher mit Lücke, Etikett-Tafel mit Füllbalken, Vorteils-Leiste, Bestseller, Produktfinder, Vergleich, Zeitleiste des Nachfüll-Plans, „Rohstoffe im Fokus“, Mengen-Aktion (ausgeschaltet), häufige Fragen, Blogbeiträge – siehe [Stile](02-presets.md).
+- **Vorlagen:** Kollektion mit vier Spalten im Format 20 : 21, Kopf mit Anzahl und ohne Bild, Unterkollektionen; Produktraster im Format 20 : 21; Produktbilder quadratisch; Kennzahlen unter dem Produkttitel; keine Trennlinien zwischen Abschnitten; 404-Seite mit Regal; Kopfzeile mit Linie, Fußzeile in Tannengrün.
+
+### 30. November 2026 – Etikett: Stilvariante Refill
+
+Gilt für neue Installationen mit der Stilvariante Refill; bestehende Shops behalten ihre Einstellungen und Vorlagen.
+
+**Geändert**
+- **Häkchen „Vergleichen“** steht in Refill nur noch auf der Produktseite (Theme-Einstellungen → „Produktdaten“ → „Häkchen ‚Vergleichen‘ auf Produktkarten“ aus), die Karten bleiben kurz. **Warenkorb-Zähler** „Automatisch“ („Warenkorb · 2“).
+- **Vorlagen:** Kollektion mit vier Spalten im Format 20 : 21, Kopf mit Anzahl und ohne Bild; Produktraster im Format 20 : 21; keine Trennlinien zwischen den Abschnitten der Produktseite; 404-Seite auf Papier mit Regal; geklebte Kopfzeile in den Farben des Farbschemas; Kennzahlen der Abo-Seite als Zellen.
+
+### 30. November 2026 – Etikett: Suche, Blog, Seiten
+
+**Neu**
+- **„Suche: Kopfbereich“:** großes Suchfeld mit Knopf, nach einer Suche Reiter „Alle“, „Produkte“, „Seiten“, „Beiträge“; ohne Treffer der Titel „Keine Treffer für …“ in groß. Neue Einstellung **„Titel zeigen“** (Standard an) – aus zeigt nur das Suchfeld, z. B. auf der 404-Seite.
+- **„Suche: Ergebnisse“:** ohne Treffer Vorschläge als Chips; neue Einstellung **„Vorschläge ohne Treffer (Menü)“** (leer: die Produktarten des Shops).
+- **„Blogbeiträge“ → „Darstellung“ „Erster Beitrag doppelt breit“.** Standard bleibt „Raster“.
+- **„Blogbeitrag: Inhalt“ → „Lesezeit zeigen“** (Standard aus). **„FAQ“ → „Größe“** der Überschrift (Standard „Mittel“ wie bisher). **„Regal“ → „Kollektion“:** ohne eigene Packungen die ersten drei Produkte einer Kollektion.
+
+**Geändert**
+- **Suchergebnisse:** Produkte stehen als Karten oben, Seiten und Beiträge darunter als Zeilen (vorher gemischt im Raster).
+- **Blogkarten** mit feinem Rahmen, Datum und Kategorie (erstes Tag) in der Daten-Schrift, Titel fett in der Fließtext-Schrift; der erste Beitrag bei „Erster Beitrag groß“ mit großem Titel in der Überschriften-Schrift. Themen-Filter als Chips, das aktuelle Thema in Tinte.
+- **Blogbeitrag und Seite:** großer Titel, Zeile mit Blog, Datum und Autor darüber; Zwischenüberschriften im Text fett in der Fließtext-Schrift statt in der Überschriften-Schrift; Zitate mit Balken links; Tabellen mit kräftiger Linie oben.
+- **Kontaktformular:** Name und E-Mail immer untereinander; Bestätigung als Zeile mit gefülltem Quadrat.
+- **Geschenkgutschein** als Etikett-Tafel in der Leitfarbe (folgt Theme-Einstellungen › Stil › „Etikett“), Betrag groß, QR-Code auf hellem Feld.
+
+**Bitte prüfen**
+- **Passwortseite:** Die „Überschrift“ des Blocks steht jetzt als kleines Etikett über dem Shopnamen; der Shopname ist groß die Hauptüberschrift (mit Logo nur für Screenreader). Lange Überschriften kürzen Sie am besten auf zwei, drei Wörter („Bald geöffnet“).
+
+### 30. November 2026 – Etikett: Sonderfunktionen
+
+**Neu**
+- **„Vergleichszeile“ → Inhalt „Reichweite (Tage je Packung)“.** Im Produktvergleich trägt der beste Wert je Zeile ein kleines Etikett: „Günstigster“ beim Preis pro Tag bzw. Portion und beim Grundpreis, „Reicht am längsten“ bei der Reichweite. Siehe [Produktvergleich](05-collections.md#produktvergleich).
+
+**Geändert**
+- **Produktfinder:** Etikett-Zeile, „Frage 1 von 3“ mit schmalem Füllbalken und die Überschrift groß links, die Antworten als Zeilen mit Kästchen rechts (Beschreibung als Stichworte rechts); gewählt in der Leitfarbe mit gefülltem Kästchen. Die Abschnitt-Vorlage „Produktfinder“ beginnt auf Farbschema 2 (Karton).
+- **Produktvergleich:** starke Linie über der Tabelle, Zeilen mit Linien in Tinte; hervorgehobene Unterschiede in Karton und fett statt in der Auswahlfarbe; der Schalter „Unterschiede hervorheben“ ist ein eckiges Kästchen.
+- **Standorte:** Suchfeld und „In meiner Nähe“ in einer Zeile, gewählte Merkmale in Tinte, Standorte als Zeilen mit der Entfernung groß rechts, Karte mit Rahmen. **Termine:** Datum als Zelle links (Tag groß, Monat klein), Kalender mit Linien, heute mit kräftigem Rand, Tage mit Termin mit einem Quadrat in der Leitfarbe; gewählte Ansicht und Art in Tinte.
+- **Herkunftskarte:** Umriss als Linie auf Karton, Punkte eckig, der gewählte Punkt in der Leitfarbe. **Video-Reels:** Kacheln mit Rahmen, Start-Knopf und Vollbild-Knöpfe als Felder in Tinte. **Schnellbestellung:** Summe als klebende Zeile mit großem Betrag, Mengenfelder kompakt. **Scroll-Story:** Überschriften der Folien groß (5xl).
+- **Bedienhilfen-Panel:** Knopf als Feld in Tinte, Schalter als Zeilen mit Kästchen. **„Hoher Kontrast“** zeigt Knöpfe in Schwarz und Auswahl in Gelb (vorher Blau) und gilt jetzt auch für Leitfarbe, Linien und Fließtext dunkler Farbschemata.
+- **Bild mit Markierungen:** Text des gezeigten Eintrags auf der Leitfarbe in der passenden Textfarbe.
+
+**Bitte prüfen**
+- **„Durchblick“ → „Platzierter Inhalt“ → „Fläche hinter dem Text“:** Neuer Standard ist **„Deckend“** (vorher „Keine“), damit Text nicht frei auf dem Bild steht. Er gilt für Inhalte ohne gespeicherten Wert; wählen Sie „Keine“, um das bisherige Aussehen zu behalten (z. B. auf einem Farb- oder Musterhintergrund).
+
+### 30. November 2026 – Etikett: Datenbausteine
+
+**Geändert**
+- **Datentafel** in der Leitfarbe wie die Etikett-Tafel: großer Titel über einem Balken, Werte groß rechts, kräftige Linie unten. Neue Einstellung **„Fläche“** („Etikett (Leitfarbe)“ oder „Papier mit Rahmen“). Siehe [Produktdaten](09-product-data.md#datentafel-einrichten).
+- **Zähler-Leiste:** Werte in der Überschriften-Schrift. Neue Einstellung **„Darstellung“**: „Linien“ wie bisher oder „Zellen mit Rahmen“, dazu „Letzte Zelle in der Leitfarbe“. Neu hinzugefügte Zähler-Leisten beginnen mit Zellen.
+- **Anwendung:** Kennwerte (Temperatur, Zeit, Menge) und Schritte als Spalten mit großer Zahl. **Reichweitenrechner:** Reichweite als Zelle in der Leitfarbe und darunter ein Füllbalken. **Ersparnisrechner:** Ersparnis als Zelle in der Leitfarbe; die Beträge bleiben in schmalen Spalten groß.
+- **Pflichtangaben** und **Produktsicherheit:** Bezeichnung links, Angabe rechts, feine Linien dazwischen (Inhalt und Logik unverändert). **Inhaltsstoff-Lexikon:** Buchstabenleiste als Zellen, Einträge als Zeilen mit großem Namen; **Steckbrief** als Liste wie die Pflichtangaben. **Profil-Skalen:** Linien in Tinte.
+
+**Bitte prüfen**
+- **Datentafel:** Bestehende Tafeln erscheinen jetzt in der Leitfarbe. Das frühere Aussehen (heller Grund mit Rahmen) holen Sie mit „Fläche“ → „Papier mit Rahmen“ zurück; das empfiehlt sich auch, wenn eine Seite mehrere Tafeln hat.
+- **Zähler-Leiste:** Neuer Standard für „Beschriftung“ ist **„Über dem Wert“** (vorher „Unter dem Wert“). Er gilt für Leisten ohne gespeicherten Wert; wählen Sie „Unter dem Wert“, um das bisherige Aussehen zu behalten.
+
+### 30. November 2026 – Etikett: Abschnitts-Bausteine der Startseite
+
+**Neu**
+- **„Vorteilsliste (USPs)“ → „Darstellung“:** „Leiste mit Quadraten“ und „Leiste mit Icons“ – alle Vorteile in einer Zeile zwischen Linien, am Handy zwei mal zwei. Standard bleibt „Liste“.
+- **„Zeitleiste“ → „Darstellung“ „Schritte“** (Zeitpunkt groß, Schritte nebeneinander) und **„Füllbalken über den Einträgen zeigen“** mit Füllung, Höchstwert, Text und zwei Marken. Standard bleibt „Linie mit Punkten“ ohne Balken.
+- **„Inhaltsstoffe: Im Fokus“ → „Spalten“** (Automatisch, 2, 3, 4) und **„Countdown“ → „Darstellung“ „Zahlenfelder“.** Standards wie bisher.
+- **Abschnitt-Vorlage „Etikett-Tafel“** (Titel und Text links, Tafel rechts). Die Vorlagen „Einleitung“, „Vorteile mit Icons“, „Häufige Fragen“, „Vergleichstabelle“, „Zeitleiste“, „Countdown“, „Inhaltsstoffe im Fokus“, „Produktraster“, „Laufband“, „Logo-Leiste“ und „Durchblick: Bild“ sind neu aufgebaut, siehe [Abschnitt-Vorlagen](03-sections-and-blocks.md#abschnitt-vorlagen). Vorhandene Abschnitte ändern sich dadurch nicht.
+
+**Geändert**
+- **„Inhaltsstoffe: Im Fokus“:** Form und Herkunft stehen über dem Namen, der Name groß in der Überschriften-Schrift.
+- **„Vergleichstabelle“:** Zellen linksbündig, Werte in der Fließtext-Schrift. **„Siegel & Zertifikate“:** Siegel als aneinanderstoßende Zellen.
+- **„Kollektionsliste“:** Name der Kollektion in der Überschriften-Schrift. **„Erneut bestellen“:** Titel als kleine Etikett-Zeile mit Bestellnummer und Datum.
+- **„Video“:** Start-Knopf als Feld in Tinte mit dem Dreieck in der Leitfarbe. **„Bild mit Markierungen“:** Zahl im Punkt in der Leitfarbe, Karte ohne Schatten. **„Logo-Leiste“:** Linie über und unter den Logos. **„Newsletter“:** Feld und Knopf ohne Abstand in einer Zeile.
+- **Gruppe „untereinander“ in „Spalten“:** „Vertikale Ausrichtung“ wirkt jetzt (mittig bzw. unten in der Zeile).
+- **Füllbalken auf Schema 5 (Leitfarbe):** Der Text im Balken steht in der Leitfarbe statt in Tinte (war auf der Tinten-Füllung nicht lesbar).
+
+**Bitte prüfen**
+- **„Laufband“** steht jetzt groß in der Überschriften-Schrift in Versalien mit „●“ zwischen den Meldungen (vorher klein in der Daten-Schrift). Eine Einstellung für das alte Aussehen gibt es nicht; kürzere Meldungen wirken am besten.
+- **„Zitat“:** Fließtext-Schrift statt Überschriften-Schrift, ohne Linie links; die Größen S bis XL sind je eine Stufe größer (M entspricht dem früheren L).
+- **„Popup“:** Ist der erste Block eine „Überschrift“, steht sie als Kopf in der Leitfarbe über die ganze Breite. Soll das nicht sein, setzen Sie einen „Text“ an die erste Stelle. **„Altersabfrage“:** Kopf in der Leitfarbe, „Ja“ und „Nein“ gleich breit.
+
+### 30. November 2026 – Etikett: Warenkorb
+
+**Geändert**
+- **Warenkorb-Drawer und Warenkorbseite:** Kopf „WARENKORB · 2“ groß, Positionen mit Abo-Etikett, „Abo ändern“ daneben und einer Zeile „Reicht 30 Tage · Nächste: 28.12.“ mit schmalem Füllbalken (statt der kurzen Lieferzeitleiste), Preis groß neben der Menge, „Entfernen“ als Textlink. Zwischensumme groß unter einer kräftigen Linie, Abo-Ersparnis als eigene Zeile, „Zur Kasse →“ über die ganze Breite. Der Drawer ist am Computer 480 px breit. Siehe [Warenkorb und Kasse](07-cart-and-checkout.md#warenkorb-drawer).
+- **Wunschliefertermin, Geschenkoptionen und Bestellnotiz** stehen eingeklappt in einer Zeile unter „Zur Kasse“ und öffnen sich auf Klick (ein Pflichttermin ist offen, solange er fehlt). Einstellungen bleiben unverändert.
+- **„Im Abo sparen“** an Positionen ohne Abo nennt die Ersparnis in Geld („Im Abo 1,99 € sparen“) statt in Prozent.
+
+**Bitte prüfen**
+- **Leerer Warenkorb:** Die Kollektion unter „Vorschläge, wenn leer“ (Block „Warenkorb: Positionen“) erscheint jetzt als Regal mit drei Produkten statt als vier Produktkarten. Freigestellte Produktbilder wirken dort am besten. Die Suche ohne Treffer zeigt weiter Karten.
+
+### 30. November 2026 – Etikett: Bausteine der Produktseite
+
+**Geändert**
+- **„Häufig zusammen gekauft“:** quadratische Kästchen; der Gesamtpreis steht groß in einer Zelle in der Leitfarbe neben bzw. unter der Liste, mit dem Knopf. Siehe [Produktseite](06-product-page.md#häufig-zusammen-gekauft).
+- **„Set zusammenstellen“:** Unter der Liste eine Zelle in der Leitfarbe mit „2 / 3 gewählt“, Füllbalken, Summe der gewählten Produkte und Knopf. **„Set-Inhalt (Bundle)“:** Zeilen wie im Set, Ersparnis in der Leitfarbe. Siehe [Set zusammenstellen](07-cart-and-checkout.md#set-zusammenstellen).
+- **„Routine mit Produkten“:** große Nummern in der Überschriften-Schrift, Produkte als Zeile statt als kleine Karte.
+- **Schnellansicht:** am Handy ein Blatt von unten über die volle Breite, am Desktop breiter mit Galerie links.
+- **„Produktempfehlungen“ und „Zuletzt angesehen“:** Überschrift als großer Abschnittstitel.
+
+**Bitte prüfen**
+- **Neue Standardwerte** (nur für neu hinzugefügte Blöcke und Abschnitte; gespeicherte Einstellungen bleiben): „Routine mit Produkten“ → „Button-Stil“ jetzt **Primär** (vorher Sekundär); Abschnitt „Produktempfehlungen“ → „Farbschema“ jetzt **Schema 2** (vorher Schema 1). Das bisherige Aussehen holen Sie zurück, indem Sie den alten Wert wählen.
+
+### 30. November 2026 – Stil „Etikett“: Produktkarte und Kollektion
+
+**Geändert**
+- **Produktkarten** mit Rand, Name auf zwei feste Zeilen, Zeile Bewertung | Preis pro Tag und einem Fuß mit großem Preis und „In den Warenkorb +“; der ganze Fuß ist der Knopf ([Produktkarten](05-collections.md#produktkarten)). Preis pro Tag jetzt auch bei mehreren Packungsgrößen.
+- **Kollektionsseite:** Kopf mit großem Titel und Anzahl als Etikett, Unterkollektionen als wischbare Chip-Zeile, Filterleiste zwischen Linien, Filterwerte als Kästchen-Zeilen, Füllbalken über „Mehr laden“, Vergleichsleiste auf Tinte.
+
+**Bitte prüfen**
+- **Neue Standards** (gelten für Blöcke ohne gespeicherten Wert): „Bild-Seitenverhältnis“ 20 : 21 statt 1 : 1 in „Kollektion: Produktliste“ und „Produkte aus Kollektion“; „Spalten auf großen Bildschirmen“ 4 statt 3 in „Kollektion: Produktliste“; Farbschema der **Brecher-Kachel** Schema 5 statt Schema 2.
+- **Brecher-Kacheln:** höchstens eine je zwölf Produkte. Stehen zwei näher beieinander, ist die zweite im Shop ausgeblendet (im Editor mit Hinweis).
 
 ### 29. November 2026 – Gefüllte Akzente
 

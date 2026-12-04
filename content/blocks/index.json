@@ -33,7 +33,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 6
+  "demo_uses": 5
  },
  {
   "slug": "blog-posts",
@@ -45,7 +45,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 8
+  "demo_uses": 9
  },
  {
   "slug": "breadcrumbs",
@@ -57,7 +57,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 63
+  "demo_uses": 64
  },
  {
   "slug": "bundle-builder",
@@ -69,7 +69,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 4
+  "demo_uses": 3
  },
  {
   "slug": "bundle-contents",
@@ -93,7 +93,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 68
+  "demo_uses": 63
  },
  {
   "slug": "buy-buttons",
@@ -105,7 +105,7 @@
    "en": "Product: buying",
    "de": "Produkt: Kauf"
   },
-  "demo_uses": 15
+  "demo_uses": 16
  },
  {
   "slug": "carousel",
@@ -117,7 +117,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 3
+  "demo_uses": 0
  },
  {
   "slug": "cart-items",
@@ -165,7 +165,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 5
+  "demo_uses": 3
  },
  {
   "slug": "collection-nav",
@@ -177,7 +177,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 1
+  "demo_uses": 3
  },
  {
   "slug": "collection-products",
@@ -201,7 +201,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 45
+  "demo_uses": 43
  },
  {
   "slug": "comparison-table",
@@ -213,7 +213,7 @@
    "en": "Benefits and comparison",
    "de": "Vorteile & Vergleich"
   },
-  "demo_uses": 4
+  "demo_uses": 5
  },
  {
   "slug": "contact-form",
@@ -237,7 +237,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 5
+  "demo_uses": 6
  },
  {
   "slug": "counter-bar",
@@ -273,7 +273,7 @@
    "en": "Product: facts",
    "de": "Produkt: Angaben"
   },
-  "demo_uses": 11
+  "demo_uses": 10
  },
  {
   "slug": "delivery-estimate",
@@ -285,7 +285,7 @@
    "en": "Product: buying",
    "de": "Produkt: Kauf"
   },
-  "demo_uses": 11
+  "demo_uses": 12
  },
  {
   "slug": "divider",
@@ -312,6 +312,18 @@
   "demo_uses": 2
  },
  {
+  "slug": "facts-label",
+  "name": {
+   "en": "Facts label",
+   "de": "Etikett-Tafel"
+  },
+  "category": {
+   "en": "Product: content",
+   "de": "Produkt: Inhalte"
+  },
+  "demo_uses": 3
+ },
+ {
   "slug": "faq",
   "name": {
    "en": "FAQ",
@@ -321,7 +333,7 @@
    "en": "Collapsibles and tabs",
    "de": "Aufklappen & Tabs"
   },
-  "demo_uses": 10
+  "demo_uses": 12
  },
  {
   "slug": "featured-product",
@@ -336,6 +348,18 @@
   "demo_uses": 3
  },
  {
+  "slug": "fill-bar",
+  "name": {
+   "en": "Fill bar",
+   "de": "Füllbalken"
+  },
+  "category": {
+   "en": "Product: content",
+   "de": "Produkt: Inhalte"
+  },
+  "demo_uses": 3
+ },
+ {
   "slug": "frequently-bought",
   "name": {
    "en": "Often bought together",
@@ -345,7 +369,7 @@
    "en": "Product: buying",
    "de": "Produkt: Kauf"
   },
-  "demo_uses": 5
+  "demo_uses": 6
  },
  {
   "slug": "group",
@@ -357,7 +381,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 115
+  "demo_uses": 127
  },
  {
   "slug": "heading",
@@ -381,7 +405,7 @@
    "en": "Benefits and comparison",
    "de": "Vorteile & Vergleich"
   },
-  "demo_uses": 22
+  "demo_uses": 19
  },
  {
   "slug": "image",
@@ -393,7 +417,7 @@
    "en": "Media",
    "de": "Medien"
   },
-  "demo_uses": 11
+  "demo_uses": 7
  },
  {
   "slug": "image-banner",
@@ -405,7 +429,7 @@
    "en": "Media",
    "de": "Medien"
   },
-  "demo_uses": 6
+  "demo_uses": 4
  },
  {
   "slug": "image-hotspots",
@@ -417,7 +441,7 @@
    "en": "Media",
    "de": "Medien"
   },
-  "demo_uses": 6
+  "demo_uses": 2
  },
  {
   "slug": "info-popup",
@@ -477,7 +501,7 @@
    "en": "Ingredients",
    "de": "Inhaltsstoffe"
   },
-  "demo_uses": 5
+  "demo_uses": 6
  },
  {
   "slug": "logo-list",
@@ -501,7 +525,7 @@
    "en": "Product: facts",
    "de": "Produkt: Angaben"
   },
-  "demo_uses": 11
+  "demo_uses": 12
  },
  {
   "slug": "marquee",
@@ -513,7 +537,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 1
+  "demo_uses": 0
  },
  {
   "slug": "metafield-content",
@@ -525,7 +549,7 @@
    "en": "Product: content",
    "de": "Produkt: Inhalte"
   },
-  "demo_uses": 14
+  "demo_uses": 15
  },
  {
   "slug": "newsletter",
@@ -537,7 +561,7 @@
    "en": "Forms",
    "de": "Formulare"
   },
-  "demo_uses": 7
+  "demo_uses": 5
  },
  {
   "slug": "origin-map",
@@ -549,7 +573,7 @@
    "en": "Ingredients",
    "de": "Inhaltsstoffe"
   },
-  "demo_uses": 4
+  "demo_uses": 3
  },
  {
   "slug": "page-content",
@@ -585,7 +609,7 @@
    "en": "Product: buying",
    "de": "Produkt: Kauf"
   },
-  "demo_uses": 10
+  "demo_uses": 11
  },
  {
   "slug": "product-compare",
@@ -609,7 +633,7 @@
    "en": "Product: buying",
    "de": "Produkt: Kauf"
   },
-  "demo_uses": 4
+  "demo_uses": 9
  },
  {
   "slug": "product-description",
@@ -621,7 +645,7 @@
    "en": "Product: content",
    "de": "Produkt: Inhalte"
   },
-  "demo_uses": 15
+  "demo_uses": 16
  },
  {
   "slug": "product-details",
@@ -654,7 +678,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 14
+  "demo_uses": 11
  },
  {
   "slug": "product-media",
@@ -666,7 +690,7 @@
    "en": "Product: content",
    "de": "Produkt: Inhalte"
   },
-  "demo_uses": 15
+  "demo_uses": 16
  },
  {
   "slug": "product-metrics",
@@ -678,7 +702,7 @@
    "en": "Product: content",
    "de": "Produkt: Inhalte"
   },
-  "demo_uses": 7
+  "demo_uses": 10
  },
  {
   "slug": "product-price",
@@ -690,7 +714,7 @@
    "en": "Product: buying",
    "de": "Produkt: Kauf"
   },
-  "demo_uses": 15
+  "demo_uses": 16
  },
  {
   "slug": "product-rating",
@@ -702,7 +726,7 @@
    "en": "Product: content",
    "de": "Produkt: Inhalte"
   },
-  "demo_uses": 12
+  "demo_uses": 0
  },
  {
   "slug": "product-safety",
@@ -714,7 +738,7 @@
    "en": "Product: facts",
    "de": "Produkt: Angaben"
   },
-  "demo_uses": 12
+  "demo_uses": 13
  },
  {
   "slug": "product-title",
@@ -726,7 +750,7 @@
    "en": "Product: content",
    "de": "Produkt: Inhalte"
   },
-  "demo_uses": 15
+  "demo_uses": 16
  },
  {
   "slug": "profile-scales",
@@ -750,7 +774,7 @@
    "en": "Product: buying",
    "de": "Produkt: Kauf"
   },
-  "demo_uses": 9
+  "demo_uses": 10
  },
  {
   "slug": "quantity-tiers",
@@ -786,7 +810,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 12
+  "demo_uses": 4
  },
  {
   "slug": "recently-viewed",
@@ -798,7 +822,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 10
+  "demo_uses": 11
  },
  {
   "slug": "reorder",
@@ -822,7 +846,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 4
+  "demo_uses": 3
  },
  {
   "slug": "savings-calculator",
@@ -846,7 +870,7 @@
    "en": "Page templates",
    "de": "Seitenvorlagen"
   },
-  "demo_uses": 3
+  "demo_uses": 6
  },
  {
   "slug": "search-results",
@@ -861,6 +885,18 @@
   "demo_uses": 3
  },
  {
+  "slug": "shelf",
+  "name": {
+   "en": "Shelf",
+   "de": "Regal"
+  },
+  "category": {
+   "en": "Products and collections",
+   "de": "Produkte & Kollektionen"
+  },
+  "demo_uses": 6
+ },
+ {
   "slug": "spacer",
   "name": {
    "en": "Spacer",
@@ -870,7 +906,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 4
+  "demo_uses": 1
  },
  {
   "slug": "sticky-buy-bar",
@@ -882,7 +918,7 @@
    "en": "Product: buying",
    "de": "Produkt: Kauf"
   },
-  "demo_uses": 12
+  "demo_uses": 13
  },
  {
   "slug": "store-locator",
@@ -918,7 +954,7 @@
    "en": "Collapsibles and tabs",
    "de": "Aufklappen & Tabs"
   },
-  "demo_uses": 6
+  "demo_uses": 5
  },
  {
   "slug": "text",
@@ -930,7 +966,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 80
+  "demo_uses": 74
  },
  {
   "slug": "timeline",
@@ -942,7 +978,7 @@
    "en": "Benefits and comparison",
    "de": "Vorteile & Vergleich"
   },
-  "demo_uses": 6
+  "demo_uses": 7
  },
  {
   "slug": "trust-badges",
@@ -966,7 +1002,7 @@
    "en": "Product: facts",
    "de": "Produkt: Angaben"
   },
-  "demo_uses": 9
+  "demo_uses": 10
  },
  {
   "slug": "usp-list",
@@ -978,7 +1014,7 @@
    "en": "Benefits and comparison",
    "de": "Vorteile & Vergleich"
   },
-  "demo_uses": 9
+  "demo_uses": 12
  },
  {
   "slug": "variant-picker",
@@ -990,7 +1026,7 @@
    "en": "Product: buying",
    "de": "Produkt: Kauf"
   },
-  "demo_uses": 14
+  "demo_uses": 15
  },
  {
   "slug": "video",
@@ -1002,7 +1038,7 @@
    "en": "Media",
    "de": "Medien"
   },
-  "demo_uses": 2
+  "demo_uses": 1
  },
  {
   "slug": "video-reels",
@@ -1014,6 +1050,6 @@
    "en": "Media",
    "de": "Medien"
   },
-  "demo_uses": 3
+  "demo_uses": 0
  }
 ]

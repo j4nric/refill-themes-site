@@ -82,15 +82,18 @@ Make individual items such as “Sale” or “New” stand out. “Menu” bloc
 - **“Menu items”**: titles or handles separated by commas, for example `Sale, New`. Applies on every level, on desktop and in the mobile menu.
 - **“Highlight color”**: “Color scheme accent”, a brand color or “Custom color” (default; then **“Color”**, empty = the color scheme’s accent color).
 - **“Highlight style”**: “Color” (default: the text uses the color), “Underlined”, “Dashed underline” or “Bold”. With the last three the text keeps the text color and the line uses the chosen color, so customers can tell highlighted items from the current page, which also uses the accent color with the “Text” link style.
+- On highlighted surfaces (mega menu on hover and the active link, “Surface” menu style) text, line and badge without a color of your own use the surface's text color, so they stay readable in every color scheme. A brand color or custom color you picked stays there too.
 - **“Badge text”**: optional, for example “New”; shown as a small outlined badge next to the item.
 
 ### Desktop appearance
 
-“Menu” block → **“Appearance (desktop)”**: **“Link style”** (“Text (accent color on hover)”, “Underline on hover”, “Filled (like buttons)”), **“Spacing between items”**, **“Font size”**, **“Uppercase”** and **“Show arrows for submenus”**. If the menu has more items than fit on one line, it wraps to a second line.
+“Menu” block → **“Appearance (desktop)”**: **“Link style”** (“Text (accent color on hover)”, “Underline on hover”, “Filled (like buttons)”), **“Spacing between items”**, **“Font size”**, **“Uppercase”** and **“Show arrows for submenus”**. **“Font size”** “Medium” (default) is 16 px, “Large” 18 px; at 1,440 px window width “Large” fits about four items next to search, account, cart and country/language. When space gets tight (smaller windows, a wide logo, many actions), the items first move closer together and the text shrinks down to 14 px; only if that is not enough does the menu wrap to a second line. An item is never hyphenated.
 
 ## Mobile menu
 
 On phones, the menu icon opens a list. The **text** of a menu item goes to its page; the **arrow** next to it opens the submenu as its own level. Each level starts with **“Back”** and the parent's title as a link; Escape also goes back one level. The third level works the same way. Without JavaScript, submenus expand inside the list.
+
+Below 990 px, the header shows only the logo, the menu icon and the cart (word and count). **Account** and **Search** then appear as a text row at the end of the mobile menu, above country and language; the account only when customer accounts are on. “Search” opens the quick search with suggestions (without JavaScript, the search page).
 
 ### Images in the mobile menu
 

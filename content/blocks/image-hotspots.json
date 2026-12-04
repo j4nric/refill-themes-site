@@ -2,7 +2,7 @@
  "slug": "image-hotspots",
  "kind": "block",
  "source": "blocks/image-hotspots.liquid",
- "source_sha1": "7f01eeb5c371",
+ "source_sha1": "c90aedc68e8b",
  "accepts_blocks": true,
  "en": {
   "name": "Shoppable image",

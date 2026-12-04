@@ -15,8 +15,8 @@
    {
     "type": "checkbox",
     "id": "show_timeline",
-    "label": "Show delivery timeline",
-    "info": "For the selected subscription: ordered today, delivery date (from the “Delivery date” block) and the following deliveries.",
+    "label": "Show fill bar with delivery dates",
+    "info": "For the selected subscription: how far one pack lasts within the delivery interval, plus today, the delivery date (from the “Delivery date” block) and the next delivery.",
     "default": true
    },
    {
@@ -46,8 +46,8 @@
    {
     "type": "checkbox",
     "id": "show_timeline",
-    "label": "Lieferzeitleiste anzeigen",
-    "info": "Beim gewählten Abo: heute bestellt, Liefertermin (aus dem Block „Lieferdatum“) und die folgenden Lieferungen.",
+    "label": "Füllbalken mit Lieferterminen anzeigen",
+    "info": "Beim gewählten Abo: wie weit eine Packung im Lieferintervall reicht, dazu heute, der Liefertermin (aus dem Block „Lieferdatum“) und die nächste Lieferung.",
     "default": true
    },
    {

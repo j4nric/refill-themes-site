@@ -2,7 +2,7 @@
  "slug": "sticky-buy-bar",
  "kind": "block",
  "source": "blocks/sticky-buy-bar.liquid",
- "source_sha1": "b3e31c15ed10",
+ "source_sha1": "a9b2e730069b",
  "accepts_blocks": false,
  "en": {
   "name": "Sticky buy bar",
@@ -10,7 +10,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Appears while scrolling once the buy buttons are out of view. Requires the “Buy buttons” block."
+    "content": "Appears on phones from the first scroll while the buy buttons are out of view. Requires the “Buy buttons” block."
    },
    {
     "type": "checkbox",
@@ -26,7 +26,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Erscheint beim Scrollen, sobald die Kauf-Buttons nicht mehr sichtbar sind. Braucht den Block „Kauf-Buttons“."
+    "content": "Erscheint am Handy ab dem ersten Scrollen, solange die Kauf-Buttons nicht zu sehen sind. Braucht den Block „Kauf-Buttons“."
    },
    {
     "type": "checkbox",

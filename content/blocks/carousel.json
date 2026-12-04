@@ -2,7 +2,7 @@
  "slug": "carousel",
  "kind": "block",
  "source": "blocks/carousel.liquid",
- "source_sha1": "683f7382ed15",
+ "source_sha1": "6aac7da9edb1",
  "accepts_blocks": true,
  "en": {
   "name": "Carousel",

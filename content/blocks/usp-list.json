@@ -2,12 +2,33 @@
  "slug": "usp-list",
  "kind": "block",
  "source": "blocks/usp-list.liquid",
- "source_sha1": "a3fe6339aedf",
+ "source_sha1": "f095dfe8a0f1",
  "accepts_blocks": true,
  "en": {
   "name": "Benefit list (USPs)",
   "category": "Benefits and comparison",
   "settings": [
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Style",
+    "info": "“Bar”: all benefits in one row between rules, two by two on mobile. Layout, columns and centering apply to “List” only.",
+    "default": "list",
+    "options": [
+     {
+      "value": "list",
+      "label": "List"
+     },
+     {
+      "value": "bar",
+      "label": "Bar with squares"
+     },
+     {
+      "value": "bar_icons",
+      "label": "Bar with icons"
+     }
+    ]
+   },
    {
     "type": "select",
     "id": "layout",
@@ -21,6 +42,14 @@
      {
       "value": "row",
       "label": "Side by side"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "List"
      }
     ]
    },
@@ -46,6 +75,13 @@
     ],
     "visible_if": [
      {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "List"
+     },
+     "and",
+     {
       "setting": "layout",
       "label": "Layout",
       "op": "is",
@@ -67,7 +103,15 @@
     "id": "centered",
     "label": "Center icon and text",
     "info": "The icon then sits above the text.",
-    "default": false
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "List"
+     }
+    ]
    },
    {
     "type": "header",
@@ -176,6 +220,27 @@
   "settings": [
    {
     "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "info": "„Leiste“: alle Vorteile in einer Zeile zwischen Linien, am Handy zwei mal zwei. Anordnung, Spalten und Zentrieren gelten nur für „Liste“.",
+    "default": "list",
+    "options": [
+     {
+      "value": "list",
+      "label": "Liste"
+     },
+     {
+      "value": "bar",
+      "label": "Leiste mit Quadraten"
+     },
+     {
+      "value": "bar_icons",
+      "label": "Leiste mit Icons"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "layout",
     "label": "Anordnung",
     "default": "stack",
@@ -187,6 +252,14 @@
      {
       "value": "row",
       "label": "Nebeneinander"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Liste"
      }
     ]
    },
@@ -212,6 +285,13 @@
     ],
     "visible_if": [
      {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Liste"
+     },
+     "and",
+     {
       "setting": "layout",
       "label": "Anordnung",
       "op": "is",
@@ -233,7 +313,15 @@
     "id": "centered",
     "label": "Icon und Text zentrieren",
     "info": "Das Icon steht dann über dem Text.",
-    "default": false
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Liste"
+     }
+    ]
    },
    {
     "type": "header",

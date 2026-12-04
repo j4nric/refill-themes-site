@@ -6,6 +6,13 @@ Produktkarten erscheinen überall, wo Produkte in einem Raster stehen: Kollektio
 
 **Theme-Einstellungen → „Produktdaten“ → „Produktkarten“** – gilt für alle Raster im Shop:
 
+**Aufbau der Karte (Stil „Etikett“):** Die Karte hat einen 1-px-Rand in Tinte. Oben das Bild auf der Bildfläche des Farbschemas (Seitenverhältnis 20 : 21, also 1 : 1,05; freigestellte Packungen stehen unten), in der linken oberen Ecke höchstens ein Badge in der Leitfarbe. Darunter der Name (immer zwei Zeilen hoch, damit alle Karten einer Reihe gleich aufgebaut sind), das Häkchen „Vergleichen“, der Reichweiten-Strich und eine Zeile mit den Bewertungssternen links und dem Preis pro Tag rechts. Ganz unten der **Fuß**: Preis groß in der Überschriften-Schrift (ein Streichpreis klein darüber, der Grundpreis darunter) und rechts „In den Warenkorb +“. Der ganze Fuß ist der Knopf – ein Klick auf den Preis legt also ebenfalls in den Warenkorb bzw. öffnet die Auswahl; beim Überfahren färbt er sich in der Leitfarbe. Mit der Tastatur ist er ein einziger Tab-Stopp. Passen Preis und Knopftext nicht nebeneinander (zwei Spalten am Handy, lange Texte), steht der Knopftext rechtsbündig darunter. Der Stil-Schalter **„Karten“ → „Kachel“** (Theme-Einstellungen → „Stil“) nimmt den Rand weg und rundet nur das Bild.
+
+Den Preis pro Tag zeigt die Karte auch bei mehreren Packungsgrößen: Er gilt für die günstigste Variante (deren Preis steht als „ab …“ im Fuß), mit deren Portionen; sind die Portionen nur am Produkt hinterlegt, nur dann, wenn die günstigste Variante die erste ist (so legt der Import die Portionen am Produkt an).
+
+**Reichweiten-Strich:** Unter dem Titel zeigt jede Karte, wie lange eine Packung reicht („Reicht · 30 Tage“), dazu einen kurzen Balken (voll ab 100 Tagen). Die Zahl kommt aus den Portionen der Variante bzw. des Produkts (Theme-Einstellungen › Produktdaten). Abschalten je Raster mit **„Reichweiten-Strich zeigen“** (Produkte aus Kollektion, Kollektion, Suche, Empfehlungen, Zuletzt angesehen). Die frühere Kennzahlen-Zeile („Kennzahlen anzeigen“) ist in den mitgelieferten Vorlagen aus, bleibt aber einschaltbar. Mit **„Reichweite zählen in: Portionen“** (Theme-Einstellungen › Produktdaten) zeigt der Strich die Portionen je Packung, z. B. „Ergibt · 50 Tassen“, voll ab 100 Portionen (bei einer Portion am Tag dieselbe Füllung wie in Tagen), siehe [Produktdaten](09-product-data.md#reichweite-in-portionen-statt-tagen).
+
+
 | Einstellung | Wirkung | Standard |
 |---|---|---|
 | „Bewertungssterne“ | Sterne und Anzahl der Bewertungen unter dem Titel, siehe [Produktseite](06-product-page.md#bewertungssterne). | an |
@@ -50,7 +57,7 @@ Mit **„Varianten auf der Karte wählen“** kaufen Kundinnen und Kunden direkt
 - Jede Option mit mehreren Werten erscheint als **ruhige Zeile** über dem Knopf: links der Optionsname (z. B. GESCHMACK), daneben der gewählte Wert, rechts ein kleines Bearbeiten-Symbol (Stift über einem Quadrat).
 - Ein Klick auf die Zeile zeigt die Werte darunter als Auswahlfelder; das Symbol wird zum ×. Es ist immer nur eine Zeile offen. Nach der Wahl bleibt die Zeile offen, damit man in Ruhe vergleichen kann; geschlossen wird sie mit dem × (oder per Tastatur mit Escape). Die Fläche hinter Symbol und × folgt der Einstellung „Ecken“ (eckig, leicht gerundet oder rund).
 - Die Auswahl wechselt Bild (Variantenbild), Preis, Streichpreis und Grundpreis. Ausverkaufte oder nicht vorhandene Kombinationen sind durchgestrichen.
-- **„In den Warenkorb“** legt genau die gewählte Variante in den Warenkorb, der sich danach öffnet. Ist „Abo vorauswählen“ aktiv und bietet die Variante ein Abo, kommt das erste Abo mit.
+- **„In den Warenkorb“** legt genau die gewählte Variante in den Warenkorb, der sich danach öffnet. Ist „Abo vorauswählen“ aktiv und bietet die Variante ein Abo, kommt das Abo mit; die Karte zeigt dann den Abo-Preis (Einmalpreis durchgestrichen), den Preis pro Tag zum Abo-Preis und den Knopf „Im Abo dazu“.
 - Produkte mit nur einer Variante haben keine Zeilen. Gibt es ein Produkt nur im Abo, heißt der Knopf **„Optionen wählen“** und öffnet die Schnellansicht.
 
 Dieselben Zeilen erscheinen in **„Set zusammenstellen“**, bei **„Häufig zusammen gekauft“** und in der **Schnellansicht**. Die Produktseite behält ihre eigene Variantenauswahl.
@@ -69,20 +76,30 @@ Ohne JavaScript entfallen die Zeilen auf der Karte, und der Knopf führt auf die
 Wo die Optionszeilen zu viel Platz brauchen – etwa in einer schmalen Reihe auf der Startseite oder bei den Empfehlungen –, schalten Sie im Block **„Variantenwahl auf der Karte“** aus (Standard: an). Den Schalter gibt es in denselben Blöcken wie „Grundpreis zeigen“: „Produkte aus Kollektion“ (auch in Tabs), „Kollektion: Produktliste“, „Suche: Ergebnisse“, „Inhaltsstoff: Produkte“, „Zuletzt angesehen“, „Produktfinder“ (Ergebnisse auf der Seite) und im Abschnitt „Produktempfehlungen“. Er erscheint nur, wenn „Varianten auf der Karte wählen“ in den Theme-Einstellungen an ist; ist es dort aus, verhalten sich alle Karten so wie hier beschrieben.
 
 - Die Karte zeigt keine Optionszeilen und ist dadurch kürzer. Farbfelder (falls „Farbfelder anzeigen“ an ist) bleiben als kleine Vorschau.
-- **„In den Warenkorb“** öffnet bei Produkten mit mehreren Varianten die **Schnellansicht** als Dialog: Bild, Preis, dieselben Optionszeilen, Abo-Auswahl und Menge. Der Fokus springt in den Dialog auf die erste Optionszeile; Escape, das × oder ein Klick daneben schließen ihn, danach steht der Fokus wieder auf dem Knopf der Karte. Nach dem Hinzufügen schließt sich der Dialog und der Warenkorb öffnet sich.
+- **„In den Warenkorb“** öffnet bei Produkten mit mehreren Varianten die **Schnellansicht** als Dialog: Bild, Preis, dieselben Optionszeilen, Abo-Auswahl und Menge, in der Reihenfolge der Produktseite (ohne Datentafel). Am Handy schiebt sie sich als Blatt über die volle Breite von unten ins Bild, am Desktop steht sie mittig mit Galerie links und Kaufbereich rechts. Der Fokus springt in den Dialog auf die erste Optionszeile; Escape, das × oder ein Klick daneben schließen ihn, danach steht der Fokus wieder auf dem Knopf der Karte. Nach dem Hinzufügen schließt sich der Dialog und der Warenkorb öffnet sich.
 - Bei Produkten mit nur einer Variante legt der Knopf direkt in den Warenkorb.
 - Ohne JavaScript führt der Knopf auf die Produktseite.
 - Der Knopf erscheint nur mit „Schnellkauf auf Produktkarten“.
 
 ### Badges
 
-Karten zeigen automatisch „Ausverkauft“, „Angebot“ und „Abo −10 %“, dazu bis zu zwei eigene Badges aus dem Produkt-Tag `badge:…` oder einem Metafeld (siehe [Produktdaten](09-product-data.md#badges-auf-produktkarten)).
+Karten zeigen automatisch „Ausverkauft“, „Angebot“ und „Abo −10 %“, dazu bis zu zwei eigene Badges aus dem Produkt-Tag `badge:…` oder einem Metafeld (siehe [Produktdaten](09-product-data.md#badges-auf-produktkarten)). Statt „Abo −10 %“ kann die Karte einen Text aus Metafeldern zeigen, etwa die Brühangabe „90 °C · 3 min“: **Theme-Einstellungen → „Produktdaten“ → „Etikett an der Karte“** → „Metafeld“. Haben die Abo-Pläne eines Produkts verschiedene Rabatte, nennt das Etikett den Rabatt des vorausgewählten Plans – desselben, den „In den Warenkorb“ nimmt; ist kein Abo vorausgewählt, heißt es „Abo bis −15 %“.
+
+### Preis auf der Karte
+
+**Theme-Einstellungen → „Produktdaten“ → „Preis auf der Karte“:** „Günstigste Variante“ (Standard) zeigt „ab …“ mit dem niedrigsten Preis und Reichweite und Preis pro Einheit dieser Variante. „Vorausgewählte Variante“ zeigt Preis, Reichweite und Preis pro Einheit der Variante, die auf der Karte vorausgewählt ist und die „In den Warenkorb“ hinzufügt – bei Tee etwa den 100-g-Beutel statt der 25-g-Probe; „ab“ steht dann nur, wenn diese Variante die günstigste ist. Die vorausgewählte Variante ist die erste verfügbare in der Reihenfolge des Produkts. Die Stilvarianten Refill und Mortar nutzen „Vorausgewählte Variante“, damit Karte und Regal dieselbe Packung zeigen.
+
+### Schnellkauf in schmalen Karten
+
+Passt „In den Warenkorb +“ in schmalen Karten (zwei Spalten am Handy) nicht in eine Zeile, steht dort die Kurzform „Dazu +“. Screenreader hören „Dazu – In den Warenkorb: Produktname“; der sichtbare Text ist damit Teil des Namens. Kurze Beschriftungen (Englisch „Add to cart“) bleiben unverändert.
 
 Eigene Farben für bestimmte Badges: **Theme-Einstellungen → „Produktdaten“ → „Badge-Farben“**. Tragen Sie unter **„Badge 1: Text“** den Text des Badges ein (z. B. `Neu`; Groß- und Kleinschreibung egal), danach erscheinen **„Hintergrund“** und **„Textfarbe“**. Ohne Textfarbe wählt das Theme Schwarz oder Weiß, je nachdem, was besser lesbar ist. Vier Badges lassen sich so einfärben.
 
 ## Kollektionsseite
 
-Die Vorlage `collection` enthält Brotkrumen, **„Kollektion: Kopfbereich“** (Titel, Beschreibung, Kollektionsbild – **„Kollektionsbild anzeigen“**, Standard an), **„Unterkollektionen“** und **„Kollektion: Produktliste“**.
+Die Vorlage `collection` enthält Brotkrumen, **„Kollektion: Kopfbereich“** (Titel, Beschreibung, Kollektionsbild – **„Kollektionsbild anzeigen“**, in der mitgelieferten Vorlage aus, im Block Standard an), **„Unterkollektionen“** und **„Kollektion: Produktliste“**.
+
+Im Stil „Etikett“ steht der Titel groß in der Überschriften-Schrift (am Desktop höchstens zwei Zeilen, längere Namen enden mit „…“; Screenreader lesen den ganzen Namen), die Anzahl („58 Produkte“) als kleines Etikett in der Leitfarbe daneben und die Beschreibung etwas größer darunter. Die mitgelieferte Vorlage zeigt die Anzahl und kein Bild; mit Bild steht es rechts neben dem Text. Ohne Bild im Kopf lädt die erste Kartenreihe sofort (**„Erste Reihe laden“** → „Sofort“ in der Produktliste).
 
 ### Kopfbereich gestalten
 
@@ -90,7 +107,7 @@ Block **„Kollektion: Kopfbereich“** (Standard wie bisher: Text links, Bild r
 
 | Einstellung | Wirkung |
 |---|---|
-| „Anzahl der Produkte anzeigen“ | Zeile „12 Produkte“ unter der Beschreibung (Standard aus). |
+| „Anzahl der Produkte anzeigen“ | Kleines Etikett „12 Produkte“ neben dem Titel (bei mittiger oder rechter Ausrichtung darunter; Standard aus, in der mitgelieferten Vorlage an). |
 | „Bildquelle“ | „Kollektionsbild (sonst eigenes Bild)“ oder „Immer eigenes Bild“; **„Eigenes Bild“** springt bei Kollektionen ohne Bild ein. |
 | „Bildposition“ | Rechts oder links neben dem Text, über dem Text oder **„Als Hintergrund hinter dem Text“**. |
 | „Deckkraft der Überlagerung“ | Nur beim Hintergrund: Fläche in der Hintergrundfarbe des Farbschemas zwischen Bild und Text, 65–95 % (Standard 75 %). Ab 65 % bleibt der Text auch auf sehr hellen oder dunklen Bildern lesbar. |
@@ -104,19 +121,21 @@ Block **„Kollektion: Produktliste“**:
 
 | Gruppe | Einstellungen |
 |---|---|
-| „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), Kennzahlen und Preis pro Tag |
+| „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5, Standard 4), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (20 : 21 = 1 : 1,05 als Standard, 1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), Kennzahlen und Preis pro Tag |
 | „Filter & Sortierung“ | „Filter anzeigen“, „Sortierung anzeigen“, „Standard-Sortierung“ |
 | „Seitennavigation“ | „Produkte pro Seite“, „Seitennavigation“ |
 
-Neben einer Filterleiste werden Karten nie schmaler als etwa 200 px; bei wenig Platz zeigt das Raster dann eine Spalte weniger als eingestellt.
+Neben einer Filterleiste werden Karten nie schmaler als etwa 200 px; bei wenig Platz zeigt das Raster dann eine Spalte weniger als eingestellt. Der Abstand zwischen den Karten ist 12 px am Handy und 24 px ab 750 px (Stil-Schalter „Luft“ → „Luftig“: etwas mehr).
 
-Am Handy (Liste schmaler als 900 px) stehen die Knöpfe **„Filter“** und **„Sortieren nach“** nebeneinander in einer Zeile, darunter mittig die Zahl der Produkte; „Filter“ öffnet die Filter in einem Panel. Ab 900 px stehen die Filter als Seitenleiste links, die Zahl links und die Sortierung rechts über der Liste.
+Am Handy (Liste schmaler als 900 px) stehen die Knöpfe **„Filter“** und **„Sortieren nach“** nebeneinander in einer Zeile zwischen zwei Linien, darunter mittig die Zahl der Produkte; die Zahl aktiver Filter steht als kleines Etikett im Knopf. „Filter“ öffnet die Filter in einem Panel über die ganze Breite. Ab 900 px stehen die Filter als Seitenleiste links, die Zahl links und die Sortierung rechts über der Liste. Filtergruppen klappen mit Plus/Minus auf; jeder Wert ist eine Zeile mit Kästchen, gewählte Werte haben die Auswahlfläche und ein gefülltes Kästchen. Aktive Filter stehen als Chips mit Kreuz über dem Raster.
 
 **Filter** richten Sie in der App **Search & Discovery** ein (Verfügbarkeit, Preis, Produkttyp, Optionen, Metafelder). Farbwerte mit Swatches erscheinen als Farbfelder.
 
 ### Standard-Sortierung
 
 Shopify sortiert eine Kollektion so, wie es in der Verwaltung eingestellt ist (Produkte → Kollektion → **Sortieren**). Das ist der schnellste Weg. Soll eine Kollektion anders sortiert öffnen, ohne dass Sie jede Kollektion umstellen, wählen Sie im Block **„Standard-Sortierung“**, z. B. „Meistverkauft“ oder „Datum, neu nach alt“. Weicht die Auswahl ab, leitet das Theme beim Öffnen sofort auf die sortierte Adresse weiter (eine zusätzliche Seitenanfrage). „Wie in der Kollektion festgelegt“ schaltet das aus. Die Vorauswahl wirkt auch, wenn „Sortierung anzeigen“ aus ist.
+
+**Empfehlung: Sortierung in der Verwaltung an der Kollektion setzen**, nicht im Block. Die Weiterleitung ist eine Notlösung: Sie kostet Ladezeit, und Shopify sperrt sortierte Adressen (`/collections/…?sort_by=…`) in der robots.txt für Suchmaschinen – die Kollektion kann dann aus den Suchergebnissen fallen. Im Theme-Editor leitet das Theme nicht weiter; die Vorschau zeigt die Sortierung der Kollektion.
 
 ### Seitenzahlen, „Mehr laden“ oder Endlos-Scrollen
 
@@ -128,7 +147,7 @@ Shopify sortiert eine Kollektion so, wie es in der Verwaltung eingestellt ist (P
 | „Button „Mehr laden““ | hängt die nächste Seite an die Liste an. |
 | „Automatisch beim Scrollen“ | lädt die nächste Seite, kurz bevor das Ende der Liste erreicht ist. Nach fünf Seiten erscheint wieder der Button „Mehr laden“, damit die Fußzeile erreichbar bleibt. |
 
-Bei „Mehr laden“ und „Automatisch“ bleibt die Adresse teilbar (sie zeigt die zuletzt geladene Seite), Screenreader hören „36 von 60 Produkten angezeigt“. Ohne JavaScript erscheint ein Link zur nächsten Seite. Dieselbe Auswahl gibt es im Block **„Suche: Ergebnisse“**.
+Über dem Button „Mehr laden“ stehen die Zahl („24 von 58“) und ein schmaler Füllbalken. Bei „Mehr laden“ und „Automatisch“ bleibt die Adresse teilbar (sie zeigt die zuletzt geladene Seite), Screenreader hören „36 von 60 Produkten angezeigt“. Ohne JavaScript erscheint ein Link zur nächsten Seite. Dieselbe Auswahl gibt es im Block **„Suche: Ergebnisse“**.
 
 ## Brecher-Kachel
 
@@ -137,16 +156,17 @@ Eine Kachel mitten im Produktraster – für eine Aktion, einen Ratgeber oder ei
 1. Block aufklappen → **„Block hinzufügen“** → **„Brecher-Kachel“**.
 2. **„Platzierung“**: **„Nach Produkt Nr.“** (0 = vor dem ersten Produkt) und **„Breite“** („1 Spalte“ oder „2 Spalten“).
 3. **„Inhalt“**: **„Bild“** (mit **„Bildanpassung“**, sobald ein Bild gewählt ist), **„Überschrift“**, **„Text“**, **„Link“** und – sobald ein Link eingetragen ist – **„Beschriftung des Knopfs“**.
-4. **„Darstellung“** → **„Farbschema“** (Standard Schema 2).
+4. **„Darstellung“** → **„Farbschema“** (Standard Schema 5 „Etikett“: die Leitfarbe; ruhiger ist Schema 4 „Tinte“).
 
 Gut zu wissen:
 
-- Mehrere Kacheln sind möglich, jede mit eigener Position.
+- Im Stil „Etikett“ hat die Kachel den Rand der Produktkarten, die Überschrift steht groß in der Überschriften-Schrift, der Knopf bildet den Fuß der Kachel (auf Höhe der Kartenfüße). Ein Bild ist möglich, aber nicht vorgesehen.
+- Mehrere Kacheln sind möglich, jede mit eigener Position – **höchstens eine je zwölf Produkte**: Steht eine Kachel weniger als zwölf Produkte nach der vorigen (gleiche Position zählt mit), ist sie im Shop ausgeblendet. Im Theme-Editor bleibt sie sichtbar und auswählbar und trägt einen Hinweis.
 - In der Kollektion stehen die Kacheln nur auf der ersten Seite. „Mehr laden“ und Endlos-Scrollen hängen weitere Produkte ohne Kacheln an; nach Filtern oder Sortieren steht die Kachel wieder an ihrer Stelle.
 - Ist die Position größer als die Zahl der Produkte, steht die Kachel am Ende.
 - Mit Link ist die ganze Kachel klickbar. Ohne Überschrift, Text und Bild bleibt sie im Shop unsichtbar; im Editor erscheint ein Hinweis.
-- Der Knopf steht wie „In den Warenkorb“ der Produktkarten unter der Fläche: gleiche Höhe, gleicher Stil und auf einer Linie mit den Knöpfen der Karten in derselben Reihe.
-- Kurze Knopftexte wählen: In einer Spalte am Handy (390 px) passen rund 18 Zeichen in eine Zeile, z. B. „Mehr zum Abo“. Längere Texte brechen ausgewogen und zentriert um.
+- Der Knopf steht wie der Fuß der Produktkarten unter der Fläche, auf einer Linie mit den Füßen der Karten in derselben Reihe.
+- Kurze Knopftexte wählen: In einer Spalte am Handy (390 px) passen rund 18 Zeichen in eine Zeile, z. B. „Mehr zum Abo“. Längere Texte brechen um.
 - Fällt eine Kachel mit 2 Spalten in die letzte Spalte einer Reihe, rückt die nächste Produktkarte in die Lücke. Am Handy hat eine Kachel, die allein in ihrer Reihe steht, mindestens die halbe Rasterbreite als Höhe.
 
 ## Unterkollektionen
@@ -164,7 +184,7 @@ Block **„Unterkollektionen“** zeigt über der Produktliste eine Leiste mit K
 3. Typ **Kollektion**, **Liste mit Werten**, speichern.
 4. Oberkollektion öffnen (Produkte → Kollektionen) → unten unter **Metafelder** die Unterkollektionen wählen. Die Reihenfolge dort ist die Reihenfolge der Chips.
 
-Der erste Chip „Alle“ führt zur aktuellen Kollektion. Haben Sie einen anderen Schlüssel, tragen Sie ihn im Block unter **„Datenquelle“ → „Metafeld: Unterkollektionen“** ein.
+Die Chips stehen in einer Zeile, die sich bei vielen Einträgen waagerecht wischen lässt (auch am Desktop); die aktuelle Kollektion ist eine Tintenfläche mit heller Schrift. Der erste Chip „Alle“ führt zur aktuellen Kollektion. Haben Sie einen anderen Schlüssel, tragen Sie ihn im Block unter **„Datenquelle“ → „Metafeld: Unterkollektionen“** ein.
 
 | Metafeld | Ressource | Typ | Wofür |
 |---|---|---|---|
@@ -172,7 +192,7 @@ Der erste Chip „Alle“ führt zur aktuellen Kollektion. Haben Sie einen ander
 
 ## Kollektionsliste
 
-Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Höchstanzahl“** je Seite). **„Bild-Seitenverhältnis“** (1 : 1, 4 : 5, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Lange Namen brechen in der Kachel um.
+Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Höchstanzahl“** je Seite). **„Bild-Seitenverhältnis“** (1 : 1, 4 : 5, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Lange Namen brechen in der Kachel um. Die Kacheln haben wie die Produktkarten einen 1-px-Rand (Stil-Schalter „Karten“ → „Kachel“: ohne Rand).
 
 ## Suchseite
 
@@ -180,17 +200,18 @@ Die Vorlage „Suche“ enthält **„Suche: Kopfbereich“** und **„Suche: Er
 
 ## Produktvergleich
 
-Kundinnen und Kunden stellen zwei bis vier Produkte nebeneinander: Preis, Grundpreis, Preis pro Tag oder Portion, Werte aus der Datentafel, beliebige Metafelder, Profil, Bewertung, Verfügbarkeit, Abo und „In den Warenkorb“.
+Kundinnen und Kunden stellen zwei bis vier Produkte nebeneinander: Preis, Grundpreis, Preis pro Tag oder Portion, Reichweite, Werte aus der Datentafel, beliebige Metafelder, Profil, Bewertung, Verfügbarkeit, Abo und „In den Warenkorb“.
 
-1. **Häkchen „Vergleichen“ einschalten:** Theme-Einstellungen → **„Produktdaten“** → **„Häkchen ‚Vergleichen‘ auf Produktkarten“** (in allen drei Stilvarianten an, sonst aus). Auf der Produktseite fügen Sie den Block **Häkchen „Vergleichen“** hinzu, z. B. unter den Kauf-Buttons. In einzelnen Blöcken mit Produktkarten schalten Sie das Häkchen mit **„Häkchen ‚Vergleichen‘ zeigen“** ab (siehe [Produktkarten](#produktkarten)).
+1. **Häkchen „Vergleichen“ einschalten:** Theme-Einstellungen → **„Produktdaten“** → **„Häkchen ‚Vergleichen‘ auf Produktkarten“** (in den Stilvarianten Mortar und Pumice an, in Refill und ohne Stilvariante aus; die Refill-Vorlage hat das Häkchen auf der Produktseite). Auf der Produktseite fügen Sie den Block **Häkchen „Vergleichen“** hinzu, z. B. unter den Kauf-Buttons. In einzelnen Blöcken mit Produktkarten schalten Sie das Häkchen mit **„Häkchen ‚Vergleichen‘ zeigen“** ab (siehe [Produktkarten](#produktkarten)).
 2. **Vergleichsansicht gestalten:** Theme-Editor → Vorlagen → Suche → **compare**. Der Block **„Produktvergleich“** enthält die Zeilen als Blöcke (**„Vergleichszeile“**): Inhalt wählen, Bezeichnung optional. „Preis pro Tag oder Portion“ nutzt die Portionen-Metafelder aus Theme-Einstellungen → „Produktdaten“ (nur bei Produkten mit einem Preis).
 3. **Seite „Vergleich“ (optional):** Legen Sie eine Seite mit der Vorlage **compare** an. Sie zeigt die aktuelle Auswahl mit dem Knopf „Vergleichen“ und Ihre **„Vorgeschlagenen Vergleiche“**: eine Zeile je Vergleich im Format „Titel | handle-a, handle-b, handle-c“ (2–4 Produkt-Handles). Die Vorschläge sind Links und funktionieren ohne JavaScript. Die Seite eignet sich fürs Menü.
 
 **Gut zu wissen:**
 
-- Die Auswahl gilt für die Sitzung im Browser, höchstens vier Produkte. Eine Leiste am unteren Rand zeigt sie und führt zur Vergleichsansicht.
+- Die Auswahl gilt für die Sitzung im Browser, höchstens vier Produkte. Eine Leiste am unteren Rand zeigt sie und führt zur Vergleichsansicht. Im Stil „Etikett“ ist die Leiste eine Tintenfläche mit den Produkten als kleinen Kacheln und „Vergleichen“ in der Leitfarbe; das Häkchen auf der Karte steht unter dem Namen.
 - Das Häkchen braucht JavaScript; ohne JavaScript ist es ausgeblendet. Die Vergleichsansicht selbst lädt auch ohne JavaScript.
-- Zeilen ohne Wert bei allen gezeigten Produkten blendet der Shop aus. **„Unterschiede standardmäßig hervorheben“** hinterlegt Zeilen mit unterschiedlichen Werten. Mit **„Schalter ‚Unterschiede hervorheben‘ zeigen“** können Kunden das selbst umschalten; ohne Schalter gilt Ihre Einstellung dauerhaft.
+- **Bester Wert:** In den Zeilen „Preis pro Tag oder Portion“ und „Grundpreis“ trägt der niedrigste Wert ein kleines Etikett **„Günstigster“**, in der Zeile **„Reichweite (Tage je Packung)“** der höchste **„Reicht am längsten“** – nur, wenn sich die Werte unterscheiden, beim Grundpreis nur bei derselben Bezugsmenge (z. B. je 100 g). Die Reichweite rechnet wie die Produktkarte: Portionen je Packung geteilt durch Portionen pro Tag.
+- Zeilen ohne Wert bei allen gezeigten Produkten blendet der Shop aus. **„Unterschiede standardmäßig hervorheben“** hinterlegt Zeilen mit unterschiedlichen Werten (Fläche Karton, fett). Mit **„Schalter ‚Unterschiede hervorheben‘ zeigen“** können Kunden das selbst umschalten; ohne Schalter gilt Ihre Einstellung dauerhaft.
 - Die Vergleichsansicht hat eine eigene Adresse wie `/search?view=compare&type=product&q=handle:a OR handle:b`. Sie können sie selbst verlinken, z. B. aus einem Blogartikel. Suchmaschinen indexieren sie nicht.
 - Es erscheinen nur veröffentlichte Produkte; unbekannte Handles fallen weg.
 - **„Spaltenabstand“** und **„Zeilenabstand“** (Bereich „Gestaltung“) stellen den Abstand zwischen den Zellen ein; „Standard“ wird am Handy etwas enger. Dieselben Einstellungen hat der Block **„Vergleichstabelle“**.

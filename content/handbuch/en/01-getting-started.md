@@ -2,7 +2,7 @@
 
 Refill is a Shopify theme for products that customers buy again and again: supplements, tea, coffee and spices, natural cosmetics and drugstore products, pet food. Subscriptions, pack sizes, reorder and clear product facts are built in.
 
-This guide covers version 0.9.0. All labels in quotation marks appear exactly like this in the theme editor.
+This guide covers version 1.0.0. All labels in quotation marks appear exactly like this in the theme editor.
 
 ## In this guide
 
@@ -97,11 +97,27 @@ Wherever a block offers a color, choose between **“Scheme color”**, a **bran
 
 ### Fonts
 
-**Theme settings → “Typography”**: three fonts for **“Headings”**, **“Body text”** and **“Data and prices”**. The data font is used for numbers, prices, units and short labels; a monospaced font works best. Under **“Font sizes”**, **“Heading size”** scales all headings and titles, **“Size of text and labels”** scales body text, labels, prices, key figures, forms and buttons – in all sections and blocks (90–120%). Input fields stay at least 16 px.
+**Theme settings → “Typography”**: three fonts for **“Headings”**, **“Body text”** and **“Data and prices”**. The data font is used for numbers, prices, units and short labels; a monospaced font works best. Under **“Font sizes”**, **“Heading size”** scales all headings and titles, **“Size of text and labels”** scales body text, labels, prices, key figures, forms and buttons – in all sections and blocks (headings 80–120%, text 90–120%). Input fields stay at least 16 px. **“Heading case”**: “Uppercase” (default, large headings in capitals) or “As typed”; body text, buttons and product names always stay as typed. Very long words (such as German compounds) do not fit on one line in large uppercase headings on phones: they wrap mid-word, with a hyphen in the largest sizes; nothing overflows the screen. To avoid this, pick a smaller size or a shorter word for such headings and check the page in the mobile preview.
 
 ### Corners
 
-**Theme settings → “Layout” → “Corners”**: **“Cards, images and panels”** (square, subtle or soft), plus separate **“Buttons”** and **“Input fields”** (same as cards and images, square to round, or “Pill”). Dropdowns show their own arrow with a fixed distance to the edge.
+**Theme settings → “Layout” → “Corners”**: **“Cards, images and panels”** (square, subtle, soft, round or very round; with “Very round”, small elements such as badges and option rows become pills), plus separate **“Buttons”** and **“Input fields”** (same as cards and images, square to round, or “Pill”). Dropdowns show their own arrow with a fixed distance to the edge.
+
+### Style
+
+**Theme settings → “Style”**: these switches change the form, not the content – everywhere in the store, without changing layout or order. The three presets show three tuned combinations: Refill “Label” (square, bold rules, boxes), Mortar “Counter” (serif, band, double rules, dots) and Pumice “Flacon” (light grotesque, clear glass, fine rules, more space). Other combinations are not tested one by one.
+
+| Setting | Effect |
+|---|---|
+| **“Label”** | Panel (area with a bar), band (frame within a frame, double rule) or clear glass (paper with a border, lead color only on the main row) – label panel, data table, gift card |
+| **“Heavy rules”** | Bold (5 px), double or fine (1 px, dividers in the scheme’s rule color) – table head, FAQ, header, benefits bar, cart total |
+| **“Cards”** | Frame around the whole card, or tile (only the image as an area) |
+| **“Option rows”** | Joined with box, or separate with dot – purchase type, product finder, filters, quantity tiers |
+| **“Markers”** | Square or dot |
+| **“Fill level”** | Bar with ticks, or tube |
+| **“Shelf”** | Board, double line or hairline |
+| **“Spacing”** | Normal or airy (more space between sections and cards) |
+| **“Price tag”** | Plate or hang tag |
 
 ### Buttons
 
@@ -144,12 +160,14 @@ Add new sections with **“Add section”**. Ready-made section templates such a
 
 The **“Footer”** section holds **“Text”**, **“Menu”**, **“Newsletter”** and **“Social media”** blocks (up to eight blocks in total). If you leave a menu's **“Heading”** empty, the menu name is used; new menu blocks start with the Shopify menu **“Footer”**. The **“Bottom bar”** optionally shows **“Show country/region selector”**, **“Show language selector”**, **“Show payment icons”** and **“Show policy links”**, plus **“Show flags”** for the country selector. Country and language appear as compact buttons with a list (see [Header and navigation](04-header.md#country-and-language-in-the-footer)) and only appear once more than one country or language is active under **Settings → Markets**.
 
+At the top, the shop name appears large in the heading font across the full width (long names wrap); on a dark color scheme in the lead color. Turn it off with **“Show large shop name on top”** in the **“Footer”** section. New shops start with scheme 4 (dark).
+
 In the **“Footer”** section itself, **“Column headings”** controls how the column headings look: **“Color”** (scheme color, brand color or custom color; the theme replaces weak contrasts with the scheme color), **“Font”** (data, heading or body font), **“Size”** (S, M, L), **“Bold”** and **“Uppercase”**. Default as before: data font, small, uppercase, secondary text.
 
 ### Social media and Follow on Shop
 
 1. Theme settings → **“Social media”**: enter full profile URLs, for example `https://www.instagram.com/yourshop` (Instagram, Facebook, TikTok, YouTube, X). Empty fields use the links from **Settings → Brand**, if any.
-2. The **“Social media”** footer block shows only networks with a link, as icons (name for screen readers) or, under **“Style”**, as **“Icons with names”**. Without links and without the Shop button it hides itself.
+2. The **“Social media”** footer block shows only networks with a link, as icons (name for screen readers) or, under **“Style”**, as **“Icons with names”** or **“Names as text only”** (in the data font, side by side). Without links and without the Shop button it hides itself.
 3. The profiles are also added as `sameAs` to the store's structured data (home page), the X profile as `twitter:site`.
 4. **“Show Follow on Shop”** (off by default) shows the button that lets customers follow your store in the Shop app. Shopify controls its look and colors. It requires **Shop Pay** and the **Shop** sales channel.
 

@@ -2,7 +2,7 @@
  "slug": "origin-map",
  "kind": "block",
  "source": "blocks/origin-map.liquid",
- "source_sha1": "ebca338781fb",
+ "source_sha1": "dcdc13c1eb94",
  "accepts_blocks": false,
  "en": {
   "name": "Origin map",

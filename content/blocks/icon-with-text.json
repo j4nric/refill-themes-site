@@ -2,7 +2,7 @@
  "slug": "icon-with-text",
  "kind": "block",
  "source": "blocks/icon-with-text.liquid",
- "source_sha1": "2b51e3925580",
+ "source_sha1": "5096079e8bc4",
  "accepts_blocks": false,
  "en": {
   "name": "Icon with text",

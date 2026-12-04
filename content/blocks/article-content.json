@@ -2,7 +2,7 @@
  "slug": "article-content",
  "kind": "block",
  "source": "blocks/article-content.liquid",
- "source_sha1": "02a3b45db9bd",
+ "source_sha1": "a0de9cfe6b06",
  "accepts_blocks": false,
  "en": {
   "name": "Blog post: content",
@@ -19,6 +19,13 @@
     "id": "show_author",
     "label": "Show author",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "show_reading_time",
+    "label": "Show reading time",
+    "info": "Estimated from the article’s word count (200 words per minute). Shown in the label line above the title.",
+    "default": false
    }
   ]
  },
@@ -37,6 +44,13 @@
     "id": "show_author",
     "label": "Autor anzeigen",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "show_reading_time",
+    "label": "Lesezeit zeigen",
+    "info": "Geschätzt aus der Wortzahl des Beitrags (200 Wörter pro Minute). Steht in der Etikett-Zeile über dem Titel.",
+    "default": false
    }
   ]
  }

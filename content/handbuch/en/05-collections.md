@@ -6,6 +6,13 @@ Product cards appear wherever products sit in a grid: collections, search, “Pr
 
 **Theme settings → “Product data” → “Product cards”** – applies to every grid in your store:
 
+**Card layout (“Etikett” style):** The card has a 1 px ink border. At the top the image sits on the media surface of the color scheme (aspect ratio 20 : 21, i.e. 1 : 1.05; cut-out packs stand at the bottom), with at most one badge in the lead color in the top-left corner. Below come the name (always two lines tall, so every card in a row is built the same way), the “Compare” checkbox, the supply bar and a line with the rating stars on the left and the price per day on the right. At the very bottom is the **foot**: the price large in the heading font (a compare-at price small above it, the unit price below) and “Add to cart +” on the right. The whole foot is the button – clicking the price also adds to the cart or opens the selection; on hover it fills with the lead color. With the keyboard it is a single tab stop. If price and label don't fit side by side (two columns on a phone, long labels), the label moves below, aligned right. The style switch **“Cards” → “Tile”** (Theme settings → “Style”) removes the border and rounds only the image.
+
+The card shows the price per day for products with several pack sizes too: it applies to the cheapest variant (its price shows as “From …” in the foot), using that variant's servings; if the servings are only stored on the product, only when the cheapest variant is the first one (that's how the import stores product-level servings).
+
+**Supply bar:** Below the title, every card shows how long a pack lasts (“Lasts · 30 days”) with a short bar (full from 100 days). The number comes from the servings of the variant or product (Theme settings › Product data). Turn it off per grid with **“Show supply bar”** (Products from collection, Collection, Search, Recommendations, Recently viewed). The former key-figures line (“Show key figures”) is off in the included templates but can still be turned on. With **“Count reach in: Servings”** (Theme settings › Product data) the bar shows the servings per pack, e.g. “Makes · 50 cups”, full from 100 servings (with one serving a day the same fill as in days), see [Product data](09-product-data.md#supply-in-servings-instead-of-days).
+
+
 | Setting | Effect | Default |
 |---|---|---|
 | “Rating stars” | Stars and number of reviews below the title, see [Product page](06-product-page.md#rating-stars). | on |
@@ -50,7 +57,7 @@ With **“Choose variants on the card”**, shoppers buy straight from the grid 
 - Every option with several values appears as a **quiet row** above the button: the option name on the left (e.g. FLAVOR), the selected value next to it, a small edit icon (a pencil over a square) on the right.
 - A click on the row shows the values below it as choices; the icon turns into an ×. Only one row is open at a time. After choosing, the row stays open so shoppers can compare at their leisure; it closes with the × (or Escape on the keyboard). The area behind the icon and the × follows the “Corners” setting (square, slightly rounded or round).
 - Choosing updates the image (variant image), price, compare-at price and unit price. Sold-out or unavailable combinations are struck through.
-- **“Add to cart”** adds exactly the chosen variant and opens the cart. If “Preselect subscription” is on and the variant offers a subscription, the first subscription plan is added.
+- **“Add to cart”** adds exactly the chosen variant and opens the cart. If “Preselect subscription” is on and the variant offers a subscription, the subscription is added; the card then shows the subscription price (one-time price struck through), the price per day at the subscription price and the button “Subscribe”.
 - Products with a single variant have no rows. If a product is only sold as a subscription, the button reads **“Choose options”** and opens quick view.
 
 The same rows appear in **“Build a set”**, **“Often bought together”** and **quick view**. The product page keeps its own variant picker.
@@ -69,20 +76,30 @@ Without JavaScript, the rows on the card are hidden and the button links to the 
 Where the option rows take up too much room – say, in a narrow row on the home page or in recommendations – turn off **“Variant selection on the card”** in the block (default: on). The switch is available in the same blocks as “Show unit price”: “Products from collection” (also inside tabs), “Collection: product list”, “Search: results”, “Ingredient: products”, “Recently viewed”, “Product finder” (results on the page) and in the “Product recommendations” section. It only appears when “Choose variants on the card” is on in theme settings; if it is off there, all cards behave as described here.
 
 - The card shows no option rows and is shorter. Swatches (if “Show color swatches” is on) stay as a small preview.
-- For products with several variants, **“Add to cart”** opens **quick view** as a dialog: image, price, the same option rows, subscription choice and quantity. Focus moves into the dialog to the first option row; Escape, the × or a click outside close it, and focus returns to the card’s button. After adding, the dialog closes and the cart opens.
+- For products with several variants, **“Add to cart”** opens **quick view** as a dialog: image, price, the same option rows, subscription choice and quantity, in the order of the product page (without the facts table). On phones it slides up from the bottom as a full-width sheet; on desktop it sits in the center with the gallery on the left and the buy area on the right. Focus moves into the dialog to the first option row; Escape, the × or a click outside close it, and focus returns to the card’s button. After adding, the dialog closes and the cart opens.
 - For products with a single variant, the button adds straight to the cart.
 - Without JavaScript, the button links to the product page.
 - The button only appears with “Quick add on product cards”.
 
 ### Badges
 
-Cards show “Sold out”, “Sale” and “Subscribe −10%” automatically, plus up to two custom badges from a `badge:…` product tag or a metafield (see [Product data](09-product-data.md#badges-on-product-cards)).
+Cards show “Sold out”, “Sale” and “Subscribe −10%” automatically, plus up to two custom badges from a `badge:…` product tag or a metafield (see [Product data](09-product-data.md#badges-on-product-cards)). Instead of “Subscribe −10%”, the card can show text from metafields, such as brewing details “90 °C · 3 min”: **Theme settings → “Product data” → “Card tag”** → “Metafield”. If a product's subscription plans have different discounts, the tag names the discount of the preselected plan – the one “Add to cart” uses; without a preselected subscription it reads “Subscribe up to −15%”.
+
+### Price on the card
+
+**Theme settings → “Product data” → “Price on the card”:** “Lowest-priced variant” (default) shows “From …” with the lowest price, and the supply and price per unit of that variant. “Preselected variant” shows the price, supply and price per unit of the variant that is preselected on the card and that “Add to cart” adds – for tea, for example, the 100 g bag instead of the 25 g sample; “From” then only appears if that variant is the lowest-priced one. The preselected variant is the first available one in the product's order. The Refill and Mortar presets use “Preselected variant”, so the card and the shelf show the same pack.
+
+### Quick add on narrow cards
+
+If “Add to cart +” does not fit on one line in narrow cards (two columns on phones), a short form is shown in languages with a long label, e.g. German “Dazu +”. Screen readers hear the short form followed by the full label and the product name, so the visible text is part of the name. Short labels such as English “Add to cart” stay as they are.
 
 To give specific badges their own colors: **Theme settings → “Product data” → “Badge colors”**. Enter the badge text under **“Badge 1: text”** (e.g. `New`; case doesn't matter) and **“Background”** and **“Text color”** appear. Without a text color, the theme picks black or white, whichever reads better. You can color four badges this way.
 
 ## Collection page
 
-The `collection` template contains breadcrumbs, **“Collection: header”** (title, description and collection image – **“Show collection image”**, on by default), **“Subcollections”** and **“Collection: product list”**.
+The `collection` template contains breadcrumbs, **“Collection: header”** (title, description and collection image – **“Show collection image”**, off in the included template, on by default in the block), **“Subcollections”** and **“Collection: product list”**.
+
+In the “Etikett” style the title is large in the heading font (at most two lines on desktop; longer names end in “…”, screen readers read the full name), the count (“58 products”) sits next to it as a small label in the lead color, and the description is a little larger below. The included template shows the count and no image; with an image, it sits to the right of the text. Without an image in the header, the first row of cards loads immediately (**“Load first row”** → “Immediately” in the product list).
 
 ### Designing the header
 
@@ -90,7 +107,7 @@ Block **“Collection: header”** (default as before: text left, image right):
 
 | Setting | Effect |
 |---|---|
-| “Show product count” | Line “12 products” below the description (off by default). |
+| “Show product count” | Small label “12 products” next to the title (below it when centered or right-aligned; off by default, on in the included template). |
 | “Image source” | “Collection image (otherwise custom image)” or “Always custom image”; **“Custom image”** is used for collections without an image. |
 | “Image position” | Right or left of the text, above the text or **“As background behind the text”**. |
 | “Overlay opacity” | Background only: a layer in the color scheme’s background color between image and text, 65–95% (default 75%). From 65% on, text stays readable even on very light or dark images. |
@@ -104,19 +121,21 @@ Block **“Collection: header”** (default as before: text left, image right):
 
 | Group | Settings |
 |---|---|
-| “Appearance” | “Columns on large screens” (2–5), “Columns on small screens” (1–2), “Image aspect ratio” (1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), key figures and price per day |
+| “Appearance” | “Columns on large screens” (2–5, default 4), “Columns on small screens” (1–2), “Image aspect ratio” (20 : 21 = 1 : 1.05 by default, 1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), key figures and price per day |
 | “Filtering and sorting” | “Show filters”, “Show sorting”, “Default sorting” |
 | “Pagination” | “Products per page”, “Pagination” |
 
-Next to a filter sidebar, cards never get narrower than about 200 px; if space is tight, the grid shows one column fewer than you set.
+Next to a filter sidebar, cards never get narrower than about 200 px; if space is tight, the grid shows one column fewer than you set. The gap between cards is 12 px on phones and 24 px from 750 px (style switch “Spacing” → “Airy”: a little more).
 
-On phones (list narrower than 900 px) the **“Filter”** and **“Sort by”** buttons sit side by side in one row, with the product count centered below; “Filter” opens the filters in a panel. From 900 px the filters are a sidebar on the left, the count on the left and sorting on the right above the list.
+On phones (list narrower than 900 px) the **“Filter”** and **“Sort by”** buttons sit side by side in one row between two lines, with the product count centered below; the number of active filters shows as a small label in the button. “Filter” opens the filters in a full-width panel. From 900 px the filters are a sidebar on the left, the count on the left and sorting on the right above the list. Filter groups open with plus/minus; each value is a row with a checkbox, selected values get the selection surface and a filled box. Active filters appear as chips with a cross above the grid.
 
 **Filters** are set up in the **Search & Discovery** app (availability, price, product type, options, metafields). Color values with swatches appear as swatches.
 
 ### Default sorting
 
 Shopify sorts a collection the way it's set in the admin (Products → Collection → **Sort**). That's the fastest option. If you want collections to open with a different order without changing each one, pick a **“Default sorting”** in the block, such as “Best selling” or “Date, new to old”. If it differs, the theme redirects to the sorted address right away when the collection opens (one extra page request). “As set in the collection” turns this off. The default also applies when “Show sorting” is off.
+
+**Recommended: set the sorting on the collection in the admin**, not in the block. The redirect is a stopgap: it costs loading time, and Shopify's robots.txt blocks sorted addresses (`/collections/…?sort_by=…`) for search engines – the collection can drop out of search results. In the theme editor the theme doesn't redirect; the preview shows the collection's own sorting.
 
 ### Page numbers, “Load more” or infinite scroll
 
@@ -128,7 +147,7 @@ Shopify sorts a collection the way it's set in the admin (Products → Collectio
 | ““Load more” button” | Adds the next page to the list. |
 | “Automatically on scroll” | Loads the next page just before the shopper reaches the end of the list. After five pages the “Load more” button returns so the footer stays reachable. |
 
-With “Load more” and “Automatically”, the address stays shareable (it reflects the last loaded page), and screen readers hear “Showing 36 of 60 products”. Without JavaScript, a link to the next page is shown. The **“Search: results”** block offers the same choice.
+Above the “Load more” button you see the count (“24 of 58”) and a slim fill bar. With “Load more” and “Automatically”, the address stays shareable (it reflects the last loaded page), and screen readers hear “Showing 36 of 60 products”. Without JavaScript, a link to the next page is shown. The **“Search: results”** block offers the same choice.
 
 ## Promo tile
 
@@ -137,16 +156,17 @@ A tile inside the product grid – for a promotion, a guide or a sample set. It'
 1. Expand the block → **“Add block”** → **“Promo tile”**.
 2. **“Placement”**: **“After product no.”** (0 = before the first product) and **“Width”** (“1 column” or “2 columns”).
 3. **“Content”**: **“Image”** (with **“Image fit”** once an image is chosen), **“Heading”**, **“Text”**, **“Link”** and – once a link is entered – **“Button label”**.
-4. **“Appearance”** → **“Color scheme”** (default Scheme 2).
+4. **“Appearance”** → **“Color scheme”** (default Scheme 5 “Label”: the lead color; quieter is Scheme 4 “Ink”).
 
 Good to know:
 
-- You can add several tiles, each with its own position.
+- In the “Etikett” style the tile has the border of the product cards, the heading is large in the heading font, and the button forms the foot of the tile (level with the card feet). An image is possible but not intended.
+- You can add several tiles, each with its own position – **at most one per twelve products**: a tile placed fewer than twelve products after the previous one (the same position counts) is hidden in the store. In the theme editor it stays visible and selectable, with a hint.
 - In collections, tiles only appear on the first page. “Load more” and infinite scroll append products without tiles; after filtering or sorting, the tile is back in its place.
 - If the position is higher than the number of products, the tile goes at the end.
 - With a link, the whole tile is clickable. Without heading, text and image it stays hidden in the store; the editor shows a hint.
-- Like “Add to cart” on product cards, the button sits below the tile area: same height, same style and in line with the card buttons in the same row.
-- Keep button labels short: in one column on a phone (390 px) about 18 characters fit on one line, e.g. “About subscriptions”. Longer labels wrap balanced and centered.
+- Like the foot of the product cards, the button sits below the tile area, in line with the card feet in the same row.
+- Keep button labels short: in one column on a phone (390 px) about 18 characters fit on one line, e.g. “About subscriptions”. Longer labels wrap.
 - If a 2-column tile lands in the last column of a row, the next product card moves into the gap. On phones, a tile that stands alone in its row is at least half the grid width tall.
 
 ## Subcollections
@@ -164,7 +184,7 @@ The **“Subcollections”** block shows a bar of collections as chips above the
 3. Type **Collection**, **List of values**, save.
 4. Open the parent collection (Products → Collections) → under **Metafields** at the bottom, pick the subcollections. Their order there is the order of the chips.
 
-The first chip, “All”, links to the current collection. If you use a different key, enter it in the block under **“Data source” → “Metafield: subcollections”**.
+The chips sit in one row that scrolls sideways when there are many (on desktop too); the current collection is an ink surface with light text. The first chip, “All”, links to the current collection. If you use a different key, enter it in the block under **“Data source” → “Metafield: subcollections”**.
 
 | Metafield | Resource | Type | Used for |
 |---|---|---|---|
@@ -172,7 +192,7 @@ The first chip, “All”, links to the current collection. If you use a differe
 
 ## Collection list
 
-**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Maximum number”** per page). **“Image aspect ratio”** (1 : 1, 4 : 5, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). Long names wrap inside the tile.
+**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Maximum number”** per page). **“Image aspect ratio”** (1 : 1, 4 : 5, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). Long names wrap inside the tile. Like product cards, the tiles have a 1 px border (style switch “Cards” → “Tile”: no border).
 
 ## Search page
 
@@ -180,17 +200,18 @@ The “Search” template contains **“Search: header”** and **“Search: res
 
 ## Product comparison
 
-Customers put two to four products side by side: price, unit price, price per day or serving, data table values, any metafields, profile, rating, availability, subscription and “Add to cart”.
+Customers put two to four products side by side: price, unit price, price per day or serving, supply, data table values, any metafields, profile, rating, availability, subscription and “Add to cart”.
 
-1. **Turn on the “Compare” checkbox:** Theme settings → **“Product data”** → **“‘Compare’ checkbox on product cards”** (on in all three presets, otherwise off). On the product page, add the **“Compare checkbox”** block, e.g. below the buy buttons. In individual blocks with product cards you can turn the checkbox off with **“Show ‘Compare’ checkbox”** (see [Product cards](#product-cards)).
+1. **Turn on the “Compare” checkbox:** Theme settings → **“Product data”** → **“‘Compare’ checkbox on product cards”** (on in the Mortar and Pumice presets, off in Refill and without a preset; the Refill template has the checkbox on the product page). On the product page, add the **“Compare checkbox”** block, e.g. below the buy buttons. In individual blocks with product cards you can turn the checkbox off with **“Show ‘Compare’ checkbox”** (see [Product cards](#product-cards)).
 2. **Design the comparison view:** Theme editor → Templates → Search → **compare**. The **“Product comparison”** block contains the rows as blocks (**“Comparison row”**): choose the content, the label is optional. “Price per day or serving” uses the serving metafields from Theme settings → “Product data” (only for products with one price).
 3. **“Compare” page (optional):** Create a page with the **compare** template. It shows the current selection with a “Compare” button and your **“Suggested comparisons”**: one comparison per line in the format “Title | handle-a, handle-b, handle-c” (2–4 product handles). The suggestions are links and work without JavaScript. The page works well in the menu.
 
 **Good to know:**
 
-- The selection is kept for the browser session, up to four products. A bar at the bottom shows it and leads to the comparison view.
+- The selection is kept for the browser session, up to four products. A bar at the bottom shows it and leads to the comparison view. In the “Etikett” style the bar is an ink surface with the products as small tiles and “Compare” in the lead color; the checkbox on the card sits below the name.
 - The checkbox needs JavaScript; without JavaScript it is hidden. The comparison view itself also loads without JavaScript.
-- Rows without a value for all shown products are hidden. **“Highlight differences by default”** gives rows with differing values a background. With **“Show ‘Highlight differences’ switch”**, customers can toggle this themselves; without the switch, your setting always applies.
+- **Best value:** in the rows “Price per day or serving” and “Unit price” the lowest value gets a small label **“Lowest”**, in the row **“Supply (days per pack)”** the highest gets **“Lasts longest”** – only when the values differ, and for the unit price only with the same reference quantity (e.g. per 100 g). Supply is calculated like on the product card: servings per pack divided by servings per day.
+- Rows without a value for all shown products are hidden. **“Highlight differences by default”** gives rows with differing values a background (card surface, bold). With **“Show ‘Highlight differences’ switch”**, customers can toggle this themselves; without the switch, your setting always applies.
 - **“Column spacing”** and **“Row spacing”** (section “Design”) set the space between the cells; “Default” gets a little tighter on phones. The **“Comparison table”** block has the same settings.
 - The comparison view has its own address like `/search?view=compare&type=product&q=handle:a OR handle:b`. You can link to it yourself, e.g. from a blog post. Search engines don’t index it.
 - Only published products are shown; unknown handles are dropped.

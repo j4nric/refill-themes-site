@@ -42,6 +42,8 @@ Die Vorlage enthält den Seiteninhalt und den Abschnitt „Inhaltsstoffe A–Z�
 | „Inhaltsstoff: Steckbrief“ | „Handle des Inhaltsstoffs“, „Bild anzeigen“ | Auf Lexikon-Seiten automatisch der aktuelle Eintrag; außerhalb den Handle des Eintrags eintragen (Inhalt → Metaobjekte → Inhaltsstoff → Eintrag → „Handle“, z. B. `magnesium`). |
 | „Inhaltsstoff: Produkte“ | „Überschrift“ (`[name]` wird durch den Namen ersetzt), „Handle des Inhaltsstoffs“, „Produkte aus Kollektion“, „Anzahl Produkte“ | Findet Produkte über `custom.key_ingredients` und die Datentafel-Zeilen (Feld `ingredient`). |
 
+**Aussehen:** Das Lexikon zeigt oben eine Leiste mit den Anfangsbuchstaben als aneinanderstoßende Zellen (ab fünf Buchstaben), darunter je Buchstabe die Einträge als Zeilen auf feinen Linien – Name groß in der Überschriften-Schrift, Form klein in der Daten-Schrift rechts daneben. Der Steckbrief zeigt die Angaben wie die Pflichtangaben: kräftige Linie oben, Bezeichnung links, Wert rechts.
+
 > **Warum ein Handle statt einer Auswahlliste?** Der Shopify Theme Store erlaubt Auswahlfelder für Metaobjekte nur bei Shopifys Standard-Definitionen. „Inhaltsstoff“ ist eine eigene Definition, deshalb tragen Sie den Handle als Text ein.
 
 **Grenze von „Inhaltsstoff: Produkte“:** Der Block durchsucht höchstens 250 Produkte der gewählten Kollektion (leer: alle Produkte). Bei größeren Sortimenten wählen Sie unter **„Produkte aus Kollektion“** eine passende Kollektion, z. B. „Mineralstoffe“.

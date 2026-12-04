@@ -24,7 +24,7 @@ These details appear in the **“Product safety”** block and in **“Mandatory
 
 ## 2. “Mandatory information” block
 
-The block collects the information usually required before purchase in a collapsible area on the product page. **“Product type”** sets the labels and the checklist:
+The block collects the information usually required before purchase in a collapsible area on the product page. When opened, a list sits below a heavy line: the label on the left in the data font, the information on the right, thin lines in between (on mobile the label sits above the information; the “Product safety” block looks the same). Place both blocks on paper or card (color scheme 1 or 2), never on a dark or colored field. **“Product type”** sets the labels and the checklist:
 
 | Product type | Information and labels |
 |---|---|

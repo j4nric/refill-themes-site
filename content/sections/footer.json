@@ -2,7 +2,7 @@
  "slug": "footer",
  "kind": "section",
  "source": "sections/footer.liquid",
- "source_sha1": "d307ae7b9df8",
+ "source_sha1": "0847cdda950c",
  "accepts_blocks": true,
  "en": {
   "name": "Footer",
@@ -13,6 +13,13 @@
     "id": "color_scheme",
     "label": "Color scheme",
     "default": "scheme-1"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_name",
+    "label": "Show large shop name on top",
+    "info": "In the heading font across the full width. In the lead color on a dark color scheme.",
+    "default": true
    },
    {
     "type": "header",
@@ -140,6 +147,13 @@
     "id": "color_scheme",
     "label": "Farbschema",
     "default": "scheme-1"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_name",
+    "label": "Shopname groß oben zeigen",
+    "info": "In der Überschriften-Schrift über die ganze Breite. Auf dunklem Farbschema in der Leitfarbe.",
+    "default": true
    },
    {
     "type": "header",
@@ -401,7 +415,7 @@
    "slug": "_footer-social",
    "kind": "block",
    "source": "blocks/_footer-social.liquid",
-   "source_sha1": "bae6b6b5933b",
+   "source_sha1": "3db4d5cbac11",
    "accepts_blocks": false,
    "en": {
     "name": "Social media",
@@ -431,6 +445,10 @@
        {
         "value": "icons_text",
         "label": "Icons with names"
+       },
+       {
+        "value": "text",
+        "label": "Names as text only"
        }
       ]
      },
@@ -471,6 +489,10 @@
        {
         "value": "icons_text",
         "label": "Icons mit Namen"
+       },
+       {
+        "value": "text",
+        "label": "Nur Namen als Text"
        }
       ]
      },
