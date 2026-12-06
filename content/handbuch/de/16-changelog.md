@@ -6,6 +6,26 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 5. Dezember 2026 – Firefox 115
+
+**Behoben**
+- In Firefox 115 (ESR) fehlte am Desktop der Schließen-Knopf der Suchfläche, die Bewertung über dem Namen lag über dem
+  Produktnamen, und „Unterschiede hervorheben“ im Produktvergleich, die Namen in der Schnellbestellung und das Ländermenü
+  am Handy waren ohne ihre Gestaltung. Alles wieder wie in den anderen Browsern.
+
+### 5. Dezember 2026 – Schild im Warenkorb, Überschriften, Seitenübergang
+
+**Behoben** (nur mit einer Handschrift, außer beim Seitenübergang)
+- **Schild „Gerade hinzugefügt“** steht nur noch am zuletzt hinzugefügten Artikel. Vorher trugen es mit „Hinweis“ als
+  Warenkorb-Art, auf der Warenkorbseite und nach einem weiteren Artikel aus der offenen Seitenleiste alle zuvor
+  hinzugefügten Artikel. Legt die Kundin bei offener Seitenleiste denselben Artikel noch einmal in den Warenkorb, erscheint
+  das Schild wieder mit seiner Bewegung.
+- **Überschriften:** Unterlängen (g, p, y, j) werden beim Aufbau nicht mehr bis zum Schluss abgeschnitten und springen
+  am Ende nicht mehr nach; sie stehen, sobald ihre Zeile angekommen ist. Sichtbar vor allem mit „Wie eingegeben“ als
+  Schreibweise und in Fraunces oder Jost.
+- **Seitenübergang „Aufsteigen“ und „Seitlich schieben“:** Das „Animationstempo“ wirkt jetzt auch auf das Produktbild,
+  das von der Karte in die Galerie wandert (vorher lief es immer gleich schnell).
+
 ### 4. Dezember 2026 – Animationstempo, schnelle Rückmeldungen
 
 **Neu**

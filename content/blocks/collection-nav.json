@@ -2,7 +2,7 @@
  "slug": "collection-nav",
  "kind": "block",
  "source": "blocks/collection-nav.liquid",
- "source_sha1": "28d9232157fc",
+ "source_sha1": "7f23818bc822",
  "accepts_blocks": false,
  "en": {
   "name": "Subcollections",
@@ -28,6 +28,23 @@
       "setting": "collections",
       "label": "Collections (fallback)",
       "op": "empty"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Display",
+    "info": "In the heading: the collections stand side by side as the page heading, the current one large. Place the block above the collection header; its title is then hidden visually.",
+    "default": "chips",
+    "options": [
+     {
+      "value": "chips",
+      "label": "Chips"
+     },
+     {
+      "value": "heading",
+      "label": "In the heading"
      }
     ]
    },
@@ -68,6 +85,23 @@
       "setting": "collections",
       "label": "Kollektionen (Rückfall)",
       "op": "empty"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "info": "In der Überschrift: Die Kollektionen stehen nebeneinander als Überschrift der Seite, die aktuelle groß. Block über den Kollektionskopf stellen; dessen Titel wird dann optisch ausgeblendet.",
+    "default": "chips",
+    "options": [
+     {
+      "value": "chips",
+      "label": "Chips"
+     },
+     {
+      "value": "heading",
+      "label": "In der Überschrift"
      }
     ]
    },

@@ -9,7 +9,7 @@
    "en": "Collapsibles and tabs",
    "de": "Aufklappen & Tabs"
   },
-  "demo_uses": 6
+  "demo_uses": 7
  },
  {
   "slug": "article-content",
@@ -33,7 +33,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 5
+  "demo_uses": 6
  },
  {
   "slug": "blog-posts",
@@ -45,7 +45,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 9
+  "demo_uses": 7
  },
  {
   "slug": "breadcrumbs",
@@ -69,7 +69,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 3
+  "demo_uses": 4
  },
  {
   "slug": "bundle-contents",
@@ -93,7 +93,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 63
+  "demo_uses": 66
  },
  {
   "slug": "buy-buttons",
@@ -117,7 +117,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 0
+  "demo_uses": 1
  },
  {
   "slug": "cart-items",
@@ -165,7 +165,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 3
+  "demo_uses": 4
  },
  {
   "slug": "collection-nav",
@@ -201,7 +201,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 43
+  "demo_uses": 40
  },
  {
   "slug": "comparison-table",
@@ -213,7 +213,7 @@
    "en": "Benefits and comparison",
    "de": "Vorteile & Vergleich"
   },
-  "demo_uses": 5
+  "demo_uses": 4
  },
  {
   "slug": "contact-form",
@@ -237,7 +237,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 6
+  "demo_uses": 4
  },
  {
   "slug": "counter-bar",
@@ -309,7 +309,7 @@
    "en": "Events",
    "de": "Termine"
   },
-  "demo_uses": 2
+  "demo_uses": 3
  },
  {
   "slug": "facts-label",
@@ -321,7 +321,7 @@
    "en": "Product: content",
    "de": "Produkt: Inhalte"
   },
-  "demo_uses": 3
+  "demo_uses": 1
  },
  {
   "slug": "faq",
@@ -333,7 +333,7 @@
    "en": "Collapsibles and tabs",
    "de": "Aufklappen & Tabs"
   },
-  "demo_uses": 12
+  "demo_uses": 10
  },
  {
   "slug": "featured-product",
@@ -345,7 +345,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 3
+  "demo_uses": 4
  },
  {
   "slug": "fill-bar",
@@ -357,7 +357,7 @@
    "en": "Product: content",
    "de": "Produkt: Inhalte"
   },
-  "demo_uses": 3
+  "demo_uses": 1
  },
  {
   "slug": "frequently-bought",
@@ -381,7 +381,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 127
+  "demo_uses": 115
  },
  {
   "slug": "heading",
@@ -393,7 +393,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 108
+  "demo_uses": 106
  },
  {
   "slug": "icon-with-text",
@@ -441,7 +441,7 @@
    "en": "Media",
    "de": "Medien"
   },
-  "demo_uses": 2
+  "demo_uses": 3
  },
  {
   "slug": "info-popup",
@@ -501,7 +501,7 @@
    "en": "Ingredients",
    "de": "Inhaltsstoffe"
   },
-  "demo_uses": 6
+  "demo_uses": 4
  },
  {
   "slug": "logo-list",
@@ -561,7 +561,7 @@
    "en": "Forms",
    "de": "Formulare"
   },
-  "demo_uses": 5
+  "demo_uses": 7
  },
  {
   "slug": "origin-map",
@@ -573,7 +573,7 @@
    "en": "Ingredients",
    "de": "Inhaltsstoffe"
   },
-  "demo_uses": 3
+  "demo_uses": 4
  },
  {
   "slug": "page-content",
@@ -666,7 +666,7 @@
    "en": "Forms",
    "de": "Formulare"
   },
-  "demo_uses": 4
+  "demo_uses": 2
  },
  {
   "slug": "product-grid",
@@ -762,7 +762,7 @@
    "en": "Product: facts",
    "de": "Produkt: Angaben"
   },
-  "demo_uses": 3
+  "demo_uses": 4
  },
  {
   "slug": "purchase-options",
@@ -810,7 +810,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 4
+  "demo_uses": 8
  },
  {
   "slug": "recently-viewed",
@@ -846,7 +846,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 3
+  "demo_uses": 4
  },
  {
   "slug": "savings-calculator",
@@ -894,7 +894,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 6
+  "demo_uses": 4
  },
  {
   "slug": "spacer",
@@ -906,7 +906,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 1
+  "demo_uses": 2
  },
  {
   "slug": "sticky-buy-bar",
@@ -954,7 +954,7 @@
    "en": "Collapsibles and tabs",
    "de": "Aufklappen & Tabs"
   },
-  "demo_uses": 5
+  "demo_uses": 6
  },
  {
   "slug": "text",
@@ -966,7 +966,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 74
+  "demo_uses": 75
  },
  {
   "slug": "timeline",
@@ -978,7 +978,7 @@
    "en": "Benefits and comparison",
    "de": "Vorteile & Vergleich"
   },
-  "demo_uses": 7
+  "demo_uses": 5
  },
  {
   "slug": "trust-badges",
@@ -1002,7 +1002,7 @@
    "en": "Product: facts",
    "de": "Produkt: Angaben"
   },
-  "demo_uses": 10
+  "demo_uses": 14
  },
  {
   "slug": "usp-list",
@@ -1014,7 +1014,7 @@
    "en": "Benefits and comparison",
    "de": "Vorteile & Vergleich"
   },
-  "demo_uses": 12
+  "demo_uses": 9
  },
  {
   "slug": "variant-picker",
@@ -1050,6 +1050,6 @@
    "en": "Media",
    "de": "Medien"
   },
-  "demo_uses": 0
+  "demo_uses": 1
  }
 ]

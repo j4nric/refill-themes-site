@@ -2,7 +2,7 @@
  "slug": "scroll-story",
  "kind": "section",
  "source": "sections/scroll-story.liquid",
- "source_sha1": "a387c4ecea5e",
+ "source_sha1": "3ee2c49854b3",
  "accepts_blocks": true,
  "en": {
   "name": "Scroll story",
@@ -100,7 +100,7 @@
     "id": "snap",
     "label": "Snap to slides",
     "info": "After scrolling, the page stops on the nearest full slide.",
-    "default": true,
+    "default": false,
     "visible_if": [
      {
       "setting": null,
@@ -255,7 +255,7 @@
     "id": "snap",
     "label": "An Folien einrasten",
     "info": "Nach dem Scrollen hält die Seite auf der nächsten ganzen Folie.",
-    "default": true,
+    "default": false,
     "visible_if": [
      {
       "setting": null,
@@ -732,6 +732,7 @@
  "where": {
   "group": null,
   "templates": [
+   "index",
    "page"
   ],
   "demo_disabled": false,

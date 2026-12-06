@@ -6,6 +6,25 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 5, 2026 – Firefox 115
+
+**Fixed**
+- In Firefox 115 (ESR) the close button of the search panel was missing on desktop, the rating above the name overlapped
+  the product name, and “Highlight differences” in the product comparison, the names in the quick order list and the
+  country menu on phones were missing their styling. All now look as in other browsers.
+
+### December 5, 2026 – Cart tag, headings, page transition
+
+**Fixed** (only with a motion character, except for the page transition)
+- **“Just added” tag** now only marks the item added last. Before, with “Notification” as the cart type, on the cart
+  page and after adding another item from the open cart drawer, every item added before carried it too. If a customer
+  adds the same item again while the drawer is open, the tag appears again with its motion.
+- **Headings:** Descenders (g, p, y, j) are no longer cut off until the end of the build-up and no longer jump back at
+  the end; they show as soon as their line has arrived. Visible mostly with “As typed” as the heading case and in
+  Fraunces or Jost.
+- **Page transition “Rise” and “Slide”:** The “Animation tempo” now also applies to the product image that moves from
+  the card into the gallery (before, it always ran at the same speed).
+
 ### December 4, 2026 – Animation tempo, fast feedback
 
 **New**

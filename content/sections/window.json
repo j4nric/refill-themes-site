@@ -1449,7 +1449,9 @@
  "theme_blocks": false,
  "where": {
   "group": null,
-  "templates": [],
+  "templates": [
+   "index"
+  ],
   "demo_disabled": false,
   "enabled_on": null,
   "has_preset": true
