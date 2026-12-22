@@ -1,51 +1,51 @@
 {
  "block": "usage-guide",
  "shop": "kessel-und-blatt",
- "template": "product.json",
- "section": "tabs",
- "id": "usage",
+ "template": "index.json",
+ "section": "brewing",
+ "id": "brewing-green-guide",
  "de": {
   "desktop": {
    "file": "de/usage-guide-desktop.webp",
-   "width": 1440,
-   "height": 388,
-   "bytes": 17220,
+   "width": 1360,
+   "height": 451,
+   "bytes": 25676,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/usage-guide-desktop-800.webp",
    "width": 800,
-   "height": 216,
-   "bytes": 8548,
+   "height": 265,
+   "bytes": 13400,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/usage-guide.webp",
    "width": 640,
-   "height": 172,
-   "bytes": 6090,
+   "height": 212,
+   "bytes": 10316,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2.1,
-    "y": 7.3,
+    "x": 2.3,
+    "y": 6.2,
     "box": [
-     0.7,
-     2.8,
-     98.6,
-     12
+     0.8,
+     2.4,
+     98.5,
+     8.1
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/usage-guide-mobile.webp",
-   "width": 748,
-   "height": 748,
-   "bytes": 25826,
+   "width": 732,
+   "height": 1362,
+   "bytes": 34676,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/usage-guide-desktop.webp",
-   "width": 1440,
-   "height": 388,
-   "bytes": 14694,
+   "width": 1360,
+   "height": 419,
+   "bytes": 25050,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/usage-guide-desktop-800.webp",
    "width": 800,
-   "height": 216,
-   "bytes": 7194,
+   "height": 246,
+   "bytes": 13852,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/usage-guide.webp",
    "width": 640,
-   "height": 172,
-   "bytes": 5312,
+   "height": 197,
+   "bytes": 10168,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2.1,
-    "y": 7.3,
+    "x": 2.3,
+    "y": 6.6,
     "box": [
-     0.7,
-     2.8,
-     98.6,
-     12
+     0.8,
+     2.4,
+     98.5,
+     8.7
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/usage-guide-mobile.webp",
-   "width": 748,
-   "height": 696,
-   "bytes": 21750,
+   "width": 732,
+   "height": 1362,
+   "bytes": 32848,
    "quality": 80,
    "how": "block"
   }

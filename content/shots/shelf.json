@@ -1,0 +1,73 @@
+{
+ "block": "shelf",
+ "shop": "nordform",
+ "template": "404.json",
+ "section": "bestseller",
+ "id": "bestseller-shelf",
+ "de": {
+  "desktop": {
+   "file": "de/shelf-desktop.webp",
+   "width": 1441,
+   "height": 451,
+   "bytes": 17862,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/shelf-desktop-800.webp",
+   "width": 800,
+   "height": 250,
+   "bytes": 8180,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/shelf.webp",
+   "width": 640,
+   "height": 200,
+   "bytes": 6074,
+   "quality": 80
+  },
+  "markers": [],
+  "mobile": {
+   "file": "de/shelf-mobile.webp",
+   "width": 732,
+   "height": 420,
+   "bytes": 14422,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/shelf-desktop.webp",
+   "width": 1441,
+   "height": 451,
+   "bytes": 17882,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/shelf-desktop-800.webp",
+   "width": 800,
+   "height": 250,
+   "bytes": 8172,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/shelf.webp",
+   "width": 640,
+   "height": 200,
+   "bytes": 6066,
+   "quality": 80
+  },
+  "markers": [],
+  "mobile": {
+   "file": "en/shelf-mobile.webp",
+   "width": 732,
+   "height": 420,
+   "bytes": 14316,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

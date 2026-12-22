@@ -1,38 +1,38 @@
 {
  "block": "search-header",
  "shop": "nordform",
- "template": "search.json",
+ "template": "404.json",
  "section": "main",
- "id": "search-header",
+ "id": "nf-search",
  "de": {
   "desktop": {
    "file": "de/search-header-desktop.webp",
-   "width": 1521,
-   "height": 205,
-   "bytes": 5622,
+   "width": 1441,
+   "height": 563,
+   "bytes": 21498,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   },
   "desktop_small": {
    "file": "de/search-header-desktop-800.webp",
    "width": 800,
-   "height": 108,
-   "bytes": 2834,
+   "height": 313,
+   "bytes": 10162,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/search-header.webp",
    "width": 640,
-   "height": 86,
-   "bytes": 2164,
+   "height": 250,
+   "bytes": 8236,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/search-header-mobile.webp",
-   "width": 748,
-   "height": 294,
-   "bytes": 6270,
+   "width": 732,
+   "height": 256,
+   "bytes": 5402,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/search-header-desktop.webp",
-   "width": 1521,
-   "height": 205,
-   "bytes": 4674,
+   "width": 1441,
+   "height": 563,
+   "bytes": 20840,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   },
   "desktop_small": {
    "file": "en/search-header-desktop-800.webp",
    "width": 800,
-   "height": 108,
-   "bytes": 2408,
+   "height": 313,
+   "bytes": 9814,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/search-header.webp",
    "width": 640,
-   "height": 86,
-   "bytes": 1908,
+   "height": 250,
+   "bytes": 7842,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/search-header-mobile.webp",
-   "width": 748,
-   "height": 294,
-   "bytes": 5596,
+   "width": 732,
+   "height": 256,
+   "bytes": 5346,
    "quality": 80,
    "how": "block"
   }

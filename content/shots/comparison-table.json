@@ -7,32 +7,32 @@
  "de": {
   "desktop": {
    "file": "de/comparison-table-desktop.webp",
-   "width": 741,
-   "height": 513,
-   "bytes": 14074,
+   "width": 701,
+   "height": 486,
+   "bytes": 13492,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/comparison-table-desktop-800.webp",
-   "width": 741,
-   "height": 513,
-   "bytes": 14074,
+   "width": 701,
+   "height": 486,
+   "bytes": 13492,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/comparison-table.webp",
    "width": 640,
-   "height": 443,
-   "bytes": 11484,
+   "height": 444,
+   "bytes": 12556,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/comparison-table-mobile.webp",
-   "width": 748,
-   "height": 1006,
-   "bytes": 23100,
+   "width": 732,
+   "height": 876,
+   "bytes": 22750,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/comparison-table-desktop.webp",
-   "width": 741,
-   "height": 498,
-   "bytes": 12770,
+   "width": 701,
+   "height": 446,
+   "bytes": 13974,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/comparison-table-desktop-800.webp",
-   "width": 741,
-   "height": 498,
-   "bytes": 12770,
+   "width": 701,
+   "height": 446,
+   "bytes": 13974,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/comparison-table.webp",
    "width": 640,
-   "height": 430,
-   "bytes": 10920,
+   "height": 407,
+   "bytes": 12954,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/comparison-table-mobile.webp",
-   "width": 748,
-   "height": 958,
-   "bytes": 21064,
+   "width": 732,
+   "height": 864,
+   "bytes": 23842,
    "quality": 80,
    "how": "block"
   }

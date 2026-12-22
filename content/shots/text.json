@@ -1,42 +1,42 @@
 {
  "block": "text",
- "shop": "kessel-und-blatt",
+ "shop": "nordform",
  "template": "index.json",
- "section": "erntebrief",
- "id": "brief-text",
+ "section": "quick-order",
+ "id": "quick-order-text",
  "de": {
   "desktop": {
    "file": "de/text-desktop.webp",
    "width": 1581,
-   "height": 478,
-   "bytes": 27782,
+   "height": 706,
+   "bytes": 44260,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "de/text-desktop-800.webp",
    "width": 800,
-   "height": 242,
-   "bytes": 10748,
+   "height": 357,
+   "bytes": 20976,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/text.webp",
    "width": 640,
-   "height": 193,
-   "bytes": 7988,
+   "height": 286,
+   "bytes": 15936,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
     "x": 3.8,
-    "y": 53.6,
+    "y": 76.8,
     "box": [
      5.1,
-     49.9,
-     43,
-     25.2
+     74.3,
+     57,
+     8.8
     ],
     "n": 1
    }

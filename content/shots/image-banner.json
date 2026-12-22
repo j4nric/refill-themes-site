@@ -8,59 +8,59 @@
   "desktop": {
    "file": "de/image-banner-desktop.webp",
    "width": 1600,
-   "height": 614,
-   "bytes": 90054,
+   "height": 648,
+   "bytes": 64368,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/image-banner-desktop-800.webp",
    "width": 800,
-   "height": 307,
-   "bytes": 37666,
+   "height": 324,
+   "bytes": 27770,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/image-banner.webp",
    "width": 640,
-   "height": 246,
-   "bytes": 27412,
+   "height": 259,
+   "bytes": 20548,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image",
     "x": 2,
-    "y": 4.7,
+    "y": 4.4,
     "box": [
      0,
-     1.8,
+     1.7,
      49.4,
-     96.6
+     91.6
     ],
     "n": 1
    },
    {
     "block": "heading",
     "x": 50.7,
-    "y": 21.9,
+    "y": 10.6,
     "box": [
      51.9,
-     19.1,
+     7.9,
      44.4,
-     26.2
+     51.3
     ],
     "n": 2
    },
    {
     "block": "text",
     "x": 50.7,
-    "y": 51.4,
+    "y": 65,
     "box": [
      51.9,
-     48.5,
+     62.3,
      44.4,
-     32.7
+     30
     ],
     "n": 3
    }
@@ -68,8 +68,8 @@
   "mobile": {
    "file": "de/image-banner-mobile.webp",
    "width": 780,
-   "height": 1358,
-   "bytes": 99572,
+   "height": 1480,
+   "bytes": 70508,
    "quality": 80,
    "how": "block"
   }
@@ -78,59 +78,59 @@
   "desktop": {
    "file": "en/image-banner-desktop.webp",
    "width": 1600,
-   "height": 614,
-   "bytes": 89170,
+   "height": 648,
+   "bytes": 62700,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/image-banner-desktop-800.webp",
    "width": 800,
-   "height": 307,
-   "bytes": 36724,
+   "height": 324,
+   "bytes": 27408,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/image-banner.webp",
    "width": 640,
-   "height": 246,
-   "bytes": 26474,
+   "height": 259,
+   "bytes": 20238,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image",
     "x": 2,
-    "y": 4.7,
+    "y": 4.3,
     "box": [
      0,
-     1.8,
+     1.6,
      49.4,
-     96.6
+     91.6
     ],
     "n": 1
    },
    {
     "block": "heading",
     "x": 50.7,
-    "y": 21.9,
+    "y": 10.5,
     "box": [
      51.9,
-     19.1,
+     7.8,
      44.4,
-     26.2
+     51.3
     ],
     "n": 2
    },
    {
     "block": "text",
     "x": 50.7,
-    "y": 51.4,
+    "y": 64.9,
     "box": [
      51.9,
-     48.5,
+     62.2,
      44.4,
-     32.7
+     30
     ],
     "n": 3
    }
@@ -138,8 +138,8 @@
   "mobile": {
    "file": "en/image-banner-mobile.webp",
    "width": 780,
-   "height": 1416,
-   "bytes": 99404,
+   "height": 1428,
+   "bytes": 71532,
    "quality": 80,
    "how": "block"
   }

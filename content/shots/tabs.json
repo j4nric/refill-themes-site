@@ -1,38 +1,38 @@
 {
  "block": "tabs",
- "shop": "ostra",
+ "shop": "kessel-und-blatt",
  "template": "index.json",
- "section": "tabs",
- "id": "tabs",
+ "section": "brewing",
+ "id": "brewing-tabs",
  "de": {
   "desktop": {
    "file": "de/tabs-desktop.webp",
-   "width": 1440,
-   "height": 1179,
-   "bytes": 53434,
+   "width": 1360,
+   "height": 680,
+   "bytes": 35738,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/tabs-desktop-800.webp",
    "width": 800,
-   "height": 625,
-   "bytes": 24552,
+   "height": 400,
+   "bytes": 19090,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/tabs.webp",
    "width": 640,
-   "height": 480,
-   "bytes": 17850,
+   "height": 320,
+   "bytes": 13404,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/tabs-mobile.webp",
-   "width": 748,
-   "height": 2800,
-   "bytes": 50564,
+   "width": 732,
+   "height": 1832,
+   "bytes": 48702,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/tabs-desktop.webp",
-   "width": 1440,
-   "height": 1179,
-   "bytes": 63636,
+   "width": 1360,
+   "height": 648,
+   "bytes": 35316,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/tabs-desktop-800.webp",
    "width": 800,
-   "height": 625,
-   "bytes": 29708,
+   "height": 381,
+   "bytes": 18452,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/tabs.webp",
    "width": 640,
-   "height": 480,
-   "bytes": 21154,
+   "height": 305,
+   "bytes": 13362,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/tabs-mobile.webp",
-   "width": 748,
-   "height": 2800,
-   "bytes": 49328,
+   "width": 732,
+   "height": 1780,
+   "bytes": 46442,
    "quality": 80,
    "how": "block"
   }

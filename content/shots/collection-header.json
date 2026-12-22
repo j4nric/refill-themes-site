@@ -1,38 +1,38 @@
 {
  "block": "collection-header",
- "shop": "nordform",
+ "shop": "kessel-und-blatt",
  "template": "collection.json",
  "section": "main",
  "id": "collection-header",
  "de": {
   "desktop": {
    "file": "de/collection-header-desktop.webp",
-   "width": 1521,
-   "height": 413,
-   "bytes": 15704,
+   "width": 1360,
+   "height": 310,
+   "bytes": 12970,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/collection-header-desktop-800.webp",
    "width": 800,
-   "height": 217,
-   "bytes": 7640,
+   "height": 182,
+   "bytes": 7082,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/collection-header.webp",
    "width": 640,
-   "height": 174,
-   "bytes": 5956,
+   "height": 146,
+   "bytes": 5504,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/collection-header-mobile.webp",
-   "width": 748,
-   "height": 852,
-   "bytes": 19088,
+   "width": 732,
+   "height": 378,
+   "bytes": 15738,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/collection-header-desktop.webp",
-   "width": 1521,
-   "height": 413,
-   "bytes": 13196,
+   "width": 1360,
+   "height": 270,
+   "bytes": 11958,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/collection-header-desktop-800.webp",
    "width": 800,
-   "height": 217,
-   "bytes": 6424,
+   "height": 159,
+   "bytes": 6194,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/collection-header.webp",
    "width": 640,
-   "height": 174,
-   "bytes": 5060,
+   "height": 127,
+   "bytes": 4904,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/collection-header-mobile.webp",
-   "width": 748,
-   "height": 794,
-   "bytes": 16492,
+   "width": 732,
+   "height": 378,
+   "bytes": 14664,
    "quality": 80,
    "how": "block"
   }

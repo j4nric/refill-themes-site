@@ -1,51 +1,38 @@
 {
  "block": "product-finder",
- "shop": "nordform",
+ "shop": "kessel-und-blatt",
  "template": "index.json",
- "section": "finder",
+ "section": "teefinder",
  "id": "finder",
  "de": {
   "desktop": {
    "file": "de/product-finder-desktop.webp",
-   "width": 1521,
-   "height": 581,
-   "bytes": 20176,
+   "width": 1360,
+   "height": 1250,
+   "bytes": 97550,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/product-finder-desktop-800.webp",
    "width": 800,
-   "height": 306,
-   "bytes": 9060,
+   "height": 625,
+   "bytes": 39482,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-finder.webp",
    "width": 640,
-   "height": 244,
-   "bytes": 6448,
+   "height": 480,
+   "bytes": 27200,
    "quality": 80
   },
-  "markers": [
-   {
-    "setting": "label",
-    "x": 2,
-    "y": 90.3,
-    "box": [
-     0.7,
-     87.3,
-     8.3,
-     10.9
-    ],
-    "n": 1
-   }
-  ],
+  "markers": [],
   "mobile": {
    "file": "de/product-finder-mobile.webp",
-   "width": 748,
-   "height": 1452,
-   "bytes": 29334,
+   "width": 732,
+   "height": 1534,
+   "bytes": 75392,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/product-finder-desktop.webp",
-   "width": 1521,
-   "height": 581,
-   "bytes": 19638,
+   "width": 1360,
+   "height": 1250,
+   "bytes": 98238,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/product-finder-desktop-800.webp",
    "width": 800,
-   "height": 306,
-   "bytes": 8908,
+   "height": 625,
+   "bytes": 38132,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-finder.webp",
    "width": 640,
-   "height": 244,
-   "bytes": 6392,
+   "height": 480,
+   "bytes": 26032,
    "quality": 80
   },
-  "markers": [
-   {
-    "setting": "label",
-    "x": 2,
-    "y": 90.4,
-    "box": [
-     0.7,
-     87.4,
-     7.1,
-     10.9
-    ],
-    "n": 1
-   }
-  ],
+  "markers": [],
   "mobile": {
    "file": "en/product-finder-mobile.webp",
-   "width": 748,
-   "height": 1452,
-   "bytes": 28888,
+   "width": 732,
+   "height": 1532,
+   "bytes": 71496,
    "quality": 80,
    "how": "block"
   }

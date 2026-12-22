@@ -2,50 +2,50 @@
  "block": "button",
  "shop": "nordform",
  "template": "index.json",
- "section": "hero",
- "id": "hero-button-1",
+ "section": "bestseller",
+ "id": "bestseller-link",
  "de": {
   "desktop": {
    "file": "de/button-desktop.webp",
-   "width": 771,
+   "width": 1441,
    "height": 575,
-   "bytes": 22048,
+   "bytes": 28432,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/button-desktop-800.webp",
-   "width": 771,
-   "height": 575,
-   "bytes": 22048,
+   "width": 800,
+   "height": 319,
+   "bytes": 14020,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/button.webp",
    "width": 640,
-   "height": 477,
-   "bytes": 17780,
+   "height": 255,
+   "bytes": 10818,
    "quality": 80
   },
   "markers": [
    {
     "setting": "label",
-    "x": 3.9,
-    "y": 65.9,
+    "x": 85.6,
+    "y": 40.3,
     "box": [
-     6.5,
-     62.8,
-     31.7,
-     11
+     87,
+     37.2,
+     12.3,
+     11.6
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/button-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 28196,
+   "bytes": 26952,
    "quality": 80,
    "how": "context"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/button-desktop.webp",
-   "width": 771,
+   "width": 1441,
    "height": 575,
-   "bytes": 22150,
+   "bytes": 28208,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/button-desktop-800.webp",
-   "width": 771,
-   "height": 575,
-   "bytes": 22150,
+   "width": 800,
+   "height": 319,
+   "bytes": 13964,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/button.webp",
    "width": 640,
-   "height": 477,
-   "bytes": 18708,
+   "height": 255,
+   "bytes": 10496,
    "quality": 80
   },
   "markers": [
    {
     "setting": "label",
-    "x": 3.9,
-    "y": 65.8,
+    "x": 86.7,
+    "y": 40.2,
     "box": [
-     6.5,
-     62.8,
-     26.9,
-     11
+     88.1,
+     37.2,
+     11.2,
+     11.6
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/button-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 31634,
+   "bytes": 26570,
    "quality": 80,
    "how": "context"
   }

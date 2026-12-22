@@ -1,123 +1,123 @@
 {
  "block": "quote",
- "shop": "nordform",
+ "shop": "kessel-und-blatt",
  "template": "index.json",
- "section": "principles",
- "id": "q-1",
+ "section": "quote",
+ "id": "quote",
  "de": {
   "desktop": {
    "file": "de/quote-desktop.webp",
-   "width": 1521,
-   "height": 378,
-   "bytes": 27548,
+   "width": 1360,
+   "height": 223,
+   "bytes": 13726,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "de/quote-desktop-800.webp",
    "width": 800,
-   "height": 199,
-   "bytes": 12382,
+   "height": 131,
+   "bytes": 8004,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/quote.webp",
    "width": 640,
-   "height": 159,
-   "bytes": 9112,
+   "height": 105,
+   "bytes": 6890,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 3.5,
-    "y": 48.6,
+    "x": 2.3,
+    "y": 12.4,
     "box": [
-     2.2,
-     44,
-     30,
-     14.4
+     0.8,
+     4.5,
+     98.5,
+     75.7
     ],
     "n": 1
    },
    {
     "setting": "author",
-    "x": 3.5,
-    "y": 64.7,
+    "x": 2.3,
+    "y": 91.2,
     "box": [
-     2.2,
-     62.3,
-     30,
-     4.8
+     0.8,
+     87,
+     98.5,
+     8.5
     ],
     "n": 2
    }
   ],
   "mobile": {
    "file": "de/quote-mobile.webp",
-   "width": 748,
-   "height": 636,
-   "bytes": 21872,
+   "width": 732,
+   "height": 478,
+   "bytes": 16498,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  },
  "en": {
   "desktop": {
    "file": "en/quote-desktop.webp",
-   "width": 1521,
-   "height": 378,
-   "bytes": 25354,
+   "width": 1360,
+   "height": 223,
+   "bytes": 13546,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "en/quote-desktop-800.webp",
    "width": 800,
-   "height": 199,
-   "bytes": 11378,
+   "height": 131,
+   "bytes": 7898,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/quote.webp",
    "width": 640,
-   "height": 159,
-   "bytes": 8162,
+   "height": 105,
+   "bytes": 6036,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 3.5,
-    "y": 48.6,
+    "x": 2.3,
+    "y": 12.7,
     "box": [
-     2.2,
-     44,
-     30,
-     14.4
+     0.8,
+     4.8,
+     98.5,
+     75.7
     ],
     "n": 1
    },
    {
     "setting": "author",
-    "x": 3.5,
-    "y": 64.7,
+    "x": 2.3,
+    "y": 91.5,
     "box": [
-     2.2,
-     62.3,
-     30,
-     4.8
+     0.8,
+     87.3,
+     98.5,
+     8.5
     ],
     "n": 2
    }
   ],
   "mobile": {
    "file": "en/quote-mobile.webp",
-   "width": 748,
-   "height": 582,
-   "bytes": 17412,
+   "width": 732,
+   "height": 380,
+   "bytes": 15280,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  }
 }

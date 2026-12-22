@@ -11,7 +11,7 @@
    "domain": "refill-theme-mortar-yet9zi14.myshopify.com"
   },
   "ostra": {
-   "name": "OSTRA",
+   "name": "Milde",
    "preset": "pumice",
    "domain": "refill-theme-pumice-it3mghum.myshopify.com"
   }
@@ -22,7 +22,8 @@
    "404.json": "/pages/gibt-es-nicht",
    "article.json": "/blogs/news/magnesium-formen",
    "collection.json": "/collections/nahrungsergaenzung",
-   "password.json": "/password"
+   "password.json": "/password",
+   "metaobject/ingredient.json": "/pages/inhaltsstoffe/magnesium"
   },
   "kessel-und-blatt": {
    "product.json": "/products/darjeeling-ff",
@@ -48,18 +49,18 @@
    "scope": "block"
   },
   "text": {
-   "shop": "kessel-und-blatt",
+   "shop": "nordform",
    "template": "index.json",
-   "section": "erntebrief",
-   "block": "brief-text",
+   "section": "quick-order",
+   "block": "quick-order-text",
    "scope": "section",
    "highlight": true
   },
   "icon-with-text": {
-   "shop": "ostra",
-   "template": "index.json",
-   "section": "cycle",
-   "block": "c-1",
+   "shop": "nordform",
+   "template": "page.abo.json",
+   "section": "steps",
+   "block": "s-1",
    "scope": "section",
    "highlight": true
   },
@@ -117,6 +118,13 @@
     "/products/magnesium-bisglycinat",
     "/products/kreatin-monohydrat"
    ]
+  },
+  "search-header": {
+   "shop": "nordform",
+   "template": "search.json",
+   "section": "main",
+   "block": "search-header",
+   "scope": "block"
   }
  },
  "prefer": [
@@ -557,6 +565,9 @@
      "sel": ".prose"
     }
    ]
+  },
+  "window": {
+   "unavailable": "nodemo_section"
   }
  }
 }

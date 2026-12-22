@@ -1,51 +1,51 @@
 {
  "block": "countdown",
- "shop": "nordform",
+ "shop": "kessel-und-blatt",
  "template": "index.json",
- "section": "abo-woche",
- "id": "abo-woche-countdown",
+ "section": "tee-des-monats",
+ "id": "monat-countdown",
  "de": {
   "desktop": {
    "file": "de/countdown-desktop.webp",
-   "width": 1600,
-   "height": 334,
-   "bytes": 26580,
+   "width": 1360,
+   "height": 575,
+   "bytes": 33022,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/countdown-desktop-800.webp",
    "width": 800,
-   "height": 167,
-   "bytes": 10644,
+   "height": 338,
+   "bytes": 18694,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/countdown.webp",
    "width": 640,
-   "height": 134,
-   "bytes": 7330,
+   "height": 271,
+   "bytes": 14156,
    "quality": 80
   },
   "markers": [
    {
     "setting": "expired_text",
-    "x": 33.4,
-    "y": 37.5,
+    "x": 50,
+    "y": 82.5,
     "box": [
-     34.6,
-     34.8,
-     29.6,
-     5.4
+     51.5,
+     80.9,
+     47.8,
+     3.3
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/countdown-mobile.webp",
-   "width": 748,
-   "height": 720,
-   "bytes": 38958,
+   "width": 732,
+   "height": 920,
+   "bytes": 42086,
    "quality": 80,
    "how": "context"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/countdown-desktop.webp",
-   "width": 1600,
-   "height": 334,
-   "bytes": 28980,
+   "width": 1360,
+   "height": 516,
+   "bytes": 31540,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/countdown-desktop-800.webp",
    "width": 800,
-   "height": 167,
-   "bytes": 11732,
+   "height": 304,
+   "bytes": 16688,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/countdown.webp",
    "width": 640,
-   "height": 134,
-   "bytes": 8072,
+   "height": 243,
+   "bytes": 12754,
    "quality": 80
   },
   "markers": [
    {
     "setting": "expired_text",
-    "x": 33.4,
-    "y": 37.5,
+    "x": 50,
+    "y": 80.4,
     "box": [
-     34.6,
-     34.8,
-     29.6,
-     5.4
+     51.5,
+     78.6,
+     47.8,
+     3.7
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/countdown-mobile.webp",
-   "width": 748,
-   "height": 768,
-   "bytes": 43344,
+   "width": 732,
+   "height": 840,
+   "bytes": 38110,
    "quality": 80,
    "how": "context"
   }

@@ -1,0 +1,45 @@
+{
+ "block": "ingredient-products",
+ "shop": "nordform",
+ "template": "metaobject/ingredient.json",
+ "section": "products",
+ "id": "products",
+ "de": {
+  "desktop": {
+   "file": "de/ingredient-products-desktop.webp",
+   "width": 1441,
+   "height": 755,
+   "bytes": 28812,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/ingredient-products-desktop-800.webp",
+   "width": 800,
+   "height": 419,
+   "bytes": 13150,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/ingredient-products.webp",
+   "width": 640,
+   "height": 335,
+   "bytes": 10118,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 3.8,
+    "box": [
+     0.7,
+     1.5,
+     98.6,
+     5.7
+    ],
+    "n": 1
+   }
+  ]
+ }
+}

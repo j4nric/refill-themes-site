@@ -19,12 +19,13 @@
   "product.multipack.json": "/products/kreatin-monohydrat",
   "product.subscription.json": "/products/vitamin-d3-k2-tropfen",
   "search.json": "/search?q=a",
-  "404.json": "/pages/gibt-es-nicht"
+  "404.json": "/pages/gibt-es-nicht",
+  "page.quick-order.json": "/pages/schnellbestellung"
  },
  "kessel-und-blatt": {
   "blog.json": "/blogs/news",
   "cart.json": "/cart",
-  "collection.featured.json": "/collections/neu",
+  "collection.featured.json": "/collections/sets-geschenke",
   "index.json": "/",
   "list-collections.json": "/collections",
   "page.about.json": "/pages/about",
@@ -33,7 +34,7 @@
   "page.herkunft.json": "/pages/herkunft",
   "page.ingredients.json": "/pages/lexikon",
   "page.json": "/pages/versand",
-  "page.landing.json": "/pages/adventskalender",
+  "page.landing.json": "/pages/probierbox",
   "page.standorte.json": "/pages/standorte",
   "page.termine.json": "/pages/termine",
   "page.zubereitung.json": "/pages/zubereitung",
@@ -44,12 +45,15 @@
   "product.subscription.json": "/products/sencha-kagoshima",
   "search.json": "/search?q=a",
   "page.faq.json": "/pages/faq",
-  "404.json": "/pages/gibt-es-nicht"
+  "404.json": "/pages/gibt-es-nicht",
+  "page.abo.json": "/pages/abo",
+  "product.refill.json": "/products/nelken",
+  "collection.json": "/collections/alle-tees"
  },
  "ostra": {
   "blog.json": "/blogs/news",
   "cart.json": "/cart",
-  "collection.featured.json": "/collections/neu",
+  "collection.featured.json": "/collections/nachfuellbeutel",
   "index.json": "/",
   "list-collections.json": "/collections",
   "page.about.json": "/pages/about",
@@ -68,6 +72,7 @@
   "product.multipack.json": "/products/shampoo-brennnessel",
   "product.subscription.json": "/products/fluessigseife-rosmarin",
   "search.json": "/search?q=a",
-  "404.json": "/pages/gibt-es-nicht"
+  "404.json": "/pages/gibt-es-nicht",
+  "collection.json": "/collections/neu"
  }
 }

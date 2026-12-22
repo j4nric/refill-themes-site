@@ -2,50 +2,50 @@
  "block": "badge",
  "shop": "nordform",
  "template": "index.json",
- "section": "abo-woche",
- "id": "abo-woche-badge",
+ "section": "bundle",
+ "id": "bundle-badge",
  "de": {
   "desktop": {
    "file": "de/badge-desktop.webp",
-   "width": 1600,
-   "height": 334,
-   "bytes": 26670,
+   "width": 701,
+   "height": 575,
+   "bytes": 22666,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/badge-desktop-800.webp",
-   "width": 800,
-   "height": 167,
-   "bytes": 10652,
+   "width": 701,
+   "height": 575,
+   "bytes": 22666,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/badge.webp",
    "width": 640,
-   "height": 134,
-   "bytes": 7304,
+   "height": 480,
+   "bytes": 19158,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 2,
-    "y": 20.6,
+    "x": 4.3,
+    "y": 95.2,
     "box": [
-     2.5,
-     15.3,
-     7,
-     10.7
+     1.4,
+     92.2,
+     31.5,
+     6.2
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/badge-mobile.webp",
-   "width": 748,
-   "height": 720,
-   "bytes": 38958,
+   "width": 732,
+   "height": 908,
+   "bytes": 32562,
    "quality": 80,
    "how": "context"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/badge-desktop.webp",
-   "width": 1600,
-   "height": 334,
-   "bytes": 28986,
+   "width": 701,
+   "height": 574,
+   "bytes": 24002,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/badge-desktop-800.webp",
-   "width": 800,
-   "height": 167,
-   "bytes": 11728,
+   "width": 701,
+   "height": 574,
+   "bytes": 24002,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/badge.webp",
    "width": 640,
-   "height": 134,
-   "bytes": 8070,
+   "height": 480,
+   "bytes": 20090,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 2,
-    "y": 20.6,
+    "x": 4.3,
+    "y": 95,
     "box": [
-     2.5,
-     15.3,
-     11.9,
-     10.7
+     1.4,
+     91.9,
+     31.5,
+     6.2
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/badge-mobile.webp",
-   "width": 748,
-   "height": 768,
-   "bytes": 43344,
+   "width": 732,
+   "height": 796,
+   "bytes": 32620,
    "quality": 80,
    "how": "context"
   }

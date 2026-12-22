@@ -1,38 +1,38 @@
 {
  "block": "spacer",
- "shop": "ostra",
+ "shop": "kessel-und-blatt",
  "template": "index.json",
- "section": "hero",
- "id": "hero-spacer",
+ "section": "journal",
+ "id": "journal-gap",
  "de": {
   "desktop": {
    "file": "de/spacer-desktop.webp",
-   "width": 1440,
+   "width": 1360,
    "height": 575,
-   "bytes": 55892,
+   "bytes": 48912,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/spacer-desktop-800.webp",
    "width": 800,
-   "height": 319,
-   "bytes": 27766,
+   "height": 338,
+   "bytes": 25710,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/spacer.webp",
    "width": 640,
-   "height": 256,
-   "bytes": 21108,
+   "height": 271,
+   "bytes": 18384,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/spacer-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 33926,
+   "bytes": 38078,
    "quality": 80,
    "how": "context"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/spacer-desktop.webp",
-   "width": 1440,
+   "width": 1360,
    "height": 575,
-   "bytes": 55590,
+   "bytes": 47480,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/spacer-desktop-800.webp",
    "width": 800,
-   "height": 319,
-   "bytes": 26762,
+   "height": 338,
+   "bytes": 24258,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/spacer.webp",
    "width": 640,
-   "height": 256,
-   "bytes": 20734,
+   "height": 271,
+   "bytes": 17560,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/spacer-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 35904,
+   "bytes": 38696,
    "quality": 80,
    "how": "context"
   }

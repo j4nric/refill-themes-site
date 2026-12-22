@@ -87,7 +87,8 @@ function loadTemplates(theme) {
   for (const shop of Object.keys(CONFIG.shops)) {
     const dir = path.join(theme, 'demo', CONFIG.shops[shop].preset, 'files', 'templates');
     out[shop] = {};
-    for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) out[shop][f] = loadJson(path.join(dir, f));
+    // auch metaobject/*.json (Lexikon-Seite „Inhaltsstoff“)
+    for (const f of fs.readdirSync(dir, { recursive: true }).map(String).filter((f) => f.endsWith('.json'))) out[shop][f] = loadJson(path.join(dir, f));
   }
   return out;
 }
