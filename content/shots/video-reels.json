@@ -9,7 +9,7 @@
    "file": "de/video-reels-desktop.webp",
    "width": 1360,
    "height": 1024,
-   "bytes": 48746,
+   "bytes": 50182,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/video-reels-desktop-800.webp",
    "width": 800,
    "height": 602,
-   "bytes": 25122,
+   "bytes": 25898,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/video-reels.webp",
    "width": 640,
    "height": 480,
-   "bytes": 18234,
+   "bytes": 18640,
    "quality": 80
   },
   "markers": [
@@ -45,7 +45,7 @@
    "file": "de/video-reels-mobile.webp",
    "width": 732,
    "height": 1784,
-   "bytes": 25286,
+   "bytes": 25896,
    "quality": 80,
    "how": "block"
   }

@@ -9,7 +9,7 @@
    "file": "de/carousel-desktop.webp",
    "width": 1360,
    "height": 301,
-   "bytes": 27230,
+   "bytes": 28114,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/carousel-desktop-800.webp",
    "width": 800,
    "height": 177,
-   "bytes": 15026,
+   "bytes": 15582,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/carousel.webp",
    "width": 640,
    "height": 142,
-   "bytes": 11394,
+   "bytes": 11756,
    "quality": 80
   },
   "markers": [
@@ -45,7 +45,7 @@
    "file": "de/carousel-mobile.webp",
    "width": 732,
    "height": 490,
-   "bytes": 18120,
+   "bytes": 20182,
    "quality": 80,
    "how": "block"
   }
