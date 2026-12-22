@@ -1491,7 +1491,7 @@ def page_support(lang: str) -> str:
 <h2 id="what-to-include">What to include in your request</h2>
 <ul>
   <li><strong>Store URL</strong> – your <code>…myshopify.com</code> address (not only your own domain).</li>
-  <li><strong>Theme and version</strong> – for example <span class="data">Refill 0.9.0</span>. Changes per version are listed in the <a href="{changelog}">changelog</a>.</li>
+  <li><strong>Theme and version</strong> – for example <span class="data">Refill 1.0.0</span>. Changes per version are listed in the <a href="{changelog}">changelog</a>.</li>
   <li><strong>Description</strong> – what you expected and what happened instead, with a link to the page concerned. If it only happens on phones or in one browser, please say so.</li>
   <li><strong>Screenshots</strong> or a short screen recording, ideally with the theme editor open on the block or section concerned.</li>
 </ul>
@@ -1513,7 +1513,7 @@ def page_support(lang: str) -> str:
 <h2 id="was-in-die-anfrage-gehoert">Was in Ihre Anfrage gehört</h2>
 <ul>
   <li><strong>Shop-URL</strong> – Ihre Adresse <code>…myshopify.com</code> (nicht nur die eigene Domain).</li>
-  <li><strong>Theme und Version</strong> – zum Beispiel <span class="data">Refill 0.9.0</span>. Was sich je Version geändert hat, steht im <a href="{changelog}">Änderungsprotokoll</a>.</li>
+  <li><strong>Theme und Version</strong> – zum Beispiel <span class="data">Refill 1.0.0</span>. Was sich je Version geändert hat, steht im <a href="{changelog}">Änderungsprotokoll</a>.</li>
   <li><strong>Beschreibung</strong> – was Sie erwartet haben und was stattdessen passiert ist, mit Link auf die betroffene Seite. Wenn es nur am Handy oder in einem Browser auftritt, schreiben Sie das bitte dazu.</li>
   <li><strong>Screenshots</strong> oder eine kurze Bildschirmaufnahme, am besten mit geöffnetem Theme-Editor beim betroffenen Block oder Abschnitt.</li>
 </ul>
