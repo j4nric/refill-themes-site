@@ -2,33 +2,12 @@
  "slug": "recently-viewed",
  "kind": "block",
  "source": "blocks/recently-viewed.liquid",
- "source_sha1": "ed22fec80760",
+ "source_sha1": "ac3dbda288d9",
  "accepts_blocks": false,
  "en": {
   "name": "Recently viewed",
   "category": "Products and collections",
   "settings": [
-   {
-    "type": "checkbox",
-    "id": "show_reach",
-    "label": "Show supply bar",
-    "info": "How long a pack lasts, as a number and a short bar (full from 100 days). Needs servings in the product data.",
-    "default": true,
-    "visible_if": [
-     {
-      "setting": null,
-      "label": "Metafield: servings per pack",
-      "op": "filled"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "editor_preview",
-    "label": "Show with sample data in the editor",
-    "info": "For styling in the theme editor only. The store never shows sample data.",
-    "default": false
-   },
    {
     "type": "paragraph",
     "content": "Shows the products a visitor viewed last (stored in their browser only)."
@@ -50,53 +29,40 @@
     "step": 1
    },
    {
-    "type": "checkbox",
-    "id": "show_profile",
-    "label": "Show profile scales (e.g. scent, texture)",
-    "info": "Only when “Show profile scales on product cards” is on in theme settings.",
-    "default": true,
-    "visible_if": [
+    "type": "select",
+    "id": "mobile_layout",
+    "label": "Layout on phones",
+    "info": "“Grid” (default): on phones the cards stay in the grid, with “Columns on small screens”. “Swipe row”: below a window width of 750 px all cards sit in one row you swipe sideways; each card snaps at its start and the next one peeks in. This saves height on home pages with several product rows. The cards are wider than in the two-column grid; there are no arrows and no counter, and the row works without JavaScript. From 750 px up it is always the grid. “Columns on small screens” is hidden with “Swipe row”. The setting is available in “Products from collection”, “Product recommendations” and “Recently viewed”.",
+    "default": "grid",
+    "options": [
      {
-      "setting": null,
-      "label": "Show profile scales on product cards",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
+      "value": "grid",
+      "label": "Grid"
+     },
      {
-      "setting": null,
-      "label": "Show profile scales on product cards",
-      "op": "on"
+      "value": "scroll",
+      "label": "Swipe row"
      }
     ]
    },
    {
-    "type": "checkbox",
-    "id": "show_unit_price",
-    "label": "Show unit price",
-    "info": "Price per unit of measure, e.g. €16.86/100 g. Usually required in the EU for goods sold by weight, volume or length: only turn off if it isn’t needed here.",
-    "default": true
-   },
-   {
-    "type": "checkbox",
-    "id": "show_compare",
-    "label": "Show “Compare” checkbox",
-    "info": "Only when the “Compare” checkbox is on in theme settings (product cards).",
-    "default": true,
-    "visible_if": [
+    "type": "select",
+    "id": "card_detail",
+    "label": "Card detail",
+    "info": "“As in theme settings” shows what is turned on under theme settings › Product data. “Minimal” also hides the supply bar, price per day and variant selection. The unit price stays visible at every level (legally required).",
+    "default": "theme",
+    "options": [
      {
-      "setting": null,
-      "label": "“Compare” checkbox on product cards",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
+      "value": "theme",
+      "label": "As in theme settings"
+     },
      {
-      "setting": null,
-      "label": "“Compare” checkbox on product cards",
-      "op": "on"
+      "value": "compact",
+      "label": "Compact (no profile scales or “Compare”)"
+     },
+     {
+      "value": "minimal",
+      "label": "Minimal (image, title and price only)"
      }
     ]
    },
@@ -111,8 +77,22 @@
       "setting": null,
       "label": "Choose variants on the card",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Card detail",
+      "op": "is_not",
+      "value": "Minimal (image, title and price only)"
      }
     ]
+   },
+   {
+    "type": "checkbox",
+    "id": "editor_preview",
+    "label": "Show with sample data in the editor",
+    "info": "For styling in the theme editor only. The store never shows sample data.",
+    "default": false
    }
   ]
  },
@@ -120,27 +100,6 @@
   "name": "Zuletzt angesehen",
   "category": "Produkte & Kollektionen",
   "settings": [
-   {
-    "type": "checkbox",
-    "id": "show_reach",
-    "label": "Reichweiten-Strich zeigen",
-    "info": "Wie lange eine Packung reicht, als Zahl und kurzer Balken (voll ab 100 Tagen). Braucht Portionen in den Produktdaten.",
-    "default": true,
-    "visible_if": [
-     {
-      "setting": null,
-      "label": "Metafeld: Portionen pro Packung",
-      "op": "filled"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "editor_preview",
-    "label": "Im Editor mit Beispieldaten zeigen",
-    "info": "Nur zum Gestalten im Theme-Editor. Im Shop erscheinen nie Beispieldaten.",
-    "default": false
-   },
    {
     "type": "paragraph",
     "content": "Zeigt die Produkte, die ein Besucher zuletzt angesehen hat (nur in seinem Browser gespeichert)."
@@ -162,53 +121,40 @@
     "step": 1
    },
    {
-    "type": "checkbox",
-    "id": "show_profile",
-    "label": "Profil-Skalen zeigen (z. B. Duft, Textur)",
-    "info": "Nur wenn „Profil-Skalen in Produktkarten zeigen“ in den Theme-Einstellungen aktiv ist.",
-    "default": true,
-    "visible_if": [
+    "type": "select",
+    "id": "mobile_layout",
+    "label": "Darstellung am Handy",
+    "info": "„Raster“ (Standard): Die Karten stehen auch am Handy im Raster, mit „Spalten auf kleinen Bildschirmen“. „Wischreihe“: Unter 750 px Fensterbreite stehen alle Karten in einer Zeile zum seitlichen Wischen; jede Karte rastet am Anfang ein, die nächste ist angeschnitten. Das spart Höhe auf Startseiten mit mehreren Produktreihen. Die Karten sind dabei breiter als im zweispaltigen Raster; es gibt keine Pfeile und keinen Zähler, und die Reihe funktioniert ohne JavaScript. Ab 750 px gilt immer das Raster. „Spalten auf kleinen Bildschirmen“ ist bei „Wischreihe“ ausgeblendet. Die Einstellung gibt es in „Produkte aus Kollektion“, „Produktempfehlungen“ und „Zuletzt angesehen“.",
+    "default": "grid",
+    "options": [
      {
-      "setting": null,
-      "label": "Profil-Skalen in Produktkarten zeigen",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
+      "value": "grid",
+      "label": "Raster"
+     },
      {
-      "setting": null,
-      "label": "Profil-Skalen in Produktkarten zeigen",
-      "op": "on"
+      "value": "scroll",
+      "label": "Wischreihe"
      }
     ]
    },
    {
-    "type": "checkbox",
-    "id": "show_unit_price",
-    "label": "Grundpreis zeigen",
-    "info": "Preis je Mengeneinheit, z. B. 16,86 €/100 g. In der EU für Waren nach Gewicht, Volumen oder Länge meist Pflicht: nur abschalten, wenn er hier nicht nötig ist.",
-    "default": true
-   },
-   {
-    "type": "checkbox",
-    "id": "show_compare",
-    "label": "Häkchen „Vergleichen“ zeigen",
-    "info": "Nur wenn das Häkchen „Vergleichen“ in den Theme-Einstellungen (Produktkarten) aktiv ist.",
-    "default": true,
-    "visible_if": [
+    "type": "select",
+    "id": "card_detail",
+    "label": "Karten-Detail",
+    "info": "„Wie Theme-Einstellungen“ zeigt, was unter Theme-Einstellungen › Produktdaten an ist. „Minimal“ blendet auch Reichweiten-Strich, Preis pro Tag und Variantenwahl aus. Der Grundpreis bleibt in jeder Stufe sichtbar (Pflichtangabe).",
+    "default": "theme",
+    "options": [
      {
-      "setting": null,
-      "label": "Häkchen „Vergleichen“ auf Produktkarten",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
+      "value": "theme",
+      "label": "Wie Theme-Einstellungen"
+     },
      {
-      "setting": null,
-      "label": "Häkchen „Vergleichen“ auf Produktkarten",
-      "op": "on"
+      "value": "compact",
+      "label": "Kompakt (ohne Profil-Skalen und „Vergleichen“)"
+     },
+     {
+      "value": "minimal",
+      "label": "Minimal (nur Bild, Titel, Preis)"
      }
     ]
    },
@@ -223,8 +169,22 @@
       "setting": null,
       "label": "Varianten auf der Karte wählen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Karten-Detail",
+      "op": "is_not",
+      "value": "Minimal (nur Bild, Titel, Preis)"
      }
     ]
+   },
+   {
+    "type": "checkbox",
+    "id": "editor_preview",
+    "label": "Im Editor mit Beispieldaten zeigen",
+    "info": "Nur zum Gestalten im Theme-Editor. Im Shop erscheinen nie Beispieldaten.",
+    "default": false
    }
   ]
  }

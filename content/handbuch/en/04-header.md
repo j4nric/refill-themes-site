@@ -4,7 +4,7 @@ The header is the **“Header”** section with three blocks: **“Logo”**, **
 
 | Part | Where to set it |
 |---|---|
-| Color scheme, line, scroll behavior, panel animation | “Header” section |
+| Color scheme, line, layout of logo and menu, scroll behavior, panel animation | “Header” section |
 | Logo, logo when sticky | “Logo” block |
 | Main menu, mega menu, mobile menu, highlighted menu items | “Menu” block |
 | Search, account, country and language | “Search, account, cart” block |
@@ -28,12 +28,12 @@ Panel colors are set separately: **“Menu” block → “Menu panel color sche
 
 ## Logo and scroll behavior
 
-1. **“Logo” block**: **“Logo image”** and **“Size logo by”**. The default is **“Height (recommended)”**: the logo always has the same height – **“Logo height on desktop”** (default 32 px, from a window width of 990 px) and **“Logo height on mobile”** (default 28 px) – and its width follows the image’s aspect ratio. Wide wordmarks and square logo marks fit equally well. **“Width (previous)”** restores the former “Logo width” setting. Without an image, the store name appears as text; with “Height”, its font size follows the logo height.
+1. **“Logo” block**: **“Logo image”**, **“Logo height on desktop”** (default 32 px, from a window width of 990 px) and **“Logo height on mobile”** (default 28 px). The logo always has the same height and its width follows the image’s aspect ratio. Wide wordmarks and square logo marks fit equally well. Without an image, the store name appears as text; its font size follows the logo height.
 2. **“Header” section → “On scroll” → “Sticky header”**: “Scrolls with the page”, “Always visible” or “Show when scrolling up” (default).
-3. As soon as the header is sticky, three more settings appear: **“Background when sticky”**, **“Text color when sticky”** (empty = the color scheme's colors; a semi-transparent background blurs the content behind it) and **“Text and height when sticky”** (“Unchanged”, “Slightly smaller (90%)”, “Compact (80%)”).
-4. In the “Logo” block under **“On scroll”**: **“Logo height when sticky”** (default 28 px, desktop and mobile) and **“Separate logo when sticky”**, for example just your logo mark. Because height counts, a square mark no longer ends up larger than the wordmark. With “Size logo by: Width”, the previous “Logo size when sticky” in percent appears here instead.
+3. As soon as the header is sticky, more settings appear below: **“Background when sticky”**, **“Text when sticky”** and **“Text and height when sticky”** (“Unchanged”, “Slightly smaller (90%)”, “Compact (80%)”).
+4. In the “Logo” block under **“On scroll”**: **“Logo height when sticky”** (default 28 px, desktop and mobile) and **“Separate logo when sticky”**, for example just your logo mark. Because height counts, a square mark does not end up larger than the wordmark.
 
-The sticky colors **“Background when sticky”** and **“Text when sticky”** each offer “Scheme color”, the brand colors or “Custom color” (default; an empty color picker keeps the color scheme). For the text there is also **“Matching the background brand color (black/white)”**.
+The sticky colors **“Background when sticky”** and **“Text when sticky”** each offer “Scheme color”, the brand colors or “Custom color” (default). With “Custom color”, the color picker **“Custom background color”** or **“Custom text color”** appears (empty = the color scheme’s colors; a semi-transparent background blurs the content behind it). For the text there is also **“Matching the background brand color (black/white)”**; it only applies when the background is a brand color, otherwise the color scheme is used.
 
 **“Line below header”** turns the divider between header and page content on or off.
 
@@ -50,7 +50,7 @@ The sticky colors **“Background when sticky”** and **“Text when sticky”*
 | Setting | Effect |
 |---|---|
 | “Open submenus on hover” | Off: submenus open on click only. |
-| “Submenu style” | **“Automatic”** (default): submenus with a single level appear as a list like the dropdowns; the mega menu stays for submenus with a third level, with “Images on links” or with a featured column. **“Classic: mega menu”**: always the mega menu. **“List like dropdowns”**: always the list (a third level is indented below). The list is a card right below the menu item: rows with a fill on hover, the current page in bold with a check mark, “Show all” at the end. Arrow keys move through the rows. “Width”, “Columns” and the image settings apply to the mega menu only; the animation (“Header” section) applies to both. The mobile menu stays the same. |
+| “Submenu style” | **“Automatic”** (default): submenus with a single level appear as a list like the dropdowns; the mega menu stays for submenus with a third level, with “Images on links” or with a featured column. **“Classic: mega menu”**: always the mega menu. **“List like dropdowns”**: always the list (a third level is indented below). The list is a card right below the menu item: rows with a fill on hover, the current page in bold with a check mark, “Show all” at the end. Arrow keys move through the rows. “Width”, “Columns”, “Third level in the mega menu”, “Images on links”, “Image tiles for these menu items” and the feature apply to the mega menu only and are hidden with “List like dropdowns”; the animation (“Header” section) applies to both. The mobile menu stays the same. |
 | “Width” | “Full page” or “Fit content, below the menu item” (a narrower panel with a border right below the menu item; if it doesn't fit there, it ends at the right page margin and the columns get narrower if needed). |
 | “Columns” | “Automatic” or 2–5 columns. |
 | “Third level in the mega menu” | “Always visible” (default) or “Expand on hover”: third-level links appear below their second-level link when the mouse points at it or it is reached with the Tab key; a small arrow next to the title marks them. On touch devices they stay visible. |
@@ -63,17 +63,18 @@ The sticky colors **“Background when sticky”** and **“Text when sticky”*
 
 ### Feature in submenu
 
-A dedicated column in the mega menu for a promotion. “Menu” block → **“Feature in submenu”**:
+A dedicated column in the mega menu for a promotion. A **“Submenu feature”** block sets the content: in the “Menu” block, **“Add block”** → “Submenu feature”.
 
-1. Choose the **“Content”**: “Product”, “Collection” or “Image with link”.
-2. Depending on that choice, pick a **“Product”** or **“Collection”** (image, title and product count come from the collection), or enter **“Image”**, **“Heading”** and **“Link”** for “Image with link”.
-3. Optional **“Eyebrow text”**, for example “New in”. Eyebrow text, “Position” and “Only for these menu items” appear once a product, collection, image or heading is set.
-4. **“Position”**: “Right (end)” or “Left (start)”.
-5. **“Only for these menu items”**: titles or handles of top-level items, separated by commas (for example `Tea, Coffee`). Empty: every item with a submenu.
+1. **“Menu item”**: title or handle of the top-level item whose submenu shows the column, for example `Tea`. Empty: the block applies to all submenus without their own feature.
+2. Choose the **“Content”**: “Product”, “Collection” or “Image with link”.
+3. Depending on that choice, pick a **“Product”** or **“Collection”** (image, title and product count come from the collection), or enter **“Image”**, **“Heading”** and **“Link”** for “Image with link”.
+4. Optional **“Eyebrow text”**, for example “New in”.
 
 The product and collection pickers always stay visible (Shopify can't hide resource pickers); only the one that matches the selected “Content” is used.
 
-**A different feature per menu item:** add up to eight **“Submenu feature”** blocks inside the “Menu” block, each with its own content and menu items. The settings above apply to submenus without their own block.
+**A different feature per menu item:** add one block per menu item; up to eight menu items can have a feature. The first matching block is used for each menu item. A block without a “Menu item” fills all remaining submenus; if there are several such blocks, the first one is used and the editor shows a note.
+
+**Position:** in the “Menu” block, **“Feature in submenu”** now only holds **“Position”**: “Right (end)” or “Left (start)”. It applies to all features and only appears when “Submenu style” is not “List like dropdowns” – the list shows no feature.
 
 ### Highlighted menu items
 
@@ -87,7 +88,9 @@ Make individual items such as “Sale” or “New” stand out. “Menu” bloc
 
 ### Desktop appearance
 
-“Menu” block → **“Appearance (desktop)”**: **“Link style”** (“Text (accent color on hover)”, “Underline on hover”, “Filled (like buttons)”), **“Spacing between items”**, **“Font size”**, **“Uppercase”** and **“Show arrows for submenus”**. **“Font size”** “Medium” (default) is 16 px, “Large” 18 px; at 1,440 px window width “Large” fits about four items next to search, account, cart and country/language. When space gets tight (smaller windows, a wide logo, many actions), the items first move closer together and the text shrinks down to 14 px; only if that is not enough does the menu wrap to a second line. An item is never hyphenated.
+**Layout of logo and menu:** “Header” section → **“Layout”**: “Logo left, menu next to it” (default), “Logo left, menu centered” or “Menu left, logo centered”. The layout applies from a window width of 990 px; on phones the header stays the same. “Menu left, logo centered” leaves the menu only the half of the bar left of the logo: about 500 px at a 1,280 px window, about 370 px at 990 px. That fits about four short items; longer menus wrap to two lines and the header gets taller (measured with the Nordform demo menu: six items, four of them with submenus, need almost 600 px on one line and wrap to two lines at every width up to 1,600 px). For such menus, use “Logo left, menu centered”. The theme deliberately offers no split menu (left and right of the logo) and no “More” menu: search, account and cart already sit right of the logo, and a “More” menu would have to measure widths after the page loads – the header would jump. With “Logo left, menu centered”, the menu moves toward the logo when search, account and cart on the right need more room.
+
+“Menu” block → **“Appearance (desktop)”** (right below “Menu”): **“Link style”** (“Text (accent color on hover)”, “Underline on hover”, “Filled (like buttons)”), **“Spacing between items”**, **“Font size”**, **“Uppercase”** and **“Show arrows for submenus”**. **“Font size”** “Medium” (default) is 16 px, “Large” 18 px; at 1,440 px window width “Large” fits about four items next to search, account, cart and country/language. When space gets tight (smaller windows, a wide logo, many actions), the items first move closer together and the text shrinks down to 14 px; only if that is not enough does the menu wrap to a second line. An item is never hyphenated.
 
 ## Mobile menu
 

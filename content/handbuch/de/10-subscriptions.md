@@ -60,7 +60,7 @@ Die Vorlage `product.subscription` stellt die Kaufoptionen direkt unter den Prei
 
 - Produkte mit Abo-Plänen öffnen mit einem Abo-Plan statt mit dem Einmalkauf.
 - Links im Theme (Produktkarten, Suche, Empfehlungen) führen direkt zum ersten Plan, damit Preis und Auswahl von Anfang an übereinstimmen.
-- Wird die Produktseite ohne Plan aufgerufen (z. B. aus einer Suchmaschine), wählt das Theme den zur Reichweite passenden Plan, sonst den ersten.
+- Wird die Produktseite ohne Plan aufgerufen (z. B. aus einer Suchmaschine), wählt das Theme den zur Reichweite passenden Plan, sonst den ersten. Die Seite kommt so schon vom Server: Preis, Knopf und Kaufleiste zeigen gleich das Abo, ohne Nachladen – auch ohne JavaScript; dann landet das Abo im Warenkorb. Dasselbe gilt für den Block „Hervorgehobenes Produkt“.
 - Kunden können jederzeit „Einmalkauf“ wählen; diese Wahl bleibt erhalten.
 
 Wenn ein Produkt in der App als „nur im Abo erhältlich“ eingerichtet ist, ist der erste Plan immer gewählt.
@@ -140,7 +140,7 @@ Vergleicht Abo und Einzelkauf, hochgerechnet auf ein Jahr:
 - **Ersparnis:** die Differenz, als Ergebnis in einer Zelle in der Leitfarbe. Ohne Preisvorteil entfallen die drei Beträge.
 - **Weniger Verpackung** (optional): Gramm Verpackung, die eine Packung gegenüber dem Neukauf spart, × Packungen. Quelle: ein Zahlen-Metafeld (Einstellung **„Metafeld: gesparte Verpackung je Packung (g)“**, z. B. `custom.packaging_saved`; Varianten-Metafeld vor Produkt-Metafeld, so gilt der Wert nur für den Nachfüllbeutel) oder ein fester Wert.
 
-Einstellungen: **Überschrift** (leer: „Abo oder Einzelkauf?“), **Text**, **Verbrauch eingeben lassen**, **Verbrauch eingeben pro**, **Bezeichnung des Eingabefelds**, **Hinweis zur Schätzung anzeigen** („Schätzung … ohne Versandkosten. Packungen über die Abo-Lieferungen hinaus sind zum Einzelpreis gerechnet.“), dazu die Verpackungsangaben.
+Einstellungen: **Überschrift** (leer: „Abo oder Einzelkauf?“), **Text**, **Verbrauch eingeben lassen**, **Verbrauch eingeben pro** (erscheint nur damit), **Bezeichnung des Eingabefelds**, **Hinweis zur Schätzung anzeigen** („Schätzung … ohne Versandkosten. Packungen über die Abo-Lieferungen hinaus sind zum Einzelpreis gerechnet.“), dazu die Verpackungsangaben (die **Bezeichnung** erscheint, sobald eine Verpackungsangabe eingetragen ist).
 
 **Zusammenspiel:** Stehen beide Blöcke auf einer Seite, teilen sie den Verbrauch – eine Eingabe im Reichweitenrechner rechnet auch die Ersparnis neu. Schalten Sie dann im Ersparnisrechner **„Verbrauch eingeben lassen“** aus, damit es nur ein Eingabefeld gibt (so in den mitgelieferten Produktvorlagen).
 

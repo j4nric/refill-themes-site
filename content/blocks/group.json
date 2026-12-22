@@ -2,7 +2,7 @@
  "slug": "group",
  "kind": "block",
  "source": "blocks/group.liquid",
- "source_sha1": "abcf5d306e14",
+ "source_sha1": "2144e33d920f",
  "accepts_blocks": true,
  "en": {
   "name": "Group",
@@ -33,10 +33,17 @@
     ]
    },
    {
+    "type": "checkbox",
+    "id": "fill_width",
+    "label": "Use full width",
+    "info": "Side by side: first block at the start, last at the end, with the space spread between them (e.g. heading left, link right). Stacked: blocks take the full width.",
+    "default": false
+   },
+   {
     "type": "text_alignment",
     "id": "alignment",
     "label": "Horizontal alignment",
-    "info": "Aligns all blocks in the group. Blocks with “Use group alignment” turned off can differ.",
+    "info": "Aligns all blocks in the group. Blocks with their own alignment can differ.",
     "default": "left",
     "visible_if": [
      {
@@ -54,16 +61,44 @@
     ]
    },
    {
-    "type": "checkbox",
-    "id": "fill_width",
-    "label": "Use full width",
-    "info": "Side by side: first block at the start, last at the end, with the space spread between them (e.g. heading left, link right). Stacked: blocks take the full width.",
-    "default": false
+    "type": "select",
+    "id": "alignment_mobile",
+    "label": "Alignment on mobile",
+    "default": "inherit",
+    "options": [
+     {
+      "value": "inherit",
+      "label": "As on desktop"
+     },
+     {
+      "value": "left",
+      "label": "Left"
+     },
+     {
+      "value": "center",
+      "label": "Center"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "layout_direction",
+      "label": "Direction",
+      "op": "is_not",
+      "value": "Side by side"
+     },
+     "or",
+     {
+      "setting": "fill_width",
+      "label": "Use full width",
+      "op": "off"
+     }
+    ]
    },
    {
     "type": "select",
     "id": "vertical_alignment",
     "label": "Vertical alignment",
+    "info": "With “Stacked”, this only applies when the group sits directly inside “Columns”.",
     "default": "center",
     "options": [
      {
@@ -77,23 +112,6 @@
      {
       "value": "end",
       "label": "Bottom"
-     }
-    ],
-    "visible_if": [
-     {
-      "setting": "layout_direction",
-      "label": "Direction",
-      "op": "is",
-      "value": "Side by side"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "layout_direction",
-      "label": "Direction",
-      "op": "is",
-      "value": "Side by side"
      }
     ]
    },
@@ -189,6 +207,59 @@
       "op": "on"
      }
     ]
+   },
+   {
+    "type": "range",
+    "id": "background_opacity",
+    "label": "Background opacity",
+    "info": "Below 100 %, the section's background image or video shows through in the group's color. Check that text stays readable.",
+    "default": 100,
+    "min": 0,
+    "max": 100,
+    "step": 2,
+    "unit": "%",
+    "visible_if": [
+     {
+      "setting": "use_color_scheme",
+      "label": "Use own color scheme",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "use_color_scheme",
+      "label": "Use own color scheme",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "visibility",
+    "label": "Visibility",
+    "info": "The content is only hidden and still loads, including images set to load immediately. It stays visible in the theme editor, with a note.",
+    "default": "all",
+    "options": [
+     {
+      "value": "all",
+      "label": "Everywhere"
+     },
+     {
+      "value": "desktop",
+      "label": "Desktop and tablet only (750 px and up)"
+     },
+     {
+      "value": "mobile",
+      "label": "Mobile only (below 750 px)"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "accessible_name",
+    "label": "Name for screen readers",
+    "info": "Optional. Announces the group by this name, e.g. Morning routine."
    }
   ]
  },
@@ -221,10 +292,17 @@
     ]
    },
    {
+    "type": "checkbox",
+    "id": "fill_width",
+    "label": "Volle Breite nutzen",
+    "info": "Nebeneinander: erster Block am Anfang, letzter am Ende, der Abstand verteilt sich dazwischen (z. B. Überschrift links, Link rechts). Untereinander: Die Blöcke nehmen die ganze Breite ein.",
+    "default": false
+   },
+   {
     "type": "text_alignment",
     "id": "alignment",
     "label": "Horizontale Ausrichtung",
-    "info": "Richtet alle Blöcke der Gruppe aus. Blöcke, bei denen „Ausrichtung der Gruppe übernehmen“ aus ist, können abweichen.",
+    "info": "Richtet alle Blöcke der Gruppe aus. Blöcke mit eigener Ausrichtung können abweichen.",
     "default": "left",
     "visible_if": [
      {
@@ -242,16 +320,44 @@
     ]
    },
    {
-    "type": "checkbox",
-    "id": "fill_width",
-    "label": "Volle Breite nutzen",
-    "info": "Nebeneinander: erster Block am Anfang, letzter am Ende, der Abstand verteilt sich dazwischen (z. B. Überschrift links, Link rechts). Untereinander: Die Blöcke nehmen die ganze Breite ein.",
-    "default": false
+    "type": "select",
+    "id": "alignment_mobile",
+    "label": "Ausrichtung am Handy",
+    "default": "inherit",
+    "options": [
+     {
+      "value": "inherit",
+      "label": "Wie am Desktop"
+     },
+     {
+      "value": "left",
+      "label": "Links"
+     },
+     {
+      "value": "center",
+      "label": "Mitte"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "layout_direction",
+      "label": "Richtung",
+      "op": "is_not",
+      "value": "Nebeneinander"
+     },
+     "or",
+     {
+      "setting": "fill_width",
+      "label": "Volle Breite nutzen",
+      "op": "off"
+     }
+    ]
    },
    {
     "type": "select",
     "id": "vertical_alignment",
     "label": "Vertikale Ausrichtung",
+    "info": "Bei „Untereinander“ wirkt sie nur, wenn die Gruppe direkt in „Spalten“ steht.",
     "default": "center",
     "options": [
      {
@@ -265,23 +371,6 @@
      {
       "value": "end",
       "label": "Unten"
-     }
-    ],
-    "visible_if": [
-     {
-      "setting": "layout_direction",
-      "label": "Richtung",
-      "op": "is",
-      "value": "Nebeneinander"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "layout_direction",
-      "label": "Richtung",
-      "op": "is",
-      "value": "Nebeneinander"
      }
     ]
    },
@@ -377,6 +466,59 @@
       "op": "on"
      }
     ]
+   },
+   {
+    "type": "range",
+    "id": "background_opacity",
+    "label": "Deckkraft der Fläche",
+    "info": "Unter 100 % scheint das Hintergrundbild oder -video des Abschnitts in der Farbe der Gruppe durch. Prüfe, ob der Text lesbar bleibt.",
+    "default": 100,
+    "min": 0,
+    "max": 100,
+    "step": 2,
+    "unit": "%",
+    "visible_if": [
+     {
+      "setting": "use_color_scheme",
+      "label": "Eigenes Farbschema verwenden",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "use_color_scheme",
+      "label": "Eigenes Farbschema verwenden",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "visibility",
+    "label": "Sichtbarkeit",
+    "info": "Der Inhalt wird nur ausgeblendet und trotzdem geladen, auch Bilder mit „Sofort laden“. Im Theme-Editor bleibt er sichtbar, mit einem Hinweis.",
+    "default": "all",
+    "options": [
+     {
+      "value": "all",
+      "label": "Überall"
+     },
+     {
+      "value": "desktop",
+      "label": "Nur Desktop und Tablet (ab 750 px)"
+     },
+     {
+      "value": "mobile",
+      "label": "Nur Handy (unter 750 px)"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "accessible_name",
+    "label": "Bezeichnung für Screenreader",
+    "info": "Optional. Kündigt die Gruppe unter diesem Namen an, z. B. Morgenroutine."
    }
   ]
  }

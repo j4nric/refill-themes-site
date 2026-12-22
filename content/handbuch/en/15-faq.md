@@ -28,7 +28,19 @@ Go through these points in order:
 
 ## A setting from this guide is missing in the editor
 
-Many settings only appear once they have an effect – “Thumbnails”, for instance, only with the “Slider” gallery layout, or the sticky colors only when the header is sticky. Check the setting above it. There's an overview in [Sections and blocks](03-sections-and-blocks.md#settings-appear-when-relevant).
+Many settings only appear once they have an effect – “Thumbnails”, for instance, only with the “Slider” gallery layout, the sticky colors only when the header is sticky, or the mega menu fields only when “Submenu style” is not set to “List like dropdowns”. Check the setting above it. There's an overview in [Sections and blocks](03-sections-and-blocks.md#settings-appear-when-relevant).
+
+## How do I show a section on phones only?
+
+Section → **“Visibility”** → “Mobile only (below 750 px)” or “Desktop and tablet only (750 px and up)”. For a single block: put it into a “Group” and set the “Visibility” there. The content still loads, see [Sections and blocks](03-sections-and-blocks.md#the-principle).
+
+## How do I center the logo?
+
+“Header” section → **“Layout”** → “Menu left, logo centered”. It applies from a window width of 990 px and suits short menus with about four items; longer ones wrap to two lines. See [Header and navigation](04-header.md#desktop-appearance).
+
+## How do I make product rows swipeable on phones?
+
+In “Products from collection”, “Recently viewed” and “Product recommendations”: **“Layout on phones”** → “Swipe row”. See [Collections and product cards](05-collections.md#product-cards).
 
 ## Images are missing
 

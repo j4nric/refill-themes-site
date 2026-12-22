@@ -1,0 +1,157 @@
+{
+ "slug": "testimonials",
+ "kind": "block",
+ "source": "blocks/testimonials.liquid",
+ "source_sha1": "ee28df63d094",
+ "accepts_blocks": true,
+ "en": {
+  "name": "Customer voices",
+  "category": "Benefits and comparison",
+  "settings": [
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Eyebrow text",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Heading",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
+    "default": "What customers say"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Size",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Small"
+     },
+     {
+      "value": "2xl",
+      "label": "Medium"
+     },
+     {
+      "value": "3xl",
+      "label": "Large"
+     },
+     {
+      "value": "4xl",
+      "label": "Extra large"
+     },
+     {
+      "value": "5xl",
+      "label": "Huge"
+     },
+     {
+      "value": "6xl",
+      "label": "Display"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "layout",
+    "label": "Display",
+    "info": "Wall: cards flow in columns. Row: one line to swipe through.",
+    "default": "wall",
+    "options": [
+     {
+      "value": "wall",
+      "label": "Wall"
+     },
+     {
+      "value": "row",
+      "label": "Row"
+     }
+    ]
+   }
+  ]
+ },
+ "de": {
+  "name": "Kundenstimmen",
+  "category": "Vorteile & Vergleich",
+  "settings": [
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Dachzeile",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Überschrift",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
+    "default": "Das sagen Kundinnen und Kunden"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Größe",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Klein"
+     },
+     {
+      "value": "2xl",
+      "label": "Mittel"
+     },
+     {
+      "value": "3xl",
+      "label": "Groß"
+     },
+     {
+      "value": "4xl",
+      "label": "Sehr groß"
+     },
+     {
+      "value": "5xl",
+      "label": "Riesig"
+     },
+     {
+      "value": "6xl",
+      "label": "Aufmacher"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "layout",
+    "label": "Darstellung",
+    "info": "Wand: Karten fließen in Spalten. Reihe: eine Zeile zum Wischen.",
+    "default": "wall",
+    "options": [
+     {
+      "value": "wall",
+      "label": "Wand"
+     },
+     {
+      "value": "row",
+      "label": "Reihe"
+     }
+    ]
+   }
+  ]
+ }
+}

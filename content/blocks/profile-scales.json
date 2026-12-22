@@ -2,7 +2,7 @@
  "slug": "profile-scales",
  "kind": "block",
  "source": "blocks/profile-scales.liquid",
- "source_sha1": "dfe2d55d29af",
+ "source_sha1": "72a318b30376",
  "accepts_blocks": true,
  "en": {
   "name": "Profile scales",
@@ -100,14 +100,14 @@
     "info": "Optional, e.g. “Rated by our team”. Text in double square brackets is highlighted, e.g. [[refill]]."
    },
    {
+    "type": "header",
+    "content": "Data source (change only for custom metafields)"
+   },
+   {
     "type": "product",
     "id": "product",
     "label": "Product",
     "info": "Empty = product of the page. A selected product shows its values on any page, e.g. next to “Featured product”."
-   },
-   {
-    "type": "header",
-    "content": "Data source (change only for custom metafields)"
    },
    {
     "type": "text",
@@ -227,14 +227,14 @@
     "info": "Optional, z. B. „Einschätzung unseres Teams“. Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
    },
    {
+    "type": "header",
+    "content": "Datenquelle (nur bei eigenen Metafeldern ändern)"
+   },
+   {
     "type": "product",
     "id": "product",
     "label": "Produkt",
     "info": "Leer = Produkt der Seite. Ein gewähltes Produkt zeigt seine Werte auf jeder Seite, z. B. neben „Hervorgehobenes Produkt“."
-   },
-   {
-    "type": "header",
-    "content": "Datenquelle (nur bei eigenen Metafeldern ändern)"
    },
    {
     "type": "text",

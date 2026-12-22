@@ -6,6 +6,404 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 22. Dezember 2026 – Schnellerer Kaufweg, schnellere Seiten
+
+**Geändert**
+- **Warenkorb öffnet sofort:** Mit „In den Warenkorb“ erscheint das seitliche Fenster gleich beim Klick, mit der Zeile
+  „Wird in den Warenkorb gelegt …“. Geht es nicht (z. B. ausverkauft), steht die Meldung dort und am Kaufknopf.
+- **Weniger Daten:** Variantenwechsel, Hinzufügen und Mengenänderungen laden nur noch die nötigen Abschnitte statt der
+  ganzen Seite.
+- **Scrollen:** Seiten laufen flüssiger, vor allem wenn die Kopfzeile nicht oben stehen bleibt.
+- **Animationen:** Seiten laden nur noch die Bewegungen, die sie brauchen. Aussehen und Einstellungen bleiben gleich.
+- **Bilder:** Produktseite und Produktkarten laden passendere Bildgrößen, vor allem am Desktop und auf iPhones. Die Suche
+  lädt die ersten Treffer sofort, „Zuletzt angesehen“ erst beim Heranscrollen.
+- **Zweites Bild beim Überfahren:** Es lädt nur noch auf Geräten mit Maus.
+- **„Nach oben“:** Der Button erscheint jetzt auch am Desktop nur beim Hochscrollen und verdeckt beim Lesen keine Links.
+- **Kundenstimmen:** Neue Einträge starten ohne Sterne. Bereits gespeicherte Werte bleiben.
+
+**Behoben**
+- **Hintergrundvideo am Handy:** Das Standbild erscheint gleich in voller Größe, statt erst als schmaler Streifen.
+- **Mega-Menü:** Ein Klick auf den Menüpunkt schließt das eben per Maus geöffnete Menü nicht mehr.
+- **Warenkorb ohne Antwort:** Reagiert der Shop nicht, erscheint nach 20 Sekunden eine Meldung; weitere Änderungen
+  bleiben möglich.
+- **Variantenwechsel, Filter, Schnellansicht ohne Antwort:** Reagiert der Shop 20 Sekunden lang nicht, öffnet sich die
+  normale Seite, statt dass der Bereich weiter lädt.
+- **Lange Wörter in Überschriften** werden jetzt auch getrennt, wenn Ihre Schrift erst nach dem Aufbau der Seite lädt.
+
+### 19. Dezember 2026 – Produktfinder als Satz: ältere Browser, schnelleres erstes Bild
+
+**Verbessert**
+- **Ältere Browser** (Safari und iOS 16.4 bis 16.x, Firefox 115 bis 124): Die Antwortlisten im Satz standen dort
+  dauerhaft offen und ließen sich nicht bedienen. Jetzt sind sie zu und öffnen beim Klick als Fläche unter dem
+  Schild – auch am Handy, wo neuere Browser ein Blatt von unten zeigen. In neueren Browsern ändert sich nichts.
+- **Ohne JavaScript** zeigt jetzt auch Safari 16.4 die Fragen als Formular.
+- **Schnelleres erstes Bild:** Steht der Satz als Hauptüberschrift oben auf der Seite (Überschrift-Ebene **H1**),
+  laden das Bild neben dem Satz und das Bild des ersten Treffers sofort statt verzögert. Bei jeder anderen Ebene
+  bleibt alles wie bisher.
+- **Barrierefreiheit:** Vor den Treffern steht bei H1 eine unsichtbare Zwischenüberschrift „Treffer“, damit die
+  Überschriften-Ebenen lückenlos sind.
+
+**Behoben**
+- Aufmacher aus zwei Hälften über einem Hintergrundvideo: In Firefox vor Version 121 stand der Platz für den
+  Anhalten-Knopf doppelt da.
+
+### 14. Dezember 2026 – Portionsband und Zahlen aus dem Produkt
+
+**Neu**
+- **Block „Portionsband“:** zeigt eine Packung als Reihe von Portionen – verbrauchte leer, übrige voll, die nächste
+  im Rahmen „Heute“. Mit eigenen Bildern (leer und voll) oder ohne Bilder als gezeichneter Löffel. Am Ende kann ein
+  Bild stehen, z. B. die nächste Packung. Beim Laden leeren sich die Portionen einmal der Reihe nach; mit „Bewegung
+  reduzieren“ steht sofort der Endzustand. Siehe [Abschnitte und Blöcke](03-sections-and-blocks.md).
+- **Zähler-Leiste:** Ein Zähler kann seinen Wert aus einem Produkt nehmen – Reichweite, Preis pro Tag bzw. Portion
+  oder denselben Preis im Abo (**„Wert aus“**). „Spalten am Handy“ kennt jetzt auch 3.
+- **Button:** Mit einem gewählten **„Produkt“** kann der Button dessen Preis oder Abo-Preis mit Lieferintervall hinter
+  der Beschriftung zeigen (**„Preis hinter der Beschriftung“**). Ohne eigenen Link führt er zum Produkt.
+
+Bestehende Zähler und Buttons bleiben unverändert.
+
+### 14. Dezember 2026 – Produktfinder als Satz
+
+**Neu**
+- **Produktfinder → „Darstellung“: „Satz“.** Die Fragen stehen als ein Satz in der Überschrift, jede Antwort ist
+  ein Schild zum Aufklappen, die passenden Produkte stehen sofort darunter. Den Satz schreiben Sie selbst und setzen
+  `[1]`, `[2]`, `[3]` an die Stelle der ersten, zweiten, dritten Frage, zum Beispiel
+  `Ich suche etwas [1], [2], fertig in [3].` Optional ein Bild rechts mit dem Schild „Passt am besten“.
+- **Frage → „Vorausgewählte Antwort“:** Nummer der Antwort, die beim Laden gewählt ist. Leer: im Satz die erste, in
+  der Darstellung „Schritte“ keine.
+- Die Form der Schilder folgt **Theme-Einstellungen → Stil → Preisschild** („Schild“ oder „Anhänger“).
+
+Bestehende Produktfinder bleiben unverändert: Standard ist „Schritte“.
+
+### 14. Dezember 2026 – Aufmacher aus zwei Hälften, Routine als Kacheln
+
+Neue Möglichkeiten, alle ausgeschaltet bzw. mit dem bisherigen Aussehen als Standard. Bestehende Shops ändern sich nicht.
+
+**Neu**
+- **Spalten → „Abstand zwischen Spalten“: „Keiner“.** Die Spalten stoßen aneinander, z. B. zwei farbige Hälften.
+- **Gruppe → „Deckkraft der Fläche“** (mit eigenem Farbschema): Unter 100 % scheint das Hintergrundbild oder -video
+  des Abschnitts in der Farbe der Gruppe durch. Prüfen Sie die Lesbarkeit des Textes über Ihrem Bild.
+- **Gruppe → „Ausrichtung am Handy“** und **„Bezeichnung für Screenreader“.**
+- **Überschrift → „Zusatztext für Screenreader“** und **„Vor Screenreadern verbergen“** (bei „Normaler Text“): für
+  eine Schlagzeile, die über zwei Blöcke läuft und trotzdem als eine Überschrift vorgelesen wird.
+- **Routine mit Produkten → Anordnung „Kacheln mit großem Bild“**, dazu **„Varianten wählbar“**, **„Text auf dem
+  Knopf“**, **„Summe im Knopf zeigen“** und **„Günstigste Packung je Anwendung zeigen“**. Am Schritt ein eigenes
+  **„Bild“**. Details: [Produktseite → Routine mit Produkten](06-product-page.md#routine-mit-produkten).
+
+### 14. Dezember 2026 – Kleine Korrekturen
+
+**Behoben**
+- **Warenkorb am Handy:** Notiz, Wunschtermin und Geschenkoptionen zeigen auch geöffnet kein Zeichen mehr – wie
+  geschlossen. Am Desktop bleibt es bei Plus/Minus bzw. dem Pfeil.
+- **Ältere Browser:** Auf Kollektions- und Suchseiten blieb in Safari vor Version 17 das Blatt „Sortieren nach“ fest
+  unten im Bild stehen; dort steht jetzt nur die gewohnte Auswahlliste. Im mobilen Menü „Regal“ zeigte Firefox vor
+  Version 121 im Fuß eine zusätzliche Leiste.
+
+### 13. Dezember 2026 – Preise, die halten, was sie zeigen
+
+**Neu**
+- **Mengenstaffel – wo der Rabatt gilt** (Block „Mengenstaffel“): „Rabatt gilt auch im Abo“ und „Rabatt nur für
+  Varianten“. Der Block zeigt einen Rabatt nur noch dort, wo ihn Ihre Rabattaktion im Warenkorb auch abzieht.
+  **Bitte prüfen:** Gilt Ihre automatische Rabattaktion nicht für Abos oder nur für einzelne Varianten, stellen Sie
+  das hier ein. Standard: wie bisher (Rabatt überall gezeigt).
+
+**Behoben**
+- **Produktkarten:** Steht auf der Karte eine vorausgewählte Größe mit „In den Warenkorb“, zeigt die Karte den Preis
+  genau dieser Größe – nicht mehr „ab …“ der kleinsten.
+- **Schnellbestellung:** Mengen über dem Bestand oder der Höchstmenge werden sofort begrenzt und an der Zeile gemeldet.
+- **Set zusammenstellen:** Der Fortschrittsbalken ist erst voll, wenn auch genug verschiedene Produkte gewählt sind;
+  der gesperrte Knopf bleibt beim Antippen lesbar.
+- **Warenkorb:** Der Rahmen um „Gerade hinzugefügt“ folgt der Kartenrundung (bei runden Ecken war er eine Ellipse);
+  „Gratisprobe freigeschaltet“ wird in langen Sprachen am Handy nicht mehr abgeschnitten.
+- **Kollektionen in der Überschrift (Handy):** Umlautpunkte in mehrzeiligen Titeln bleiben sichtbar.
+- **Produktvergleich (Handy):** Zwei Produkte passen nebeneinander; lange Wörter trennen an der Silbe.
+- **Kartenstil „Kachel“:** Die Linien der Größenwahl enden an der Karte.
+
+### 13. Dezember 2026 – Fehlerbehebungen
+
+**Neu**
+- **Produktfotos auf weißem Grund freistellen** (Theme-Einstellungen › Produktkarten): Das Weiß Ihrer Packshots nimmt
+  die Farbe des Abschnitts an, die Fotos füllen ihr Bildfeld ohne Rand – in Produktkarten, Produktzeilen („Häufig
+  zusammen gekauft“, „Shop the look“) und in der Liste der Markierungen. Nur für Fotos auf weißem Grund; Szenen und
+  farbige Fotos würden eingefärbt. Standard: aus.
+
+**Behoben**
+- **Schilder an Produktkarten** stehen bei runden Ecken etwas eingerückt und werden nicht mehr von der Rundung
+  angeschnitten.
+- **Produktzeilen am Handy:** Die Auswahl der Variante steht bei allen Produkten an derselben Stelle neben dem Namen.
+- **Warenkorb:** „Gerade hinzugefügt“ ist deutlicher – gestrichelter Rahmen um die Zeile, das Schild mittig auf der
+  unteren Linie. Beim Hinzufügen mehrerer Produkte auf einmal (Set, Routine, „Alle in den Warenkorb“) erscheint es nicht.
+
+**Bitte prüfen**
+- **Akkordeon:** Mehrere Einträge können jetzt gleichzeitig offen sein („Nur einer offen“ ist standardmäßig aus und in
+  den mitgelieferten Vorlagen ausgeschaltet). Wollen Sie das alte Verhalten, schalten Sie im Block „Akkordeon“ „Nur
+  einer offen“ ein – der angeklickte Eintrag springt dabei nicht mehr.
+
+### 13. Dezember 2026 – Mehr Angaben für Suchmaschinen und KI-Assistenten, schnellerer Kaufbereich
+
+- **Reichweite und Preis pro Einheit maschinenlesbar:** Die strukturierten Daten des Produkts nennen jetzt, wie lange eine Packung reicht, was sie pro Tag bzw. Portion kostet und welche Abo-Pläne es gibt. Suchmaschinen zeigen weiter den Einmalpreis.
+- **Kollektionsseiten** beschreiben sich als Produktliste mit den gezeigten Produkten in der gezeigten Reihenfolge.
+- **Produktvideos** erscheinen in den strukturierten Daten (bis zu drei je Produkt).
+- **Beschreibung in Suchergebnissen:** Produkte und Kollektionen ohne eigene Beschreibung bekommen einen Satz aus ihren Daten statt der allgemeinen Shop-Beschreibung. Eigene Beschreibungen bleiben unverändert.
+- **Ladezeit:** Auf Produkt- und Kollektionsseiten lädt das Stylesheet für Titel, Preis und Kaufknopf vorrangig; Stylesheets und Skripte für Inhalte weiter unten warten.
+
+Nichts davon ändert das Aussehen des Shops. Es gibt keine neuen Einstellungen.
+
+### 12. Dezember 2026 – Einstellungen geprüft: zusammengelegt, ergänzt, aufgeräumt
+
+Wir haben die Einstellungen aller Blöcke und Abschnitte durchgesehen. Mehrere Schalter sind zu je einem Feld geworden,
+Felder ohne Wirkung blendet der Editor aus, und es gibt neue Möglichkeiten für Layout, Karten und Kopfzeile. Die
+mitgelieferten Vorlagen sehen aus wie bisher, und jeder neue Standardwert entspricht dem bisherigen Aussehen. Haben
+Sie eine der folgenden Einstellungen in Ihrem Shop verändert, prüfen Sie bitte die Punkte unter „Bitte prüfen“.
+
+**Bitte prüfen**
+- **Ausrichtung von Überschrift, Text, Countdown und Zähler-Leiste:** „Ausrichtung der Gruppe übernehmen“ entfällt.
+  **„Ausrichtung“** hat dafür den neuen Wert **„Wie die Gruppe“** (Standard). Blöcke, an denen Sie die Ausrichtung
+  einmal geändert und wieder auf „Links“ gestellt hatten, stehen jetzt fest links und folgen der Gruppe nicht mehr:
+  Wählen Sie dort „Wie die Gruppe“. Ebenso Blöcke **in einer Gruppe** mit eigener Ausrichtung „Mitte“ oder „Rechts“:
+  Bisher folgten sie mit dem Haken (Standard) der Gruppe, jetzt stehen sie fest mittig bzw. rechts – wählen Sie „Wie
+  die Gruppe“, wenn sie der Gruppe folgen sollen. Außerhalb einer Gruppe ändert sich nichts. (Ergänzt am 14.12.)
+- **Fußzeile, Spaltenüberschriften:** „Schrift“, „Größe“, „Fett“ und „Versalien“ sind ein Feld **„Stil“**:
+  „Etikett“ (Standard, wie bisher), „Überschrift“ oder „Schlicht“. Die Farbe bleibt ein eigenes Feld. Hatten Sie
+  Schrift, Größe, Fett oder Versalien geändert, zeigt die Fußzeile wieder „Etikett“ – auch wenn Ihre Wahl genau
+  „Überschrift“ entsprach: Wählen Sie den Stil neu.
+- **Abschnitt → Akzent, Stärke:** „Intensität“, „Größe“ und „Deckkraft“ sind ein Feld **„Stärke“**: „Dezent“, „Mittel“
+  (Standard, wie bisher) oder „Kräftig“. Abschnitte mit verstellten Reglern zeigen „Mittel“: Wählen Sie die Stärke
+  neu.
+- **Abschnitt → Akzent, Animation:** „Animieren“ und „Art der Animation“ sind ein Feld **„Animation“**: „Keine“
+  (Standard), „Einblenden“, „Parallax“ oder „Bewegung der Elemente“. Abschnitte, an denen Sie „Animieren“ ein- oder
+  ausgeschaltet hatten: Wählen Sie die Animation einmal neu.
+- **Logo:** „Logo-Größe nach“, „Logo-Breite“ und „Logo-Größe beim Kleben“ entfallen. Das Logo richtet sich immer nach
+  der Höhe. Stand „Logo-Größe nach“ auf „Breite (bisher)“, gelten jetzt die Höhen 32 px (Desktop) und 28 px (Handy und
+  beim Kleben): Stellen Sie „Logo-Höhe Desktop“, „Logo-Höhe Handy“ und „Logo-Höhe beim Kleben“ ein.
+- **Hervorhebung im Untermenü:** Die Hervorhebung legen Sie nur noch als Block **„Hervorhebung“** im Block „Menü“ an.
+  Hatten Sie Inhalt, Produkt, Kollektion, Bild, Titel, Link, Dachzeile oder „Nur bei diesen Menüpunkten“ direkt im
+  Block „Menü“ eingetragen, legen Sie dafür einen Block „Hervorhebung“ an (je Menüpunkt einen). Neu ist auch die
+  Bedeutung eines Blocks ohne Eintrag bei „Menüpunkt“: Er gilt für alle Untermenüs ohne eigene Hervorhebung; bisher
+  erschien er im Shop nicht. Im Block „Menü“ bleibt nur „Position“. Das gilt auch für die **mitgelieferte Kopfzeile**
+  bis zu diesem Update: Ihr Produkt mit „Neu im Sortiment“ stand direkt im Block „Menü“ und fehlt nach dem Update,
+  bis Sie einen Block „Hervorhebung“ anlegen. (Ergänzt am 14.12.)
+- **Kennzahlen auf Karten:** „Kennzahlen anzeigen (Portion, Portionen)“ steht jetzt einmal unter Theme-Einstellungen →
+  „Produktdaten“ und gilt für Kollektion, „Produkte aus Kollektion“ und Suche gemeinsam. Standard aus. Hatten Sie die
+  Kennzahlen an einer Liste eingeschaltet oder das Feld nie angefasst, fehlt die Zeile jetzt: Schalten Sie sie in den
+  Theme-Einstellungen ein. Je Liste getrennt geht es nur noch über „Karten-Detail“.
+- **Produktlisten, Karten-Detail:** Ein Feld **„Karten-Detail“** ersetzt „Profil-Skalen zeigen“, „Grundpreis zeigen“,
+  „Häkchen ‚Vergleichen‘ zeigen“ und „Reichweiten-Strich zeigen“: „Wie Theme-Einstellungen“ (Standard), „Kompakt“
+  (ohne Profil-Skalen, „Vergleichen“ und Kennzahlen) oder „Minimal“ (nur Bild, Titel, Preis und Grundpreis). Gilt für „Kollektion: Produktliste“,
+  „Produkte aus Kollektion“, „Suche: Ergebnisse“, „Produktfinder“, „Inhaltsstoff: Produkte“, „Zuletzt angesehen“ und
+  „Produktempfehlungen“. Listen, an denen Sie einen der vier Schalter ausgeschaltet hatten, zeigen die Karte wieder
+  vollständig: Wählen Sie dort „Kompakt“ oder „Minimal“. Der Grundpreis bleibt in jeder Stufe sichtbar (Pflichtangabe
+  nach der Preisangabenverordnung), auch wo er bisher abgeschaltet war.
+- **Kachel-Hintergrund:** Das Feld steht jetzt einmal am Block statt an jeder Kachel: „Vorteilsliste (USPs)“,
+  „Zähler-Leiste“, „Zeitleiste“, „Routine mit Produkten“, „Inhaltsstoffe: Im Fokus“ und „Video-Reels“. Hatten Sie an
+  einzelnen Kacheln einen Hintergrund gewählt, wählen Sie ihn am Block neu; er gilt dann für alle Kacheln. „Icon mit
+  Text“ behält sein eigenes Feld.
+- **Kollektion: Kopfbereich:** „Kollektionsbild anzeigen“ und „Bildquelle“ sind ein Feld **„Bild“**: „Kein Bild“,
+  „Kollektionsbild (sonst eigenes Bild)“ (Standard) oder „Immer eigenes Bild“. **Auch die mitgelieferte Vorlage
+  „Kollektion“ hatte das Bild aus:** Nach dem Update zeigen Kollektionsseiten mit Bild dieses Bild über der
+  Produktliste. Soll es bleiben wie bisher, wählen Sie in der Vorlage „Kollektion“ (und in eigenen Vorlagen, in denen
+  Sie es ausgeschaltet hatten) „Kein Bild“. (Berichtigt am 14.12.)
+- **Produktfinder:** „Vertikale Ausrichtung“ je Antwort entfällt. Dafür steht **„Ausrichtung der Antworten
+  (vertikal)“** einmal an der Frage und gilt für alle ihre Antworten. Abweichende Werte stellen Sie an der Frage neu
+  ein.
+- **Vorbestellung:** Das Feld „Metafeld: voraussichtlicher Versand (Vorbestellung)“ im Block „Kauf-Buttons“ entfällt.
+  Das Metafeld steht nur noch unter Theme-Einstellungen → „Produktdaten“ (Standard `custom.preorder_date`) und gilt
+  für Produktseite und Schnellansicht. Hatten Sie im Block ein anderes Metafeld eingetragen, tragen Sie es dort ein.
+- **Neue Standards:** „Immer nur ein Eintrag offen“ ist in „Aufklappbare Inhalte“ an (am 13.12. zurückgenommen: Standard
+  wieder aus). Standortnamen der Standortliste
+  sind Überschriften der Ebene 2 statt 3. Blöcke, an denen Sie diese Felder nie angefasst haben, folgen dem neuen
+  Standard.
+
+**Neu**
+- **Produktreihen am Handy als Wischreihe:** „Darstellung am Handy“ an „Produkte aus Kollektion“,
+  „Produktempfehlungen“ und „Zuletzt angesehen“. „Wischreihe“ zeigt unter 750 px Breite eine Zeile zum seitlichen
+  Wischen; die nächste Karte ist angeschnitten. Startseiten mit mehreren Produktreihen werden am Handy deutlich
+  kürzer. „Spalten auf kleinen Bildschirmen“ erscheint nur bei „Raster“.
+- **Anordnung der Kopfzeile:** „Anordnung“ am Abschnitt „Kopfzeile“: „Logo links, Menü daneben“ (Standard), „Logo
+  links, Menü mittig“ oder „Menü links, Logo mittig“. Gilt ab 990 px Breite. „Menü links, Logo mittig“ passt zu kurzen
+  Menüs (etwa vier Punkte); längere Menüs stehen dort in zwei Zeilen.
+- **Produktseite:** **„Aufteilung Bild / Inhalt“** am Abschnitt „Produkt“ (50 / 50 bis 67 / 33), wie beim Block
+  „Hervorgehobenes Produkt“. **„Position der Medien“** an beiden: „Rechts“ tauscht Galerie und Kaufbereich; die
+  gewählte Aufteilung bleibt. Am Handy stehen die Medien weiter oben.
+- **Mengenstaffel:** **„Vorausgewählte Stufe“** (kleinste, zweite oder größte Stufe); Menge und Summe im Kaufknopf
+  folgen beim Laden der Seite. **„Metafeld: Stufen je Produkt“** nimmt ein Produkt-Metafeld (Text oder Liste von
+  Texten) im selben Format wie „Stufen“; Produkte ohne das Metafeld behalten die Stufen des Blocks.
+- **Aufklapper-Symbol:** Theme-Einstellungen → „Stil“ → „Aufklapper-Symbol“: „Plus / Minus“ (Standard) oder „Pfeil“.
+  Gilt für Akkordeon, FAQ, die Aufklapper der Produktseite, die Filter und die Zusatzfelder im Warenkorb.
+- **Bildformat der Produktkarten:** Theme-Einstellungen → „Produktdaten“ → „Produktkarten“: **„Bildformat“** und
+  **„Bildanpassung“** gelten für alle Produktlisten ohne eigenes Feld: Suche, Empfehlungen, „Zuletzt angesehen“,
+  „Inhaltsstoff: Produkte“ und Produktfinder. „Kollektion: Produktliste“ und „Produkte aus Kollektion“ behalten ihre
+  eigenen Felder.
+- **Spalten:** **„Aufteilung“** bei zwei Spalten (33 / 67, 40 / 60, 60 / 40, 67 / 33) und **„Vertikale Ausrichtung“**
+  (gleiche Höhe, oben, Mitte, unten).
+- **Abschnitt und Gruppe:** **„Sichtbarkeit“**: überall, nur Desktop und Tablet (ab 750 px) oder nur Handy. Der Inhalt
+  wird nur ausgeblendet und lädt trotzdem. Im Theme-Editor bleibt er sichtbar, mit einem Hinweis.
+- **Kollektion und Suche:** **„Breite“** am Abschnitt: Seitenbreite oder volle Breite. Der Seitenrand bleibt.
+- **Kollektionsliste:** **„Spalten auf kleinen Bildschirmen“** (1 oder 2).
+- **Blogbeiträge:** **„Bild-Seitenverhältnis“** (3 : 2, 1 : 1, 4 : 5, 16 : 9).
+- **Button:** **„Breite“**: nach Text oder volle Breite der Spalte bzw. Gruppe.
+
+**Geändert**
+- **Weniger Felder:** Felder, die gerade nichts bewirken, blendet der Editor aus – z. B. die Felder des Mega-Menüs bei
+  „Liste wie Auswahlfelder“, „Aufklappbar“ im Metafeld-Inhalt ohne Überschrift oder „Variantenwahl auf der Karte“ bei
+  „Minimal“. Ausgeblendete Felder behalten ihren Wert.
+- **Reihenfolge:** In vielen Blöcken stehen zusammengehörige Felder jetzt beieinander, z. B. „Darstellung (Desktop)“
+  im Block „Menü“ direkt unter dem Menü.
+- **Umbenannt:** In der Kopfzeile heißen die Farbwähler zu „Hintergrund beim Kleben“ und „Text beim Kleben“ jetzt
+  „Eigene Hintergrundfarbe“ und „Eigene Textfarbe“. Im Produkttitel heißt „Position der Marke“ jetzt „Position der
+  Etikett-Zeile“. Das Metafeld der Vorbestellung in den Theme-Einstellungen heißt „Metafeld: voraussichtlicher Versand
+  (Vorbestellung)“; der Wert bleibt.
+
+**Behoben**
+- **Durchblick:** „Sofort laden (Abschnitt ganz oben)“ wirkt nur noch mit Bild oder Video, nicht bei Farbe oder
+  Muster.
+- **Countdown:** Der Text nach Ablauf erscheint nur bei einmaligem Ablauf.
+- **Variantenauswahl:** „Kacheln ohne Rahmen“ wirkt nicht mehr im Stil „Zeilen“.
+- **Mengenstaffel:** Die Überschrift kann hervorgehobene Wörter enthalten (`[[Wort]]`).
+- **Eigenes Liquid:** Die Sprungmarke wird wie in allen Abschnitten bereinigt.
+
+### 8. Dezember 2026 – Entscheidungen vor dem Release
+
+**Neu**
+- **Bild am Handy:** Im Durchblick und in „Bild mit Text“ können Sie ein eigenes Bild für Handys wählen, z. B. ein
+  Hochformat. Am Handy lädt nur dieses Bild, am Desktop nur das bisherige. Bleibt das Feld leer, ändert sich nichts.
+
+**Behoben**
+- **Zeilenpreis im Warenkorb:** Nach einem Mengenwechsel rollt der Zeilenpreis wieder so schnell wie die übrigen
+  Preise.
+
+**Geändert**
+- **Gratisproben:** Auf der Produktseite einer Probe (0 €, Produkt in der Proben-Kollektion) gibt es kein Mengenfeld
+  mehr; der Knopf legt eine Probe in den Warenkorb.
+- **Brotkrumen:** Ohne Metafeld und ohne Kollektion in der Adresse zeigt die Brotkrume die Kollektion mit dem
+  alphabetisch ersten Handle (Kollektionen mit Bild zuerst), nicht mehr die erste nach Titel. Sie ist damit in jeder
+  Sprache gleich. **Bitte prüfen:** Soll eine bestimmte Kollektion erscheinen, setzen Sie das Metafeld
+  „Eltern-Kollektion“.
+
+### 7. Dezember 2026 – Funktionstest
+
+**Behoben**
+- **Galerie ohne JavaScript:** Mit „Vorschaubilder links“ war das Produktbild ohne JavaScript am Desktop winzig. Es
+  steht jetzt so groß da wie mit JavaScript.
+- **Lange Kollektionsnamen:** In der Darstellung „Kollektionen in der Überschrift“ brechen lange Namen um, statt die
+  Seite seitlich verschiebbar zu machen.
+- **Sortierung:** Das Sortierfeld zeigt die Sortierung, nach der die Kollektion wirklich sortiert ist.
+- **Bewertungen für Suchmaschinen:** Sterne stehen nur noch in den strukturierten Daten, wenn die Produktseite sie auch
+  zeigt (Titel mit Bewertung oder Block „Bewertung“). So verlangt es Google.
+- **Shopname und Preis für Suchmaschinen:** Ein „&“ im Shopnamen steht richtig in den strukturierten Daten; beim Teilen
+  einer Produktseite zeigen Vorschauen den Preis der gezeigten Variante.
+
+- **Abo-Produkte mit Varianten ohne Abo:** Bietet die gewählte Variante kein Abo an, fehlt der Block „Kaufoption“ mit
+  nur „Einmalkauf“ und doppeltem Preis. Verlangt das Produkt ein Abo und die Variante hat keines, ist sie als „Nicht
+  verfügbar“ gekennzeichnet.
+- **Gratisproben:** Bei Preis 0 erscheint kein „Jetzt kaufen“ mehr, das an der Schwelle der Probe vorbeiging.
+- **Theme Editor:** Ankündigungsleiste, Produktfinder und Popup reagieren nach dem Verschieben von Abschnitten und auf
+  die Auswahl von Blöcken wie erwartet; die Sprachwahl in der Ankündigungsleiste erscheint nur einmal.
+- **Lange Texte:** Lange Variantenwerte und Packungsgrößen (Produktseite, Produktkarte, „Häufig zusammen gekauft“)
+  brechen um, statt gekürzt zu werden oder die Seite am Handy zu verbreitern. Auf Seiten in Arabisch, Hebräisch,
+  Persisch und Urdu stehen Zahl und Einheit sowie Preise in der richtigen Reihenfolge.
+- **Suche:** Findet sie nur ausgeblendete Gratisproben, erscheint der Hinweis „keine Treffer“ mit Vorschlägen.
+- **Ohne JavaScript:** Reels zeigen ihr Standbild statt einer dunklen Fläche. Knöpfe, die ohne JavaScript nichts tun
+  (Menge −/+, Auswahllisten in „Routine“ und „Häufig zusammen gekauft“), sind dann ausgeblendet.
+- **Kaufleiste am Handy bei ausverkauften Produkten:** führt zum Formular „Benachrichtigen“, statt einen gesperrten
+  Knopf zu zeigen. Ohne dieses Formular erscheint sie nicht.
+
+**Bitte prüfen**
+- **E-Mail-Adresse für Suchmaschinen:** Ohne Eintrag in Theme-Einstellungen › Strukturierte Daten › „E-Mail für
+  Kundenanfragen“ steht keine E-Mail-Adresse mehr in den Daten für Suchmaschinen (bisher die E-Mail-Adresse des Shops,
+  oft eine private). Tragen Sie die gewünschte Adresse dort ein, wenn sie erscheinen soll.
+
+### 7. Dezember 2026 – Ladezeit der Produktseite
+
+**Verbessert**
+- **„Abo vorauswählen“ ohne Nachladen:** Produktseite und „Hervorgehobenes Produkt“ kommen mit dem vorausgewählten Abo
+  schon vom Server – Preis, Knopf und Kaufleiste zeigen gleich das Abo, die Seite lädt sich nicht mehr selbst nach. Ohne
+  JavaScript landet damit ebenfalls das Abo im Warenkorb (vorher der Einmalkauf).
+- **Galerie:** Das Bild der gewählten Variante steht in Chrome und Edge sofort im Bild, nicht erst, wenn das Skript der
+  Galerie läuft. Das Hauptbild erscheint auf langsamer Leitung mehrere Sekunden früher.
+- **Schriften:** Mit der Hervorhebung „Kursiv“ setzt der Füllstand „Röhre“ seinen Text im selben kursiven Schnitt
+  wie die Hervorhebung. Der Shop lädt eine Schriftdatei weniger (bei Fraunces rund 95 kB).
+- **Bewertungssterne:** kommen ohne eingebettete Grafiken aus, Aussehen gleich. Kollektionsseiten werden dadurch
+  rund 30 kB kleiner. Wer eigenes CSS für die Sterne geschrieben hat, das sie als SVG anspricht, muss es anpassen.
+- **Galerie:** Auf Handys mit AR steht der Knopf „In deinem Raum ansehen“ sofort da, der Inhalt darunter rückt nicht
+  mehr nach. Den AR-Teil lädt Shopify erst, wenn der Knopf ins Bild kommt.
+
+### 6. Dezember 2026 – Review und Sichtprüfung der drei Demo-Shops
+
+**Behoben**
+- **Produktgalerie:** „Raster“, „Untereinander“, „Mosaik“ und Vorschaubilder „Links“ oder „Rechts“ gelten am Desktop auch bei schmaler
+  Seitenbreite (1200 px). Vorher blieb dort eine Wischleiste, von mehreren Medien war nur das erste zu sehen.
+- **Produktkarte:** Bei freigestellten Produktbildern schien beim Überfahren das erste Bild unter dem zweiten durch.
+  Die Linie unter dem Kartenbild steht wieder auf allen Karten, auch ohne Variantenwahl im Bild. In runden Stilen folgt der Kartenfuß
+  den Ecken der Karte.
+- **Kollektionen in der Überschrift bzw. als Chips:** Steht die Kollektion nicht im gewählten Menü, erscheint als
+  Überschrift nur der Titel; als Chips erscheinen nur die Kollektionen des Menüs (vorher alle Menüpunkte).
+- **Mengenfeld:** kein eigener Rahmen um die Zahl in runden Stilen.
+- **Ankündigungsleiste:** kein angeschnittener Pfeil am Handy, wenn nur ein Text läuft.
+- **Suche:** kein Strich neben dem Schließen-Knopf („aufgeklappt“); lange Platzhalter enden mit „…“; die Reichweite
+  steht in allen Sprachen als ganzer Satz.
+- **Newsletter:** Abstand zwischen Feld und Knopf in runden Stilen.
+- **Mobiles Menü:** Kacheln mit Innenabstand um Titel und Text.
+- **Produktseite:** Die Summe im Kaufknopf folgt dem Wechsel zwischen Einmalkauf und Abo, wenn eine Mengenstaffel
+  gewählt ist.
+- **Warenkorb:** Die Seite springt beim Laden nicht mehr zur Notiz.
+
+**Geändert** (Entscheidungen nach der Sichtprüfung)
+- **Warenkorb-Seitenleiste:** kompakter – „Entfernen“ steht rechts neben dem Produktnamen, die Zeilen haben weniger
+  Innenabstand; jede Zeile ist je nach Inhalt 15–50 px niedriger. Beim Ändern der Menge bleibt die Zeile gleich hoch. „Abo ändern“
+  bricht nicht mehr in zwei Zeilen um. Die Warenkorbseite ist unverändert.
+- **Große Überschriften:** etwas mehr Zeilenhöhe (1,08 statt 1,0) in den Schaugrößen. Die Punkte über Ä, Ö und Ü
+  stoßen in mehrzeiligen Überschriften nicht mehr an die Zeile darüber. Große Überschriften werden dadurch etwas höher.
+- **Produktkarte:** Ein Badge bleibt immer einzeilig und lässt rechts etwas Bild frei. Auf schmalen Karten wird es
+  enger und bei langem Text kleiner (bis 11 px); erst ein sehr langer Text endet mit „…“.
+- **Suche „im Kopf“:** Das Suchfeld bleibt auch bei langem Menü, gefülltem Warenkorb und längeren Übersetzungen
+  sichtbar und wird dafür schmaler (mindestens 128 px). Beim Hinzufügen zum Warenkorb springt die Kopfzeile nicht mehr.
+  Menüpunkte im Stil „Fläche“ rücken dafür bei wenig Platz etwas enger.
+- **Demo Milde:** Überschrift des Aufmachers eine Stufe kleiner, Textspalte breiter – beide Knöpfe sind im ersten
+  Bildschirm.
+- **Auswahllisten als Pille:** Bei runden Feldern (Stil Flakon) rücken Wert und Bezeichnung der Sortierung und der
+  Land-/Sprachwahl um die Rundung ein; vorher wurde der Anfang des Werts abgeschnitten.
+- **Suche „ausklappend“ und „im Kopf“:** Die Ergebniskarte rundet ihre Ecken wie der Stil und hat bei Karten im Stil
+  „Kachel“ einen weichen Schatten. Im Stil Etikett bleibt sie eckig mit versetztem Schatten.
+- **Bild mit Markierungen:** Die Einträge der Liste haben seitlich Abstand; die Nummer stößt nicht mehr an den Rahmen
+  des gezeigten Eintrags. Der Rahmen rundet wie der Stil.
+- **Suche „ausklappend“:** Menüpunkte, die das ausgeklappte Feld überdeckt, sind ganz verborgen statt angeschnitten.
+  Vorschläge, Kollektionen und Seiten haben am Desktop eine Überschrift wie am Handy. Pfeil-ab geht die Treffer in
+  der sichtbaren Reihenfolge durch; ein Escape schließt die Ergebnisse und klappt das Feld ein.
+- **Suchseite:** Ohne Treffer gibt es keine Sortierung mehr; unter den Reitern steht nur noch eine Linie. Tipp: Die
+  Chips unter „Keine Treffer“ zeigen sonst alle Produktarten des Shops (auch „Gift card“) – im Block
+  „Suche: Ergebnisse“ unter „Vorschläge ohne Treffer (Menü)“ ein eigenes Menü wählen.
+- **Warenkorb:** Der Pfeil hinter „Im Abo … sparen“ bricht nicht mehr allein in die nächste Zeile. Bei den
+  Gratisproben stehen die Knöpfe einer Reihe auf einer Linie, und „10 g“ bleibt zusammen. Der erreichte
+  Fortschrittsbalken hat an den runden Enden keine kleinen Kanten mehr.
+- **Schnellansicht:** Das Mengenfeld hat „−“ und „+“ wie auf der Produktseite.
+- **Produktseite:** In „Routine mit Produkten“ und „Set-Inhalt (Bundle)“ steht der Preis jetzt hervorgehoben, mit
+  Grundpreis darunter wie bei „Häufig zusammen gekauft“; in der Routine rollt der Grundpreis beim Wechsel der Größe mit. Im Set-Baukasten mit zwei Spalten
+  steht die Nachbarspalte oben und bleibt beim Scrollen sichtbar. Die Überschrift von „Inhaltsstoffe: Im Fokus“ lässt
+  neben einer höheren Spalte keine Lücke mehr. Die Linie unter Reitern endet bündig mit dem Inhalt. Der Zähler der
+  Galerie steht bei Videos über der Bedienleiste.
+- **Bewegung:** Filtergruppen, die Planauswahl im Warenkorb, Geschenkoptionen, Wunschtermin und Notiz klappen so weich auf
+  wie die anderen Aufklapper. Die Bewertungssterne füllen sich schneller (höchstens 240 ms).
+- **Milde (Flakon):** Unter der Brotkrume der Produktseite steht derselbe Abstand wie in den anderen Stilen; ein
+  Akkordeon direkt unter Produktangaben hat keine doppelte Linie mehr. Für eigene Shops: Abschnitt „Produkt“,
+  „Abstand oben und unten“ auf „Klein“ stellen.
+- **Silbentrennung:** Aktionskacheln und große Überschriften trennen ein Wort nur noch, wenn es allein nicht in die
+  Zeile passt. Tabellenköpfe trennen erst lange Wörter und lassen mindestens vier Buchstaben je Teil.
+- **Packungsgrößen:** In „Routine mit Produkten“ steht die Auswahl unter Bild und Name über die ganze Breite. In
+  Produktkarten brechen lange Werte („Flasche 300 ml“) um statt mit „…“ zu enden. In „Häufig zusammen gekauft“ steht
+  die Auswahlliste am Handy unter dem Bild.
+- **Zahl und Einheit:** „70–80 °C“, „2 g / 250 ml“ im Block „Anwendung“, das Datum „22. Dez.“ in den Kennzahlen und
+  Variantennamen wie „300 ml“ brechen nicht mehr zwischen Zahl und Einheit um. Hat ein Produkt nur einen Wert, ist der
+  Chip so breit wie sein Text.
+- **Fußzeile:** Die Zahlungssymbole verteilen sich gleichmäßig auf die Reihen; keins steht allein in der letzten.
+- **Produktraster:** Steht eine Aktionskachel in der Reihe, haben Karten ohne „Makes“-Zeile keine Lücke mehr. Im
+  Kartenstil „Kachel“ steht der Preis bündig mit Titel und Linien, der Streichpreis hat etwas Abstand zum Preis.
+- **Auswahl-Chips:** Am Handy 40 px hoch, gleich weit auseinander; der gewählte Chip ist nicht mehr fett.
+- **Menü:** Im Mega-Menü steht die Produktanzahl am Ende eines umbrochenen Titels. Im Handy-Menü entfällt „Alle
+  anzeigen“, wenn ein Unterpunkt dieselbe Seite öffnet; die Tab-Taste erreicht das Menü vor dem Logo.
+- **Blog:** Zwischen Blogname und Datum steht ein Trenner; die Linien unter den Beitragskarten stehen auf einer Höhe.
+  Die Vorzeile über dem Blogtitel entfällt, wenn sie dasselbe sagt.
+- **Inhaltsstoffe:** Eine einzelne letzte Karte steht am Handy über die ganze Breite.
+
 ### 5. Dezember 2026 – Firefox 115
 
 **Behoben**
@@ -503,7 +901,7 @@ Gilt für neue Installationen mit der Stilvariante Refill; bestehende Shops beha
 ### 27. November 2026 – Text-Animation
 
 **Neu**
-- **„Geschwindigkeit der Textanimation“** (Theme-Einstellungen → „Animation“): „Langsam“, „Normal“ (Standard, bisheriges Tempo) oder „Schnell“ für alle Text-Animationen – Überschriften, Akzente, Fließtext und Marker, überall gleich. Siehe [Theme-Einstellungen → Animation](08-animation.md#theme-einstellungen--animation).
+- **„Geschwindigkeit der Textanimation“** (Theme-Einstellungen → „Animation“): „Langsam“, „Normal“ (Standard, bisheriges Tempo) oder „Schnell“ für alle Text-Animationen – Überschriften, Akzente, Fließtext und Marker, überall gleich. Siehe [Theme-Einstellungen → Animation](08-animation.md#theme-einstellungen-animation).
 - **Zeitleiste: „Animationsgeschwindigkeit der Einträge“** – „Schnell“, „Wie Theme-Einstellung“ (Standard), „Langsam“ oder „Sehr langsam“ für Linie, Punkt und Text der Einträge.
 
 **Behoben**
@@ -746,7 +1144,7 @@ Rückmeldungen aus dem Theme-Editor (Runde W).
 
 **Verbessert**
 - Warenkorb: Änderungen treffen immer die richtige Position, auch wenn der Warenkorb in einem zweiten Tab geändert wurde. Nach „Zurück“ im Browser zeigt der Warenkorb den aktuellen Stand. Abo-Wechsel im Warenkorb nimmt einen Plan der gewählten Variante; Fehler erscheinen an der Position. Fehlermeldungen ohne Text von Shopify zeigen einen verständlichen Hinweis. Die Stufe „Kostenloser Versand“ entfällt, wenn nichts versendet wird (z. B. nur Gutscheine).
-- Block **„Zähler-Leiste“**: Kennzahlen ohne Produktbezug mit Wert und Beschriftung, optional hochzählend beim Erscheinen (nie bei „Bewegung reduzieren“). Siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#vorteile--vergleich).
+- Block **„Zähler-Leiste“**: Kennzahlen ohne Produktbezug mit Wert und Beschriftung, optional hochzählend beim Erscheinen (nie bei „Bewegung reduzieren“). Siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#vorteile-vergleich).
 - **Countdown** mit wiederkehrendem Ende: jede Woche, jedes Monatsende oder alle N Tage ab einem Datum – Aktionen laufen nicht mehr ab.
 - **Blogbeiträge**: Darstellung „Raster“, „Liste“ oder „Erster Beitrag groß“ und feste Spaltenzahl.
 - **Set zusammenstellen**: bis zu 50 Produkte mit „Weitere anzeigen“; feste Variante je Produkt (erste verfügbare oder per Optionswert).

@@ -93,7 +93,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 66
+  "demo_uses": 65
  },
  {
   "slug": "buy-buttons",
@@ -201,7 +201,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 40
+  "demo_uses": 41
  },
  {
   "slug": "comparison-table",
@@ -237,7 +237,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 4
+  "demo_uses": 3
  },
  {
   "slug": "counter-bar",
@@ -249,7 +249,7 @@
    "en": "Benefits and comparison",
    "de": "Vorteile & Vergleich"
   },
-  "demo_uses": 4
+  "demo_uses": 6
  },
  {
   "slug": "custom-liquid",
@@ -381,7 +381,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 115
+  "demo_uses": 121
  },
  {
   "slug": "heading",
@@ -393,7 +393,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 106
+  "demo_uses": 107
  },
  {
   "slug": "icon-with-text",
@@ -442,6 +442,18 @@
    "de": "Medien"
   },
   "demo_uses": 3
+ },
+ {
+  "slug": "impact",
+  "name": {
+   "en": "Sustainability balance",
+   "de": "Nachhaltigkeits-Bilanz"
+  },
+  "category": {
+   "en": "Benefits and comparison",
+   "de": "Vorteile & Vergleich"
+  },
+  "demo_uses": 1
  },
  {
   "slug": "info-popup",
@@ -610,6 +622,30 @@
    "de": "Produkt: Kauf"
   },
   "demo_uses": 11
+ },
+ {
+  "slug": "portion-band",
+  "name": {
+   "en": "Portion band",
+   "de": "Portionsband"
+  },
+  "category": {
+   "en": "Benefits and comparison",
+   "de": "Vorteile & Vergleich"
+  },
+  "demo_uses": 1
+ },
+ {
+  "slug": "press",
+  "name": {
+   "en": "Press and awards",
+   "de": "Presse und Auszeichnungen"
+  },
+  "category": {
+   "en": "Benefits and comparison",
+   "de": "Vorteile & Vergleich"
+  },
+  "demo_uses": 1
  },
  {
   "slug": "product-compare",
@@ -846,7 +882,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 4
+  "demo_uses": 6
  },
  {
   "slug": "savings-calculator",
@@ -894,7 +930,19 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 4
+  "demo_uses": 3
+ },
+ {
+  "slug": "shipping-progress",
+  "name": {
+   "en": "Free shipping progress",
+   "de": "Versandkosten-Fortschritt"
+  },
+  "category": {
+   "en": "Product: buying",
+   "de": "Produkt: Kauf"
+  },
+  "demo_uses": 3
  },
  {
   "slug": "spacer",
@@ -933,6 +981,18 @@
   "demo_uses": 2
  },
  {
+  "slug": "subscription-steps",
+  "name": {
+   "en": "Subscription in steps",
+   "de": "Abo in Schritten"
+  },
+  "category": {
+   "en": "Benefits and comparison",
+   "de": "Vorteile & Vergleich"
+  },
+  "demo_uses": 1
+ },
+ {
   "slug": "supply-calculator",
   "name": {
    "en": "Supply calculator",
@@ -957,6 +1017,30 @@
   "demo_uses": 6
  },
  {
+  "slug": "team",
+  "name": {
+   "en": "Team and experts",
+   "de": "Team und Fachleute"
+  },
+  "category": {
+   "en": "Text",
+   "de": "Text"
+  },
+  "demo_uses": 1
+ },
+ {
+  "slug": "testimonials",
+  "name": {
+   "en": "Customer voices",
+   "de": "Kundenstimmen"
+  },
+  "category": {
+   "en": "Benefits and comparison",
+   "de": "Vorteile & Vergleich"
+  },
+  "demo_uses": 1
+ },
+ {
   "slug": "text",
   "name": {
    "en": "Text",
@@ -966,7 +1050,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 75
+  "demo_uses": 76
  },
  {
   "slug": "timeline",

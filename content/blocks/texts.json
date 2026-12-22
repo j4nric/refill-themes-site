@@ -20,7 +20,7 @@
    ],
    "more": [
     "sections-and-blocks",
-    "collapsible-and-tabs",
+    "collapsibles-and-tabs",
     "All collapsible blocks"
    ]
   }
@@ -633,6 +633,11 @@
    "tips": [
     "Ohne kommende Termine zeigt der Block „Gerade keine Termine“ – oder verschwindet, wenn Sie das ausschalten.",
     "„In den Kalender“ lädt eine Datei für Apple Kalender, Outlook und Google Kalender."
+   ],
+   "more": [
+    "product-data",
+    "termine",
+    "Termine einrichten"
    ]
   },
   "en": {
@@ -640,6 +645,11 @@
    "tips": [
     "Without upcoming events the block shows “No events right now” – or disappears if you turn that off.",
     "“Add to calendar” downloads a file for Apple Calendar, Outlook and Google Calendar."
+   ],
+   "more": [
+    "product-data",
+    "events",
+    "Setting up events"
    ]
   }
  },
@@ -690,7 +700,7 @@
    ],
    "more": [
     "sections-and-blocks",
-    "collapsible-and-tabs",
+    "collapsibles-and-tabs",
     "All collapsible blocks"
    ]
   }
@@ -1255,6 +1265,11 @@
    "tips": [
     "„Nur diese Kategorie“ zeigt nur Einträge mit diesem Wert, z. B. „Tee“.",
     "Ab etwa 750 px Breite steht die Liste neben der Karte, schmaler darunter."
+   ],
+   "more": [
+    "product-data",
+    "herkunftskarte",
+    "Herkunftskarte einrichten"
    ]
   },
   "en": {
@@ -1262,6 +1277,11 @@
    "tips": [
     "“Only this category” shows only entries with that value, e.g. “Tea”.",
     "From about 750 px wide the list sits next to the map, narrower below it."
+   ],
+   "more": [
+    "product-data",
+    "origin-map",
+    "Setting up the origin map"
    ]
   }
  },
@@ -1932,12 +1952,22 @@
    "lead": "Ihre Geschäfte mit Karte, Suche und Liste.",
    "tips": [
     "„Karte daneben“ stellt die Karte rechts neben die Liste, sobald der Platz reicht."
+   ],
+   "more": [
+    "product-data",
+    "standorte",
+    "Standorte einrichten"
    ]
   },
   "en": {
    "lead": "Your stores with map, search and list.",
    "tips": [
     "“Map alongside” puts the map next to the search and list when there is enough room."
+   ],
+   "more": [
+    "product-data",
+    "locations",
+    "Setting up locations"
    ]
   }
  },
@@ -1984,7 +2014,7 @@
    ],
    "more": [
     "sections-and-blocks",
-    "collapsible-and-tabs",
+    "collapsibles-and-tabs",
     "All collapsible blocks"
    ]
   }
@@ -2196,6 +2226,188 @@
     "sections-and-blocks",
     "media",
     "All media blocks"
+   ]
+  }
+ },
+ "impact": {
+  "de": {
+   "lead": "Vorher gegen nachher als zwei Balken mit der Ersparnis in Prozent, z. B. Verpackung je Dose gegen Verpackung je Nachfüllbeutel.",
+   "tips": [
+    "Je Vergleich fügen Sie einen Unterblock „Vergleich“ hinzu.",
+    "Tragen Sie nur Zahlen ein, die Sie belegen können. Das Theme rechnet nur das Verhältnis."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "vorteile-vergleich",
+    "Blöcke für Vorteile und Vergleich"
+   ]
+  },
+  "en": {
+   "lead": "Before and after as two bars with the saving in percent, e.g. packaging per jar compared to packaging per refill pouch.",
+   "tips": [
+    "Add one “Comparison” sub-block per comparison.",
+    "Enter only figures you can prove. The theme only calculates the ratio."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "benefits-and-comparison",
+    "Blocks for benefits and comparison"
+   ]
+  }
+ },
+ "portion-band": {
+  "de": {
+   "lead": "Eine Packung als Reihe von Portionen: verbrauchte leer, übrige voll, die nächste im Rahmen.",
+   "tips": [
+    "Ohne Bilder zeichnet der Block Löffel in den Farben des Schemas.",
+    "„Text am Rahmen“ leer lassen, wenn keine Portion markiert sein soll."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "vorteile-vergleich",
+    "Blöcke für Vorteile und Vergleich"
+   ]
+  },
+  "en": {
+   "lead": "A pack as a row of portions: used ones empty, the rest full, the next one in a frame.",
+   "tips": [
+    "Without images, the block draws spoons in the colors of the scheme.",
+    "Leave the text on the frame empty if no portion should be highlighted."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "benefits-and-comparison",
+    "Blocks for benefits and comparison"
+   ]
+  }
+ },
+ "press": {
+  "de": {
+   "lead": "Pressestimmen und Auszeichnungen als Karten mit Logo, Zitat, Datum und Link.",
+   "tips": [
+    "Je Eintrag fügen Sie einen Unterblock „Pressestimme“ hinzu.",
+    "Ohne Logo erscheint der Name der Quelle als Text."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "vorteile-vergleich",
+    "Blöcke für Vorteile und Vergleich"
+   ]
+  },
+  "en": {
+   "lead": "Press quotes and awards as cards with logo, quote, date and link.",
+   "tips": [
+    "Add one “Press quote” sub-block per entry.",
+    "Without a logo, the name of the source appears as text."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "benefits-and-comparison",
+    "Blocks for benefits and comparison"
+   ]
+  }
+ },
+ "shipping-progress": {
+  "de": {
+   "lead": "Zeigt mit einem Balken, wie viel bis zum kostenlosen Versand fehlt.",
+   "tips": [
+    "Die Schwelle stellen Sie unter Theme-Einstellungen → „Warenkorb“ ein. Bei 0 erscheint der Block nicht.",
+    "Den Versandtarif selbst legen Sie in Shopify an."
+   ],
+   "more": [
+    "cart-and-checkout",
+    "fortschrittsbalken-mit-stufen",
+    "Fortschrittsbalken mit Stufen"
+   ]
+  },
+  "en": {
+   "lead": "Shows with a bar how much is missing for free shipping.",
+   "tips": [
+    "Set the threshold under Theme settings → “Cart”. With 0, the block doesn’t appear.",
+    "Set up the shipping rate itself in Shopify."
+   ],
+   "more": [
+    "cart-and-checkout",
+    "progress-bar-with-tiers",
+    "Progress bar with tiers"
+   ]
+  }
+ },
+ "subscription-steps": {
+  "de": {
+   "lead": "Erklärt das Abo in nummerierten Schritten, auf Wunsch mit einem Beispielkalender der nächsten Lieferungen.",
+   "tips": [
+    "Je Schritt fügen Sie einen Unterblock „Schritt“ hinzu.",
+    "Der Beispielkalender rechnet in Wochen ab dem Tag des Seitenaufrufs. Er ist ein Beispiel, keine Lieferzusage."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "vorteile-vergleich",
+    "Blöcke für Vorteile und Vergleich"
+   ]
+  },
+  "en": {
+   "lead": "Explains the subscription in numbered steps, optionally with an example schedule of the next deliveries.",
+   "tips": [
+    "Add one “Step” sub-block per step.",
+    "The example schedule counts in weeks from the day the page is shown. It is an example, not a delivery promise."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "benefits-and-comparison",
+    "Blocks for benefits and comparison"
+   ]
+  }
+ },
+ "team": {
+  "de": {
+   "lead": "Personen mit Porträt, Rolle, Qualifikation und kurzem Text, z. B. auf der Seite „Über uns“.",
+   "tips": [
+    "Je Person fügen Sie einen Unterblock „Person“ hinzu.",
+    "Ohne Porträt steht der Anfangsbuchstabe auf der Bildfläche."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "text",
+    "Alle Text-Blöcke"
+   ]
+  },
+  "en": {
+   "lead": "People with portrait, role, qualification and short text, e.g. on the “About us” page.",
+   "tips": [
+    "Add one “Person” sub-block per person.",
+    "Without a portrait, the initial appears on the image area."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "text",
+    "All text blocks"
+   ]
+  }
+ },
+ "testimonials": {
+  "de": {
+   "lead": "Mehrere Kundenstimmen als Wand aus Karten oder als Reihe zum Wischen.",
+   "tips": [
+    "Je Stimme fügen Sie einen Unterblock „Kundenstimme“ hinzu.",
+    "„Als verifizierten Kauf kennzeichnen“ nur ankreuzen, wenn Sie den Kauf belegen können."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "vorteile-vergleich",
+    "Blöcke für Vorteile und Vergleich"
+   ]
+  },
+  "en": {
+   "lead": "Several customer voices as a wall of cards or as a row to swipe through.",
+   "tips": [
+    "Add one “Customer voice” sub-block per voice.",
+    "Only tick “Mark as verified purchase” if you can prove the purchase."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "benefits-and-comparison",
+    "Blocks for benefits and comparison"
    ]
   }
  }

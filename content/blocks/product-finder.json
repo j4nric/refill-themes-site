@@ -2,7 +2,7 @@
  "slug": "product-finder",
  "kind": "block",
  "source": "blocks/product-finder.liquid",
- "source_sha1": "80e552f6609c",
+ "source_sha1": "f02ff5d44d74",
  "accepts_blocks": true,
  "en": {
   "name": "Product finder",
@@ -33,6 +33,10 @@
     "default": "h2",
     "options": [
      {
+      "value": "h1",
+      "label": "H1 – Page title"
+     },
+     {
       "value": "h2",
       "label": "H2 – Section"
      },
@@ -48,18 +52,98 @@
       "value": "p",
       "label": "Normal text"
      }
-    ],
-    "visible_if": [
-     {
-      "setting": "question",
-      "label": "Question",
-      "op": "filled"
-     }
     ]
    },
    {
     "type": "header",
     "content": "Questions (several steps)"
+   },
+   {
+    "type": "select",
+    "id": "display_mode",
+    "label": "Display",
+    "info": "Needs questions. “Sentence” shows all questions as one sentence with selectable answers and the results right below.",
+    "default": "steps",
+    "options": [
+     {
+      "value": "steps",
+      "label": "Steps"
+     },
+     {
+      "value": "sentence",
+      "label": "Sentence"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "sentence",
+    "label": "Sentence template",
+    "info": "[1] stands for the first question, [2] for the second and so on. The answer headings fill the gaps: keep them short (about 18 characters) and make them fit the sentence.",
+    "default": "I’m looking for [1] and [2].",
+    "visible_if": [
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
+     }
+    ]
+   },
+   {
+    "type": "image_picker",
+    "id": "sentence_media",
+    "label": "Image",
+    "info": "Optional, next to the sentence; small in the top corner on mobile. A cut-out image (PNG with transparent background) works best.",
+    "visible_if": [
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_best_match",
+    "label": "Show “Best match” on the first result",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
+     }
+    ]
    },
    {
     "type": "collection",
@@ -81,6 +165,14 @@
       "value": "inline",
       "label": "Show products here"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is_not",
+      "value": "Sentence"
+     }
     ]
    },
    {
@@ -97,6 +189,13 @@
       "label": "After the last question",
       "op": "is",
       "value": "Show products here"
+     },
+     "or",
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
      }
     ],
     "hidden_by_default": true,
@@ -106,15 +205,36 @@
       "label": "After the last question",
       "op": "is",
       "value": "Show products here"
+     },
+     "or",
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
      }
     ]
    },
    {
-    "type": "checkbox",
-    "id": "show_profile",
-    "label": "Show profile scales (e.g. scent, texture)",
-    "info": "Only when “Show profile scales on product cards” is on in theme settings.",
-    "default": true,
+    "type": "select",
+    "id": "card_detail",
+    "label": "Card detail",
+    "info": "“As in theme settings” shows what is turned on under theme settings › Product data. “Minimal” also hides the supply bar, price per day and variant selection. The unit price stays visible at every level (legally required).",
+    "default": "theme",
+    "options": [
+     {
+      "value": "theme",
+      "label": "As in theme settings"
+     },
+     {
+      "value": "compact",
+      "label": "Compact (no profile scales or “Compare”)"
+     },
+     {
+      "value": "minimal",
+      "label": "Minimal (image, title and price only)"
+     }
+    ],
     "visible_if": [
      {
       "setting": "result_mode",
@@ -122,74 +242,28 @@
       "op": "is",
       "value": "Show products here"
      },
-     "and",
+     "or",
      {
-      "setting": null,
-      "label": "Show profile scales on product cards",
-      "op": "on"
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
      }
     ],
     "hidden_by_default": true,
     "hidden_by": [
-     {
-      "setting": "result_mode",
-      "label": "After the last question",
-      "op": "is",
-      "value": "Show products here"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_unit_price",
-    "label": "Show unit price",
-    "info": "Price per unit of measure, e.g. €16.86/100 g. Usually required in the EU for goods sold by weight, volume or length: only turn off if it isn’t needed here.",
-    "default": true,
-    "visible_if": [
-     {
-      "setting": "result_mode",
-      "label": "After the last question",
-      "op": "is",
-      "value": "Show products here"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "result_mode",
-      "label": "After the last question",
-      "op": "is",
-      "value": "Show products here"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_compare",
-    "label": "Show “Compare” checkbox",
-    "info": "Only when the “Compare” checkbox is on in theme settings (product cards).",
-    "default": true,
-    "visible_if": [
      {
       "setting": "result_mode",
       "label": "After the last question",
       "op": "is",
       "value": "Show products here"
      },
-     "and",
+     "or",
      {
-      "setting": null,
-      "label": "“Compare” checkbox on product cards",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "result_mode",
-      "label": "After the last question",
+      "setting": "display_mode",
+      "label": "Display",
       "op": "is",
-      "value": "Show products here"
+      "value": "Sentence"
      }
     ]
    },
@@ -201,25 +275,59 @@
     "default": true,
     "visible_if": [
      {
+      "setting": null,
+      "label": "Choose variants on the card",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Card detail",
+      "op": "is_not",
+      "value": "Minimal (image, title and price only)"
+     },
+     "and",
+     {
       "setting": "result_mode",
       "label": "After the last question",
       "op": "is",
       "value": "Show products here"
      },
-     "and",
+     "or",
      {
-      "setting": null,
-      "label": "Choose variants on the card",
-      "op": "on"
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
      }
     ],
     "hidden_by_default": true,
     "hidden_by": [
      {
+      "setting": null,
+      "label": "Choose variants on the card",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Card detail",
+      "op": "is_not",
+      "value": "Minimal (image, title and price only)"
+     },
+     "and",
+     {
       "setting": "result_mode",
       "label": "After the last question",
       "op": "is",
       "value": "Show products here"
+     },
+     "or",
+     {
+      "setting": "display_mode",
+      "label": "Display",
+      "op": "is",
+      "value": "Sentence"
      }
     ]
    }
@@ -254,6 +362,10 @@
     "default": "h2",
     "options": [
      {
+      "value": "h1",
+      "label": "H1 – Seitentitel"
+     },
+     {
       "value": "h2",
       "label": "H2 – Abschnitt"
      },
@@ -269,18 +381,98 @@
       "value": "p",
       "label": "Normaler Text"
      }
-    ],
-    "visible_if": [
-     {
-      "setting": "question",
-      "label": "Frage",
-      "op": "filled"
-     }
     ]
    },
    {
     "type": "header",
     "content": "Fragen (mehrstufig)"
+   },
+   {
+    "type": "select",
+    "id": "display_mode",
+    "label": "Darstellung",
+    "info": "Braucht Fragen. „Satz“ zeigt alle Fragen als einen Satz mit wählbaren Antworten und die Treffer direkt darunter.",
+    "default": "steps",
+    "options": [
+     {
+      "value": "steps",
+      "label": "Schritte"
+     },
+     {
+      "value": "sentence",
+      "label": "Satz"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "sentence",
+    "label": "Satzvorlage",
+    "info": "[1] steht für die erste Frage, [2] für die zweite usw. Die Überschriften der Antworten füllen die Lücken: kurz halten (etwa 18 Zeichen) und passend zum Satz formulieren.",
+    "default": "Ich suche [1] und [2].",
+    "visible_if": [
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
+     }
+    ]
+   },
+   {
+    "type": "image_picker",
+    "id": "sentence_media",
+    "label": "Bild",
+    "info": "Optional, neben dem Satz; am Handy klein in der oberen Ecke. Am besten ein freigestelltes Bild (PNG mit transparentem Hintergrund).",
+    "visible_if": [
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_best_match",
+    "label": "„Passt am besten“ am ersten Treffer zeigen",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
+     }
+    ]
    },
    {
     "type": "collection",
@@ -302,6 +494,14 @@
       "value": "inline",
       "label": "Produkte hier anzeigen"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Satz"
+     }
     ]
    },
    {
@@ -318,6 +518,13 @@
       "label": "Nach der letzten Frage",
       "op": "is",
       "value": "Produkte hier anzeigen"
+     },
+     "or",
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
      }
     ],
     "hidden_by_default": true,
@@ -327,15 +534,36 @@
       "label": "Nach der letzten Frage",
       "op": "is",
       "value": "Produkte hier anzeigen"
+     },
+     "or",
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
      }
     ]
    },
    {
-    "type": "checkbox",
-    "id": "show_profile",
-    "label": "Profil-Skalen zeigen (z. B. Duft, Textur)",
-    "info": "Nur wenn „Profil-Skalen in Produktkarten zeigen“ in den Theme-Einstellungen aktiv ist.",
-    "default": true,
+    "type": "select",
+    "id": "card_detail",
+    "label": "Karten-Detail",
+    "info": "„Wie Theme-Einstellungen“ zeigt, was unter Theme-Einstellungen › Produktdaten an ist. „Minimal“ blendet auch Reichweiten-Strich, Preis pro Tag und Variantenwahl aus. Der Grundpreis bleibt in jeder Stufe sichtbar (Pflichtangabe).",
+    "default": "theme",
+    "options": [
+     {
+      "value": "theme",
+      "label": "Wie Theme-Einstellungen"
+     },
+     {
+      "value": "compact",
+      "label": "Kompakt (ohne Profil-Skalen und „Vergleichen“)"
+     },
+     {
+      "value": "minimal",
+      "label": "Minimal (nur Bild, Titel, Preis)"
+     }
+    ],
     "visible_if": [
      {
       "setting": "result_mode",
@@ -343,74 +571,28 @@
       "op": "is",
       "value": "Produkte hier anzeigen"
      },
-     "and",
+     "or",
      {
-      "setting": null,
-      "label": "Profil-Skalen in Produktkarten zeigen",
-      "op": "on"
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
      }
     ],
     "hidden_by_default": true,
     "hidden_by": [
-     {
-      "setting": "result_mode",
-      "label": "Nach der letzten Frage",
-      "op": "is",
-      "value": "Produkte hier anzeigen"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_unit_price",
-    "label": "Grundpreis zeigen",
-    "info": "Preis je Mengeneinheit, z. B. 16,86 €/100 g. In der EU für Waren nach Gewicht, Volumen oder Länge meist Pflicht: nur abschalten, wenn er hier nicht nötig ist.",
-    "default": true,
-    "visible_if": [
-     {
-      "setting": "result_mode",
-      "label": "Nach der letzten Frage",
-      "op": "is",
-      "value": "Produkte hier anzeigen"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "result_mode",
-      "label": "Nach der letzten Frage",
-      "op": "is",
-      "value": "Produkte hier anzeigen"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_compare",
-    "label": "Häkchen „Vergleichen“ zeigen",
-    "info": "Nur wenn das Häkchen „Vergleichen“ in den Theme-Einstellungen (Produktkarten) aktiv ist.",
-    "default": true,
-    "visible_if": [
      {
       "setting": "result_mode",
       "label": "Nach der letzten Frage",
       "op": "is",
       "value": "Produkte hier anzeigen"
      },
-     "and",
+     "or",
      {
-      "setting": null,
-      "label": "Häkchen „Vergleichen“ auf Produktkarten",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "result_mode",
-      "label": "Nach der letzten Frage",
+      "setting": "display_mode",
+      "label": "Darstellung",
       "op": "is",
-      "value": "Produkte hier anzeigen"
+      "value": "Satz"
      }
     ]
    },
@@ -422,25 +604,59 @@
     "default": true,
     "visible_if": [
      {
+      "setting": null,
+      "label": "Varianten auf der Karte wählen",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Karten-Detail",
+      "op": "is_not",
+      "value": "Minimal (nur Bild, Titel, Preis)"
+     },
+     "and",
+     {
       "setting": "result_mode",
       "label": "Nach der letzten Frage",
       "op": "is",
       "value": "Produkte hier anzeigen"
      },
-     "and",
+     "or",
      {
-      "setting": null,
-      "label": "Varianten auf der Karte wählen",
-      "op": "on"
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
      }
     ],
     "hidden_by_default": true,
     "hidden_by": [
      {
+      "setting": null,
+      "label": "Varianten auf der Karte wählen",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Karten-Detail",
+      "op": "is_not",
+      "value": "Minimal (nur Bild, Titel, Preis)"
+     },
+     "and",
+     {
       "setting": "result_mode",
       "label": "Nach der letzten Frage",
       "op": "is",
       "value": "Produkte hier anzeigen"
+     },
+     "or",
+     {
+      "setting": "display_mode",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Satz"
      }
     ]
    }

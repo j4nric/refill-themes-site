@@ -2,7 +2,7 @@
  "slug": "featured-product",
  "kind": "block",
  "source": "blocks/featured-product.liquid",
- "source_sha1": "be9cbae48869",
+ "source_sha1": "6b3b898a9653",
  "accepts_blocks": true,
  "en": {
   "name": "Featured product",
@@ -77,6 +77,30 @@
      {
       "value": "33_67",
       "label": "33 / 67"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_media",
+      "label": "Show gallery",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "media_position",
+    "label": "Media position",
+    "info": "“Left” (default): gallery on the left, buy area on the right. “Right” swaps the two columns; the chosen split (e.g. 60 / 40) stays with the media. Applies once media and content sit side by side (from about 765 px window width); on phones the media stay on top. Keyboard and screen reader users still reach the media first. In right-to-left languages the page is mirrored.",
+    "default": "start",
+    "options": [
+     {
+      "value": "start",
+      "label": "Left"
+     },
+     {
+      "value": "end",
+      "label": "Right"
      }
     ],
     "visible_if": [
@@ -309,6 +333,30 @@
      {
       "value": "33_67",
       "label": "33 / 67"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_media",
+      "label": "Galerie anzeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "media_position",
+    "label": "Position der Medien",
+    "info": "„Links“ (Standard): Galerie links, Kaufbereich rechts. „Rechts“ tauscht die beiden Spalten, die gewählte Aufteilung (z. B. 60 / 40) bleibt bei den Medien. Wirkt, sobald Medien und Inhalt nebeneinander stehen (ab etwa 765 px Fensterbreite); am Handy stehen die Medien weiter oben. Tastatur und Screenreader erreichen die Medien weiter zuerst. In Sprachen mit Schreibrichtung von rechts nach links ist die Seite gespiegelt.",
+    "default": "start",
+    "options": [
+     {
+      "value": "start",
+      "label": "Links"
+     },
+     {
+      "value": "end",
+      "label": "Rechts"
      }
     ],
     "visible_if": [

@@ -112,21 +112,19 @@ Jeder **„Abschnitt“** hat eine Gruppe **„Akzent“**: ein ruhiges geometri
 | Einstellung | Wirkung |
 |---|---|
 | **„Form“** | **„Wellen“**, **„Kreise“**, **„Linien“**, **„Topografie“** (Höhenlinien) oder **„Dreiecke“**. |
-| **„Stil“** | Nur bei Kreisen und Dreiecken: **„Linie“** (Standard) oder **„Gefüllt“** – die Formen sind dann Flächen in der Farbe. Gefüllte Formen wirken kräftiger; die Deckkraft eher niedriger wählen. |
+| **„Stil“** | Nur bei Kreisen und Dreiecken: **„Linie“** (Standard) oder **„Gefüllt“** – die Formen sind dann Flächen in der Farbe. Gefüllte Formen wirken kräftiger; die „Stärke“ eher niedriger wählen. |
 | **„Position“** | **„Hintergrund“** (ganze Fläche), **„Rechts“** oder **„Links“** (Streifen am Rand, der zur Mitte hin ausblendet). Am Handy werden „Rechts“ und „Links“ zu einem leiseren Hintergrund mit halber Deckkraft. In Rechts-nach-links-Sprachen tauschen die Seiten. |
 | **„Farbe“** | Freie Farbe. Leer: gedämpfte Textfarbe des Farbschemas. Die Elemente erscheinen in drei Abwandlungen dieser Farbe – Grundfarbe, etwas heller, etwas dunkler. |
 | **„Einfarbig“** | Alle Elemente in genau der gewählten Farbe. |
-| **„Intensität“** | Stufe 1–5: Menge der Elemente (mehr Kreise, Linien, Dreiecke, Wellen bzw. Höhenlinien). Das Muster ist fest – es sieht bei jedem Besuch und im Editor gleich aus. |
-| **„Größe“** | 50–200 %: Größe der Elemente. Die Linien bleiben dabei gleich fein. |
-| **„Deckkraft“** | 5–100 % (Standard 30 %). Hinter Text eher niedrig lassen, damit er gut lesbar bleibt. |
-| **„Animieren“** | Aus (Standard): Das Muster steht still. An: **„Art der Animation“** – **„Einblenden“** (erscheint beim Hereinscrollen), **„Parallax“** (die Ebenen gleiten verschieden schnell) oder **„Bewegung der Elemente“** (treiben leicht quer und drehen sich). |
+| **„Stärke“** | Menge der Elemente, Größe und Deckkraft in einem Schritt: **„Dezent“**, **„Mittel“** (Standard) oder **„Kräftig“** (mehr und größere Elemente, deckender). Hinter Text eher „Dezent“ oder „Mittel“. Das Muster ist fest – es sieht bei jedem Besuch und im Editor gleich aus. |
+| **„Animation“** | **„Keine“** (Standard): Das Muster steht still. **„Einblenden“** (erscheint beim Hereinscrollen), **„Parallax“** (die Ebenen gleiten verschieden schnell) oder **„Bewegung der Elemente“** (treiben leicht quer und drehen sich). |
 | **„Am Handy zeigen“** | Aus: Der Akzent entfällt unter 750 px Fensterbreite. |
 
 - **Alle Bewegung hängt am Scrollen**, nichts läuft von selbst. Bei „Bewegung reduzieren“ (System oder [Bedienhilfen-Panel](13-accessibility.md#bedienhilfen-panel-optional)) steht das Muster still. Browser ohne Scroll-Animationen (Firefox, Safari vor Version 26) zeigen es ebenfalls still.
 - Der Akzent verschiebt nichts, fängt keine Klicks ab und wird von Screenreadern übersprungen. Bei „Hoher Kontrast“ und in erzwungenen Farben entfällt er.
 - Mit einem Hintergrundvideo liegt der Akzent über dem Video, beide hinter dem Inhalt.
-- Kacheln mit Text (z. B. Zähler-Leiste, Zeitleiste) können einen **„Kachel-Hintergrund“** bekommen, damit Text über dem Muster gut lesbar bleibt (siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#das-prinzip)).
-- Die Einstellungen unter „Theme-Einstellungen → Animation“ gelten hier nicht: Wer „Animieren“ einschaltet, hat die Bewegung bewusst gewählt.
+- Blöcke mit Kacheln (z. B. Zähler-Leiste, Zeitleiste) haben die Einstellung **„Kachel-Hintergrund“** für alle ihre Kacheln, damit Text über dem Muster gut lesbar bleibt (siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#das-prinzip)).
+- Die Einstellungen unter „Theme-Einstellungen → Animation“ gelten hier nicht: Wer unter „Animation“ eine Bewegung wählt, hat sie bewusst gewählt.
 
 Tipp: Ein Akzent je Bildschirmhöhe genügt. Ruhige Formen (Topografie, Wellen) passen hinter Text, Kreise und Dreiecke eher an den Rand.
 
@@ -144,6 +142,7 @@ Ein Abschnitt wie ein Fenster in der Seite: Dahinter liegt ein Bild, ein Video, 
 | | „Überlagerung“ | Grundfarbe des Schemas über dem Hintergrund, 0–90 % (Standard 40 %). |
 | „Hintergrund“ | „Art“ | „Bild“ (Standard), „Video“, „Farbe“ oder „Muster“. |
 | | „Bild“, „Bildausrichtung“ | Querformat ab 1600 px. Ein Fokuspunkt aus Shopify (Inhalte › Dateien) hat Vorrang vor der Bildausrichtung. Beim Video ist das Bild das Standbild. |
+| | „Bild am Handy“ | Eigenes Bild für Bildschirme unter 750 px Breite, z. B. ein Hochformat (1080 × 1920 px). Leer: das Bild oben. Beim Video ist es das Standbild am Handy. Am Handy lädt nur dieses Bild, am Desktop nur das obere. |
 | | „Sofort laden (Abschnitt ganz oben)“ | Nur für einen Durchblick im ersten Bildschirm: Bild lädt mit hoher Priorität, die Inhalte erscheinen ohne Animation. |
 | | „Muster“, „Größe des Musters“, „Farbe des Musters“, „Farbschema des Hintergrunds“ | Punkte, Raster, Linien oder Schraffur in den Farben eines Schemas; „Farbe“ nimmt dessen Hintergrund (auch Verlauf). |
 | „Bewegung“ | „Beim Scrollen“ | „Fest (Seite gleitet darüber)“ (Standard), „Parallax: läuft langsam mit“, „Parallax: läuft schneller mit“, „Ohne (scrollt mit)“. |
@@ -174,7 +173,7 @@ Diese Effekte stellen Sie dort ein, wo sie wirken. Auch für sie gilt „Bewegun
 | Rollende Zahlen in der Datentafel | Block „Datentafel“ → „Zahlen beim ersten Sichtbarwerden einrollen“ |
 | Einträge der Zeitleiste nacheinander | Block „Zeitleiste“ → „Animationsgeschwindigkeit der Einträge“: „Schnell“, „Wie Theme-Einstellung“ (Standard, folgt „Geschwindigkeit der Textanimation“), „Langsam“, „Sehr langsam“ – Dauer und Abstand, mit denen Linie, Punkt und Text jedes Eintrags erscheinen. Erscheint mit Text-Animation „Überschriften + Akzent“ oder „Alle Texte“ |
 | Laufband | Block „Laufband“ (mit Pause-Button). Den Knopf zeigen Laufband und durchlaufende Logo-Leiste als Symbol (Standard) oder Text: Theme-Einstellungen → „Animation“ → „Laufband“ → „Schalter zum Anhalten“ |
-| Muster beim Scrollen | Abschnitt → „Akzent“ → „Animieren“, siehe [Akzente](#akzente) |
+| Muster beim Scrollen | Abschnitt → „Akzent“ → „Animation“, siehe [Akzente](#akzente) |
 | Hintergrundvideo (mit Pause-Knopf) | Abschnitt → „Hintergrund“ und Block „Bild mit Text“ → „Video statt Bild“, siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#das-prinzip) |
 
 Die Seitenübergänge haben eine Besonderheit: Klickt jemand auf eine Produktkarte, wandert das Produktbild in die Galerie der Produktseite, und die Kopfzeile bleibt stehen. Das gehört zum „Seitenübergang“ und entfällt mit „Kein Übergang“.

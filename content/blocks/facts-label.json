@@ -2,7 +2,7 @@
  "slug": "facts-label",
  "kind": "block",
  "source": "blocks/facts-label.liquid",
- "source_sha1": "64dc4b92a4f1",
+ "source_sha1": "f731e348112f",
  "accepts_blocks": true,
  "en": {
   "name": "Facts label",
@@ -11,18 +11,6 @@
    {
     "type": "paragraph",
     "content": "Four numbers at a glance: serving, supply, price per day and subscription price. With “Product”, from the product data; otherwise your own rows."
-   },
-   {
-    "type": "text",
-    "id": "heading",
-    "label": "Title",
-    "default": "Refill facts"
-   },
-   {
-    "type": "text",
-    "id": "caption",
-    "label": "Line below the title",
-    "info": "Empty: product · variant · price."
    },
    {
     "type": "select",
@@ -82,10 +70,51 @@
    },
    {
     "type": "text",
+    "id": "heading",
+    "label": "Title",
+    "default": "Refill facts"
+   },
+   {
+    "type": "text",
+    "id": "caption",
+    "label": "Line below the title",
+    "info": "Empty: product · variant · price."
+   },
+   {
+    "type": "text",
     "id": "example_note",
     "label": "Note in the footer",
     "info": "Appears with custom rows or a fixed product.",
-    "default": "Example"
+    "default": "Example",
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Custom rows"
+     },
+     "or",
+     {
+      "setting": "product",
+      "label": "Product",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Custom rows"
+     },
+     "or",
+     {
+      "setting": "product",
+      "label": "Product",
+      "op": "filled"
+     }
+    ]
    }
   ]
  },
@@ -96,18 +125,6 @@
    {
     "type": "paragraph",
     "content": "Vier Zahlen auf einen Blick: Portion, Reichweite, Preis pro Tag und Preis im Abo. Mit „Produkt“ aus den Produktdaten, sonst eigene Zeilen."
-   },
-   {
-    "type": "text",
-    "id": "heading",
-    "label": "Titel",
-    "default": "Refill-Fakten"
-   },
-   {
-    "type": "text",
-    "id": "caption",
-    "label": "Zeile unter dem Titel",
-    "info": "Leer: Produkt · Variante · Preis."
    },
    {
     "type": "select",
@@ -167,10 +184,51 @@
    },
    {
     "type": "text",
+    "id": "heading",
+    "label": "Titel",
+    "default": "Refill-Fakten"
+   },
+   {
+    "type": "text",
+    "id": "caption",
+    "label": "Zeile unter dem Titel",
+    "info": "Leer: Produkt · Variante · Preis."
+   },
+   {
+    "type": "text",
     "id": "example_note",
     "label": "Hinweis in der Fußzeile",
     "info": "Erscheint bei eigenen Zeilen oder einem fest gewählten Produkt.",
-    "default": "Beispiel"
+    "default": "Beispiel",
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Eigene Zeilen"
+     },
+     "or",
+     {
+      "setting": "product",
+      "label": "Produkt",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Eigene Zeilen"
+     },
+     "or",
+     {
+      "setting": "product",
+      "label": "Produkt",
+      "op": "filled"
+     }
+    ]
    }
   ]
  }

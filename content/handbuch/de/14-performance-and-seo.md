@@ -22,9 +22,10 @@ Warenkorb, Kasse und Konto werden nie vorab geladen. Im Theme-Editor ist die Fun
 - **Seitenverhältnis**: Einheitliche Produktbilder (z. B. alle 1 : 1) wirken ruhiger. Blöcke wie **„Produktbilder“**, **„Produkte aus Kollektion“** und **„Kollektion: Produktliste“** haben eine Einstellung **„Seitenverhältnis“** bzw. **„Bild-Seitenverhältnis“**.
 - **Freigestellte Produktfotos**: Im Block **„Bild“** passt **„Einpassen“ → „Ganzes Bild anzeigen“** zu Bildern auf der Farbe „Bildhintergrund“.
 - **Erstes großes Bild**: Schalten Sie bei **„Bild“** bzw. **„Bild mit Text“** ganz oben auf der Seite **„Sofort laden (Bild ganz oben auf der Seite)“** ein – und nur dort. Alle anderen Bilder laden erst, wenn sie in die Nähe des Sichtbereichs kommen. Das erste Produktbild auf Produktseiten lädt das Theme automatisch bevorzugt.
-- **Zweites Bild beim Überfahren** (Theme-Einstellungen → „Produktdaten“) lädt zusätzliche Bilder; lassen Sie es aus, wenn Ladezeit Vorrang hat.
+- **Zweites Bild beim Überfahren** (Theme-Einstellungen → „Produktdaten“) lädt auf Geräten mit Maus zusätzliche Bilder; lassen Sie es aus, wenn Ladezeit Vorrang hat.
 - **Videos** von YouTube oder Vimeo laden erst nach einem Klick (YouTube im datenschutzfreundlichen Modus). Ein **„Vorschaubild (YouTube/Vimeo)“** verbessert die Darstellung.
 - **Hintergrundvideos** (Abschnitt → „Hintergrund“, „Bild mit Text“ → „Video statt Bild“) laden erst, wenn sie sichtbar werden; vorher steht das Standbild. Ganz oben auf der Seite „Standbild sofort laden“ bzw. „Sofort laden“ einschalten; das Video lädt nie vorab.
+- **Nur auf einem Gerät sichtbar**: Abschnitte und Gruppen, die Sie mit **„Sichtbarkeit“** am Handy oder am Desktop ausblenden, laden trotzdem mit. Zwei Fassungen desselben Abschnitts verdoppeln also die Bilder. Schalten Sie „Sofort laden“ nur an der Fassung ein, die auf dem jeweiligen Gerät zu sehen ist, und halten Sie die ausgeblendete Fassung schlank.
 
 ## Apps und eigener Code
 
@@ -47,11 +48,14 @@ Refill beschreibt Produkte für Suchmaschinen und KI-Einkaufsassistenten (z. B. 
 
 | Seite | Daten |
 |---|---|
-| Produkt | Produktgruppe mit bis zu 25 Varianten (in der Reihenfolge der Verwaltung), je Variante ein Angebot zum Einmalpreis (bei reinen Abo-Produkten der erste Plan), Verfügbarkeit, GTIN aus dem Barcode der Variante (nur gültige Längen), Größe/Farbe aus Optionsnamen, Grundpreis, Zeilen der Datentafel als Produkteigenschaften, Bewertungen aus den Standard-Metafeldern `reviews.rating` und `reviews.rating_count` (von Bewertungs-Apps befüllt), Herkunftsland, Material und Zielgruppe aus optionalen Metafeldern |
+| Produkt | Produktgruppe mit bis zu 25 Varianten (in der Reihenfolge der Verwaltung), je Variante ein Angebot zum Einmalpreis (bei reinen Abo-Produkten der erste Plan), Verfügbarkeit, GTIN aus dem Barcode der Variante (nur gültige Längen), Größe/Farbe aus Optionsnamen, Grundpreis, Zeilen der Datentafel als Produkteigenschaften, Bewertungen aus den Standard-Metafeldern `reviews.rating` und `reviews.rating_count` (von Bewertungs-Apps befüllt), Herkunftsland, Material und Zielgruppe aus optionalen Metafeldern Dazu als Produkteigenschaften: Reichweite in Tagen („Reicht“), Preis pro Einheit (Zahl mit Währung) und das Abo (Namen der Pläne, höchster Rabatt) – das Abo ausdrücklich als Eigenschaft, nicht als zweites Angebot, damit Suchmaschinen weiter den Einmalpreis zeigen. Produktvideos (höchstens drei) als Video-Angabe mit Vorschaubild. |
 | Startseite | Organisation (Name, Firmenname, Logo, Beschreibung, Kontakt, optional Adresse und USt-IdNr., Social-Media-Profile) und Website mit Suchfunktion |
+| Kollektion | Kollektionsseite mit der Liste der gezeigten Produkte in der gezeigten Reihenfolge (Name und Adresse), passend zu Filter, Sortierung und Seite |
 | Kollektion, Produkt, Beitrag | Brotkrumen-Pfad |
 | Beitrag | Blogbeitrag (Überschrift, Beschreibung, Beitragsbild, Autor, Veröffentlichungs- und Änderungsdatum, Herausgeber mit Logo, Schlagwörter) |
 | Seiten mit Block „FAQ“ | Fragen und Antworten |
+
+**Beschreibung in Suchergebnissen:** Hat ein Produkt oder eine Kollektion keine eigene Beschreibung (SEO-Feld oder Beschreibungstext), bildet Refill einen Satz aus den Daten: beim Produkt Name, Reichweite und Preis pro Einheit („Magnesium Bisglycinat. Reicht 45 Tage. 0,78 € pro Tag.“), bei der Kollektion Name und Zahl der Produkte. Eine eigene Beschreibung hat immer Vorrang.
 
 **Einstellungen:** **Theme-Einstellungen → „Strukturierte Daten“**. Die Werte müssen mit Ihren tatsächlichen Versand- und Rückgabebedingungen übereinstimmen.
 

@@ -2,7 +2,7 @@
  "slug": "quantity-tiers",
  "kind": "block",
  "source": "blocks/quantity-tiers.liquid",
- "source_sha1": "7bd232933502",
+ "source_sha1": "4ed3b3b1dd2c",
  "accepts_blocks": false,
  "en": {
   "name": "Quantity tiers",
@@ -50,6 +50,114 @@
     "label": "Tiers",
     "info": "One tier per line: quantity | discount in %. Create the matching automatic discount in Shopify.",
     "default": "1 | 0\n3 | 0\n6 | 0",
+    "visible_if": [
+     {
+      "setting": "mode",
+      "label": "Tier type",
+      "op": "is",
+      "value": "Quantity discount"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "mode",
+      "label": "Tier type",
+      "op": "is",
+      "value": "Quantity discount"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "tiers_metafield",
+    "label": "Metafield: tiers per product",
+    "info": "Format namespace.key, e.g. custom.quantity_tiers. Create a product metafield of type “Single line text”, “Multi-line text” or “List of single line text” and enter the tiers as in the “Tiers” field: one line (or list entry) per tier, quantity | discount in percent, e.g. 3 | 5. If a product has the metafield with at least one readable tier, it replaces the block’s tiers for that product. If it is empty, has another type or no readable quantity, the block’s tiers apply. The discount itself still comes from an automatic discount in Shopify.",
+    "visible_if": [
+     {
+      "setting": "mode",
+      "label": "Tier type",
+      "op": "is",
+      "value": "Quantity discount"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "mode",
+      "label": "Tier type",
+      "op": "is",
+      "value": "Quantity discount"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "preselect",
+    "label": "Preselected tier",
+    "info": "“Smallest tier (minimum quantity)” (default): the first allowed tier, usually 1 item. “Second tier” or “Largest tier” preselects, for example, the pack of 3; quantity and the total in the buy button follow when the page loads. Only tiers allowed by the product’s quantity rule count (minimum, increment, maximum). If there is only one tier, it stays selected. Customers can pick another tier at any time.",
+    "default": "min",
+    "options": [
+     {
+      "value": "min",
+      "label": "Smallest tier (minimum quantity)"
+     },
+     {
+      "value": "second",
+      "label": "Second tier"
+     },
+     {
+      "value": "last",
+      "label": "Largest tier"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "mode",
+      "label": "Tier type",
+      "op": "is",
+      "value": "Quantity discount"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "mode",
+      "label": "Tier type",
+      "op": "is",
+      "value": "Quantity discount"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "discount_subscription",
+    "label": "Discount also applies to subscriptions",
+    "info": "Turn off if your automatic discount does not apply to subscriptions. With a subscription selected, the tiers then show no discount.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "mode",
+      "label": "Tier type",
+      "op": "is",
+      "value": "Quantity discount"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "mode",
+      "label": "Tier type",
+      "op": "is",
+      "value": "Quantity discount"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "discount_variants",
+    "label": "Discount only for variants",
+    "info": "Comma-separated parts of the variant title or SKU, e.g. Refill pouch. Other variants show the tiers without a discount. Empty: all variants.",
     "visible_if": [
      {
       "setting": "mode",
@@ -116,6 +224,114 @@
     "label": "Stufen",
     "info": "Eine Stufe pro Zeile: Menge | Rabatt in %. Den passenden automatischen Rabatt in Shopify anlegen.",
     "default": "1 | 0\n3 | 0\n6 | 0",
+    "visible_if": [
+     {
+      "setting": "mode",
+      "label": "Art der Staffel",
+      "op": "is",
+      "value": "Mengenrabatt"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "mode",
+      "label": "Art der Staffel",
+      "op": "is",
+      "value": "Mengenrabatt"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "tiers_metafield",
+    "label": "Metafeld: Stufen je Produkt",
+    "info": "Format namespace.schlüssel, z. B. custom.mengenstaffel. Legen Sie am Produkt ein Metafeld vom Typ „Einzeiliger Text“, „Mehrzeiliger Text“ oder „Liste einzeiliger Texte“ an und tragen Sie die Stufen wie im Feld „Stufen“ ein: eine Zeile (bzw. ein Listeneintrag) je Stufe, Menge | Rabatt in Prozent, z. B. 3 | 5. Hat ein Produkt das Metafeld mit mindestens einer lesbaren Stufe, ersetzt es die Stufen des Blocks für dieses Produkt. Ist es leer, hat es einen anderen Typ oder keine lesbare Menge, gelten die Stufen des Blocks. Der Rabatt selbst kommt wie bisher aus einer automatischen Rabattaktion in Shopify.",
+    "visible_if": [
+     {
+      "setting": "mode",
+      "label": "Art der Staffel",
+      "op": "is",
+      "value": "Mengenrabatt"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "mode",
+      "label": "Art der Staffel",
+      "op": "is",
+      "value": "Mengenrabatt"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "preselect",
+    "label": "Vorausgewählte Stufe",
+    "info": "„Kleinste Stufe (Mindestmenge)“ (Standard): die erste erlaubte Stufe, meist 1 Stück. „Zweite Stufe“ oder „Größte Stufe“ wählt z. B. den 3er-Pack vor; Menge und Summe im Kaufknopf folgen beim Laden der Seite. Es zählen nur Stufen, die die Mengenregel des Produkts erlaubt (Mindestmenge, Schrittweite, Höchstmenge). Gibt es nur eine Stufe, bleibt sie gewählt. Kundinnen und Kunden können jederzeit eine andere Stufe wählen.",
+    "default": "min",
+    "options": [
+     {
+      "value": "min",
+      "label": "Kleinste Stufe (Mindestmenge)"
+     },
+     {
+      "value": "second",
+      "label": "Zweite Stufe"
+     },
+     {
+      "value": "last",
+      "label": "Größte Stufe"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "mode",
+      "label": "Art der Staffel",
+      "op": "is",
+      "value": "Mengenrabatt"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "mode",
+      "label": "Art der Staffel",
+      "op": "is",
+      "value": "Mengenrabatt"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "discount_subscription",
+    "label": "Rabatt gilt auch im Abo",
+    "info": "Ausschalten, wenn der automatische Rabatt nicht für Abos gilt. Mit gewähltem Abo zeigt die Staffel dann keinen Rabatt.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "mode",
+      "label": "Art der Staffel",
+      "op": "is",
+      "value": "Mengenrabatt"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "mode",
+      "label": "Art der Staffel",
+      "op": "is",
+      "value": "Mengenrabatt"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "discount_variants",
+    "label": "Rabatt nur für Varianten",
+    "info": "Teile des Variantentitels oder der Artikelnummer (SKU), durch Komma getrennt, z. B. Nachfüllbeutel. Andere Varianten zeigen die Staffel ohne Rabatt. Leer: alle Varianten.",
     "visible_if": [
      {
       "setting": "mode",

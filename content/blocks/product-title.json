@@ -2,7 +2,7 @@
  "slug": "product-title",
  "kind": "block",
  "source": "blocks/product-title.liquid",
- "source_sha1": "086cd89ddd38",
+ "source_sha1": "d47fc63aa158",
  "accepts_blocks": false,
  "en": {
   "name": "Product title",
@@ -17,7 +17,7 @@
    {
     "type": "select",
     "id": "vendor_position",
-    "label": "Brand position",
+    "label": "Label line position",
     "default": "above",
     "options": [
      {
@@ -62,13 +62,6 @@
    },
    {
     "type": "checkbox",
-    "id": "show_rating",
-    "label": "Show rating in the label line",
-    "info": "Stars and number from your review app’s metafields, like the “Rating stars” block. Hidden when there are no reviews.",
-    "default": false
-   },
-   {
-    "type": "checkbox",
     "id": "vendor_link",
     "label": "Link brand",
     "info": "Links to the automatic page listing all products of this brand.",
@@ -87,6 +80,13 @@
       "value": "Product type"
      }
     ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_rating",
+    "label": "Show rating in the label line",
+    "info": "Stars and number from your review app’s metafields, like the “Rating stars” block. Hidden when there are no reviews.",
+    "default": false
    },
    {
     "type": "checkbox",
@@ -117,7 +117,7 @@
    {
     "type": "select",
     "id": "vendor_position",
-    "label": "Position der Marke",
+    "label": "Position der Etikett-Zeile",
     "default": "above",
     "options": [
      {
@@ -162,13 +162,6 @@
    },
    {
     "type": "checkbox",
-    "id": "show_rating",
-    "label": "Bewertung in der Etikett-Zeile anzeigen",
-    "info": "Sterne und Zahl aus den Metafeldern Ihrer Bewertungs-App, wie der Block „Bewertungssterne“. Ohne Bewertungen entfällt die Angabe.",
-    "default": false
-   },
-   {
-    "type": "checkbox",
     "id": "vendor_link",
     "label": "Marke verlinken",
     "info": "Führt auf die automatische Seite aller Produkte dieser Marke.",
@@ -187,6 +180,13 @@
       "value": "Produkttyp"
      }
     ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_rating",
+    "label": "Bewertung in der Etikett-Zeile anzeigen",
+    "info": "Sterne und Zahl aus den Metafeldern Ihrer Bewertungs-App, wie der Block „Bewertungssterne“. Ohne Bewertungen entfällt die Angabe.",
+    "default": false
    },
    {
     "type": "checkbox",

@@ -2,7 +2,7 @@
  "slug": "video-reels",
  "kind": "block",
  "source": "blocks/video-reels.liquid",
- "source_sha1": "2a1dbf0556fe",
+ "source_sha1": "34b90663a705",
  "accepts_blocks": true,
  "en": {
   "name": "Video reels",
@@ -37,6 +37,51 @@
     "type": "text",
     "id": "label",
     "label": "Name for screen readers"
+   },
+   {
+    "type": "select",
+    "id": "tile_background",
+    "label": "Tile background",
+    "info": "Surface behind the tile’s content so decor or a background doesn’t make the text hard to read.",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "None"
+     },
+     {
+      "value": "scheme",
+      "label": "Same as section background"
+     },
+     {
+      "value": "custom",
+      "label": "Custom color"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "tile_background_color",
+    "label": "Tile color",
+    "info": "Text in the tile automatically turns black or white, whichever is easier to read.",
+    "default": "#FFFFFF",
+    "visible_if": [
+     {
+      "setting": "tile_background",
+      "label": "Tile background",
+      "op": "is",
+      "value": "Custom color"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "tile_background",
+      "label": "Tile background",
+      "op": "is",
+      "value": "Custom color"
+     }
+    ]
    }
   ]
  },
@@ -73,6 +118,51 @@
     "type": "text",
     "id": "label",
     "label": "Name für Screenreader"
+   },
+   {
+    "type": "select",
+    "id": "tile_background",
+    "label": "Kachel-Hintergrund",
+    "info": "Fläche hinter dem Inhalt der Kachel, damit Dekor oder ein Hintergrund die Schrift nicht unlesbar macht.",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "Keiner"
+     },
+     {
+      "value": "scheme",
+      "label": "Wie Hintergrund des Farbschemas"
+     },
+     {
+      "value": "custom",
+      "label": "Eigene Farbe"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "tile_background_color",
+    "label": "Farbe der Kachel",
+    "info": "Die Schrift in der Kachel wird automatisch Schwarz oder Weiß, je nachdem, was besser lesbar ist.",
+    "default": "#FFFFFF",
+    "visible_if": [
+     {
+      "setting": "tile_background",
+      "label": "Kachel-Hintergrund",
+      "op": "is",
+      "value": "Eigene Farbe"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "tile_background",
+      "label": "Kachel-Hintergrund",
+      "op": "is",
+      "value": "Eigene Farbe"
+     }
+    ]
    }
   ]
  }

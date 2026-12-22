@@ -60,7 +60,7 @@ The `product.subscription` template places the purchase options directly below t
 
 - Products with subscription plans open with a subscription plan instead of one-time purchase.
 - Links in the theme (product cards, search, recommendations) lead directly to the first plan, so price and selection match from the start.
-- If the product page is opened without a plan (e.g. from a search engine), the theme selects the plan matching the supply, otherwise the first plan.
+- If the product page is opened without a plan (e.g. from a search engine), the theme selects the plan matching the supply, otherwise the first plan. The page already comes from the server this way: price, button and buy bar show the subscription right away, without reloading – also without JavaScript, in which case the subscription goes into the cart. The same applies to the “Featured product” block.
 - Customers can choose “One-time purchase” at any time; that choice is kept.
 
 If a product is set up in the app as “subscription only”, the first plan is always selected.
@@ -140,7 +140,7 @@ Compares subscription and one-time purchase, projected over one year:
 - **Savings:** the difference, as the result in a cell in the lead color. Without a price benefit, the three amounts are hidden.
 - **Less packaging** (optional): grams of packaging one pack saves compared with buying new, × packs. Source: a number metafield (setting **“Metafield: packaging saved per pack (g)”**, e.g. `custom.packaging_saved`; variant metafield before product metafield, so the value can apply to the refill pouch only) or a fixed value.
 
-Settings: **Heading** (empty: “Subscribe or buy once?”), **Text**, **Let customers enter their usage**, **Enter usage per**, **Input label**, **Show estimate note** (“Estimate … excluding shipping. Packs beyond your subscription deliveries are counted at the one-time price.”), plus the packaging fields.
+Settings: **Heading** (empty: “Subscribe or buy once?”), **Text**, **Let customers enter their usage**, **Enter usage per** (only appears with it), **Input label**, **Show estimate note** (“Estimate … excluding shipping. Packs beyond your subscription deliveries are counted at the one-time price.”), plus the packaging fields (the **Label** appears once a packaging value is entered).
 
 **Working together:** With both blocks on one page, they share the usage – an entry in the supply calculator also updates the savings. Turn off **“Let customers enter their usage”** in the savings calculator so there is only one input (as in the included product templates).
 

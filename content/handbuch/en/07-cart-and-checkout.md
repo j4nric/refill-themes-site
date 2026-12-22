@@ -198,6 +198,7 @@ Don’t add samples to other collections. Convenient: an **automated collection*
 - **From the threshold** the label “FREE SAMPLE” appears on card with “Choose your free sample.” and the samples as small tiles (image, title, “Free”, button “Choose”). A chosen sample is marked “✓ Selected” with “Remove”. With one sample allowed, “Swap” exchanges it for another.
 - **If the cart drops below the threshold** (quantity reduced, item removed), the theme removes the sample and shows “Free sample removed: the order value without samples is below €40.00.” If there are more samples than allowed or a sample twice, it corrects this without a notice.
 - **Other currencies (markets):** the threshold is converted like the progress bar; without an exchange rate the selection stays hidden.
+- **On a sample's product page** (variant at €0, product in the sample collection) there is no quantity field and no “Buy it now”; the button adds one sample to the cart.
 - **Without JavaScript** samples can be chosen (the page reloads), but not swapped, and automatic removal does not happen. For a hard limit at checkout, set up the automatic discount with a minimum order value (option 2 above).
 
 ## Recommended products (“Goes well with”)
@@ -259,6 +260,18 @@ The block shows price, unit price and the saving compared to the smallest pack f
 ```
 
 The selection sets the quantity; Shopify calculates the discount in the cart (“The quantity discount is applied in the cart.”). Always keep the tiers in the block and the discount rule identical.
+
+**“Preselected tier”**: “Smallest tier (minimum quantity)” (default), “Second tier” or “Largest tier” – this preselects the pack of 3, for example; quantity and the total in the buy button follow when the page loads. Only tiers allowed by the product’s quantity rule count. “Largest tier” is the last line of the list, so enter the tiers in ascending order.
+
+**Where the discount applies:** The block only shows a discount where the cart actually deducts it – set it up to match your discount in Shopify. **“Discount also applies to subscriptions”** (default: on): turn this off if your automatic discount does not apply to subscriptions; with a subscription selected, the tiers then show the quantities without a discount, badge or note. **“Discount only for variants”**: if the discount only applies to certain variants (e.g. refill pouches, not the bottle), enter parts of the variant title or SKU, separated by commas, e.g. `Refill pouch` or `-RP`. The SKU is the same in every language, which makes it the safe choice for multilingual stores. Empty: all variants.
+
+**Tiers per product:** if individual products need different tiers, enter a product metafield in the block under **“Metafield: tiers per product”** (format `namespace.key`, e.g. `custom.quantity_tiers`):
+
+1. **Settings → Metafields and metaobjects → Products → Add definition**, type **“Multi-line text”**. Also readable: “List of single line text” (one entry per tier) and “Single line text” (one tier only).
+2. On the product, enter the tiers as in the “Tiers” field, one tier per line: `quantity | discount in %`, e.g. `3 | 5`. The quantity is a whole number above 0, the discount 0–99.
+3. If a product has the metafield with at least one readable quantity, it replaces the block’s tiers for that product. If it is empty, has another type (e.g. number or JSON) or contains no readable quantity, the block’s tiers apply.
+
+The discount is still calculated by the automatic discount in Shopify; it has to match the product’s tiers. Both settings only appear with “Quantity discount”.
 
 ## Fixed bundles
 

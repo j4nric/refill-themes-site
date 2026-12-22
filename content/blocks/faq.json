@@ -2,7 +2,7 @@
  "slug": "faq",
  "kind": "block",
  "source": "blocks/faq.liquid",
- "source_sha1": "37e01619d03f",
+ "source_sha1": "db5d4181968c",
  "accepts_blocks": true,
  "en": {
   "name": "FAQ",

@@ -2,7 +2,7 @@
  "slug": "product",
  "kind": "section",
  "source": "sections/product.liquid",
- "source_sha1": "b3f369bd9737",
+ "source_sha1": "870684c39b36",
  "accepts_blocks": true,
  "en": {
   "name": "Product",
@@ -31,6 +31,56 @@
      {
       "value": "large",
       "label": "Large"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "media_split",
+    "label": "Image / content split",
+    "info": "Default: media slightly wider than the buy area (about 52 / 48). Applies from tablet width up.",
+    "default": "auto",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Default"
+     },
+     {
+      "value": "50_50",
+      "label": "50 / 50"
+     },
+     {
+      "value": "60_40",
+      "label": "60 / 40"
+     },
+     {
+      "value": "40_60",
+      "label": "40 / 60"
+     },
+     {
+      "value": "67_33",
+      "label": "67 / 33"
+     },
+     {
+      "value": "33_67",
+      "label": "33 / 67"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "media_position",
+    "label": "Media position",
+    "info": "“Left” (default): gallery on the left, buy area on the right. “Right” swaps the two columns; the chosen split (e.g. 60 / 40) stays with the media. Applies once media and content sit side by side (from about 765 px window width); on phones the media stay on top. Keyboard and screen reader users still reach the media first. In right-to-left languages the page is mirrored.",
+    "default": "start",
+    "options": [
+     {
+      "value": "start",
+      "label": "Left"
+     },
+     {
+      "value": "end",
+      "label": "Right"
      }
     ]
    }
@@ -63,6 +113,56 @@
      {
       "value": "large",
       "label": "Groß"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "media_split",
+    "label": "Aufteilung Bild / Inhalt",
+    "info": "Standard: Medien etwas breiter als der Kaufbereich (etwa 52 / 48). Wirkt ab Tablet-Breite.",
+    "default": "auto",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Standard"
+     },
+     {
+      "value": "50_50",
+      "label": "50 / 50"
+     },
+     {
+      "value": "60_40",
+      "label": "60 / 40"
+     },
+     {
+      "value": "40_60",
+      "label": "40 / 60"
+     },
+     {
+      "value": "67_33",
+      "label": "67 / 33"
+     },
+     {
+      "value": "33_67",
+      "label": "33 / 67"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "media_position",
+    "label": "Position der Medien",
+    "info": "„Links“ (Standard): Galerie links, Kaufbereich rechts. „Rechts“ tauscht die beiden Spalten, die gewählte Aufteilung (z. B. 60 / 40) bleibt bei den Medien. Wirkt, sobald Medien und Inhalt nebeneinander stehen (ab etwa 765 px Fensterbreite); am Handy stehen die Medien weiter oben. Tastatur und Screenreader erreichen die Medien weiter zuerst. In Sprachen mit Schreibrichtung von rechts nach links ist die Seite gespiegelt.",
+    "default": "start",
+    "options": [
+     {
+      "value": "start",
+      "label": "Links"
+     },
+     {
+      "value": "end",
+      "label": "Rechts"
      }
     ]
    }

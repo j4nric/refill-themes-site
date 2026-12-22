@@ -10,7 +10,7 @@ Product cards appear wherever products sit in a grid: collections, search, “Pr
 
 The card shows the price per day for products with several pack sizes too: it applies to the cheapest variant (its price shows as “From …” in the foot), using that variant's servings; if the servings are only stored on the product, only when the cheapest variant is the first one (that's how the import stores product-level servings).
 
-**Supply bar:** Below the title, every card shows how long a pack lasts (“Lasts · 30 days”) with a short bar (full from 100 days). The number comes from the servings of the variant or product (Theme settings › Product data). Turn it off per grid with **“Show supply bar”** (Products from collection, Collection, Search, Recommendations, Recently viewed). The former key-figures line (“Show key figures”) is off in the included templates but can still be turned on. With **“Count reach in: Servings”** (Theme settings › Product data) the bar shows the servings per pack, e.g. “Makes · 50 cups”, full from 100 servings (with one serving a day the same fill as in days), see [Product data](09-product-data.md#supply-in-servings-instead-of-days).
+**Supply bar:** Below the title, every card shows how long a pack lasts (“Lasts · 30 days”) with a short bar (full from 100 days). The number comes from the servings of the variant or product (Theme settings › Product data). Per list, only **“Card detail”** → “Minimal” hides it (see below). The key-figures line with serving and servings is off by default and can be turned on in the theme settings (see below). With **“Count reach in: Servings”** (Theme settings › Product data) the bar shows the servings per pack, e.g. “Makes · 50 cups”, full from 100 servings (with one serving a day the same fill as in days), see [Product data](09-product-data.md#supply-in-servings-instead-of-days).
 
 
 | Setting | Effect | Default |
@@ -22,17 +22,27 @@ The card shows the price per day for products with several pack sizes too: it ap
 | “Underline title on hover” | Underlines the product title as soon as the mouse is over the card. | on |
 | “Title color on hover” | “Accent”, “Text” (no color change) or “Secondary text” from the card's color scheme, or a brand color. | Accent |
 | **Buying from product cards** | | |
-| “Quick add on product cards” | “Add to cart” button on the card. | on |
 | “Choose variants on the card” | Pick flavor, color or pack size right on the card. Off: compact cards, “Add to cart” opens a selection dialog (see [Compact cards](#compact-cards-without-variant-selection)). | on |
 | “Quick add on product cards” | “Add to cart” or “Choose options” button on the card; sold-out products show a grey, disabled “Sold out” button in the same place. | on |
-| “Choose variants on the card” | Pick flavor, color or pack size right on the card. | on |
 | “Preferred option for cards”, “Pack size options” | Order and display of the option rows, see below. | – |
 
 Custom badges and badge colors (see [Badges](#badges)) follow below.
 
-Which key figures a card shows (serving, price per day) is set in each block, e.g. “Collection: product list” → **“Show key figures (serving, servings)”** and **“Show price per day or serving”**. Both switches only appear once the metafields for amount per serving or servings per pack are entered under Theme settings → “Product data”.
+**Key figures and price per day:** turn on the line with serving and servings for all lists at once: Theme settings → “Product data” → **“Show key figures (serving, servings)”** (off by default; only appears once a metafield for amount per serving or servings per pack is entered there). It applies to the collection page, “Products from collection” and search. **“Show price per day or serving”** exists in the theme settings and also as a switch in “Collection: product list” and “Products from collection”; the switch in the block only appears when the theme setting is on and the servings metafield is entered.
 
-You can also turn off individual parts of the card per block: **“Show profile scales (e.g. scent, texture)”**, **“Show unit price”**, **“Show ‘Compare’ checkbox”** and **“Variant selection on the card”** (default: on, see [Compact cards](#compact-cards-without-variant-selection)). These switches are available in “Products from collection”, “Collection: product list”, “Search: results” (also for the suggestions on an empty search), “Ingredient: products”, “Recently viewed”, “Product finder” (results on the page) and in the “Product recommendations” section. Profile scales and “Compare” only appear when they are turned on under Theme settings → “Product data” → “Product cards”; the block can then hide them for itself. In the EU a unit price (e.g. “€16.86/100 g”) is usually required wherever a price is shown for goods sold by weight, volume or length – only turn it off where it isn’t needed.
+**Image ratio:** Theme settings → “Product data” → “Product cards” → **“Image ratio”** (20 : 21 by default, 1 : 1, 4 : 5, 9 : 16) and **“Image fit”** (“Show whole image” or “Fill frame (crop)”) apply to all lists without their own field: search, recommendations, “Recently viewed”, “Ingredient: products” and the product finder. “Collection: product list” and “Products from collection” have their own fields, which take precedence.
+
+**Card detail:** set how much a card shows per list with **“Card detail”**:
+
+| Value | The card shows |
+|---|---|
+| “As in theme settings” (default) | everything that is turned on under Theme settings → “Product data” |
+| “Compact (no profile scales or ‘Compare’)” | as above, without profile scales and without the “Compare” checkbox |
+| “Minimal (image, title and price only)” | additionally without supply bar, price per day, key figures and variant selection |
+
+The unit price (e.g. “€16.86/100 g”) stays visible at every level: in the EU it is usually required wherever a price is shown for goods sold by weight, volume or length. The field is available in “Products from collection”, “Collection: product list”, “Search: results” (also for the suggestions on an empty search), “Ingredient: products”, “Recently viewed”, “Product finder” (results on the page) and in the “Product recommendations” section. **“Variant selection on the card”** stays a separate switch next to it (default: on, see [Compact cards](#compact-cards-without-variant-selection)); it does not appear with “Minimal”.
+
+**Swipe row on phones:** “Products from collection”, “Recently viewed” and “Product recommendations” have **“Layout on phones”**: “Grid” (default) or “Swipe row”. Below a window width of 750 px the cards then sit in one row you swipe sideways, with the next card peeking in; from 750 px up the grid stays. This saves height on home pages with several product rows. Cards in the swipe row are wider than in the two-column grid; “Columns on small screens” is hidden with “Swipe row”.
 
 Long product titles take up at most two lines on cards. Headings and titles only hyphenate a word when it doesn't fit on a line by itself.
 
@@ -73,7 +83,7 @@ Without JavaScript, the rows on the card are hidden and the button links to the 
 
 ### Compact cards without variant selection
 
-Where the option rows take up too much room – say, in a narrow row on the home page or in recommendations – turn off **“Variant selection on the card”** in the block (default: on). The switch is available in the same blocks as “Show unit price”: “Products from collection” (also inside tabs), “Collection: product list”, “Search: results”, “Ingredient: products”, “Recently viewed”, “Product finder” (results on the page) and in the “Product recommendations” section. It only appears when “Choose variants on the card” is on in theme settings; if it is off there, all cards behave as described here.
+Where the option rows take up too much room – say, in a narrow row on the home page or in recommendations – turn off **“Variant selection on the card”** in the block (default: on). The switch is available in the same blocks as “Card detail”: “Products from collection” (also inside tabs), “Collection: product list”, “Search: results”, “Ingredient: products”, “Recently viewed”, “Product finder” (results on the page) and in the “Product recommendations” section. It only appears when “Choose variants on the card” is on in theme settings and “Card detail” is not set to “Minimal”; if it is off there, all cards behave as described here.
 
 - The card shows no option rows and is shorter. Swatches (if “Show color swatches” is on) stay as a small preview.
 - For products with several variants, **“Add to cart”** opens **quick view** as a dialog: image, price, the same option rows, subscription choice and quantity, in the order of the product page (without the facts table). On phones it slides up from the bottom as a full-width sheet; on desktop it sits in the center with the gallery on the left and the buy area on the right. Focus moves into the dialog to the first option row; Escape, the × or a click outside close it, and focus returns to the card’s button. After adding, the dialog closes and the cart opens.
@@ -98,9 +108,9 @@ To give specific badges their own colors: **Theme settings → “Product data�
 
 ## Collection page
 
-The `collection` template contains breadcrumbs, **“Collection: header”** (title, description and collection image – **“Show collection image”**, off in the included template, on by default in the block), **“Subcollections”** and **“Collection: product list”**.
+The `collection` template contains breadcrumbs, **“Collection: header”** (title, description and collection image – **“Image”** is set to “No image” in the included template; the block default is “Collection image (otherwise custom image)”), **“Subcollections”** and **“Collection: product list”**. On the “Collection” section itself, **“Width”** switches the grid from “Page width” (default) to “Full width”: on large screens it then uses the whole window width, and the page margin stays.
 
-In the “Etikett” style the title is large in the heading font (at most two lines on desktop; longer names end in “…”, screen readers read the full name), the count (“58 products”) sits next to it as a small label in the lead color, and the description is a little larger below. The included template shows the count and no image; with an image, it sits to the right of the text. Without an image in the header, the first row of cards loads immediately (**“Load first row”** → “Immediately” in the product list).
+In the “Etikett” style the title is large in the heading font (at most two lines on desktop; longer names end in “…”, screen readers read the full name), the count (“58 products”) sits next to it as a small label in the lead color, and the description is a little larger below. The included template shows the count and no image; with an image, it sits to the right of the text. Without an image in the header, the first row of cards loads immediately (**“First row images”** → “Immediately” in the product list).
 
 ### Designing the header
 
@@ -109,7 +119,7 @@ Block **“Collection: header”** (default as before: text left, image right):
 | Setting | Effect |
 |---|---|
 | “Show product count” | Small label “12 products” next to the title (below it when centered or right-aligned; off by default, on in the included template). |
-| “Image source” | “Collection image (otherwise custom image)” or “Always custom image”; **“Custom image”** is used for collections without an image. |
+| “Image” | “No image”, “Collection image (otherwise custom image)” (default) or “Always custom image”; **“Custom image”** is used for collections without an image. “Custom image”, “Image position” and “Overlay opacity” only appear with an image. |
 | “Image position” | Right or left of the text, above the text or **“As background behind the text”**. |
 | “Overlay opacity” | Background only: a layer in the color scheme’s background color between image and text, 65–95% (default 75%). From 65% on, text stays readable even on very light or dark images. |
 | “Text alignment” | Left, center or right. |
@@ -122,7 +132,7 @@ Block **“Collection: header”** (default as before: text left, image right):
 
 | Group | Settings |
 |---|---|
-| “Appearance” | “Columns on large screens” (2–5, default 4), “Columns on small screens” (1–2), “Image aspect ratio” (20 : 21 = 1 : 1.05 by default, 1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), key figures and price per day |
+| “Appearance” | “Columns on large screens” (2–5, default 4), “Columns on small screens” (1–2), “Image aspect ratio” (20 : 21 = 1 : 1.05 by default, 1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), “Card detail”, “Show price per day or serving”, “Variant selection on the card” |
 | “Filtering and sorting” | “Show filters”, “Show sorting”, “Default sorting” |
 | “Pagination” | “Products per page”, “Pagination” |
 
@@ -193,17 +203,17 @@ The chips sit in one row that scrolls sideways when there are many (on desktop t
 
 ## Collection list
 
-**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Maximum number”** per page). **“Image aspect ratio”** (1 : 1, 4 : 5, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). Long names wrap inside the tile. Like product cards, the tiles have a 1 px border (style switch “Cards” → “Tile”: no border).
+**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Maximum number”** per page). **“Columns on small screens”**: 2 (default) or 1 for large stacked tiles on phones. **“Image aspect ratio”** (1 : 1, 4 : 5, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). Long names wrap inside the tile. Like product cards, the tiles have a 1 px border (style switch “Cards” → “Tile”: no border).
 
 ## Search page
 
-The “Search” template contains **“Search: header”** and **“Search: results”** with filters, columns, key figures and the same **“Pagination”** as collections (page numbers, “Load more”, “Automatically on scroll”). Under **“No results”** → **“Suggestions when empty”**, choose a collection; up to four of its products appear when a search finds nothing. Quick search in the header is covered in [Header and navigation](04-header.md#search).
+The “Search” template contains **“Search: header”** and **“Search: results”** with filters, columns, “Card detail” and the same **“Pagination”** as collections (page numbers, “Load more”, “Automatically on scroll”). Image ratio and key figures of the cards come from the theme settings (see [Product cards](#product-cards)). On the “Search” section, **“Width”** switches the grid to “Full width”, as for collections. Under **“No results”** → **“Suggestions when empty”**, choose a collection; up to four of its products appear when a search finds nothing. Quick search in the header is covered in [Header and navigation](04-header.md#search).
 
 ## Product comparison
 
 Customers put two to four products side by side: price, unit price, price per day or serving, supply, data table values, any metafields, profile, rating, availability, subscription and “Add to cart”.
 
-1. **Turn on the “Compare” checkbox:** Theme settings → **“Product data”** → **“‘Compare’ checkbox on product cards”** (on in the Mortar and Pumice presets, off in Refill and without a preset; the Refill template has the checkbox on the product page). On the product page, add the **“Compare checkbox”** block, e.g. below the buy buttons. In individual blocks with product cards you can turn the checkbox off with **“Show ‘Compare’ checkbox”** (see [Product cards](#product-cards)).
+1. **Turn on the “Compare” checkbox:** Theme settings → **“Product data”** → **“‘Compare’ checkbox on product cards”** (on in the Mortar and Pumice presets, off in Refill and without a preset; the Refill template has the checkbox on the product page). On the product page, add the **“Compare checkbox”** block, e.g. below the buy buttons. In individual blocks with product cards you can hide the checkbox with **“Card detail”** → “Compact” (see [Product cards](#product-cards)).
 2. **Design the comparison view:** Theme editor → Templates → Search → **compare**. The **“Product comparison”** block contains the rows as blocks (**“Comparison row”**): choose the content, the label is optional. “Price per day or serving” uses the serving metafields from Theme settings → “Product data” (only for products with one price).
 3. **“Compare” page (optional):** Create a page with the **compare** template. It shows the current selection with a “Compare” button and your **“Suggested comparisons”**: one comparison per line in the format “Title | handle-a, handle-b, handle-c” (2–4 product handles). The suggestions are links and work without JavaScript. The page works well in the menu.
 

@@ -2,7 +2,7 @@
  "slug": "scroll-story",
  "kind": "section",
  "source": "sections/scroll-story.liquid",
- "source_sha1": "3ee2c49854b3",
+ "source_sha1": "746a35f46a5d",
  "accepts_blocks": true,
  "en": {
   "name": "Scroll story",
@@ -101,20 +101,6 @@
     "label": "Snap to slides",
     "info": "After scrolling, the page stops on the nearest full slide.",
     "default": false,
-    "visible_if": [
-     {
-      "setting": null,
-      "label": "Enable animations",
-      "op": "on"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_arrows",
-    "label": "Up and down arrows",
-    "info": "Jump straight to the previous or next slide.",
-    "default": true,
     "visible_if": [
      {
       "setting": null,
@@ -265,20 +251,6 @@
     ]
    },
    {
-    "type": "checkbox",
-    "id": "show_arrows",
-    "label": "Pfeile hoch und runter",
-    "info": "Springen direkt zur vorigen bzw. nächsten Folie.",
-    "default": true,
-    "visible_if": [
-     {
-      "setting": null,
-      "label": "Animationen aktivieren",
-      "op": "on"
-     }
-    ]
-   },
-   {
     "type": "paragraph",
     "content": "Animationen sind ausgeschaltet (Theme-Einstellungen › Animation): Die Folien stehen untereinander, Übergang und Scrollweg entfallen."
    },
@@ -319,7 +291,7 @@
    "slug": "_story-slide",
    "kind": "block",
    "source": "blocks/_story-slide.liquid",
-   "source_sha1": "113cddd3c843",
+   "source_sha1": "7061343a68b1",
    "accepts_blocks": false,
    "en": {
     "name": "Slide",

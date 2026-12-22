@@ -2,7 +2,7 @@
  "slug": "counter-bar",
  "kind": "block",
  "source": "blocks/counter-bar.liquid",
- "source_sha1": "138123790138",
+ "source_sha1": "7cc0d09dc30b",
  "accepts_blocks": true,
  "en": {
   "name": "Counter bar",
@@ -93,18 +93,16 @@
     ]
    },
    {
-    "type": "checkbox",
-    "id": "inherit_alignment",
-    "label": "Use group alignment",
-    "info": "Only inside a group: the block follows its alignment. Outside a group, or with this off, the block’s own alignment below applies. [Learn more](https://refill-themes.com/docs/sections-and-blocks/#group-and-columns)",
-    "default": true
-   },
-   {
     "type": "select",
     "id": "alignment",
     "label": "Alignment",
-    "default": "start",
+    "info": "“Same as group” (default): inside a group the block follows the group’s alignment – also in the “Window view” section, whose content items are groups. Outside a group it sits at the start (left). “Left”, “Center” and “Right” apply everywhere, even inside a group with a different alignment.",
+    "default": "inherit",
     "options": [
+     {
+      "value": "inherit",
+      "label": "Same as group"
+     },
      {
       "value": "start",
       "label": "Start"
@@ -132,6 +130,10 @@
      {
       "value": "2",
       "label": "2"
+     },
+     {
+      "value": "3",
+      "label": "3"
      }
     ]
    },
@@ -147,6 +149,51 @@
     "label": "Count up when visible",
     "info": "Only below the first screen, never with “reduce motion”. Without JavaScript the final value is shown.",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "tile_background",
+    "label": "Tile background",
+    "info": "Surface behind the tile’s content so decor or a background doesn’t make the text hard to read.",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "None"
+     },
+     {
+      "value": "scheme",
+      "label": "Same as section background"
+     },
+     {
+      "value": "custom",
+      "label": "Custom color"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "tile_background_color",
+    "label": "Tile color",
+    "info": "Text in the tile automatically turns black or white, whichever is easier to read.",
+    "default": "#FFFFFF",
+    "visible_if": [
+     {
+      "setting": "tile_background",
+      "label": "Tile background",
+      "op": "is",
+      "value": "Custom color"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "tile_background",
+      "label": "Tile background",
+      "op": "is",
+      "value": "Custom color"
+     }
+    ]
    }
   ]
  },
@@ -239,18 +286,16 @@
     ]
    },
    {
-    "type": "checkbox",
-    "id": "inherit_alignment",
-    "label": "Ausrichtung der Gruppe übernehmen",
-    "info": "Nur in einer Gruppe: Der Block folgt ihrer Ausrichtung. Außerhalb einer Gruppe und ohne Haken gilt die eigene Ausrichtung darunter. [Mehr im Handbuch](https://refill-themes.com/de/docs/sections-and-blocks/#gruppe-und-spalten)",
-    "default": true
-   },
-   {
     "type": "select",
     "id": "alignment",
     "label": "Ausrichtung",
-    "default": "start",
+    "info": "„Wie die Gruppe“ (Standard): Steht der Block in einer Gruppe, folgt er ihrer Ausrichtung – auch in der Section „Durchblick“, deren Inhalte Gruppen sind. Außerhalb einer Gruppe steht er am Anfang (links). „Links“, „Mitte“ und „Rechts“ gelten überall, auch in einer Gruppe mit anderer Ausrichtung.",
+    "default": "inherit",
     "options": [
+     {
+      "value": "inherit",
+      "label": "Wie die Gruppe"
+     },
      {
       "value": "start",
       "label": "Am Anfang"
@@ -278,6 +323,10 @@
      {
       "value": "2",
       "label": "2"
+     },
+     {
+      "value": "3",
+      "label": "3"
      }
     ]
    },
@@ -293,6 +342,51 @@
     "label": "Beim Erscheinen hochzählen",
     "info": "Nur Zahlen unterhalb des ersten Bildschirms, nie bei „Bewegung reduzieren“. Ohne JavaScript steht der Endwert da.",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "tile_background",
+    "label": "Kachel-Hintergrund",
+    "info": "Fläche hinter dem Inhalt der Kachel, damit Dekor oder ein Hintergrund die Schrift nicht unlesbar macht.",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "Keiner"
+     },
+     {
+      "value": "scheme",
+      "label": "Wie Hintergrund des Farbschemas"
+     },
+     {
+      "value": "custom",
+      "label": "Eigene Farbe"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "tile_background_color",
+    "label": "Farbe der Kachel",
+    "info": "Die Schrift in der Kachel wird automatisch Schwarz oder Weiß, je nachdem, was besser lesbar ist.",
+    "default": "#FFFFFF",
+    "visible_if": [
+     {
+      "setting": "tile_background",
+      "label": "Kachel-Hintergrund",
+      "op": "is",
+      "value": "Eigene Farbe"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "tile_background",
+      "label": "Kachel-Hintergrund",
+      "op": "is",
+      "value": "Eigene Farbe"
+     }
+    ]
    }
   ]
  }

@@ -1,0 +1,99 @@
+{
+ "block": "testimonials",
+ "shop": "nordform",
+ "template": "page.abo.json",
+ "section": "voices",
+ "id": "voices",
+ "de": {
+  "desktop": {
+   "file": "de/testimonials-desktop.webp",
+   "width": 1441,
+   "height": 726,
+   "bytes": 55638,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/testimonials-desktop-800.webp",
+   "width": 800,
+   "height": 403,
+   "bytes": 27316,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/testimonials.webp",
+   "width": 640,
+   "height": 322,
+   "bytes": 20164,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 8.4,
+    "box": [
+     0.7,
+     6,
+     98.6,
+     16.1
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "de/testimonials-mobile.webp",
+   "width": 732,
+   "height": 2800,
+   "bytes": 85876,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/testimonials-desktop.webp",
+   "width": 1441,
+   "height": 706,
+   "bytes": 51540,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/testimonials-desktop-800.webp",
+   "width": 800,
+   "height": 392,
+   "bytes": 25018,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/testimonials.webp",
+   "width": 640,
+   "height": 314,
+   "bytes": 18752,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 8.7,
+    "box": [
+     0.7,
+     6.2,
+     98.6,
+     16.6
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "en/testimonials-mobile.webp",
+   "width": 732,
+   "height": 2784,
+   "bytes": 81432,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

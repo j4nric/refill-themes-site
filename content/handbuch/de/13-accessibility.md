@@ -50,13 +50,12 @@ Das Theme bringt die Seitenvorlage **`accessibility`** mit einer Erklärung mit 
 2. Titel „Barrierefreiheit“. Der Handle der Seite (Suchmaschinen-Eintrag → URL) sollte `barrierefreiheit` oder `accessibility` lauten.
 3. Rechts unter **„Theme-Vorlage“** **`accessibility`** wählen, speichern.
 4. Theme-Editor → oben die Seite „Barrierefreiheit“ öffnen.
-5. Alle Platzhalter in eckigen Klammern ersetzen: Datum, Stand der Prüfung, bekannte Einschränkungen, Kontaktweg, Antwortfrist.
-6. Den grau markierten „Hinweis für Händler“ am Ende löschen.
-7. Seite im Footer-Menü verlinken.
+5. Die englischen Texte in die Sprache Ihres Shops übertragen und alle Platzhalter in eckigen Klammern ersetzen: Stand und Norm, Datum der Prüfung, was Sie geprüft haben, bekannte Einschränkungen, Kontaktweg und Antwortfrist.
+6. Seite im Footer-Menü verlinken.
 
-Die Vorlage enthält die Abschnitte „Wie barrierefrei ist dieser Shop?“, „Was wir dafür tun“, „Bekannte Einschränkungen“ und „Barriere gefunden?“. Sie nennt als Durchsetzungsstelle die Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF). Für Shops außerhalb Deutschlands tragen Sie die zuständige nationale Behörde ein.
+Die Vorlage enthält die Abschnitte „How accessible is this store?“, „What we do“, „Known limitations“ und „Found a barrier?“. Sie ist bewusst neutral und nennt kein Gesetz. Shops in Deutschland ergänzen die zuständige Marktüberwachungsbehörde: die Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF). Für andere Länder tragen Sie die dortige Behörde ein.
 
-Listen Sie unter „Bekannte Einschränkungen“ ehrlich auf, was noch nicht barrierefrei ist, etwa Inhalte von Drittanbieter-Apps oder Videos ohne Untertitel.
+Listen Sie unter „Known limitations“ (Bekannte Einschränkungen) ehrlich auf, was noch nicht barrierefrei ist, etwa Inhalte von Drittanbieter-Apps oder Videos ohne Untertitel.
 
 ## BFSG in Kürze
 

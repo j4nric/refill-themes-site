@@ -1,0 +1,123 @@
+{
+ "slug": "press",
+ "kind": "block",
+ "source": "blocks/press.liquid",
+ "source_sha1": "28f35a205aae",
+ "accepts_blocks": true,
+ "en": {
+  "name": "Press and awards",
+  "category": "Benefits and comparison",
+  "settings": [
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Eyebrow text",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Heading",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
+    "default": "In the press"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Size",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Small"
+     },
+     {
+      "value": "2xl",
+      "label": "Medium"
+     },
+     {
+      "value": "3xl",
+      "label": "Large"
+     },
+     {
+      "value": "4xl",
+      "label": "Extra large"
+     },
+     {
+      "value": "5xl",
+      "label": "Huge"
+     },
+     {
+      "value": "6xl",
+      "label": "Display"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ]
+   }
+  ]
+ },
+ "de": {
+  "name": "Presse und Auszeichnungen",
+  "category": "Vorteile & Vergleich",
+  "settings": [
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Dachzeile",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Überschrift",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
+    "default": "In der Presse"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Größe",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Klein"
+     },
+     {
+      "value": "2xl",
+      "label": "Mittel"
+     },
+     {
+      "value": "3xl",
+      "label": "Groß"
+     },
+     {
+      "value": "4xl",
+      "label": "Sehr groß"
+     },
+     {
+      "value": "5xl",
+      "label": "Riesig"
+     },
+     {
+      "value": "6xl",
+      "label": "Aufmacher"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ]
+   }
+  ]
+ }
+}

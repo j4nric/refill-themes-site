@@ -2,7 +2,7 @@
  "slug": "window",
  "kind": "section",
  "source": "sections/window.liquid",
- "source_sha1": "7ff73335b153",
+ "source_sha1": "42489b1a84ab",
  "accepts_blocks": true,
  "en": {
   "name": "Window view",
@@ -63,6 +63,27 @@
     "id": "image",
     "label": "Image",
     "info": "Landscape, at least 1600 px wide. With video: still shown before playback and with Reduce motion.",
+    "visible_if": [
+     {
+      "setting": "background",
+      "label": "Type",
+      "op": "is",
+      "value": "Image"
+     },
+     "or",
+     {
+      "setting": "background",
+      "label": "Type",
+      "op": "is",
+      "value": "Video"
+     }
+    ]
+   },
+   {
+    "type": "image_picker",
+    "id": "image_mobile",
+    "label": "Image on mobile",
+    "info": "Portrait, e.g. 1080 × 1920 px, for screens narrower than 750 px. Empty: the image above. With video: still image on mobile.",
     "visible_if": [
      {
       "setting": "background",
@@ -551,6 +572,27 @@
     "id": "image",
     "label": "Bild",
     "info": "Querformat ab 1600 px Breite. Mit Video: Standbild vor dem Start und bei „Bewegung reduzieren“.",
+    "visible_if": [
+     {
+      "setting": "background",
+      "label": "Art",
+      "op": "is",
+      "value": "Bild"
+     },
+     "or",
+     {
+      "setting": "background",
+      "label": "Art",
+      "op": "is",
+      "value": "Video"
+     }
+    ]
+   },
+   {
+    "type": "image_picker",
+    "id": "image_mobile",
+    "label": "Bild am Handy",
+    "info": "Hochformat, z. B. 1080 × 1920 px, für Bildschirme unter 750 px Breite. Leer: das Bild oben. Mit Video: Standbild am Handy.",
     "visible_if": [
      {
       "setting": "background",
@@ -1449,9 +1491,7 @@
  "theme_blocks": false,
  "where": {
   "group": null,
-  "templates": [
-   "index"
-  ],
+  "templates": [],
   "demo_disabled": false,
   "enabled_on": null,
   "has_preset": true

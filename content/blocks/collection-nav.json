@@ -2,7 +2,7 @@
  "slug": "collection-nav",
  "kind": "block",
  "source": "blocks/collection-nav.liquid",
- "source_sha1": "7f23818bc822",
+ "source_sha1": "7f1b184b02e4",
  "accepts_blocks": false,
  "en": {
   "name": "Subcollections",
@@ -32,10 +32,25 @@
     ]
    },
    {
+    "type": "header",
+    "content": "Data source (change only for custom metafields)"
+   },
+   {
+    "type": "text",
+    "id": "metafield",
+    "label": "Metafield: subcollections",
+    "info": "Format namespace.key. Create it under Settings › Custom data › Collections › Add definition: type “Collection”, “List of values”. Then pick the subcollections in each collection.",
+    "default": "custom.subcollections"
+   },
+   {
+    "type": "header",
+    "content": "Appearance"
+   },
+   {
     "type": "select",
     "id": "style",
     "label": "Display",
-    "info": "In the heading: the collections stand side by side as the page heading, the current one large. Place the block above the collection header; its title is then hidden visually.",
+    "info": "In the heading: the collections appear side by side as the page heading, the current one large. Place the block above the collection header; the header’s title is then hidden visually.",
     "default": "chips",
     "options": [
      {
@@ -49,15 +64,260 @@
     ]
    },
    {
-    "type": "header",
-    "content": "Data source (change only for custom metafields)"
+    "type": "checkbox",
+    "id": "heading_image",
+    "label": "Collection image as background (mobile)",
+    "info": "On mobile, the collection image sits behind the titles. Without a collection image the heading stays plain.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     }
+    ]
    },
    {
-    "type": "text",
-    "id": "metafield",
-    "label": "Metafield: subcollections",
-    "info": "Format namespace.key. Create it under Settings › Custom data › Collections › Add definition: type “Collection”, “List of values”. Then pick the subcollections in each collection.",
-    "default": "custom.subcollections"
+    "type": "color",
+    "id": "heading_overlay_color",
+    "label": "Overlay color",
+    "info": "Layer between image and titles. Empty: text color of the color scheme. The titles turn light or dark to match.",
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Collection image as background (mobile)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "heading_overlay_opacity",
+    "label": "Overlay strength",
+    "info": "Set it high enough for the titles to read easily on the image.",
+    "default": 70,
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "unit": "%",
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Collection image as background (mobile)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "heading_overlay_style",
+    "label": "Overlay style",
+    "default": "gradient",
+    "options": [
+     {
+      "value": "gradient",
+      "label": "Gradient from the side"
+     },
+     {
+      "value": "even",
+      "label": "Even"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Collection image as background (mobile)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "heading_height",
+    "label": "Minimum height",
+    "default": "medium",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Content only"
+     },
+     {
+      "value": "medium",
+      "label": "Medium"
+     },
+     {
+      "value": "large",
+      "label": "Tall"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Collection image as background (mobile)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "heading_accent",
+    "label": "Current collection in the lead color",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Collection image as background (mobile)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "heading_description",
+    "label": "Description below the current title",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Collection image as background (mobile)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "heading_breadcrumbs",
+    "label": "Hide breadcrumbs on mobile",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Collection image as background (mobile)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Display",
+      "op": "is",
+      "value": "In the heading"
+     }
+    ]
    }
   ]
  },
@@ -89,6 +349,21 @@
     ]
    },
    {
+    "type": "header",
+    "content": "Datenquelle (nur bei eigenen Metafeldern ändern)"
+   },
+   {
+    "type": "text",
+    "id": "metafield",
+    "label": "Metafeld: Unterkollektionen",
+    "info": "Format namespace.schlüssel. Anlegen unter Einstellungen › Benutzerdefinierte Daten › Kollektionen › Definition hinzufügen: Typ „Kollektion“, „Liste mit Werten“. Danach in jeder Kollektion die Unterkollektionen auswählen.",
+    "default": "custom.subcollections"
+   },
+   {
+    "type": "header",
+    "content": "Darstellung"
+   },
+   {
     "type": "select",
     "id": "style",
     "label": "Darstellung",
@@ -106,15 +381,260 @@
     ]
    },
    {
-    "type": "header",
-    "content": "Datenquelle (nur bei eigenen Metafeldern ändern)"
+    "type": "checkbox",
+    "id": "heading_image",
+    "label": "Kollektionsbild als Hintergrund (Handy)",
+    "info": "Am Handy liegt das Kollektionsbild hinter den Titeln. Ohne Kollektionsbild bleibt die Überschrift schlicht.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     }
+    ]
    },
    {
-    "type": "text",
-    "id": "metafield",
-    "label": "Metafeld: Unterkollektionen",
-    "info": "Format namespace.schlüssel. Anlegen unter Einstellungen › Benutzerdefinierte Daten › Kollektionen › Definition hinzufügen: Typ „Kollektion“, „Liste mit Werten“. Danach in jeder Kollektion die Unterkollektionen auswählen.",
-    "default": "custom.subcollections"
+    "type": "color",
+    "id": "heading_overlay_color",
+    "label": "Farbe der Überlagerung",
+    "info": "Schicht zwischen Bild und Titeln. Leer: Textfarbe des Farbschemas. Die Titel werden passend hell oder dunkel.",
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Kollektionsbild als Hintergrund (Handy)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "heading_overlay_opacity",
+    "label": "Stärke der Überlagerung",
+    "info": "So hoch wählen, dass die Titel auf dem Bild gut lesbar sind.",
+    "default": 70,
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "unit": "%",
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Kollektionsbild als Hintergrund (Handy)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "heading_overlay_style",
+    "label": "Art der Überlagerung",
+    "default": "gradient",
+    "options": [
+     {
+      "value": "gradient",
+      "label": "Verlauf von der Seite"
+     },
+     {
+      "value": "even",
+      "label": "Gleichmäßig"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Kollektionsbild als Hintergrund (Handy)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "heading_height",
+    "label": "Mindesthöhe",
+    "default": "medium",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Nur Inhalt"
+     },
+     {
+      "value": "medium",
+      "label": "Mittel"
+     },
+     {
+      "value": "large",
+      "label": "Hoch"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Kollektionsbild als Hintergrund (Handy)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "heading_accent",
+    "label": "Aktuelle Kollektion in der Leitfarbe",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Kollektionsbild als Hintergrund (Handy)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "heading_description",
+    "label": "Beschreibung unter dem aktuellen Titel",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Kollektionsbild als Hintergrund (Handy)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "heading_breadcrumbs",
+    "label": "Brotkrumen am Handy ausblenden",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     },
+     "and",
+     {
+      "setting": "heading_image",
+      "label": "Kollektionsbild als Hintergrund (Handy)",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "In der Überschrift"
+     }
+    ]
    }
   ]
  }

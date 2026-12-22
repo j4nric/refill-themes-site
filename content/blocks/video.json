@@ -2,7 +2,7 @@
  "slug": "video",
  "kind": "block",
  "source": "blocks/video.liquid",
- "source_sha1": "697095757681",
+ "source_sha1": "84797fa94b68",
  "accepts_blocks": false,
  "en": {
   "name": "Video",
@@ -25,6 +25,12 @@
       "setting": "video",
       "label": "Video from Shopify",
       "op": "filled"
+     },
+     "and",
+     {
+      "setting": "video_url",
+      "label": "Or YouTube/Vimeo link",
+      "op": "empty"
      }
     ],
     "hidden_by_default": true,
@@ -136,6 +142,12 @@
       "setting": "video",
       "label": "Video aus Shopify",
       "op": "filled"
+     },
+     "and",
+     {
+      "setting": "video_url",
+      "label": "Oder YouTube-/Vimeo-Link",
+      "op": "empty"
      }
     ],
     "hidden_by_default": true,

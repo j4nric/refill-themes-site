@@ -1,0 +1,99 @@
+{
+ "block": "press",
+ "shop": "nordform",
+ "template": "page.about.json",
+ "section": "press",
+ "id": "press",
+ "de": {
+  "desktop": {
+   "file": "de/press-desktop.webp",
+   "width": 1441,
+   "height": 391,
+   "bytes": 28710,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/press-desktop-800.webp",
+   "width": 800,
+   "height": 217,
+   "bytes": 15316,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/press.webp",
+   "width": 640,
+   "height": 174,
+   "bytes": 11348,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 15.7,
+    "box": [
+     0.7,
+     11.2,
+     98.6,
+     29.9
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "de/press-mobile.webp",
+   "width": 732,
+   "height": 1232,
+   "bytes": 44422,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/press-desktop.webp",
+   "width": 1441,
+   "height": 391,
+   "bytes": 26586,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/press-desktop-800.webp",
+   "width": 800,
+   "height": 217,
+   "bytes": 13990,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/press.webp",
+   "width": 640,
+   "height": 174,
+   "bytes": 10242,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 15.8,
+    "box": [
+     0.7,
+     11.3,
+     98.6,
+     29.9
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "en/press-mobile.webp",
+   "width": 732,
+   "height": 1232,
+   "bytes": 39528,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

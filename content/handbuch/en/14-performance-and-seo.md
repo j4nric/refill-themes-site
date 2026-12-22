@@ -22,9 +22,10 @@ Cart, checkout and account pages are never loaded ahead. The feature is off in t
 - **Aspect ratio**: consistent product images (e.g. all 1 : 1) look calmer. Blocks such as **“Product media”**, **“Products from collection”** and **“Collection: product list”** have an **“Aspect ratio”** or **“Image aspect ratio”** setting.
 - **Cut-out product photos**: in the **“Image”** block, **“Fit” → “Show whole image”** suits images on the “Image background” color.
 - **First large image**: for the **“Image”** or **“Image with text”** block at the very top of the page, turn on **“Load immediately (image at the top of the page)”** – and only there. All other images load when they come close to the viewport. The theme automatically prioritizes the first product image on product pages.
-- **Second image on hover** (Theme settings → “Product data”) loads additional images; leave it off if loading speed comes first.
+- **Second image on hover** (Theme settings → “Product data”) loads additional images on devices with a mouse; leave it off if loading speed comes first.
 - **Videos** from YouTube or Vimeo load only after a click (YouTube in privacy-enhanced mode). A **“Cover image (YouTube/Vimeo)”** improves the display.
 - **Background videos** (Section → “Background”, “Image with text” → “Video instead of image”) only load once they become visible; until then the still image is shown. At the very top of the page turn on “Load still image immediately” or “Load immediately”; the video is never preloaded.
+- **Visible on one device only**: sections and groups you hide on phones or on desktop with **“Visibility”** still load. Two versions of the same section therefore double the images. Turn on “Load immediately” only on the version that is visible on that device, and keep the hidden version lean.
 
 ## Apps and custom code
 
@@ -47,11 +48,14 @@ Refill describes products for search engines and AI shopping assistants (e.g. Ch
 
 | Page | Data |
 |---|---|
-| Product | Product group with up to 25 variants (in admin order), one offer per variant at the one-time price (the first plan for subscription-only products), availability, GTIN from the variant barcode (valid lengths only), size/color from option names, unit price, facts table rows as product properties, ratings from the standard metafields `reviews.rating` and `reviews.rating_count` (filled by review apps), country of origin, material and audience from optional metafields |
+| Product | Product group with up to 25 variants (in admin order), one offer per variant at the one-time price (the first plan for subscription-only products), availability, GTIN from the variant barcode (valid lengths only), size/color from option names, unit price, facts table rows as product properties, ratings from the standard metafields `reviews.rating` and `reviews.rating_count` (filled by review apps), country of origin, material and audience from optional metafields Also as product properties: reach in days (“Lasts”), price per unit (number with currency) and the subscription (plan names, highest discount) – the subscription deliberately as a property, not as a second offer, so search engines keep showing the one-time price. Product videos (up to three) as video data with a preview image. |
 | Home page | Organization (name, legal name, logo, description, contact, optional address and VAT ID, social media profiles) and website with search |
+| Collection | Collection page with the list of products shown, in the order shown (name and address), matching filters, sorting and page |
 | Collection, product, article | Breadcrumb path |
 | Article | Blog post (headline, description, featured image, author, published and modified dates, publisher with logo, tags) |
 | Pages with the “FAQ” block | Questions and answers |
+
+**Description in search results:** If a product or collection has no description of its own (SEO field or description text), Refill builds a sentence from the data: for a product its name, reach and price per unit (“Magnesium Bisglycinate. Lasts 45 days. €0.78 per day.”), for a collection its name and number of products. Your own description always takes precedence.
 
 **Settings:** **Theme settings → “Structured data”**. The values must match your actual shipping and return policies.
 

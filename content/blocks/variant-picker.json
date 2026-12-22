@@ -2,7 +2,7 @@
  "slug": "variant-picker",
  "kind": "block",
  "source": "blocks/variant-picker.liquid",
- "source_sha1": "ac8076f3623b",
+ "source_sha1": "8edd6d776ef1",
  "accepts_blocks": false,
  "en": {
   "name": "Variant picker",

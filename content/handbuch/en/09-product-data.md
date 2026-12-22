@@ -21,12 +21,12 @@ Every data-driven block works in three steps:
 | Preselect subscription per product | “Metafield: preselect subscription” | `custom.subscription_default` | True or false |
 | Facts table | “Facts table” block → “Metafield: rows (list of metaobjects)” | `custom.data_table` | List of metaobject entries |
 | Profile scales (taste, texture, solubility …) | “Metafield: profile scales” or block “Profile scales” → “Metafield (namespace.key)” | `custom.profile` | JSON, list of single line texts or multi-line text |
-| Facts table | “Facts table” block → “Metafield: rows (list of metaobjects)” | `custom.supplement_facts` | List of metaobject entries |
 | Key ingredients | “Ingredients: spotlight” block → “Metafield: ingredients (list of metaobjects)” | `custom.key_ingredients` | List of “Ingredient” metaobject entries |
 | Usage / preparation | “Usage” block → “Metafield: steps” | `custom.usage` | Multi-line text |
 | Trust badges | “Badges and certificates” block → “Metafield: badges (list of texts)” | `custom.certifications` | List of single line texts |
 | Lab report | “Badges and certificates” block → “Metafield: lab report (file)” | `custom.lab_report` | File |
-| Expected ship date | “Buy buttons” block → “Metafield: expected ship date (pre-order)” | `custom.preorder_date` | Single line text |
+| Expected ship date | Theme settings → “Product data” → “Metafield: expected ship date (pre-order)” | `custom.preorder_date` | Single line text |
+| Quantity tiers per product | “Quantity tiers” block → “Metafield: tiers per product” | your own key, e.g. `custom.quantity_tiers` | Multi-line text, list of single line texts or single line text; format see [Quantity tiers](07-cart-and-checkout.md#quantity-tiers) |
 | Product delivery time (business days, `3` or `3-5`) | “Delivery date” block → “Metafield: product delivery time” | `custom.delivery_days` | Single line text |
 | Benefits (USPs) | “Benefit list (USPs)” block → “Metafield: benefits” | `custom.usps` | List of single line texts or multi-line text |
 | Parent collection in breadcrumbs | “Breadcrumbs” block → “Metafield: parent collection” | `custom.breadcrumb_collection` | Collection |
@@ -67,7 +67,7 @@ To set it up:
 2. Optionally create `custom.servings_per_day`. Without a value, 1 is used.
 3. Fill in your products, e.g. “2 capsules” and “60”.
 4. In the **“Key figures”** block, check **“Show price per day or serving”** and **“Show supply duration (“Lasts 30 days – until …”)”**.
-5. On collection pages and in product grids, **“Show serving and price per day or serving”** controls the same values on the cards.
+5. On product cards: Theme settings → “Product data” → **“Show key figures (serving, servings)”** (off by default) and **“Show price per day or serving”**, see [Collections and product cards](05-collections.md#product-cards). The cards’ **“Image ratio”** and **“Image fit”** are set there too.
 
 **Serving label:** Theme settings → “Product data” → **“Serving label”** (“Daily dose”, “Serving”, “Cup”, “Application”, “Feeding”). If none of these fits, choose **“Custom text”** and enter, for example, “Bar” under **“Custom label”**. Translate the text for other languages with the Translate & Adapt app.
 
@@ -79,7 +79,7 @@ To set it up:
 
 The price per day or serving uses the same formula everywhere: price ÷ servings per pack, with “Price per” = “Day” times servings per day, rounded to whole cents. Product cards and the product comparison use the cheapest variant, the shelf and the empty cart the selected or first available one, the product page the selected variant. When a customer switches the size, the product page also updates the “Servings per pack” of every facts table without reloading.
 
-**Additional key figures:** In the “Key figures” block, add a **“Label”** and **“Value (e.g. 3/5 for a scale)”** under **“Additional figure 1”** and **“Additional figure 2”**. Connect the value to a metafield with the dynamic source icon so each product shows its own value. A value like “3/5” (3 to 10 steps) is shown as a bar.
+**Additional key figures:** In the “Key figures” block, add a **“Label”** and **“Value (e.g. 250 ml or 3/5 for a scale)”** under **“Additional key figure 1”** and **“Additional key figure 2”**. Connect the value to a metafield with the dynamic source icon so each product shows its own value. A value like “3/5” (3 to 10 steps) is shown as a bar.
 
 ### Supply in servings instead of days
 
@@ -226,7 +226,110 @@ Scales describe properties, not effects. Do not put health or efficacy claims in
 - **“Info pop-up”**: content from a product metafield (rich text, text, page reference, image, metaobject) in a window – a size or dosage table per product, for example. See [Product page](06-product-page.md#info-pop-up-size-chart-and-dosage-table).
 - **“Tabs”**: connect a tab's **“Content”** to a metafield (rich text or multi-line text) with the dynamic source icon. Empty tabs are hidden.
 
+## Locations
+
+You maintain shops, refill stations and stockists as metaobjects, not in the theme editor. The **“Store locator”** block shows them as a list with search, features, “Near me”, directions links and an optional map.
+
+### Step 1: Metaobject definition “Location”
+
+1. Admin → **Settings → Metafields and metaobjects → Metaobjects → Add definition**.
+2. Name “Location”, type exactly `store_location`.
+3. Add fields – the **keys** must be exactly these:
+
+| Key | Type | Content |
+|---|---|---|
+| `name` | Single line text | Name of the location (required) |
+| `street` | Single line text | Street and number |
+| `zip` | Single line text | Postal code |
+| `city` | Single line text | City; the list is sorted by it |
+| `country` | Single line text | Country |
+| `latitude` | Decimal | Latitude, e.g. `52.520008` |
+| `longitude` | Decimal | Longitude, e.g. `13.404954` |
+| `phone` | Single line text | Phone |
+| `email` | Single line text | Email |
+| `website` | URL | Website |
+| `opening_hours` | Multi-line text | Opening hours, one line per day or period |
+| `features` | List of single line texts | Features such as “Refill station” or “Pickup”; the same spelling becomes one filter |
+| `image` | File (image) | Optional |
+| `description` | Multi-line text | Optional, short description |
+| `shopify_location` | Single line text | Optional: name of the Shopify location for pickup, see below |
+
+4. Under **Access**, turn on **Storefronts** access and save.
+
+### Step 2: Add locations
+
+Admin → **Content → Metaobjects → Location** → add entries, up to 250. Most map apps show the coordinates when you right-click a place. Without coordinates the location still appears; it is then missing on the map and comes last with “Near me”.
+
+### Step 3: Add them to a page
+
+Theme editor → Add section → **“Store locator”**. The block contains the parts “Search”, “Features”, “Map” and “List”; you can reorder or hide them. Without locations, the block doesn’t appear in the store.
+
+- **Privacy:** “Near me” asks for the position only after a click and calculates in the browser only. The map (OpenStreetMap) loads only after a click on “Load map”, with a note on data transfer before it. Enter the **“Privacy policy link”** in the “Map” part and mention OpenStreetMap there.
+- **Pickup on the product page:** in the “Pickup availability” block, turn on **“Link store locator locations”** and choose your page under **“Locations page”**. Locations are matched by the `shopify_location` field or, if it is empty, by the same name as the Shopify location.
+
+## Events
+
+Tastings, workshops or online events are metaobjects as well. The **“Events”** block shows upcoming ones as a list or month calendar; past events disappear on their own.
+
+### Step 1: Metaobject definition “Event”
+
+As for the locations, with the type exactly `event` and these fields:
+
+| Key | Type | Content |
+|---|---|---|
+| `title` | Single line text | Title (required) |
+| `start` | Date and time | Start (required); without a start the event doesn’t appear |
+| `end` | Date and time | End; empty = one hour after the start |
+| `kind` | Single line text | Type: the theme translates `tasting`, `workshop`, `refill_day` and `online` (Tasting, Workshop, Refill day, Online); any other text appears as entered |
+| `location` | Single line text | Place, e.g. “Hamburg shop, Grindelallee 64” |
+| `store_location` | Metaobject reference to “Location” | Optional, takes priority over `location`: name and address from [Locations](#locations) |
+| `description` | Multi-line text | Description |
+| `image` | File (image) | Optional, ideally 3:2 |
+| `link` | URL | Link for registration |
+| `product` | Product | Optional, e.g. a ticket; appears with its price |
+| `seats` | Single line text | Places, e.g. “4 places left” or “fully booked” |
+
+### Step 2: Add events
+
+Admin → **Content → Metaobjects → Event** → add entries. Date and time use your store’s time zone (**Settings → General**); for online events the block names the time zone.
+
+### Step 3: Add them to a page
+
+Theme editor → Add section → **“Events”**. In the block you choose the **“Initial view”**, how many **“Events in the list”** are shown and whether only one type appears.
+
+- **No booking:** the block displays events. Registrations run through your link or a ticket product in the cart; you update free places yourself.
+- **At most 250 entries, including past ones:** delete past events regularly, otherwise new ones may be missing. From 250 entries on, the editor shows a note.
+
+## Origin map
+
+The **“Origin map”** block shows growing regions or sources of raw materials as points on a map and as a list. The map is part of the theme: it loads nothing from map services and needs no privacy note.
+
+### Step 1: Metaobject definition “Origin”
+
+As for the locations, with the type exactly `origin` and these fields:
+
+| Key | Type | Content |
+|---|---|---|
+| `name` | Single line text | Name of the place (required) |
+| `category` | Single line text | Category such as “Tea” or “Spice”; **“Only this category”** filters by it |
+| `country` | Single line text | Country; the list is sorted by it |
+| `region` | Single line text | Region |
+| `latitude` | Decimal | Latitude, e.g. `27.04` |
+| `longitude` | Decimal | Longitude, e.g. `88.26` |
+| `altitude` | Single line text | Altitude, e.g. “600–2000 m” |
+| `description` | Multi-line text or rich text | Text of the detail card |
+| `image` | File (image) | Optional, ideally 3:2 |
+| `products` | List of products | Products from this origin |
+| `ingredient` | Metaobject reference to “Ingredient” | Optional: link to the entry in the [glossary](12-ingredient-glossary.md) |
+
+### Step 2: Add places and set up the map
+
+Admin → **Content → Metaobjects → Origin** → add entries, up to 250. The center of the growing region is enough as a coordinate; without coordinates the place is only in the list. Then in the theme editor → Add section → **“Origin map”**.
+
+- **“Map area”** “Automatic (around all points)” crops the map to your places. With “World” or “Europe”, places outside appear in the list only.
+- If places are very close together, the map moves the points slightly apart so that each one can still be tapped.
+
 ## Pre-order and swatches
 
-- **Pre-order:** turn on “Continue selling when out of stock” for the variant. At zero stock, the button reads “Pre-order”. Enter a text such as “mid-December” in the variant or product metafield `custom.preorder_date`; it appears as “Expected to ship: …”. Which metafield is read is set on the product page in the “Buy buttons” block and for the quick view under **Theme settings → “Product data” → “Metafield: expected ship date (quick view)”**.
+- **Pre-order:** turn on “Continue selling when out of stock” for the variant. At zero stock, the button reads “Pre-order”. Enter a text such as “mid-December” in the variant or product metafield `custom.preorder_date`; it appears as “Expected to ship: …”. Which metafield is read is set under **Theme settings → “Product data” → “Metafield: expected ship date (pre-order)”**; it applies to the product page and the quick view.
 - **Swatches:** set up swatches (color or image) for option values (e.g. flavor) in Shopify. Refill shows them in the variant picker, on cards and in filters.

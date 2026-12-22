@@ -2,19 +2,12 @@
  "slug": "reorder",
  "kind": "block",
  "source": "blocks/reorder.liquid",
- "source_sha1": "9f2949cf7fde",
+ "source_sha1": "20f05d1efea4",
  "accepts_blocks": false,
  "en": {
   "name": "Reorder",
   "category": "Products and collections",
   "settings": [
-   {
-    "type": "checkbox",
-    "id": "editor_preview",
-    "label": "Show with sample data in the editor",
-    "info": "For styling in the theme editor only. The store never shows sample data.",
-    "default": false
-   },
    {
     "type": "paragraph",
     "content": "Shown to signed-in customers with at least one order."
@@ -33,6 +26,13 @@
     "min": 2,
     "max": 12,
     "step": 1
+   },
+   {
+    "type": "checkbox",
+    "id": "editor_preview",
+    "label": "Show with sample data in the editor",
+    "info": "For styling in the theme editor only. The store never shows sample data.",
+    "default": false
    }
   ]
  },
@@ -40,13 +40,6 @@
   "name": "Erneut bestellen",
   "category": "Produkte & Kollektionen",
   "settings": [
-   {
-    "type": "checkbox",
-    "id": "editor_preview",
-    "label": "Im Editor mit Beispieldaten zeigen",
-    "info": "Nur zum Gestalten im Theme-Editor. Im Shop erscheinen nie Beispieldaten.",
-    "default": false
-   },
    {
     "type": "paragraph",
     "content": "Erscheint für angemeldete Kunden mit mindestens einer Bestellung."
@@ -65,6 +58,13 @@
     "min": 2,
     "max": 12,
     "step": 1
+   },
+   {
+    "type": "checkbox",
+    "id": "editor_preview",
+    "label": "Im Editor mit Beispieldaten zeigen",
+    "info": "Nur zum Gestalten im Theme-Editor. Im Shop erscheinen nie Beispieldaten.",
+    "default": false
    }
   ]
  }

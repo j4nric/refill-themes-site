@@ -6,6 +6,395 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 22, 2026 – Faster add to cart, faster pages
+
+**Changed**
+- **Cart opens right away:** “Add to cart” opens the cart drawer with the click, showing a short “adding” line. If it
+  doesn’t work (for example, sold out), the message appears there and next to the buy button.
+- **Less data:** Changing variants, adding to the cart and changing quantities load only the sections they need instead
+  of the whole page.
+- **Scrolling:** Pages scroll more smoothly, especially when the header doesn’t stick.
+- **Animations:** Pages now load only the motion they need. Look and settings stay the same.
+- **Images:** Product pages and product cards load better-fitting image sizes, above all on desktop and on iPhones. Search
+  loads the first results right away, “Recently viewed” only when someone scrolls near it.
+- **Second image on hover:** It now loads only on devices with a mouse.
+- **“Back to top”:** on desktop, too, the button now only appears when scrolling up and no longer covers links while reading.
+- **Customer voices:** new entries start without stars. Saved values stay as they are.
+
+**Fixed**
+- **Background video on phones:** The still image appears at full size right away instead of as a narrow strip first.
+- **Mega menu:** Clicking a menu item no longer closes the menu you just opened with the mouse.
+- **Cart without a response:** If the store doesn’t respond, a message appears after 20 seconds and further changes
+  remain possible.
+- **Variant changes, filters and quick view without a response:** If the store doesn’t respond for 20 seconds, the regular
+  page opens instead of the area loading endlessly.
+- **Long words in headings** are now hyphenated even if your font loads after the page is built.
+
+### December 19, 2026 – Product finder as a sentence: older browsers, faster first image
+
+**Improved**
+- **Older browsers** (Safari and iOS 16.4 to 16.x, Firefox 115 to 124): the answer lists in the sentence stayed
+  open there and could not be used. They are now closed and open on click as a panel below the tag – on phones
+  too, where newer browsers show a sheet from the bottom. Nothing changes in newer browsers.
+- **Without JavaScript**, Safari 16.4 now shows the questions as a form as well.
+- **Faster first image:** when the sentence is the main heading at the top of the page (heading level **H1**), the
+  image next to the sentence and the image of the first match load right away instead of lazily. With any other
+  level everything stays as it was.
+- **Accessibility:** with H1, an invisible subheading “Results” stands before the matches so that no heading level
+  is skipped.
+
+**Fixed**
+- Hero made of two halves over a background video: in Firefox before version 121 the space for the pause button
+  appeared twice.
+
+### December 14, 2026 – Portion band and figures from the product
+
+**New**
+- **“Portion band” block:** shows a pack as a row of portions – used ones empty, the rest full, the next one in a
+  “Today” frame. With your own images (empty and full) or, without images, as a drawn scoop. An image can stand at
+  the end, e.g. the next pack. On load the portions empty once, one after another; with “reduce motion” the final
+  state shows at once. See [Sections and blocks](03-sections-and-blocks.md).
+- **Counter bar:** a counter can take its value from a product – how long it lasts, price per day or serving, or
+  the same price with a subscription (**“Value from”**). “Columns on mobile” now also offers 3.
+- **Button:** with a **“Product”** chosen, the button can show its price or its subscription price with delivery
+  interval after the label (**“Price after the label”**). Without a link of its own it leads to the product.
+
+Existing counters and buttons stay as they are.
+
+### December 14, 2026 – Product finder as a sentence
+
+**New**
+- **Product finder → “Display”: “Sentence”.** The questions form one sentence in the heading, each answer is a
+  tag that opens a list, and matching products appear right below. You write the sentence yourself and put `[1]`,
+  `[2]`, `[3]` where the first, second and third question belong, for example
+  `I’m looking for something [1], [2], ready in [3].` Optionally an image on the right with a “Best match” tag.
+- **Question → “Preselected answer”:** number of the answer that is selected on load. Empty: the first one in the
+  sentence, none in the “Steps” display.
+- The shape of the tags follows **Theme settings → Style → Price tag** (“Plate” or “Hang tag”).
+
+Existing product finders stay as they are: the default is “Steps”.
+
+### December 14, 2026 – Two-half hero, routine as tiles
+
+New options, all switched off or defaulting to the previous look. Existing stores do not change.
+
+**New**
+- **Columns → “Spacing between columns”: “None”.** The columns touch, e.g. two colored halves.
+- **Group → “Background opacity”** (with its own color scheme): below 100 %, the section's background image or video
+  shows through in the group's color. Check that text stays readable over your image.
+- **Group → “Alignment on mobile”** and **“Name for screen readers”.**
+- **Heading → “Additional text for screen readers”** and **“Hide from screen readers”** (with “Normal text”): for a
+  headline that runs across two blocks and is still read out as one heading.
+- **Routine with products → layout “Tiles with large image”**, plus **“Variants selectable”**, **“Button label”**,
+  **“Show total in the button”** and **“Show cheapest pack per use”**. Each step can have its own **“Image”**.
+  Details: [Product page → Routine with products](06-product-page.md#routine-with-products).
+
+### December 14, 2026 – Small fixes
+
+**Fixed**
+- **Cart on phones:** Note, delivery date and gift options no longer show a sign when open – the same as when closed.
+  On desktop the plus/minus or the chevron stays.
+- **Older browsers:** On collection and search pages, Safari before version 17 kept the “Sort by” sheet fixed at the
+  bottom of the screen; it now shows only the usual dropdown. In the “Shelf” mobile menu, Firefox before version 121
+  showed an extra bar in the footer.
+
+### December 13, 2026 – Prices that keep their promise
+
+**New**
+- **Quantity tiers – where the discount applies** (block “Quantity tiers”): “Discount also applies to subscriptions”
+  and “Discount only for variants”. The block now only shows a discount where your discount actually applies in the
+  cart. **Please check:** if your automatic discount does not apply to subscriptions, or only to some variants, set
+  that here. Default: as before (discount shown everywhere).
+
+**Fixed**
+- **Product cards:** When a card shows a preselected size with “Add to cart”, it shows the price of exactly that
+  size – no longer “From …” of the smallest one.
+- **Quick order:** Quantities above stock or the maximum are limited right away, with a message on the row.
+- **Build a set:** The progress bar is only full once enough different products are selected; the disabled button
+  stays readable when tapped.
+- **Cart:** The frame around “Just added” follows the card radius (with round corners it was an ellipse); “Free
+  sample unlocked” is no longer cut off in long languages on mobile.
+- **Collections in the heading (mobile):** Umlaut dots in multi-line titles stay visible.
+- **Product comparison (mobile):** Two products fit side by side; long words break at the syllable.
+- **Card style “Tile”:** The lines of the size picker end at the card.
+
+### December 13, 2026 – Fixes
+
+**New**
+- **Blend product photos on white into the background** (Theme settings › Product cards): The white of your packshots
+  takes on the colour of the section and the photos fill their frame without a margin – in product cards, product rows
+  (“Frequently bought together”, “Shop the look”) and the hotspot list. Only for photos on white; scenes and coloured
+  photos would be tinted. Default: off.
+
+**Fixed**
+- **Product card badges** sit slightly inset with rounded corners and are no longer cut off by the curve.
+- **Product rows on mobile:** The variant selector sits in the same place next to the name for every product.
+- **Cart:** “Just added” is more visible – a dashed frame around the line, the label centred on the bottom line. It no
+  longer appears when several products are added at once (bundle, routine, “Add all to cart”).
+
+**Please check**
+- **Accordion:** Several entries can now be open at the same time (“Only one open” is off by default and in the
+  included templates). For the previous behaviour, turn on “Only one open” in the Accordion block – the clicked entry
+  no longer jumps.
+
+### December 13, 2026 – More data for search engines and AI assistants, faster buy area
+
+- **Reach and price per unit, machine-readable:** The product’s structured data now states how long a pack lasts, what it costs per day or serving, and which subscription plans exist. Search engines keep showing the one-time price.
+- **Collection pages** describe themselves as a product list with the products shown, in the order shown.
+- **Product videos** appear in the structured data (up to three per product).
+- **Description in search results:** Products and collections without a description of their own get a sentence built from their data instead of the general shop description. Your own descriptions stay as they are.
+- **Loading speed:** On product and collection pages the stylesheet for title, price and buy button loads first; stylesheets and scripts for content further down wait.
+
+None of this changes how the shop looks. There are no new settings.
+
+### December 12, 2026 – Settings reviewed: merged, extended, tidied up
+
+We went through the settings of all blocks and sections. Several switches have become one field each, the editor hides
+fields that have no effect, and there are new options for layout, cards and the header. The included templates look
+the same as before, and every new default matches the previous look. If you changed one of the following settings in
+your store, please go through the items under “Please check”.
+
+**Please check**
+- **Alignment of Heading, Text, Countdown and Counter bar:** “Use group alignment” is gone. Instead, **“Alignment”**
+  has the new value **“Same as group”** (default). Blocks where you once changed the alignment and set it back to
+  “Left” are now fixed to the left and no longer follow the group: choose “Same as group” there. The same applies to
+  blocks **inside a group** with their own alignment “Center” or “Right”: with the checkbox on (default) they used to
+  follow the group, now they stay centered or right-aligned – choose “Same as group” if they should follow the group.
+  Outside a group nothing changes. (Added on December 14.)
+- **Footer, column headings:** “Font”, “Size”, “Bold” and “Uppercase” are one field, **“Style”**: “Label” (default, as
+  before), “Heading” or “Plain”. The color remains a separate field. If you had changed font, size, bold or uppercase,
+  the footer shows “Label” again – even if your choice matched “Heading” exactly: choose the style again.
+- **Section → Accent, strength:** “Intensity”, “Size” and “Opacity” are one field, **“Strength”**: “Subtle”, “Medium”
+  (default, as before) or “Strong”. Sections with adjusted sliders show “Medium”: choose the strength again.
+- **Section → Accent, animation:** “Animate” and “Animation style” are one field, **“Animation”**: “None” (default),
+  “Fade in”, “Parallax” or “Moving elements”. For sections where you had turned “Animate” on or off, choose the
+  animation once again.
+- **Logo:** “Size logo by”, “Logo width” and “Logo size when sticky” are gone. The logo always follows the height. If
+  “Size logo by” was set to “Width (previous)”, the heights 32 px (desktop) and 28 px (mobile and when sticky) now
+  apply: set “Logo height on desktop”, “Logo height on mobile” and “Logo height when sticky”.
+- **Feature in submenu:** you now create the feature only as a **“Submenu feature”** block inside the “Menu” block. If
+  you had entered content, product, collection, image, heading, link, eyebrow text or “Only for these menu items”
+  directly in the “Menu” block, add a “Submenu feature” block for it (one per menu item). The meaning of a block with
+  an empty “Menu item” is new as well: it applies to all submenus without their own feature; before, it was not shown
+  in the store. Only “Position” stays in the “Menu” block. This also applies to the **header shipped with the theme**
+  up to this update: its product with the label “Neu im Sortiment” sat directly in the “Menu” block and is missing after the
+  update until you add a “Submenu feature” block. (Added on December 14.)
+- **Key figures on cards:** “Show key figures (serving, servings)” now appears once under Theme settings → “Product
+  data” and applies to the collection page, “Products from collection” and search together. Off by default. If you had
+  turned key figures on for a list or never touched the field, the line is missing now: turn it on in the theme
+  settings. Per list, you can only differ with “Card detail”.
+- **Product lists, card detail:** one field, **“Card detail”**, replaces “Show profile scales”, “Show unit price”,
+  “Show ‘Compare’ checkbox” and “Show supply bar”: “As in theme settings” (default), “Compact” (no profile scales,
+  “Compare” or key figures) or “Minimal” (image, title, price and unit price only). Applies to “Collection: product list”, “Products from
+  collection”, “Search: results”, “Product finder”, “Ingredient: products”, “Recently viewed” and “Product
+  recommendations”. Lists where you had turned off one of the four switches show the full card again: choose “Compact”
+  or “Minimal” there. The unit price stays visible at every level (legally required price indication), even where it
+  was turned off before.
+- **Tile background:** the field now appears once on the block instead of on every tile: “Benefit list (USPs)”,
+  “Counter bar”, “Timeline”, “Routine with products”, “Ingredients: spotlight” and “Video reels”. If you had chosen a
+  background on individual tiles, choose it again on the block; it then applies to all tiles. “Icon with text” keeps
+  its own field.
+- **Collection: header:** “Show collection image” and “Image source” are one field, **“Image”**: “No image”,
+  “Collection image (otherwise custom image)” (default) or “Always custom image”. **The “Collection” template shipped
+  with the theme had the image turned off as well:** after the update, collection pages with an image show it above
+  the product list. To keep the previous look, choose “No image” in the “Collection” template (and in templates of
+  your own where you had turned it off). (Corrected on December 14.)
+- **Product finder:** “Vertical alignment” per answer is gone. Instead, **“Answer alignment (vertical)”** is set once
+  on the question and applies to all its answers. Set differing values again on the question.
+- **Pre-order:** the field “Metafield: expected ship date (pre-order)” in the “Buy buttons” block is gone. The
+  metafield is now only set under Theme settings → “Product data” (default `custom.preorder_date`) and applies to the
+  product page and the quick view. If you had entered a different metafield in the block, enter it there.
+- **New defaults:** “Only one entry open at a time” is on in “Collapsible content” (reverted on December 13: off by
+  default again). Location names in the location
+  list are level 2 headings instead of level 3. Blocks where you never touched these fields follow the new default.
+
+**New**
+- **Product rows as a swipe row on phones:** “Layout on phones” on “Products from collection”, “Product
+  recommendations” and “Recently viewed”. “Swipe row” shows one row you swipe sideways below 750 px width, with the
+  next card peeking in. Home pages with several product rows become much shorter on phones. “Columns on small screens”
+  only appears with “Grid”.
+- **Header layout:** “Layout” on the “Header” section: “Logo left, menu next to it” (default), “Logo left, menu
+  centered” or “Menu left, logo centered”. Applies from 990 px width. “Menu left, logo centered” suits short menus
+  (about four items); longer menus take two lines there.
+- **Product page:** **“Image / content split”** on the “Product” section (50 / 50 to 67 / 33), as on the “Featured
+  product” block. **“Media position”** on both: “Right” swaps gallery and buy area; the chosen split stays. On phones
+  the media stay on top.
+- **Quantity tiers:** **“Preselected tier”** (smallest, second or largest tier); quantity and the total in the buy
+  button follow when the page loads. **“Metafield: tiers per product”** takes a product metafield (text or list of
+  text) in the same format as “Tiers”; products without the metafield keep the block’s tiers.
+- **Disclosure icon:** Theme settings → “Style” → “Disclosure icon”: “Plus / minus” (default) or “Chevron”. Applies to
+  accordion, FAQ, the collapsible blocks on the product page, the filters and the extra fields in the cart.
+- **Image ratio of product cards:** Theme settings → “Product data” → “Product cards”: **“Image ratio”** and **“Image
+  fit”** apply to all product lists without their own field: search, recommendations, “Recently viewed”, “Ingredient:
+  products” and the product finder. “Collection: product list” and “Products from collection” keep their own fields.
+- **Columns:** **“Split”** for two columns (33 / 67, 40 / 60, 60 / 40, 67 / 33) and **“Vertical alignment”** (equal
+  height, top, middle, bottom).
+- **Section and Group:** **“Visibility”**: everywhere, desktop and tablet only (750 px and up) or mobile only. The
+  content is only hidden and still loads. It stays visible in the theme editor, with a note.
+- **Collection and Search:** **“Width”** on the section: page width or full width. The page margin stays.
+- **Collection list:** **“Columns on small screens”** (1 or 2).
+- **Blog posts:** **“Image aspect ratio”** (3 : 2, 1 : 1, 4 : 5, 16 : 9).
+- **Button:** **“Width”**: fit to text or full width of the column or group.
+
+**Changed**
+- **Fewer fields:** the editor hides fields that currently have no effect – for example the mega menu fields with
+  “List like dropdowns”, “Collapsible” in metafield content without a heading, or “Variant selection on the card” with
+  “Minimal”. Hidden fields keep their value.
+- **Order:** in many blocks related fields now sit together, e.g. “Appearance (desktop)” in the “Menu” block directly
+  below the menu.
+- **Renamed:** in the header, the color pickers for “Background when sticky” and “Text when sticky” are now called
+  “Custom background color” and “Custom text color”. In the product title, “Brand position” is now “Label line
+  position”. The pre-order metafield in the theme settings is called “Metafield: expected ship date (pre-order)”; the
+  value is kept.
+
+**Fixed**
+- **Window view:** “Load immediately (section at the top)” only applies with an image or video, not with color or
+  pattern.
+- **Countdown:** the text after the end only appears with a one-time end.
+- **Variant picker:** “Tiles without border” no longer applies in the “Rows” style.
+- **Quantity tiers:** the heading can contain highlighted words (`[[word]]`).
+- **Custom Liquid:** the anchor is cleaned up as in all sections.
+
+### December 8, 2026 – Decisions before the release
+
+**New**
+- **Image on mobile:** In Window view and Image with text you can choose a separate image for phones, e.g. a portrait
+  one. Phones load only this image, desktops only the existing one. If you leave the field empty, nothing changes.
+
+**Fixed**
+- **Line price in the cart:** After a quantity change, the line price rolls as quickly as the other prices again.
+
+**Changed**
+- **Free samples:** A sample's product page (€0, product in the sample collection) no longer has a quantity field;
+  the button adds one sample to the cart.
+- **Breadcrumbs:** Without a metafield and without a collection in the address, the breadcrumb shows the collection
+  with the alphabetically first handle (collections with an image first), no longer the first by title. It is now the
+  same in every language. **Please check:** To show a specific collection, set the “Parent collection” metafield.
+
+### December 7, 2026 – Functional test
+
+**Fixed**
+- **Gallery without JavaScript:** With “Thumbnails left”, the product image was tiny on desktop without JavaScript. It
+  now appears as large as with JavaScript.
+- **Long collection names:** In the “Collections in the heading” style, long names wrap instead of making the page
+  scroll sideways.
+- **Sorting:** The sort field shows the order the collection is actually sorted by.
+- **Ratings for search engines:** Stars only appear in the structured data when the product page also shows them
+  (title with rating or the “Rating” block), as Google requires.
+- **Store name and price for search engines:** An “&” in the store name appears correctly in the structured data; link
+  previews of a product page show the price of the displayed variant.
+
+- **Subscription products with variants without a subscription:** If the selected variant offers no subscription, the
+  “Purchase option” block with only “One-time purchase” and a duplicate price no longer appears. If the product requires
+  a subscription and the variant has none, it is marked “Unavailable”.
+- **Free samples:** At price 0 there is no “Buy it now” any more, which bypassed the sample threshold.
+- **Theme editor:** The announcement bar, product finder and popup respond as expected after moving sections and when
+  selecting blocks; the language selector in the announcement bar appears only once.
+- **Long texts:** Long variant values and pack sizes (product page, product card, “Frequently bought together”)
+  wrap instead of being cut off or widening the page on mobile. On pages in Arabic, Hebrew, Persian and Urdu, numbers
+  and units as well as prices appear in the right order.
+- **Search:** If it only finds hidden free samples, the “no results” note with suggestions appears.
+- **Without JavaScript:** Reels show their still image instead of a dark area. Controls that do nothing without
+  JavaScript (quantity −/+, selects in “Routine” and “Frequently bought together”) are hidden then.
+- **Mobile buy bar for sold-out products:** leads to the “Notify me” form instead of showing a disabled button. Without
+  that form it does not appear.
+
+**Please check**
+- **Email address for search engines:** Without an entry in Theme settings › Structured data › “Email for customer
+  inquiries”, no email address appears in the data for search engines any more (before: the store email, often a
+  private one). Enter the address there if it should appear.
+
+### December 7, 2026 – Product page loading time
+
+**Improved**
+- **“Preselect subscription” without reloading:** The product page and “Featured product” come from the server with the
+  preselected subscription – price, button and buy bar show the subscription right away, the page no longer reloads
+  itself. Without JavaScript the subscription now also goes into the cart (before: one-time purchase).
+- **Gallery:** The image of the selected variant is in view immediately in Chrome and Edge, not only once the gallery
+  script runs. On a slow connection the main image appears several seconds earlier.
+- **Fonts:** With the “Italic” highlight, the “Tube” fill level sets its text in the same italic style as the
+  highlight. The shop loads one font file less (about 95 kB with Fraunces).
+- **Rating stars:** no longer use embedded graphics; they look the same. Collection pages get about 30 kB smaller.
+  Custom CSS that targets the stars as SVG needs updating.
+- **Gallery:** On phones with AR, the “View in your space” button is there right away; content below no longer
+  shifts. Shopify loads the AR part only once the button comes into view.
+
+### December 6, 2026 – Review and visual check of the three demo shops
+
+**Fixed**
+- **Product gallery:** “Grid”, “Stacked”, “Mosaic” and thumbnails “Left” or “Right” now also apply on desktop with a narrow page
+  width (1200 px). Before, the gallery stayed a swipe strip there and only the first of several media was visible.
+- **Product card:** With cut-out product images the first image showed through under the second one on hover. The
+  line under the card image is back on all cards, also without the variant picker in the image. In rounded styles the card footer follows the
+  corners of the card.
+- **Collections in the heading or as chips:** If the collection is not in the chosen menu, the heading shows only the
+  title; chips show only the collections of the menu (before: all menu items).
+- **Quantity field:** no separate frame around the number in rounded styles.
+- **Announcement bar:** no cut-off arrow on phones when only one text is shown.
+- **Search:** no stray line next to the close button (“expanded”); long placeholders end with “…”; the reach is a
+  full sentence in all languages.
+- **Newsletter:** gap between field and button in rounded styles.
+- **Mobile menu:** tiles with padding around title and text.
+- **Product page:** The total in the buy button follows a switch between one-time purchase and subscription when a
+  quantity tier is selected.
+- **Cart:** The page no longer jumps to the note on load.
+
+**Changed** (decisions after the visual check)
+- **Cart drawer:** more compact – “Remove” sits to the right of the product name and lines have less padding; each
+  line is 15–50 px shorter, depending on content. Changing the quantity keeps the line height. “Change subscription” no longer wraps onto
+  two lines. The cart page is unchanged.
+- **Large headings:** slightly more line height (1.08 instead of 1.0) in the display sizes. The dots over Ä, Ö and Ü no
+  longer touch the line above in multi-line headings. Large headings become slightly taller.
+- **Product card:** A badge always stays on one line and leaves some image free on the right. On narrow cards it gets
+  tighter and, with long text, smaller (down to 11 px); only very long text ends with “…”.
+- **Search “in the header”:** The search field stays visible with a long menu, a filled cart and longer translations,
+  and gets narrower for it (at least 128 px). The header no longer jumps when adding to the cart. Menu items in the
+  “Filled” style move slightly closer when space is tight.
+- **Milde demo:** Hero heading one size smaller, wider text column – both buttons are on the first screen.
+- **Dropdowns as pills:** With round fields (Flakon style), the value and label of the sort order and the
+  country/language selector move in around the curve; before, the start of the value was cut off.
+- **Search “expand” and “in the header”:** The results card rounds its corners like the style and, with cards in the
+  “Tile” style, has a soft shadow. In the Etikett style it stays square with an offset shadow.
+- **Image with hotspots:** List entries have side padding; the number no longer touches the frame of the shown entry.
+  The frame rounds like the style.
+- **Search “expand”:** Menu items covered by the expanded field are hidden completely instead of cut off.
+  Suggestions, collections and pages have a heading on desktop as on mobile. Arrow down follows the visible order of
+  the results; one Escape closes the results and collapses the field.
+- **Search page:** No sort order without results; only one line below the tabs. Tip: Otherwise the chips under
+  “No results” show all product types of the shop (including “Gift card”) – choose your own menu under “Suggestions
+  without results (menu)” in the “Search: results” block.
+- **Cart:** The arrow after “Subscribe and save …” no longer wraps onto a line of its own. For free samples, the
+  buttons in a row line up, and “10 g” stays together. The reached progress bar no longer shows small edges at its
+  round ends.
+- **Quick view:** The quantity field has “−” and “+” as on the product page.
+- **Product page:** In “Routine with products” and “Set contents (bundle)” the price is now emphasised, with the
+  unit price below as in “Often bought together”; in the routine the unit price rolls along when the size changes. In the set builder with two
+  columns, the neighbouring column starts at the top and stays visible while scrolling. The “Ingredients: spotlight”
+  heading no longer leaves a gap next to a taller column. The line under tabs ends flush with the content. The gallery
+  counter sits above the video controls.
+- **Motion:** Filter groups, the plan selection in the cart, gift options, delivery date and note open as smoothly as
+  the other accordions. Rating stars fill faster (240 ms at most).
+- **Milde (Flakon):** Below the breadcrumbs of the product page, the spacing now matches the other styles; an
+  accordion directly below product details no longer shows a double line. For your own shop: in the “Product”
+  section, set “Spacing above and below” to “Small”.
+- **Hyphenation:** Promotion tiles and large headings only hyphenate a word when it does not fit on the line by
+  itself. Table headers only hyphenate long words and keep at least four letters per part.
+- **Pack sizes:** In “Routine with products” the selector sits below image and name across the full width. In
+  product cards, long values (“Bottle 300 ml”) wrap instead of ending in “…”. In “Often bought together” the
+  dropdown sits below the image on phones.
+- **Number and unit:** “70–80 °C”, “2 g / 250 ml” in the “Usage” block, the date “Dec 22” in the metrics and variant
+  names such as “300 ml” no longer break between number and unit. When a product has only one value, the chip is as
+  wide as its text.
+- **Footer:** Payment icons spread evenly across rows; none sits alone in the last row.
+- **Product grid:** With a promotion tile in the row, cards without a “Makes” line no longer have a gap. In the
+  “Tile” card style, the price lines up with title and rules, and the compare-at price has some space above the price.
+- **Option chips:** 40 px tall on phones and evenly spaced; the selected chip is no longer bold.
+- **Menu:** In the mega menu, the product count follows a wrapped title. In the mobile menu, “Show all” is left out
+  when a sub-item opens the same page; the Tab key reaches the menu before the logo.
+- **Blog:** A separator sits between blog name and date; the rules under post cards line up. The eyebrow above the
+  blog title is left out when it says the same.
+- **Ingredients:** A single last card spans the full width on phones.
+
 ### December 5, 2026 – Firefox 115
 
 **Fixed**
@@ -501,7 +890,7 @@ Applies to new installs with the Refill preset; existing stores keep their setti
 ### November 27, 2026 – text animation
 
 **New**
-- **“Text animation speed”** (Theme settings → “Animation”): “Slow”, “Normal” (default, previous pace) or “Fast” for all text animations – headings, accents, body text and highlights, the same everywhere. See [Theme settings → Animation](08-animation.md#theme-settings--animation).
+- **“Text animation speed”** (Theme settings → “Animation”): “Slow”, “Normal” (default, previous pace) or “Fast” for all text animations – headings, accents, body text and highlights, the same everywhere. See [Theme settings → Animation](08-animation.md#theme-settings-animation).
 - **Timeline: “Entry animation speed”** – “Fast”, “Same as theme setting” (default), “Slow” or “Very slow” for the line, dot and text of the entries.
 
 **Fixed**

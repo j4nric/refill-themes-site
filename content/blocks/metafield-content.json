@@ -2,7 +2,7 @@
  "slug": "metafield-content",
  "kind": "block",
  "source": "blocks/metafield-content.liquid",
- "source_sha1": "8cf10edc66bf",
+ "source_sha1": "42d30d24e27b",
  "accepts_blocks": false,
  "en": {
   "name": "Metafield content",
@@ -76,7 +76,14 @@
     "id": "collapsible",
     "label": "Collapsible",
     "info": "Only with a heading.",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -171,7 +178,14 @@
     "id": "collapsible",
     "label": "Aufklappbar",
     "info": "Nur mit Überschrift.",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "checkbox",

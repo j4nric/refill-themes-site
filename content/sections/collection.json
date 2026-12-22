@@ -2,7 +2,7 @@
  "slug": "collection",
  "kind": "section",
  "source": "sections/collection.liquid",
- "source_sha1": "c2e9f3909a58",
+ "source_sha1": "881f81ca98b7",
  "accepts_blocks": true,
  "en": {
   "name": "Collection",
@@ -31,6 +31,22 @@
      {
       "value": "large",
       "label": "Large"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "width",
+    "label": "Width",
+    "default": "page",
+    "options": [
+     {
+      "value": "page",
+      "label": "Page width"
+     },
+     {
+      "value": "full",
+      "label": "Full width"
      }
     ]
    }
@@ -63,6 +79,22 @@
      {
       "value": "large",
       "label": "Groß"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "width",
+    "label": "Breite",
+    "default": "page",
+    "options": [
+     {
+      "value": "page",
+      "label": "Seitenbreite"
+     },
+     {
+      "value": "full",
+      "label": "Volle Breite"
      }
     ]
    }

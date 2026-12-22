@@ -4,7 +4,7 @@ Die Kopfzeile ist der Abschnitt **„Kopfzeile“** mit drei Blöcken: **„Logo
 
 | Teil | Wo einstellen |
 |---|---|
-| Farbschema, Linie, Verhalten beim Scrollen, Animation der Panels | Abschnitt „Kopfzeile“ |
+| Farbschema, Linie, Anordnung von Logo und Menü, Verhalten beim Scrollen, Animation der Panels | Abschnitt „Kopfzeile“ |
 | Logo, Logo beim Kleben | Block „Logo“ |
 | Hauptmenü, Mega-Menü, mobiles Menü, hervorgehobene Menüpunkte | Block „Menü“ |
 | Suche, Konto, Land und Sprache | Block „Suche, Konto, Warenkorb“ |
@@ -28,10 +28,10 @@ Die Farben der Panels stellen Sie getrennt ein: **Block „Menü“ → „Farbs
 
 ## Logo und Verhalten beim Scrollen
 
-1. **Block „Logo“**: **„Logo-Bild“** und **„Logo-Größe nach“**. Standard ist **„Höhe (empfohlen)“**: Das Logo ist immer gleich hoch – **„Logo-Höhe Desktop“** (Standard 32 px, ab 990 px Fensterbreite) und **„Logo-Höhe Handy“** (Standard 28 px) –, die Breite ergibt sich aus dem Seitenverhältnis des Bildes. So passen breite Wortmarken und quadratische Bildmarken gleichermaßen. **„Breite (bisher)“** stellt die frühere Einstellung „Logo-Breite“ wieder her. Ohne Bild erscheint der Shopname als Text; bei „Höhe“ richtet sich seine Schriftgröße nach der Logo-Höhe.
+1. **Block „Logo“**: **„Logo-Bild“**, **„Logo-Höhe Desktop“** (Standard 32 px, ab 990 px Fensterbreite) und **„Logo-Höhe Handy“** (Standard 28 px). Das Logo ist immer gleich hoch, die Breite ergibt sich aus dem Seitenverhältnis des Bildes. So passen breite Wortmarken und quadratische Bildmarken gleichermaßen. Ohne Bild erscheint der Shopname als Text; seine Schriftgröße richtet sich nach der Logo-Höhe.
 2. **Abschnitt „Kopfzeile“ → „Beim Scrollen“ → „Kopfzeile beim Scrollen“**: „Scrollt mit“, „Immer sichtbar“ oder „Beim Hochscrollen einblenden“ (Standard).
-3. Sobald die Kopfzeile klebt, erscheinen darunter **„Hintergrund beim Kleben“** und **„Text beim Kleben“** – jeweils „Schema-Farbe“, eine der [Markenfarben](01-getting-started.md) oder „Eigene Farbe“ (Standard; ein leerer Farbwähler = Farben des Farbschemas, ein halbtransparenter Hintergrund zeichnet den Inhalt darunter weich). Für den Text gibt es zusätzlich **„Passend zur Markenfarbe des Hintergrunds (Schwarz/Weiß)“**. Dazu **„Text und Höhe beim Kleben“** („Unverändert“, „Etwas kleiner (90 %)“, „Kompakt (80 %)“).
-4. Im Block „Logo“ unter **„Beim Scrollen“**: **„Logo-Höhe beim Kleben“** (Standard 28 px, auf Desktop und Handy) und **„Eigenes Logo beim Kleben“**, z. B. nur die Bildmarke. Weil die Höhe zählt, wird ein quadratisches Signet nicht größer als die Wortmarke. Bei „Logo-Größe nach: Breite“ steht hier wie bisher „Logo-Größe beim Kleben“ in Prozent.
+3. Sobald die Kopfzeile klebt, erscheinen darunter **„Hintergrund beim Kleben“** und **„Text beim Kleben“** – jeweils „Schema-Farbe“, eine der [Markenfarben](01-getting-started.md) oder „Eigene Farbe“ (Standard). Bei „Eigene Farbe“ erscheint der Farbwähler **„Eigene Hintergrundfarbe“** bzw. **„Eigene Textfarbe“** (leer = Farben des Farbschemas, ein halbtransparenter Hintergrund zeichnet den Inhalt darunter weich). Für den Text gibt es zusätzlich **„Passend zur Markenfarbe des Hintergrunds (Schwarz/Weiß)“**; das wirkt nur, wenn der Hintergrund eine Markenfarbe ist, sonst gilt das Farbschema. Dazu **„Text und Höhe beim Kleben“** („Unverändert“, „Etwas kleiner (90 %)“, „Kompakt (80 %)“).
+4. Im Block „Logo“ unter **„Beim Scrollen“**: **„Logo-Höhe beim Kleben“** (Standard 28 px, auf Desktop und Handy) und **„Eigenes Logo beim Kleben“**, z. B. nur die Bildmarke. Weil die Höhe zählt, wird ein quadratisches Signet nicht größer als die Wortmarke.
 
 **„Linie unter der Kopfzeile“** blendet die Trennlinie zum Seiteninhalt ein oder aus.
 
@@ -48,7 +48,7 @@ Block „Menü“ → **„Untermenüs“**:
 | Einstellung | Wirkung |
 |---|---|
 | „Untermenüs beim Überfahren öffnen“ | Aus: Untermenüs öffnen nur per Klick. |
-| „Darstellung der Untermenüs“ | **„Automatisch“** (Standard): Untermenüs mit nur einer Ebene erscheinen als Liste wie die Auswahlfelder, das Mega-Menü bleibt für Untermenüs mit dritter Ebene, mit „Bildern an Links“ oder mit Hervorhebungsspalte. **„Klassisch: Mega-Menü“**: immer das Mega-Menü. **„Liste wie Auswahlfelder“**: immer die Liste (eine dritte Ebene steht eingerückt darunter). Die Liste ist eine Karte direkt unter dem Menüpunkt: Zeilen mit Fläche beim Überfahren, die aktuelle Seite fett mit Haken, am Ende „Alle anzeigen“. Pfeiltasten wandern durch die Zeilen. „Breite“, „Spalten“ und die Bild-Einstellungen gelten nur für das Mega-Menü; die Animation (Section „Kopfzeile“) gilt für beide. Das mobile Menü bleibt gleich. |
+| „Darstellung der Untermenüs“ | **„Automatisch“** (Standard): Untermenüs mit nur einer Ebene erscheinen als Liste wie die Auswahlfelder, das Mega-Menü bleibt für Untermenüs mit dritter Ebene, mit „Bildern an Links“ oder mit Hervorhebungsspalte. **„Klassisch: Mega-Menü“**: immer das Mega-Menü. **„Liste wie Auswahlfelder“**: immer die Liste (eine dritte Ebene steht eingerückt darunter). Die Liste ist eine Karte direkt unter dem Menüpunkt: Zeilen mit Fläche beim Überfahren, die aktuelle Seite fett mit Haken, am Ende „Alle anzeigen“. Pfeiltasten wandern durch die Zeilen. „Breite“, „Spalten“, „Dritte Ebene im Mega-Menü“, „Bilder an Links“, „Bildkacheln bei diesen Menüpunkten“ und die Hervorhebung gelten nur für das Mega-Menü und sind bei „Liste wie Auswahlfelder“ ausgeblendet; die Animation (Section „Kopfzeile“) gilt für beide. Das mobile Menü bleibt gleich. |
 | „Breite“ | „Ganze Seite“ oder „Nach Inhalt, unter dem Menüpunkt“ (schmales Panel mit Rahmen direkt unter dem Menüpunkt; passt es dort nicht ins Fenster, endet es am rechten Seitenrand, die Spalten werden bei Bedarf schmaler). |
 | „Spalten“ | „Automatisch“ oder 2–5 Spalten. |
 | „Dritte Ebene im Mega-Menü“ | „Immer sichtbar“ (Standard) oder „Beim Überfahren aufklappen“: Die Links der dritten Ebene erscheinen unter dem Link der zweiten Ebene, sobald die Maus darauf zeigt oder er per Tab-Taste erreicht wird; ein kleiner Pfeil am Titel zeigt sie an. Auf Touch-Geräten bleiben sie sichtbar. |
@@ -61,17 +61,18 @@ Block „Menü“ → **„Untermenüs“**:
 
 ### Hervorhebung im Untermenü
 
-Eine eigene Spalte im Mega-Menü für ein Angebot. Block „Menü“ → **„Hervorhebung im Untermenü“**:
+Eine eigene Spalte im Mega-Menü für ein Angebot. Den Inhalt legt ein Block **„Hervorhebung“** fest: Im Block „Menü“ **„Block hinzufügen“** → „Hervorhebung“.
 
-1. **„Inhalt“** wählen: „Produkt“, „Kollektion“ oder „Bild mit Link“.
-2. Je nach Inhalt **„Produkt“** bzw. **„Kollektion“** auswählen (Bild, Titel und Produktanzahl kommen aus der Kollektion) oder bei „Bild mit Link“ **„Bild“**, **„Titel“** und **„Link“** eintragen.
-3. Optional **„Dachzeile“**, z. B. „Neu im Sortiment“. Dachzeile, „Position“ und „Nur bei diesen Menüpunkten“ erscheinen, sobald ein Produkt, eine Kollektion oder ein Bild bzw. Titel eingetragen ist.
-4. **„Position“**: „Rechts (am Ende)“ oder „Links (am Anfang)“.
-5. **„Nur bei diesen Menüpunkten“**: Titel oder Handles der Hauptmenüpunkte, durch Komma getrennt (z. B. `Tee, Kaffee`). Leer: bei allen Menüpunkten mit Untermenü.
+1. **„Menüpunkt“**: Titel oder Handle des Hauptmenüpunkts, in dessen Untermenü die Spalte steht, z. B. `Tee`. Leer: Der Block gilt für alle Untermenüs ohne eigene Hervorhebung.
+2. **„Inhalt“** wählen: „Produkt“, „Kollektion“ oder „Bild mit Link“.
+3. Je nach Inhalt **„Produkt“** bzw. **„Kollektion“** auswählen (Bild, Titel und Produktanzahl kommen aus der Kollektion) oder bei „Bild mit Link“ **„Bild“**, **„Titel“** und **„Link“** eintragen.
+4. Optional **„Dachzeile“**, z. B. „Neu im Sortiment“.
 
 Die Auswahlfelder für Produkt und Kollektion bleiben immer sichtbar (Shopify kann sie nicht ausblenden); es zählt nur das Feld, das zum gewählten „Inhalt“ passt.
 
-**Eigene Hervorhebung je Menüpunkt:** Im Block „Menü“ bis zu acht Blöcke **„Hervorhebung“** hinzufügen, jeden mit eigenem Inhalt und eigenen Menüpunkten. Die Einstellungen oben gelten für Untermenüs ohne eigenen Block.
+**Eigene Hervorhebung je Menüpunkt:** Legen Sie je Menüpunkt einen Block an; bis zu acht Menüpunkte können eine Hervorhebung haben. Je Menüpunkt gilt der erste passende Block. Ein Block ohne „Menüpunkt“ füllt alle übrigen Untermenüs; gibt es mehrere solche Blöcke, gilt der erste, und der Editor zeigt einen Hinweis.
+
+**Position:** Im Block „Menü“ steht unter **„Hervorhebung im Untermenü“** nur noch **„Position“**: „Rechts (am Ende)“ oder „Links (am Anfang)“. Sie gilt für alle Hervorhebungen und erscheint nur, wenn „Darstellung der Untermenüs“ nicht auf „Liste wie Auswahlfelder“ steht – die Liste zeigt keine Hervorhebung.
 
 ### Hervorgehobene Menüpunkte
 
@@ -85,7 +86,9 @@ Einzelne Menüpunkte, etwa „Sale“ oder „Neu“, heben Sie farbig hervor. B
 
 ### Darstellung am Desktop
 
-Block „Menü“ → **„Darstellung (Desktop)“**: **„Link-Stil“** („Text (Akzentfarbe beim Überfahren)“, „Unterstrichen beim Überfahren“, „Fläche (wie Buttons)“), **„Abstand zwischen Menüpunkten“**, **„Schriftgröße“**, **„Großbuchstaben“** und **„Pfeile bei Untermenüs zeigen“**. Die **„Schriftgröße“** „Mittel“ (Standard) ist 16 px, „Groß“ 18 px; „Groß“ passt bei 1.440 px Fensterbreite für etwa vier Punkte neben Suche, Konto, Warenkorb und Land/Sprache. Wird es eng (kleinere Fenster, breites Logo, viele Aktionen), rücken die Punkte zuerst enger zusammen und die Schrift wird bis auf 14 px kleiner; erst wenn das nicht reicht, bricht das Menü in eine zweite Zeile um. Ein Menüpunkt wird dabei nie im Wort getrennt.
+**Anordnung von Logo und Menü:** Abschnitt „Kopfzeile“ → **„Anordnung“**: „Logo links, Menü daneben“ (Standard), „Logo links, Menü mittig“ oder „Menü links, Logo mittig“. Die Anordnung gilt ab 990 px Fensterbreite; am Handy bleibt die Kopfzeile gleich. „Menü links, Logo mittig“ lässt dem Menü nur die halbe Leiste links vom Logo: bei 1.280 px Fensterbreite rund 500 px, bei 990 px rund 370 px. Das reicht für etwa vier kurze Punkte; längere Menüs brechen in zwei Zeilen um, und die Kopfzeile wird höher (gemessen mit dem Menü der Demo Nordform: sechs Punkte, davon vier mit Untermenü, brauchen einzeilig knapp 600 px und stehen bei jeder Breite bis 1.600 px in zwei Zeilen). Für solche Menüs passt „Logo links, Menü mittig“. Ein geteiltes Menü (links und rechts vom Logo) oder ein „Mehr“-Menü bietet das Theme bewusst nicht: Rechts vom Logo stehen schon Suche, Konto und Warenkorb, und ein „Mehr“-Menü müsste die Breite erst nach dem Laden messen – die Kopfzeile würde springen. Bei „Logo links, Menü mittig“ rückt das Menü zum Logo, wenn Suche, Konto und Warenkorb rechts mehr Platz brauchen.
+
+Block „Menü“ → **„Darstellung (Desktop)“** (direkt unter „Menü“): **„Link-Stil“** („Text (Akzentfarbe beim Überfahren)“, „Unterstrichen beim Überfahren“, „Fläche (wie Buttons)“), **„Abstand zwischen Menüpunkten“**, **„Schriftgröße“**, **„Großbuchstaben“** und **„Pfeile bei Untermenüs zeigen“**. Die **„Schriftgröße“** „Mittel“ (Standard) ist 16 px, „Groß“ 18 px; „Groß“ passt bei 1.440 px Fensterbreite für etwa vier Punkte neben Suche, Konto, Warenkorb und Land/Sprache. Wird es eng (kleinere Fenster, breites Logo, viele Aktionen), rücken die Punkte zuerst enger zusammen und die Schrift wird bis auf 14 px kleiner; erst wenn das nicht reicht, bricht das Menü in eine zweite Zeile um. Ein Menüpunkt wird dabei nie im Wort getrennt.
 
 ## Mobiles Menü
 

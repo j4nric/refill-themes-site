@@ -1,0 +1,223 @@
+{
+ "slug": "subscription-steps",
+ "kind": "block",
+ "source": "blocks/subscription-steps.liquid",
+ "source_sha1": "4290492f4825",
+ "accepts_blocks": true,
+ "en": {
+  "name": "Subscription in steps",
+  "category": "Benefits and comparison",
+  "settings": [
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Eyebrow text",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Heading",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
+    "default": "How the subscription works"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Size",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Small"
+     },
+     {
+      "value": "2xl",
+      "label": "Medium"
+     },
+     {
+      "value": "3xl",
+      "label": "Large"
+     },
+     {
+      "value": "4xl",
+      "label": "Extra large"
+     },
+     {
+      "value": "5xl",
+      "label": "Huge"
+     },
+     {
+      "value": "6xl",
+      "label": "Display"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "note",
+    "label": "Note below",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
+    "default": "Pause, skip or cancel at any time."
+   },
+   {
+    "type": "header",
+    "content": "Example schedule"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_calendar",
+    "label": "Show example schedule",
+    "info": "Today and the next deliveries, counted from the day the page is shown. An example, not a delivery promise.",
+    "default": true
+   },
+   {
+    "type": "range",
+    "id": "interval_weeks",
+    "label": "Interval in weeks",
+    "default": 4,
+    "min": 1,
+    "max": 12,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "show_calendar",
+      "label": "Show example schedule",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "deliveries",
+    "label": "Number of deliveries",
+    "default": 3,
+    "min": 2,
+    "max": 4,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "show_calendar",
+      "label": "Show example schedule",
+      "op": "on"
+     }
+    ]
+   }
+  ]
+ },
+ "de": {
+  "name": "Abo in Schritten",
+  "category": "Vorteile & Vergleich",
+  "settings": [
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Dachzeile",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Überschrift",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
+    "default": "So funktioniert das Abo"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Größe",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Klein"
+     },
+     {
+      "value": "2xl",
+      "label": "Mittel"
+     },
+     {
+      "value": "3xl",
+      "label": "Groß"
+     },
+     {
+      "value": "4xl",
+      "label": "Sehr groß"
+     },
+     {
+      "value": "5xl",
+      "label": "Riesig"
+     },
+     {
+      "value": "6xl",
+      "label": "Aufmacher"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "note",
+    "label": "Hinweis darunter",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
+    "default": "Jederzeit pausieren, überspringen oder kündigen."
+   },
+   {
+    "type": "header",
+    "content": "Beispielkalender"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_calendar",
+    "label": "Beispielkalender zeigen",
+    "info": "Heute und die nächsten Lieferungen, gerechnet ab dem Tag des Seitenaufrufs. Ein Beispiel, keine Lieferzusage.",
+    "default": true
+   },
+   {
+    "type": "range",
+    "id": "interval_weeks",
+    "label": "Abstand in Wochen",
+    "default": 4,
+    "min": 1,
+    "max": 12,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "show_calendar",
+      "label": "Beispielkalender zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "deliveries",
+    "label": "Anzahl Lieferungen",
+    "default": 3,
+    "min": 2,
+    "max": 4,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "show_calendar",
+      "label": "Beispielkalender zeigen",
+      "op": "on"
+     }
+    ]
+   }
+  ]
+ }
+}

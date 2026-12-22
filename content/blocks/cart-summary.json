@@ -2,7 +2,7 @@
  "slug": "cart-summary",
  "kind": "block",
  "source": "blocks/cart-summary.liquid",
- "source_sha1": "b468d6981b29",
+ "source_sha1": "77d8d12debe5",
  "accepts_blocks": false,
  "en": {
   "name": "Cart: summary",
@@ -31,7 +31,20 @@
     "type": "checkbox",
     "id": "show_dynamic_checkout",
     "label": "Show dynamic checkout buttons",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": null,
+      "label": "Show preferred delivery date",
+      "op": "off"
+     },
+     "or",
+     {
+      "setting": null,
+      "label": "Required",
+      "op": "off"
+     }
+    ]
    }
   ]
  },
@@ -62,7 +75,20 @@
     "type": "checkbox",
     "id": "show_dynamic_checkout",
     "label": "Dynamische Checkout-Buttons anzeigen",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": null,
+      "label": "Wunschliefertermin anzeigen",
+      "op": "off"
+     },
+     "or",
+     {
+      "setting": null,
+      "label": "Pflichtfeld",
+      "op": "off"
+     }
+    ]
    }
   ]
  }

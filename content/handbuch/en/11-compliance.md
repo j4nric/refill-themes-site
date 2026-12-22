@@ -28,11 +28,11 @@ The block collects the information usually required before purchase in a collaps
 
 | Product type | Information and labels |
 |---|---|
-| “Food supplement” | Name of the food, ingredients, net quantity, recommended daily dose, warnings, food business operator. Default name and default warnings for all products without their own metafield. |
-| “Food (e.g. tea, spices)” | As above, “Preparation” instead of “Recommended daily dose”, no default texts. |
+| “Food supplement” | Name of the food, ingredients, net quantity, recommended daily dose, warnings, food business operator. Default designation and default warnings for all products without their own metafield. |
+| “Food (e.g. coffee, tea, spices)” | As above, “Preparation” instead of “Recommended daily dose”, no default texts. |
 | “Cosmetics” | “Ingredients (INCI)”, “How to use”, “Responsible person”, “Period after opening”. |
 | “Pet food” | “Animal species”, “Type of feed”, “Composition”, “Additives”, “Feeding instructions”, “Feed business operator”. |
-| “Other” | Neutral labels, “How to use”. |
+| “General (other products)” | Neutral labels, “How to use”. |
 
 ### Metafields
 
@@ -63,7 +63,7 @@ If `custom.net_quantity` is empty, the theme takes the quantity from the variant
 
 For the product type “Food supplement”:
 
-- **“Default name (food supplements)”** – applies to products without `custom.legal_name`.
+- **“Default designation”** – applies to products without `custom.legal_name`.
 - **“Default warnings”** – apply to products without `custom.warnings`.
 - **“Exclusion tag for default information”** (default `kein-nem`) – products with this tag, such as a protein bar, get no default name and no warnings.
 - A metafield value of `-` hides a single item for one product.

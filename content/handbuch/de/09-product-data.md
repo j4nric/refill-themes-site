@@ -21,12 +21,12 @@ Jeder datengetriebene Block arbeitet in drei Stufen:
 | Abo vorauswählen je Produkt | „Metafeld: Abo vorauswählen“ | `custom.subscription_default` | Wahr oder falsch |
 | Datentafel | Block „Datentafel“ → „Metafeld: Zeilen (Liste von Metaobjekten)“ | `custom.data_table` | Liste von Metaobjekt-Einträgen |
 | Profil-Skalen (Geschmack, Textur, Löslichkeit …) | „Metafeld: Profil-Skalen“ bzw. Block „Profil-Skalen“ → „Metafeld (namespace.key)“ | `custom.profile` | JSON, Liste von einzeiligen Texten oder mehrzeiliger Text |
-| Datentafel | Block „Datentafel“ → „Metafeld: Zeilen (Liste von Metaobjekten)“ | `custom.supplement_facts` | Liste von Metaobjekt-Einträgen |
 | Hauptinhaltsstoffe | Block „Inhaltsstoffe: Im Fokus“ → „Metafeld: Inhaltsstoffe (Liste von Metaobjekten)“ | `custom.key_ingredients` | Liste von Metaobjekt-Einträgen „Inhaltsstoff“ |
 | Anwendung / Zubereitung | Block „Anwendung“ → „Metafeld: Schritte“ | `custom.usage` | Mehrzeiliger Text |
 | Siegel | Block „Siegel & Zertifikate“ → „Metafeld: Siegel (Liste von Texten)“ | `custom.certifications` | Liste von einzeiligen Texten |
 | Prüfbericht | Block „Siegel & Zertifikate“ → „Metafeld: Prüfbericht (Datei)“ | `custom.lab_report` | Datei |
-| Voraussichtlicher Versand | Block „Kauf-Buttons“ → „Metafeld: voraussichtlicher Versand (Vorbestellung)“ | `custom.preorder_date` | Einzeiliger Text |
+| Voraussichtlicher Versand | Theme-Einstellungen → „Produktdaten“ → „Metafeld: voraussichtlicher Versand (Vorbestellung)“ | `custom.preorder_date` | Einzeiliger Text |
+| Stufen der Mengenstaffel je Produkt | Block „Mengenstaffel“ → „Metafeld: Stufen je Produkt“ | eigener Schlüssel, z. B. `custom.mengenstaffel` | Mehrzeiliger Text, Liste von einzeiligen Texten oder einzeiliger Text; Format siehe [Mengenstaffel](07-cart-and-checkout.md#mengenstaffel) |
 | Lieferzeit des Produkts (Werktage, `3` oder `3-5`) | Block „Lieferdatum“ → „Metafeld: Lieferzeit des Produkts“ | `custom.delivery_days` | Einzeiliger Text |
 | Vorteile (USPs) | Block „Vorteilsliste (USPs)“ → „Metafeld: Vorteile“ | `custom.usps` | Liste von einzeiligen Texten oder mehrzeiliger Text |
 | Eltern-Kollektion in den Brotkrumen | Block „Brotkrumen“ → „Metafeld: Eltern-Kollektion“ | `custom.breadcrumb_collection` | Kollektion |
@@ -67,7 +67,7 @@ So richten Sie es ein:
 2. Optional `custom.servings_per_day` anlegen. Ohne Wert gilt 1.
 3. Produkte befüllen, z. B. „2 Kapseln“ und „60“.
 4. Im Block **„Kennzahlen“** die Schalter **„Preis pro Tag bzw. Portion anzeigen“** und **„Reichweite anzeigen („Reicht 30 Tage – bis …“)“** prüfen.
-5. Auf Kollektionsseiten und in Produktrastern steuert **„Portion und Preis pro Tag bzw. Portion anzeigen“** dieselben Werte auf den Karten.
+5. Auf Produktkarten: Theme-Einstellungen → „Produktdaten“ → **„Kennzahlen anzeigen (Portion, Portionen)“** (Standard aus) und **„Preis pro Tag bzw. Portion anzeigen“**, siehe [Kollektionen und Produktkarten](05-collections.md#produktkarten). Dort stehen auch **„Bildformat“** und **„Bildanpassung“** der Karten.
 
 **Bezeichnung der Portion:** Theme-Einstellungen → „Produktdaten“ → **„Bezeichnung der Portion“** („Tagesdosis“, „Portion“, „Tasse“, „Anwendung“, „Fütterung“). Passt keiner der Begriffe, wählen Sie **„Eigener Text“** und tragen unter **„Eigene Bezeichnung“** z. B. „Riegel“ ein. Den Text übersetzen Sie für weitere Sprachen mit der App „Translate & Adapt“.
 
@@ -79,7 +79,7 @@ So richten Sie es ein:
 
 Den Preis pro Tag bzw. Portion rechnet überall dieselbe Formel: Preis ÷ Portionen pro Packung, bei „Preis pro“ = „Tag“ mal Portionen pro Tag, auf ganze Cent gerundet. Produktkarte und Produktvergleich nehmen die günstigste Variante, Regal und leerer Warenkorb die gewählte bzw. erste verfügbare, die Produktseite die gewählte Variante. Wechselt die Kundin die Größe, aktualisiert die Produktseite auch die „Portionen pro Packung“ jeder Datentafel ohne Neuladen.
 
-**Zusätzliche Kennzahlen:** Im Block „Kennzahlen“ ergänzen Sie unter **„Zusätzliche Kennzahl 1“** und **„Zusätzliche Kennzahl 2“** je **„Bezeichnung“** und **„Wert (z. B. 3/5 für eine Skala)“**. Verbinden Sie den Wert über das Symbol für dynamische Quellen mit einem Metafeld, damit jedes Produkt seinen eigenen Wert zeigt. Ein Wert wie „3/5“ (3 bis 10 Stufen) erscheint als Balken.
+**Zusätzliche Kennzahlen:** Im Block „Kennzahlen“ ergänzen Sie unter **„Zusätzliche Kennzahl 1“** und **„Zusätzliche Kennzahl 2“** je **„Bezeichnung“** und **„Wert (z. B. 250 ml oder 3/5 für eine Skala)“**. Verbinden Sie den Wert über das Symbol für dynamische Quellen mit einem Metafeld, damit jedes Produkt seinen eigenen Wert zeigt. Ein Wert wie „3/5“ (3 bis 10 Stufen) erscheint als Balken.
 
 ### Reichweite in Portionen statt Tagen
 
@@ -226,7 +226,110 @@ Block **„Anwendung“**: Schritte aus `custom.usage` (Mehrzeiliger Text, eine 
 - **„Info-Popup“**: Inhalt aus einem Produkt-Metafeld (Rich Text, Text, Seiten-Verweis, Bild, Metaobjekt) in einem Fenster, z. B. eine Größen- oder Dosiertabelle je Produkt, siehe [Produktseite](06-product-page.md#info-popup-größen-und-dosiertabelle).
 - **„Registerkarten (Tabs)“**: Den **„Inhalt“** eines Tabs über das Symbol für dynamische Quellen an ein Metafeld (Rich Text oder mehrzeiliger Text) binden. Leere Tabs entfallen.
 
+## Standorte
+
+Läden, Nachfüllstationen und Verkaufsstellen pflegen Sie als Metaobjekte, nicht im Theme-Editor. Der Block **„Standorte“** zeigt sie als Liste mit Suche, Merkmalen, „In meiner Nähe“, Links zur Route und optionaler Karte.
+
+### Schritt 1: Metaobjekt-Definition „Standort“
+
+1. Admin → **Einstellungen → Metafelder und Metaobjekte → Metaobjekte → Definition hinzufügen**.
+2. Name „Standort“, Typ genau `store_location`.
+3. Felder anlegen – die **Schlüssel** müssen genau so heißen:
+
+| Schlüssel | Typ | Inhalt |
+|---|---|---|
+| `name` | Einzeiliger Text | Name des Standorts (Pflicht) |
+| `street` | Einzeiliger Text | Straße und Hausnummer |
+| `zip` | Einzeiliger Text | Postleitzahl |
+| `city` | Einzeiliger Text | Ort; danach ist die Liste sortiert |
+| `country` | Einzeiliger Text | Land |
+| `latitude` | Dezimalzahl | Breitengrad, z. B. `52.520008` |
+| `longitude` | Dezimalzahl | Längengrad, z. B. `13.404954` |
+| `phone` | Einzeiliger Text | Telefon |
+| `email` | Einzeiliger Text | E-Mail |
+| `website` | URL | Website |
+| `opening_hours` | Mehrzeiliger Text | Öffnungszeiten, eine Zeile je Tag oder Zeitraum |
+| `features` | Liste von einzeiligen Texten | Merkmale wie „Nachfüllstation“ oder „Abholung“; gleiche Schreibweise ergibt einen Filter |
+| `image` | Datei (Bild) | optional |
+| `description` | Mehrzeiliger Text | optional, kurze Beschreibung |
+| `shopify_location` | Einzeiliger Text | optional: Name des Shopify-Standorts für die Abholung, siehe unten |
+
+4. Unter **Zugriff** den Zugriff für **Storefronts** aktivieren, speichern.
+
+### Schritt 2: Standorte eintragen
+
+Admin → **Inhalt → Metaobjekte → Standort** → Einträge anlegen, bis zu 250. Koordinaten finden Sie in den meisten Karten-Apps per Rechtsklick auf den Ort. Ohne Koordinaten erscheint der Standort trotzdem; er fehlt dann auf der Karte und steht bei „In meiner Nähe“ am Ende.
+
+### Schritt 3: Auf eine Seite setzen
+
+Theme-Editor → Abschnitt hinzufügen → **„Standorte“**. Der Block enthält die Teile „Suche“, „Merkmale“, „Karte“ und „Liste“; Sie können sie umsortieren oder ausblenden. Ohne Standorte erscheint der Block im Shop nicht.
+
+- **Datenschutz:** „In meiner Nähe“ fragt die Position erst nach einem Klick ab, gerechnet wird nur im Browser. Die Karte (OpenStreetMap) lädt erst nach einem Klick auf „Karte laden“, davor steht ein Hinweis zur Datenübertragung. Tragen Sie im Teil „Karte“ den **„Link zur Datenschutzerklärung“** ein und nennen Sie OpenStreetMap dort.
+- **Abholung auf der Produktseite:** Im Block „Abholung im Geschäft“ **„Standorte des Store-Locators verlinken“** einschalten und unter **„Seite ‚Standorte‘“** Ihre Seite wählen. Zugeordnet wird über das Feld `shopify_location` oder, wenn es leer ist, über denselben Namen wie beim Shopify-Standort.
+
+## Termine
+
+Verkostungen, Workshops oder Online-Termine pflegen Sie ebenfalls als Metaobjekte. Der Block **„Termine“** zeigt die kommenden als Liste oder Monatskalender; vergangene verschwinden von selbst.
+
+### Schritt 1: Metaobjekt-Definition „Termin“
+
+Wie bei den Standorten, mit dem Typ genau `event` und diesen Feldern:
+
+| Schlüssel | Typ | Inhalt |
+|---|---|---|
+| `title` | Einzeiliger Text | Titel (Pflicht) |
+| `start` | Datum und Uhrzeit | Beginn (Pflicht); ohne Beginn erscheint der Termin nicht |
+| `end` | Datum und Uhrzeit | Ende; leer = eine Stunde nach Beginn |
+| `kind` | Einzeiliger Text | Art: `tasting`, `workshop`, `refill_day` oder `online` übersetzt das Theme (Verkostung, Workshop, Nachfüll-Tag, Online); anderer Text erscheint wie eingegeben |
+| `location` | Einzeiliger Text | Ort, z. B. „Laden Hamburg, Grindelallee 64“ |
+| `store_location` | Metaobjekt-Verweis auf „Standort“ | optional, geht vor `location`: Name und Anschrift aus [Standorte](#standorte) |
+| `description` | Mehrzeiliger Text | Beschreibung |
+| `image` | Datei (Bild) | optional, am besten 3 : 2 |
+| `link` | URL | Link zur Anmeldung |
+| `product` | Produkt | optional, z. B. ein Ticket; erscheint mit Preis |
+| `seats` | Einzeiliger Text | Plätze, z. B. „Noch 4 Plätze“ oder „ausgebucht“ |
+
+### Schritt 2: Termine eintragen
+
+Admin → **Inhalt → Metaobjekte → Termin** → Einträge anlegen. Datum und Uhrzeit gelten in der Zeitzone Ihres Shops (**Einstellungen → Allgemein**); bei Online-Terminen nennt der Block die Zeitzone.
+
+### Schritt 3: Auf eine Seite setzen
+
+Theme-Editor → Abschnitt hinzufügen → **„Termine“**. Am Block wählen Sie die **„Startansicht“**, wie viele **„Termine in der Liste“** stehen und ob nur eine Art erscheint.
+
+- **Keine Buchung:** Der Block zeigt Termine an. Anmeldungen laufen über Ihren Link oder über ein Ticket-Produkt im Warenkorb; freie Plätze tragen Sie selbst nach.
+- **Höchstens 250 Einträge, vergangene zählen mit:** Löschen Sie vergangene Termine regelmäßig, sonst können neue fehlen. Ab 250 Einträgen weist der Editor darauf hin.
+
+## Herkunftskarte
+
+Der Block **„Herkunftskarte“** zeigt Anbaugebiete oder Rohstoffquellen als Punkte auf einer Landkarte und als Liste. Die Karte gehört zum Theme: Sie lädt nichts von Kartendiensten und braucht keinen Datenschutz-Hinweis.
+
+### Schritt 1: Metaobjekt-Definition „Herkunft“
+
+Wie bei den Standorten, mit dem Typ genau `origin` und diesen Feldern:
+
+| Schlüssel | Typ | Inhalt |
+|---|---|---|
+| `name` | Einzeiliger Text | Name des Orts (Pflicht) |
+| `category` | Einzeiliger Text | Kategorie wie „Tee“ oder „Gewürz“; danach filtert **„Nur diese Kategorie“** |
+| `country` | Einzeiliger Text | Land; danach ist die Liste sortiert |
+| `region` | Einzeiliger Text | Region |
+| `latitude` | Dezimalzahl | Breitengrad, z. B. `27.04` |
+| `longitude` | Dezimalzahl | Längengrad, z. B. `88.26` |
+| `altitude` | Einzeiliger Text | Höhe, z. B. „600–2000 m“ |
+| `description` | Mehrzeiliger Text oder Rich Text | Text der Detailkarte |
+| `image` | Datei (Bild) | optional, am besten 3 : 2 |
+| `products` | Liste von Produkten | Produkte aus dieser Herkunft |
+| `ingredient` | Metaobjekt-Verweis auf „Inhaltsstoff“ | optional: Link zum Eintrag im [Lexikon](12-ingredient-glossary.md) |
+
+### Schritt 2: Orte eintragen und Karte einstellen
+
+Admin → **Inhalt → Metaobjekte → Herkunft** → Einträge anlegen, bis zu 250. Die Mitte des Anbaugebiets genügt als Koordinate; ohne Koordinaten steht der Ort nur in der Liste. Danach im Theme-Editor → Abschnitt hinzufügen → **„Herkunftskarte“**.
+
+- **„Kartenausschnitt“** „Automatisch (um alle Punkte)“ schneidet die Karte auf Ihre Orte zu. Bei „Welt“ oder „Europa“ stehen Orte außerhalb nur in der Liste.
+- Liegen Orte sehr nah beieinander, rückt die Karte die Punkte etwas auseinander, damit jeder antippbar bleibt.
+
 ## Vorbestellung und Swatches
 
-- **Vorbestellung:** Aktivieren Sie bei der Variante „Weiterverkaufen, wenn nicht auf Lager“. Bei Bestand 0 heißt der Knopf „Vorbestellen“. Einen Text wie „Mitte Dezember“ tragen Sie im Varianten- oder Produkt-Metafeld `custom.preorder_date` ein; er erscheint als „Voraussichtlicher Versand: …“. Welches Metafeld gelesen wird, legen Sie auf der Produktseite im Block „Kauf-Buttons“ fest und für die Schnellansicht unter **Theme-Einstellungen → „Produktdaten“ → „Metafeld: voraussichtlicher Versand (Schnellansicht)“**.
+- **Vorbestellung:** Aktivieren Sie bei der Variante „Weiterverkaufen, wenn nicht auf Lager“. Bei Bestand 0 heißt der Knopf „Vorbestellen“. Einen Text wie „Mitte Dezember“ tragen Sie im Varianten- oder Produkt-Metafeld `custom.preorder_date` ein; er erscheint als „Voraussichtlicher Versand: …“. Welches Metafeld gelesen wird, legen Sie unter **Theme-Einstellungen → „Produktdaten“ → „Metafeld: voraussichtlicher Versand (Vorbestellung)“** fest; es gilt für die Produktseite und die Schnellansicht.
 - **Farbfelder:** Legen Sie in Shopify für Optionswerte (z. B. Geschmack) Swatches an (Farbe oder Bild). Refill zeigt sie in der Variantenauswahl, auf Karten und in Filtern.

@@ -13,8 +13,8 @@ Refill comes in three styles. All three share the same code, blocks and metafiel
 | “Serving label” | “Daily dose” | “Cup” | “Application” |
 | “Price per” | “Day” | “Cup” | “Application” |
 | “Custom badge style” | “Neutral (outline)” | “Accent color” | “Neutral (outline)” |
-| Mandatory information: “Product type” | “Food supplement” | “Food (e.g. tea, spices)” | “Cosmetics” |
-| Facts table: “Table type” | “Supplements (amount · % NRV)” | “Food (per 100 g · per serving)” | no facts table |
+| Mandatory information: “Product type” | “Food supplement” | “Food (e.g. coffee, tea, spices)” | “Cosmetics” |
+| Facts table: “Table type” | “Supplements (amount · % NRV)” | “Custom columns” | “Composition (ingredient · share or function)” |
 | Header | Rule below, announcement bar in ink, a featured product as a yellow field in the mega menu, cart as a dark field with the count | Small uppercase with wide spacing, submenu slides down, search expands in the bar, globe icon, always sticky | Rule below, announcement bar in fir green, pill-shaped menu items, content-width submenu with image tiles, search, account and cart as text |
 | Product gallery | Grid | Slider with thumbnails on the left | Mosaic |
 | Collection | 4 columns, 20 : 21, header with product count and no image, yellow promo tile after product 5 | 4 columns, 20 : 21, header with product count and no image, subcollections from the main menu, ochre promo tile after product 5 | 4 columns, 20 : 21, header with product count and no image, subcollections from the main menu, mint promo tile after product 5 |
@@ -27,11 +27,11 @@ You can change all of these later. The terms are in **Theme settings → “Prod
 
 ## Refill – supplements
 
-**Home page:** shelf hero, “Reorder”, facts label, benefits bar, bestsellers, product finder, subscription versus one-time purchase, “How the subscription works” (timeline with fill bar), “Ingredients: spotlight”, offer with countdown (switched off after installing), FAQ, blog posts.
+**Home page:** hero with a portion band (“Portion 28 of 30”), “Reorder”, facts label with fill bar, a featured product with purchase options, comparison “Refill, don’t rebuy”, “Build a set”, the subscription in four steps (timeline), bestsellers, a link to the quick order list and FAQ. The hero has a separate section for phones (**“Visibility”** “Mobile only (below 750 px)”).
 
-**Product page:** product media, title with rating stars, key figures (daily dose, supply duration, price per day), variant picker, purchase options with fill bar, price, buy buttons, delivery date, pickup availability, “Compare”, info popup, profile scales, supply and savings calculators, badges and certificates, benefit list, description, “Care and handling” (metafield content), mandatory information, product safety, “Often bought together”. Below that, the “Facts and ingredients” section with **“Facts table”** and **“Ingredients: spotlight”**, subscription versus one-time purchase, a routine, recommendations and “Recently viewed”, with no dividers between the sections.
+**Product page:** product media, title with rating stars, key figures (daily dose, supply duration, price per day), variant picker, purchase options with fill bar, price, buy buttons, free shipping progress, delivery date, pickup availability, “Compare”, info pop-up, profile scales, supply and savings calculators, badges and certificates, benefit list, description, “Care and handling” (metafield content), mandatory information, product safety, “Often bought together”. Below that, the “Facts and ingredients” section with **“Facts table”** and **“Ingredients: spotlight”**, a comparison “Capsules or powder?”, a routine, recommendations and “Recently viewed”, with no dividers between the sections.
 
-**Mandatory information:** product type “Food supplement”. The **“Default name (food supplements)”** and **“Default warnings”** apply to all products without their own metafield. Products that are not food supplements (e.g. protein bars) get the tag from **“Exclusion tag for default information”** (default `kein-nem`).
+**Mandatory information:** product type “Food supplement”. The **“Default designation”** and **“Default warnings”** apply to all products without their own metafield. Products that are not food supplements (e.g. protein bars) get the tag from **“Exclusion tag for default information”** (default `kein-nem`).
 
 **Suggested metafields:** `custom.data_table` (facts table), `custom.other_ingredients` (ingredients), `custom.usage` (recommended use), `custom.warnings`, `custom.certifications`.
 
@@ -39,29 +39,29 @@ The **Product (subscription)** template (`product.subscription`) places the purc
 
 ## Mortar – spices, tea, coffee
 
-**Home page:** shelf hero (gap “Empty in 8 cups”), “Reorder”, label panel “By the cup” with a fill bar, benefits bar, bestsellers (eight cards), “Tea of the month” (featured product), product finder, subscription vs. one-time comparison, “How it works” (timeline with a fill bar over 21 days), “Origins in focus” (four growing regions with brewing details), offer with countdown (switched off after installation), FAQ, blog posts (from the `news` blog; if it does not exist, the section is hidden).
+**Home page:** product finder as the hero, “Reorder”, collection list, “Product of the month” with countdown, origin map, scroll story in four steps, brewing by type of tea in tabs, bestsellers (four cards), events, a quote and blog posts from the `news` blog with a newsletter signup. The origin map and the events are switched off after installing because they need your own entries, see [Product data](09-product-data.md#origin-map).
 
-**Product page:** like Refill, without the badges block, with an info pop-up “Which pouch size?”, flavor profile and benefits in a row. Below the buy column are the **“Facts table”** with the food table type (nutrient · per 100 g · per serving) and **“Usage”** with a preparation heading and key values such as “85 °C · 3 min · 2 g / 250 ml”.
+**Product page:** like Refill, without badges, free shipping progress and calculators, with the info pop-up “Which bag size?”. Below the buy column are tabs for preparation (**“Usage”** block and an overview of steeping times), origin and ingredients (with the **“Facts table”**, table type “Custom columns”), followed by a routine, recommendations and “Recently viewed”.
 
 **“Product (refill)” template** (`product.refill`): for goods sold in a tin or jar with a refill pack – the spices in the demo. Below the title is the statement “Buy the tin once. Refill it from the bag.”, the packs are shown as rows, followed by a note about the refill pack. The purchase options show no fill bar, and there are no per-cup key figures. Assign it on the product, on the right under **“Theme template”** (`refill`). Whether “One-time purchase” is preselected is controlled by the theme setting **“Preselect subscription”** for all templates together (off in the Mortar style).
 
 **Key figure as a scale:** In the **“Key figures”** block you can add up to two more values. A value like “3/5” is shown as a bar – useful for roast level, heat or intensity.
 
-**Suggested metafields:** `custom.data_table` (nutrition facts), `custom.ingredients` (ingredients), `custom.preparation` (preparation steps).
+**Suggested metafields:** `custom.data_table` (facts table), `custom.ingredients` (ingredients), `custom.preparation` (preparation steps), `custom.country_of_origin` (origin). The tabs read their content from them; fill the fields for each product.
 
 > The preparation steps and key values in the template are a tea example. As long as `custom.preparation` is empty for a product, this sample text is shown. Fill the metafield for each product or change the steps and key values in the block.
 
 ## Pumice – natural cosmetics and drugstore
 
-**Home page:** shelf hero with packs in true proportion (gap “Empty in 4 weeks” next to the refill pouch), “Reorder”, facts label “Refill facts” (per 100 ml in the bottle and from the pouch) with fill bar, benefits bar, bestsellers (eight cards), product finder, comparison “Refill instead of buying new”, “How the refill plan works” (timeline with a fill bar over 16 weeks), “Raw materials in focus” (four raw materials with INCI names), volume offer (two cells “2 pouches −5%” and “3 pouches −10%”, switched off after installation because it needs the store’s discounts), FAQ, blog posts.
+**Home page:** hero with two routines (morning and night) you can buy directly, “Reorder”, shoppable image, another routine, comparison “Refill instead of buying new” with the tiers “2 pouches −5%” and “3 pouches −10%”, “Ingredients: spotlight” with profile scales, video reels, bestsellers (four cards), customer quotes in a carousel, FAQ and newsletter signup. The shoppable image and the video reels are switched off after installing until you add your own image and videos.
 
-**Product page:** like Refill, without the badges block, with key figures below the title, an info pop-up “Which size fits?” and benefits side by side. Below that, **“Usage”** with a usage heading and **“Ingredients: spotlight”**. There is no facts table; if you need one, add the **“Facts table”** block with **“Custom columns”**.
+**Product page:** like Refill, without badges and free shipping progress, with the info pop-up “Which pack is right for me?”. Below that is a section with directions, period after opening, the **“Facts table”** as an INCI list (table type “Composition”) and collapsible details, followed by a routine, recommendations and “Recently viewed”.
 
 **Mandatory information:** product type “Cosmetics”: “Ingredients (INCI)”, “How to use”, “Responsible person” and “Period after opening” from `custom.pao` (e.g. “12 M”).
 
 **Suggested metafields:** `custom.inci` (INCI list), `custom.usage` (how to use), `custom.pao`, `custom.key_ingredients`.
 
-> The numbers in the shelf, facts label, comparison and timeline on the home page are an example (liquid soap, six washes a day, a pouch every 16 weeks). Replace them with the values of your own lead product.
+> The discount tiers and figures on the home page are an example. Set up matching discounts in Shopify or replace the values with your own.
 
 ## Common to all styles
 

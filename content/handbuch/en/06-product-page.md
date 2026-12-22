@@ -21,9 +21,9 @@ This is the `product` template in the Refill style (top to bottom in the buy col
 | Often bought together | Add-ons (“Goes well with”) | [below](#often-bought-together) |
 | Sticky buy bar | On phones from the first scroll | [below](#sticky-buy-bar) |
 
-The order follows the “Label” style: on phones the title, key figures, pack size, purchase option with fill bar and the buy button sit right below the gallery; usage, trust and the collapsible details follow. On desktop the gallery is on the left (slightly wider, it stays in place while scrolling), the buy column on the right.
+The order follows the “Label” style: on phones the title, key figures, pack size, purchase option with fill bar and the buy button sit right below the gallery; usage, trust and the collapsible details follow. On desktop the gallery is on the left (slightly wider, it stays in place while scrolling), the buy column on the right. You change both on the **“Product”** section: **“Image / content split”** (“Default”, about 52 / 48, or 50 / 50, 60 / 40, 40 / 60, 67 / 33, 33 / 67) and **“Media position”** (“Left”, the default, or “Right” – the chosen split stays with the media). Both apply once gallery and buy area sit side by side (from tablet width up); on phones the gallery stays on top.
 
-Below follow the “Facts table and ingredients” and “Routine with products” sections, product recommendations and “Recently viewed”. Like every section, “Product recommendations” has “Color scheme” (default “Card stock”, scheme 2: a calm surface that sets the recommendations apart from the buy area), “Spacing above and below”, “Width” and “Line above section”. The headings of “Product recommendations” and “Recently viewed” are large section titles; for “Recently viewed”, choose “Card stock” in the color scheme of the section the block sits in. Mortar and Pumice add an info pop-up and a different gallery, see [Theme styles](02-presets.md).
+Below follow the “Facts table and ingredients” and “Routine with products” sections, product recommendations and “Recently viewed”. Like every section, “Product recommendations” has “Color scheme” (default “Card stock”, scheme 2: a calm surface that sets the recommendations apart from the buy area), “Spacing above and below”, “Width” and “Line above section”. “Product recommendations” and “Recently viewed” also have **“Layout on phones”** (“Grid” or “Swipe row”) and **“Card detail”**, see [Collections](05-collections.md#product-cards). The headings of “Product recommendations” and “Recently viewed” are large section titles; for “Recently viewed”, choose “Card stock” in the color scheme of the section the block sits in. Mortar and Pumice add an info pop-up and a different gallery, see [Theme styles](02-presets.md).
 
 Collapsible blocks placed directly below each other (description, metafield content, mandatory information, product safety) share one divider and read as a single stack.
 
@@ -66,7 +66,7 @@ Full screen loads images at the resolution the screen needs. With reduced motion
 
 ## Title and price
 
-**“Product title”**: **“Show label line”** with **“Brand position”** (above or below the title), **“Label line text”** (“Brand” or “Product type”) and **“Link brand”** (to a page with all of that brand's products). **“Show rating in the label line”** puts stars and number on the same line (“Plant extracts · ★ 4.5 (73)”); it is on in the templates, which no longer use a separate “Rating stars” block. The title uses the heading font, 44 px on phones. **“Show subtitle”** appears once **“Metafield: subtitle”** is set under Theme settings → “Product data”.
+**“Product title”**: **“Show label line”** with **“Label line position”** (above or below the title), **“Label line text”** (“Brand” or “Product type”) and **“Link brand”** (to a page with all of that brand's products). **“Show rating in the label line”** puts stars and number on the same line (“Plant extracts · ★ 4.5 (73)”); it is on in the templates, which no longer use a separate “Rating stars” block. The title uses the heading font, 44 px on phones. **“Show subtitle”** appears once **“Metafield: subtitle”** is set under Theme settings → “Product data”.
 
 **“Price”**: **“Show notes only for subscription products”** (on in the templates): when the selected variant offers a subscription, the price appears in every purchase option row and in the buy button, and the block only shows the tax and shipping note. Products without a subscription show the price large in the heading font. Plus **“Show tax and shipping note”**, **“Show Shop Pay Installments”** (only appears when installments are active in your store) and **“Compare-at price color”** (empty = the color scheme's secondary text).
 
@@ -103,7 +103,9 @@ Without reviews (or with 0 reviews) the block stays hidden; the editor shows a h
 
 **Swatches** come from Shopify: give the product a category with an attribute such as “Color” and connect the option to that category metafield; each value then gets a color or an image.
 
-Purchase options (one-time or subscription) are covered in [Subscriptions](10-subscriptions.md). In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**), **“Show back-in-stock request”** and, under **“Advanced”**, the metafield for the pre-order date.
+Pack sizes appear as fields of equal width (two per row on phones), the selected one in ink; swatches are 36 px and square. Purchase options (one-time or subscription, with fill bar) are covered in [Subscriptions](10-subscriptions.md).
+
+**Buy button:** quantity on the left, button on the right with the price of the selected purchase option (“Add to cart · €17.91”, unit price); in narrow columns the price is below the text. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
 
 ## Delivery date
 
@@ -159,6 +161,11 @@ Each **“Step”** has **“Time”** (a short label like “Morning” or “S
 |---|---|
 | “Heading”, “Introduction” | Top of the block; both optional. |
 | “Layout” | “Stacked” (default, numbered list with the card on the right from 600 px width) or “Side by side” (columns from 600 px, stacked when narrower). |
+| “Layout”: “Tiles with large image” | From 600 px width, one tile per step with a large image, name, variant, uses per pack, price, price per use and unit price; narrower, a list of rows (image left, price right). Uses and price per use only appear when [servings per pack](09-product-data.md) are maintained. “Tile background” gives the tiles a surface. |
+| “Variants selectable” | Off: each step shows its first available variant as text; that variant goes into the cart. |
+| “Button label”, “Show total in the button” | Your own text instead of “Add all to cart”; the total sits in the button (“… · €32.80”) instead of on its own line. |
+| “Show cheapest pack per use” | One line under the button when another variant of a step costs less per use, e.g. the refill pouch. The theme calculates it from price and uses per pack; without a cheaper variant nothing appears. |
+| Step → “Image” | Replaces the product image in the step, e.g. a cut-out pack shot (PNG with transparent background) for the tiles. |
 | “Number the steps” | “01”, “02” … large in the heading font, to the left of the step (side by side: above it). |
 | “Show “Add all to cart”” | Total price and button below the steps. |
 | “Button style”, “Button size” | Primary by default (since November 30, 2026; secondary before). The included templates set the style themselves. |
@@ -175,13 +182,13 @@ The theme does not grant a routine discount. To offer one, create an automatic d
 
 ## Info pop-up: size chart and dosage table
 
-A link or button opens a window with extra information – a size chart, a dosage or feeding table, or a grind-size guide. The picker (category “Collapsible and tabs”) has four versions: **“Info pop-up”**, **“Info pop-up: table”**, **“Info pop-up: dosage table”** and **“Info pop-up: size chart”**.
+A link or button opens a window with extra information – a size chart, a dosage or feeding table, or a grind-size guide. The picker (category “Collapsibles and tabs”) has four versions: **“Info pop-up”**, **“Info pop-up: table”**, **“Info pop-up: dosage table”** and **“Info pop-up: size chart”**.
 
 | Setting | Effect |
 |---|---|
 | “Type” | “General”, “Dosage table” or “Size chart” – sets the label and icon while “Label” is empty. |
 | “Label”, “Window heading” | Link text and heading in the window (empty = label). |
-| “Appearance” | “Text link” or “Button”; “Show icon”. |
+| “Style” | “Text link” or “Button”; “Show icon”. |
 | “Source” | “Text”, “Page” or “Product metafield”. |
 | “Text” | Only with source “Text”: formatted text without tables. |
 | “Page” | A Shopify page whose content appears in the window. |
@@ -224,17 +231,21 @@ In the **“Facts table”** block, **“Roll in numbers when first visible”**
 The **“Breadcrumbs”** block above the product: Home › Collection › Product. The theme picks the collection like this:
 
 1. Product metafield **“Metafield: parent collection”** (default `custom.breadcrumb_collection`, type Collection),
-2. otherwise the collection the shopper came from (**“Use last visited collection”**, on by default),
-3. otherwise the product's first collection.
+2. otherwise the collection the shopper came from (address `/collections/…/products/…` or, with **“Use last visited
+   collection”**, on by default, the last visited one),
+3. otherwise the product's collection with the alphabetically first handle – first among those with a collection image;
+   “frontpage” and “all” don't count. This shows the same collection in every language, and promotions without an
+   image (“Sale”) move back.
 
-Search engines always see option 1 or 3.
+Search engines always see option 1, the collection from the address or option 3. To show a specific collection, set
+the metafield.
 
 ## Featured product
 
 The **“Featured product”** block and section template show any product on any page, with gallery (including video and 3D), title, price, variant picker, purchase options and buy buttons just like the product page.
 
 1. Choose a **“Product”**. Without one, the editor shows a prompt.
-2. Under **“Content”**, switch parts on or off: **“Show gallery”** (with **“Layout on large screens”** – “Slider” with thumbnails, the default, or “Grid” – and **“Aspect ratio”**), **“Show title”** (with **“Show brand”**), **“Show price”**, **“Show variant picker”** (with **“Style”**), **“Show purchase options”**, **“Show buy buttons”** (with **“Show quantity”** and **“Show dynamic checkout buttons”**) and **“Show “View details” link”**.
+2. Under **“Content”**, switch parts on or off: **“Show gallery”** (with **“Layout on large screens”** – “Slider” with thumbnails, the default, or “Grid” –, **“Image / content split”**, **“Media position”** (“Left” or “Right”) and **“Aspect ratio”**), **“Show title”** (with **“Show label line”**), **“Show price”**, **“Show variant picker”** (with **“Style”**), **“Show purchase options”**, **“Show buy buttons”** (with **“Show quantity”** and **“Show dynamic checkout buttons”**) and **“Show “View details” link”**.
 
 Add your own text or badges as further blocks next to it in the same section; inside the block, only app blocks are possible.
 

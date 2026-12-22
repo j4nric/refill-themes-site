@@ -2,7 +2,7 @@
  "slug": "data-table",
  "kind": "block",
  "source": "blocks/data-table.liquid",
- "source_sha1": "56c58a87d035",
+ "source_sha1": "e022c536c80d",
  "accepts_blocks": false,
  "en": {
   "name": "Facts table",
@@ -38,23 +38,6 @@
      {
       "value": "custom",
       "label": "Custom columns"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "tone",
-    "label": "Surface",
-    "info": "On pages with several tables, choose “Paper with frame” so the lead color appears only once per screen.",
-    "default": "label",
-    "options": [
-     {
-      "value": "label",
-      "label": "Label (lead color)"
-     },
-     {
-      "value": "paper",
-      "label": "Paper with frame"
      }
     ]
    },
@@ -133,17 +116,28 @@
     "info": "Empty: default of the table type (e.g. NRV explanation, reference intake). Text in double square brackets is highlighted, e.g. [[refill]]."
    },
    {
+    "type": "select",
+    "id": "tone",
+    "label": "Surface",
+    "info": "On pages with several tables, choose “Paper with frame” so the lead color appears only once per screen.",
+    "default": "label",
+    "options": [
+     {
+      "value": "label",
+      "label": "Label (lead color)"
+     },
+     {
+      "value": "paper",
+      "label": "Paper with frame"
+     }
+    ]
+   },
+   {
     "type": "checkbox",
     "id": "animate_numbers",
     "label": "Roll in numbers when first visible",
     "info": "Once per page view. Skipped with “Reduce motion” and without JavaScript; the values stay the same.",
     "default": true
-   },
-   {
-    "type": "textarea",
-    "id": "rows",
-    "label": "Rows (if the metafield is empty)",
-    "info": "One row per line: Name | Value | third column (optional). Start a line with - to indent it."
    },
    {
     "type": "header",
@@ -218,11 +212,32 @@
     "id": "metafield",
     "label": "Metafield: rows (list of metaobjects)",
     "info": "Format namespace.key. Find it under Settings › Custom data.",
-    "default": "custom.data_table"
+    "default": "custom.data_table",
+    "visible_if": [
+     {
+      "setting": "table_type",
+      "label": "Table type",
+      "op": "is_not",
+      "value": "Composition (ingredient · share or function)"
+     },
+     "or",
+     {
+      "setting": "composition_source",
+      "label": "Source",
+      "op": "is_not",
+      "value": "Text metafield (list, e.g. INCI)"
+     }
+    ]
    },
    {
     "type": "paragraph",
     "content": "Metaobject fields: label, amount (second column), nrv (third column), indent (optional: ingredient with field name)."
+   },
+   {
+    "type": "textarea",
+    "id": "rows",
+    "label": "Rows (if the metafield is empty)",
+    "info": "One row per line: Name | Value | third column (optional). Start a line with - to indent it."
    }
   ]
  },
@@ -260,23 +275,6 @@
      {
       "value": "custom",
       "label": "Eigene Spalten"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "tone",
-    "label": "Fläche",
-    "info": "Für Seiten mit mehreren Tafeln „Papier mit Rahmen“ wählen, damit die Leitfarbe nur einmal je Bildschirm erscheint.",
-    "default": "label",
-    "options": [
-     {
-      "value": "label",
-      "label": "Etikett (Leitfarbe)"
-     },
-     {
-      "value": "paper",
-      "label": "Papier mit Rahmen"
      }
     ]
    },
@@ -355,17 +353,28 @@
     "info": "Leer: Standard des Tafeltyps (z. B. NRV-Erklärung, Referenzmenge). Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
    },
    {
+    "type": "select",
+    "id": "tone",
+    "label": "Fläche",
+    "info": "Für Seiten mit mehreren Tafeln „Papier mit Rahmen“ wählen, damit die Leitfarbe nur einmal je Bildschirm erscheint.",
+    "default": "label",
+    "options": [
+     {
+      "value": "label",
+      "label": "Etikett (Leitfarbe)"
+     },
+     {
+      "value": "paper",
+      "label": "Papier mit Rahmen"
+     }
+    ]
+   },
+   {
     "type": "checkbox",
     "id": "animate_numbers",
     "label": "Zahlen beim ersten Sichtbarwerden einrollen",
     "info": "Einmal je Seitenaufruf. Entfällt bei „Bewegung reduzieren“ und ohne JavaScript; die Werte bleiben gleich.",
     "default": true
-   },
-   {
-    "type": "textarea",
-    "id": "rows",
-    "label": "Zeilen (wenn kein Metafeld befüllt ist)",
-    "info": "Eine Zeile je Eintrag: Name | Wert | dritte Spalte (optional). Mit - am Anfang wird die Zeile eingerückt."
    },
    {
     "type": "header",
@@ -440,11 +449,32 @@
     "id": "metafield",
     "label": "Metafeld: Zeilen (Liste von Metaobjekten)",
     "info": "Format namespace.schlüssel. Zu finden unter Einstellungen › Benutzerdefinierte Daten.",
-    "default": "custom.data_table"
+    "default": "custom.data_table",
+    "visible_if": [
+     {
+      "setting": "table_type",
+      "label": "Tafeltyp",
+      "op": "is_not",
+      "value": "Zusammensetzung (Bestandteil · Anteil oder Funktion)"
+     },
+     "or",
+     {
+      "setting": "composition_source",
+      "label": "Quelle",
+      "op": "is_not",
+      "value": "Text-Metafeld (Liste, z. B. INCI)"
+     }
+    ]
    },
    {
     "type": "paragraph",
     "content": "Felder der Metaobjekte: label, amount (zweite Spalte), nrv (dritte Spalte), indent (optional: ingredient mit Feld name)."
+   },
+   {
+    "type": "textarea",
+    "id": "rows",
+    "label": "Zeilen (wenn kein Metafeld befüllt ist)",
+    "info": "Eine Zeile je Eintrag: Name | Wert | dritte Spalte (optional). Mit - am Anfang wird die Zeile eingerückt."
    }
   ]
  }

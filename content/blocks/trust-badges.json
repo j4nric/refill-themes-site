@@ -2,7 +2,7 @@
  "slug": "trust-badges",
  "kind": "block",
  "source": "blocks/trust-badges.liquid",
- "source_sha1": "08658b6e032e",
+ "source_sha1": "dc8b87a5fda3",
  "accepts_blocks": false,
  "en": {
   "name": "Badges and certificates",
@@ -13,6 +13,19 @@
     "id": "badges",
     "label": "Badges (if the metafield is empty)",
     "info": "One badge per line."
+   },
+   {
+    "type": "text",
+    "id": "report_label",
+    "label": "Link text for the report",
+    "info": "Empty: “View report” in the store language. For example “View lab report” or “View certificate”.",
+    "visible_if": [
+     {
+      "setting": "report_metafield",
+      "label": "Metafield: lab report (file)",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "header",
@@ -33,12 +46,6 @@
     "id": "report_metafield",
     "label": "Metafield: lab report (file)",
     "default": "custom.lab_report"
-   },
-   {
-    "type": "text",
-    "id": "report_label",
-    "label": "Link text for the report",
-    "info": "Empty: “View report” in the store language. For example “View lab report” or “View certificate”."
    }
   ]
  },
@@ -51,6 +58,19 @@
     "id": "badges",
     "label": "Siegel (wenn kein Metafeld befüllt ist)",
     "info": "Ein Siegel pro Zeile."
+   },
+   {
+    "type": "text",
+    "id": "report_label",
+    "label": "Linktext zum Nachweis",
+    "info": "Leer: „Nachweis ansehen“ in der Sprache des Shops. Zum Beispiel „Prüfbericht ansehen“ oder „Zertifikat ansehen“.",
+    "visible_if": [
+     {
+      "setting": "report_metafield",
+      "label": "Metafeld: Prüfbericht (Datei)",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "header",
@@ -71,12 +91,6 @@
     "id": "report_metafield",
     "label": "Metafeld: Prüfbericht (Datei)",
     "default": "custom.lab_report"
-   },
-   {
-    "type": "text",
-    "id": "report_label",
-    "label": "Linktext zum Nachweis",
-    "info": "Leer: „Nachweis ansehen“ in der Sprache des Shops. Zum Beispiel „Prüfbericht ansehen“ oder „Zertifikat ansehen“."
    }
   ]
  }

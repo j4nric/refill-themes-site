@@ -29,10 +29,10 @@ Der Block bündelt die vor dem Kauf üblichen Angaben in einem aufklappbaren Ber
 | Produktart | Angaben und Bezeichnungen |
 |---|---|
 | „Nahrungsergänzung“ | Bezeichnung, Zutaten, Nettofüllmenge, Verzehrempfehlung, Hinweise, Lebensmittelunternehmer. Standard-Bezeichnung und Standard-Hinweise für alle Produkte ohne eigenes Metafeld. |
-| „Lebensmittel (z. B. Tee, Gewürze)“ | wie oben, „Zubereitung“ statt „Verzehrempfehlung“, ohne Standardtexte. |
+| „Lebensmittel (z. B. Kaffee, Tee, Gewürze)“ | wie oben, „Zubereitung“ statt „Verzehrempfehlung“, ohne Standardtexte. |
 | „Kosmetik“ | „Inhaltsstoffe (INCI)“, „Anwendung“, „Verantwortliche Person“, „Haltbarkeit nach dem Öffnen“. |
 | „Futtermittel“ | „Tierart“, „Futtermittelart“, „Zusammensetzung“, „Zusatzstoffe“, „Fütterungsempfehlung“, „Futtermittelunternehmer“. |
-| „Sonstiges“ | neutrale Bezeichnungen, „Anwendung“. |
+| „Allgemein (sonstige Produkte)“ | neutrale Bezeichnungen, „Anwendung“. |
 
 ### Metafelder
 
@@ -63,7 +63,7 @@ Ist `custom.net_quantity` leer, übernimmt das Theme die Füllmenge aus dem Grun
 
 Bei der Produktart „Nahrungsergänzung“:
 
-- **„Standard-Bezeichnung (Nahrungsergänzung)“** – gilt für Produkte ohne `custom.legal_name`.
+- **„Standard-Bezeichnung“** – gilt für Produkte ohne `custom.legal_name`.
 - **„Standard-Hinweise“** – gelten für Produkte ohne `custom.warnings`.
 - **„Ausschluss-Tag für Standardangaben“** (Standard `kein-nem`) – Produkte mit diesem Tag, etwa ein Proteinriegel, erhalten keine Standard-Bezeichnung und keine Warnhinweise.
 - Ein Metafeld-Wert `-` blendet eine einzelne Angabe für ein Produkt aus.

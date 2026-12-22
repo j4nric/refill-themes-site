@@ -197,6 +197,7 @@ Proben in keine andere Kollektion legen. Bequem: eine **automatische Kollektion*
 - **Ab der Schwelle** erscheint auf Karton das Etikett „GRATISPROBE“ mit „Wähle deine Gratisprobe.“ und den Proben als kleine Kacheln (Bild, Titel, „Gratis“, Button „Wählen“). Eine gewählte Probe ist mit „✓ Gewählt“ und „Entfernen“ markiert. Bei einer erlaubten Probe lässt sie sich mit „Tauschen“ gegen eine andere wechseln.
 - **Fällt der Warenkorb unter die Schwelle** (Menge verringert, Artikel entfernt), entfernt das Theme die Probe und zeigt „Gratisprobe entfernt: Der Bestellwert ohne Proben liegt unter 40,00 €.“ Liegen mehr Proben im Warenkorb als erlaubt oder eine Probe mehrfach, korrigiert es das ohne Hinweis.
 - **Andere Währungen (Märkte):** Die Schwelle wird wie beim Fortschrittsbalken umgerechnet; ohne Kurs bleibt die Auswahl verborgen.
+- **Auf der Produktseite einer Probe** (Variante zu 0 €, Produkt in der Proben-Kollektion) fehlen Mengenfeld und „Jetzt kaufen“; der Knopf legt eine Probe in den Warenkorb.
 - **Ohne JavaScript** lassen sich Proben wählen (die Seite lädt neu), aber nicht tauschen, und das automatische Entfernen entfällt. Für eine harte Grenze an der Kasse legen Sie die Rabattaktion mit Mindestbestellwert an (Weg 2 oben).
 
 ## Empfohlene Produkte („Passt dazu“)
@@ -258,6 +259,18 @@ Der Block zeigt je Größe Preis, Grundpreis und die Ersparnis gegenüber der kl
 ```
 
 Die Auswahl setzt die Menge; den Rabatt berechnet Shopify im Warenkorb („Der Mengenrabatt wird im Warenkorb berechnet.“). Halten Sie die Stufen im Block und die Rabattregel immer gleich.
+
+**„Vorausgewählte Stufe“**: „Kleinste Stufe (Mindestmenge)“ (Standard), „Zweite Stufe“ oder „Größte Stufe“ – so ist z. B. der 3er-Pack vorgewählt; Menge und Summe im Kaufknopf folgen beim Laden der Seite. Es zählen nur Stufen, die die Mengenregel des Produkts erlaubt. „Größte Stufe“ ist die letzte Zeile der Liste; tragen Sie die Stufen aufsteigend ein.
+
+**Wo der Rabatt gilt:** Der Block zeigt einen Rabatt nur dort, wo ihn der Warenkorb auch abzieht – stellen Sie ihn so ein wie Ihre Rabattaktion in Shopify. **„Rabatt gilt auch im Abo“** (Standard: an): Schalten Sie das aus, wenn Ihre automatische Rabattaktion nicht für Abos gilt; mit gewähltem Abo zeigt die Staffel dann die Mengen ohne Rabatt, Schild und Hinweis. **„Rabatt nur für Varianten“**: Gilt die Aktion nur für bestimmte Varianten (z. B. Nachfüllbeutel, nicht die Flasche), tragen Sie Teile des Variantentitels oder der Artikelnummer ein, durch Komma getrennt, z. B. `Nachfüllbeutel` oder `-NB`. Die Artikelnummer ist in allen Sprachen gleich und deshalb in mehrsprachigen Shops die sichere Wahl. Leer: alle Varianten.
+
+**Stufen je Produkt:** Brauchen einzelne Produkte andere Stufen, tragen Sie im Block unter **„Metafeld: Stufen je Produkt“** ein Produkt-Metafeld ein (Format `namespace.schlüssel`, z. B. `custom.mengenstaffel`):
+
+1. **Einstellungen → Metafelder und Metaobjekte → Produkte → Definition hinzufügen**, Typ **„Mehrzeiliger Text“**. Ebenfalls lesbar: „Liste von einzeiligen Texten“ (ein Eintrag je Stufe) und „Einzeiliger Text“ (nur eine Stufe).
+2. Am Produkt die Stufen wie im Feld „Stufen“ eintragen, eine Stufe pro Zeile: `Menge | Rabatt in %`, z. B. `3 | 5`. Die Menge ist eine ganze Zahl über 0, der Rabatt 0–99.
+3. Hat ein Produkt das Metafeld mit mindestens einer lesbaren Menge, ersetzt es die Stufen des Blocks für dieses Produkt. Ist es leer, hat es einen anderen Typ (z. B. Zahl oder JSON) oder steht keine lesbare Menge darin, gelten die Stufen des Blocks.
+
+Den Rabatt rechnet auch hier die automatische Rabattaktion in Shopify; sie muss zu den Stufen des Produkts passen. Beide Einstellungen erscheinen nur bei „Mengenrabatt“.
 
 ## Feste Bundles
 

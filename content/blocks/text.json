@@ -2,7 +2,7 @@
  "slug": "text",
  "kind": "block",
  "source": "blocks/text.liquid",
- "source_sha1": "3f49e504b2f3",
+ "source_sha1": "f519cf7ca8e4",
  "accepts_blocks": false,
  "en": {
   "name": "Text",
@@ -52,17 +52,29 @@
     ]
    },
    {
-    "type": "checkbox",
-    "id": "inherit_alignment",
-    "label": "Use group alignment",
-    "info": "Only inside a group: the block follows its alignment. Outside a group, or with this off, the block’s own alignment below applies. [Learn more](https://refill-themes.com/docs/sections-and-blocks/#group-and-columns)",
-    "default": true
-   },
-   {
-    "type": "text_alignment",
+    "type": "select",
     "id": "alignment",
     "label": "Alignment",
-    "default": "left"
+    "info": "“Same as group” (default): inside a group the block follows the group’s alignment – also in the “Window view” section, whose content items are groups. Outside a group it sits at the start (left). “Left”, “Center” and “Right” apply everywhere, even inside a group with a different alignment.",
+    "default": "inherit",
+    "options": [
+     {
+      "value": "inherit",
+      "label": "Same as group"
+     },
+     {
+      "value": "left",
+      "label": "Left"
+     },
+     {
+      "value": "center",
+      "label": "Center"
+     },
+     {
+      "value": "right",
+      "label": "Right"
+     }
+    ]
    },
    {
     "type": "header",
@@ -650,17 +662,29 @@
     ]
    },
    {
-    "type": "checkbox",
-    "id": "inherit_alignment",
-    "label": "Ausrichtung der Gruppe übernehmen",
-    "info": "Nur in einer Gruppe: Der Block folgt ihrer Ausrichtung. Außerhalb einer Gruppe und ohne Haken gilt die eigene Ausrichtung darunter. [Mehr im Handbuch](https://refill-themes.com/de/docs/sections-and-blocks/#gruppe-und-spalten)",
-    "default": true
-   },
-   {
-    "type": "text_alignment",
+    "type": "select",
     "id": "alignment",
     "label": "Ausrichtung",
-    "default": "left"
+    "info": "„Wie die Gruppe“ (Standard): Steht der Block in einer Gruppe, folgt er ihrer Ausrichtung – auch in der Section „Durchblick“, deren Inhalte Gruppen sind. Außerhalb einer Gruppe steht er am Anfang (links). „Links“, „Mitte“ und „Rechts“ gelten überall, auch in einer Gruppe mit anderer Ausrichtung.",
+    "default": "inherit",
+    "options": [
+     {
+      "value": "inherit",
+      "label": "Wie die Gruppe"
+     },
+     {
+      "value": "left",
+      "label": "Links"
+     },
+     {
+      "value": "center",
+      "label": "Mitte"
+     },
+     {
+      "value": "right",
+      "label": "Rechts"
+     }
+    ]
    },
    {
     "type": "header",

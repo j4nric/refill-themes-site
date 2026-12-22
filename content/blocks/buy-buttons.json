@@ -2,7 +2,7 @@
  "slug": "buy-buttons",
  "kind": "block",
  "source": "blocks/buy-buttons.liquid",
- "source_sha1": "4e81400fd044",
+ "source_sha1": "d37e4ed218ec",
  "accepts_blocks": false,
  "en": {
   "name": "Buy buttons",
@@ -81,17 +81,6 @@
     "label": "Show back-in-stock request",
     "info": "For sold-out variants: sends you an email via the contact form with product, variant and the customer's address.",
     "default": true
-   },
-   {
-    "type": "header",
-    "content": "Advanced"
-   },
-   {
-    "type": "text",
-    "id": "preorder_metafield",
-    "label": "Metafield: expected ship date (pre-order)",
-    "info": "Shown when a variant is sold out but can still be ordered (continue selling). Variant or product metafield in the format namespace.key (Settings → Custom data).",
-    "default": "custom.preorder_date"
    }
   ]
  },
@@ -172,17 +161,6 @@
     "label": "Benachrichtigung bei Verfügbarkeit anbieten",
     "info": "Bei ausverkauften Varianten: schickt Ihnen über das Kontaktformular eine E-Mail mit Produkt, Variante und Kundenadresse.",
     "default": true
-   },
-   {
-    "type": "header",
-    "content": "Erweitert"
-   },
-   {
-    "type": "text",
-    "id": "preorder_metafield",
-    "label": "Metafeld: voraussichtlicher Versand (Vorbestellung)",
-    "info": "Erscheint, wenn eine Variante ausverkauft ist, aber weiter verkauft wird. Varianten- oder Produkt-Metafeld im Format namespace.schlüssel (Einstellungen → Benutzerdefinierte Daten).",
-    "default": "custom.preorder_date"
    }
   ]
  }

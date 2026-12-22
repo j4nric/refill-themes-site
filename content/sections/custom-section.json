@@ -2,7 +2,7 @@
  "slug": "custom-section",
  "kind": "section",
  "source": "sections/custom-section.liquid",
- "source_sha1": "66818002f38a",
+ "source_sha1": "9698957a942f",
  "accepts_blocks": true,
  "en": {
   "name": "Section",
@@ -69,6 +69,27 @@
     "id": "anchor",
     "label": "Anchor",
     "info": "Name without # or spaces, e.g. shipping. A button or link to #shipping jumps here."
+   },
+   {
+    "type": "select",
+    "id": "visibility",
+    "label": "Visibility",
+    "info": "The content is only hidden and still loads, including images set to load immediately. It stays visible in the theme editor, with a note.",
+    "default": "all",
+    "options": [
+     {
+      "value": "all",
+      "label": "Everywhere"
+     },
+     {
+      "value": "desktop",
+      "label": "Desktop and tablet only (750 px and up)"
+     },
+     {
+      "value": "mobile",
+      "label": "Mobile only (below 750 px)"
+     }
+    ]
    },
    {
     "type": "header",
@@ -238,90 +259,25 @@
     ]
    },
    {
-    "type": "range",
-    "id": "accent_intensity",
-    "label": "Intensity",
-    "default": 3,
-    "min": 1,
-    "max": 5,
-    "step": 1,
-    "visible_if": [
+    "type": "select",
+    "id": "accent_strength",
+    "label": "Strength",
+    "info": "Number of elements, size and opacity of the pattern in one step.",
+    "default": "medium",
+    "options": [
      {
-      "setting": "accent_shape",
-      "label": "Shape",
-      "op": "is_not",
-      "value": "None"
+      "value": "subtle",
+      "label": "Subtle"
+     },
+     {
+      "value": "medium",
+      "label": "Medium"
+     },
+     {
+      "value": "strong",
+      "label": "Strong"
      }
     ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "accent_shape",
-      "label": "Shape",
-      "op": "is_not",
-      "value": "None"
-     }
-    ]
-   },
-   {
-    "type": "range",
-    "id": "accent_size",
-    "label": "Size",
-    "default": 100,
-    "min": 50,
-    "max": 200,
-    "step": 10,
-    "unit": "%",
-    "visible_if": [
-     {
-      "setting": "accent_shape",
-      "label": "Shape",
-      "op": "is_not",
-      "value": "None"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "accent_shape",
-      "label": "Shape",
-      "op": "is_not",
-      "value": "None"
-     }
-    ]
-   },
-   {
-    "type": "range",
-    "id": "accent_opacity",
-    "label": "Opacity",
-    "default": 30,
-    "min": 5,
-    "max": 100,
-    "step": 5,
-    "unit": "%",
-    "visible_if": [
-     {
-      "setting": "accent_shape",
-      "label": "Shape",
-      "op": "is_not",
-      "value": "None"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "accent_shape",
-      "label": "Shape",
-      "op": "is_not",
-      "value": "None"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "accent_animation",
-    "label": "Animate",
-    "default": false,
     "visible_if": [
      {
       "setting": "accent_shape",
@@ -343,10 +299,14 @@
    {
     "type": "select",
     "id": "accent_motion",
-    "label": "Animation style",
+    "label": "Animation",
     "info": "Everything moves as you scroll, never on its own. With “Reduce motion” the pattern stays still.",
-    "default": "fade",
+    "default": "none",
     "options": [
+     {
+      "value": "none",
+      "label": "None"
+     },
      {
       "value": "fade",
       "label": "Fade in"
@@ -366,12 +326,6 @@
       "label": "Shape",
       "op": "is_not",
       "value": "None"
-     },
-     "and",
-     {
-      "setting": "accent_animation",
-      "label": "Animate",
-      "op": "on"
      }
     ],
     "hidden_by_default": true,
@@ -598,6 +552,27 @@
     "info": "Name ohne # und Leerzeichen, z. B. versand. Ein Knopf oder Link mit #versand springt hierher."
    },
    {
+    "type": "select",
+    "id": "visibility",
+    "label": "Sichtbarkeit",
+    "info": "Der Inhalt wird nur ausgeblendet und trotzdem geladen, auch Bilder mit „Sofort laden“. Im Theme-Editor bleibt er sichtbar, mit einem Hinweis.",
+    "default": "all",
+    "options": [
+     {
+      "value": "all",
+      "label": "Überall"
+     },
+     {
+      "value": "desktop",
+      "label": "Nur Desktop und Tablet (ab 750 px)"
+     },
+     {
+      "value": "mobile",
+      "label": "Nur Handy (unter 750 px)"
+     }
+    ]
+   },
+   {
     "type": "header",
     "content": "Akzent"
    },
@@ -765,90 +740,25 @@
     ]
    },
    {
-    "type": "range",
-    "id": "accent_intensity",
-    "label": "Intensität",
-    "default": 3,
-    "min": 1,
-    "max": 5,
-    "step": 1,
-    "visible_if": [
+    "type": "select",
+    "id": "accent_strength",
+    "label": "Stärke",
+    "info": "Menge der Elemente, Größe und Deckkraft des Musters in einem Schritt.",
+    "default": "medium",
+    "options": [
      {
-      "setting": "accent_shape",
-      "label": "Form",
-      "op": "is_not",
-      "value": "Keine"
+      "value": "subtle",
+      "label": "Dezent"
+     },
+     {
+      "value": "medium",
+      "label": "Mittel"
+     },
+     {
+      "value": "strong",
+      "label": "Kräftig"
      }
     ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "accent_shape",
-      "label": "Form",
-      "op": "is_not",
-      "value": "Keine"
-     }
-    ]
-   },
-   {
-    "type": "range",
-    "id": "accent_size",
-    "label": "Größe",
-    "default": 100,
-    "min": 50,
-    "max": 200,
-    "step": 10,
-    "unit": "%",
-    "visible_if": [
-     {
-      "setting": "accent_shape",
-      "label": "Form",
-      "op": "is_not",
-      "value": "Keine"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "accent_shape",
-      "label": "Form",
-      "op": "is_not",
-      "value": "Keine"
-     }
-    ]
-   },
-   {
-    "type": "range",
-    "id": "accent_opacity",
-    "label": "Deckkraft",
-    "default": 30,
-    "min": 5,
-    "max": 100,
-    "step": 5,
-    "unit": "%",
-    "visible_if": [
-     {
-      "setting": "accent_shape",
-      "label": "Form",
-      "op": "is_not",
-      "value": "Keine"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": "accent_shape",
-      "label": "Form",
-      "op": "is_not",
-      "value": "Keine"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "accent_animation",
-    "label": "Animieren",
-    "default": false,
     "visible_if": [
      {
       "setting": "accent_shape",
@@ -870,10 +780,14 @@
    {
     "type": "select",
     "id": "accent_motion",
-    "label": "Art der Animation",
+    "label": "Animation",
     "info": "Alles bewegt sich beim Scrollen, nicht von selbst. Bei „Bewegung reduzieren“ steht das Muster still.",
-    "default": "fade",
+    "default": "none",
     "options": [
+     {
+      "value": "none",
+      "label": "Keine"
+     },
      {
       "value": "fade",
       "label": "Einblenden"
@@ -893,12 +807,6 @@
       "label": "Form",
       "op": "is_not",
       "value": "Keine"
-     },
-     "and",
-     {
-      "setting": "accent_animation",
-      "label": "Animieren",
-      "op": "on"
      }
     ],
     "hidden_by_default": true,

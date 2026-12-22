@@ -2,7 +2,7 @@
  "slug": "ingredient-spotlight",
  "kind": "block",
  "source": "blocks/ingredient-spotlight.liquid",
- "source_sha1": "119dfe57793e",
+ "source_sha1": "0baa7fdaf07d",
  "accepts_blocks": true,
  "en": {
   "name": "Ingredients: spotlight",
@@ -16,10 +16,35 @@
     "default": "Key ingredients"
    },
    {
+    "type": "select",
+    "id": "layout",
+    "label": "Layout",
+    "info": "Accordion: one row per ingredient that opens with form, source and description, as on the ingredient page. Applies to ingredients from the metafield.",
+    "default": "cards",
+    "options": [
+     {
+      "value": "cards",
+      "label": "Cards"
+     },
+     {
+      "value": "accordion",
+      "label": "Accordion"
+     }
+    ]
+   },
+   {
     "type": "checkbox",
     "id": "show_rules",
     "label": "Line above each ingredient",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "layout",
+      "label": "Layout",
+      "op": "is_not",
+      "value": "Accordion"
+     }
+    ]
    },
    {
     "type": "select",
@@ -43,6 +68,51 @@
      {
       "value": "4",
       "label": "4"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "tile_background",
+    "label": "Tile background",
+    "info": "Surface behind the tile’s content so decor or a background doesn’t make the text hard to read.",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "None"
+     },
+     {
+      "value": "scheme",
+      "label": "Same as section background"
+     },
+     {
+      "value": "custom",
+      "label": "Custom color"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "tile_background_color",
+    "label": "Tile color",
+    "info": "Text in the tile automatically turns black or white, whichever is easier to read.",
+    "default": "#FFFFFF",
+    "visible_if": [
+     {
+      "setting": "tile_background",
+      "label": "Tile background",
+      "op": "is",
+      "value": "Custom color"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "tile_background",
+      "label": "Tile background",
+      "op": "is",
+      "value": "Custom color"
      }
     ]
    },
@@ -75,10 +145,35 @@
     "default": "Wichtige Inhaltsstoffe"
    },
    {
+    "type": "select",
+    "id": "layout",
+    "label": "Darstellung",
+    "info": "Aufklapper: je Inhaltsstoff eine Zeile, die Form, Herkunft und Beschreibung zeigt – wie auf der Seite des Inhaltsstoffs. Gilt für Inhaltsstoffe aus dem Metafeld.",
+    "default": "cards",
+    "options": [
+     {
+      "value": "cards",
+      "label": "Karten"
+     },
+     {
+      "value": "accordion",
+      "label": "Aufklapper"
+     }
+    ]
+   },
+   {
     "type": "checkbox",
     "id": "show_rules",
     "label": "Linie über jedem Inhaltsstoff",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "layout",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Aufklapper"
+     }
+    ]
    },
    {
     "type": "select",
@@ -102,6 +197,51 @@
      {
       "value": "4",
       "label": "4"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "tile_background",
+    "label": "Kachel-Hintergrund",
+    "info": "Fläche hinter dem Inhalt der Kachel, damit Dekor oder ein Hintergrund die Schrift nicht unlesbar macht.",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "Keiner"
+     },
+     {
+      "value": "scheme",
+      "label": "Wie Hintergrund des Farbschemas"
+     },
+     {
+      "value": "custom",
+      "label": "Eigene Farbe"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "tile_background_color",
+    "label": "Farbe der Kachel",
+    "info": "Die Schrift in der Kachel wird automatisch Schwarz oder Weiß, je nachdem, was besser lesbar ist.",
+    "default": "#FFFFFF",
+    "visible_if": [
+     {
+      "setting": "tile_background",
+      "label": "Kachel-Hintergrund",
+      "op": "is",
+      "value": "Eigene Farbe"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "tile_background",
+      "label": "Kachel-Hintergrund",
+      "op": "is",
+      "value": "Eigene Farbe"
      }
     ]
    },

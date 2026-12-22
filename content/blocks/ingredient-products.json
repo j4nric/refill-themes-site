@@ -2,7 +2,7 @@
  "slug": "ingredient-products",
  "kind": "block",
  "source": "blocks/ingredient-products.liquid",
- "source_sha1": "f29e0c036adb",
+ "source_sha1": "64136ee3c5fe",
  "accepts_blocks": false,
  "en": {
   "name": "Ingredient: products",
@@ -37,53 +37,23 @@
     "step": 1
    },
    {
-    "type": "checkbox",
-    "id": "show_profile",
-    "label": "Show profile scales (e.g. scent, texture)",
-    "info": "Only when “Show profile scales on product cards” is on in theme settings.",
-    "default": true,
-    "visible_if": [
+    "type": "select",
+    "id": "card_detail",
+    "label": "Card detail",
+    "info": "“As in theme settings” shows what is turned on under theme settings › Product data. “Minimal” also hides the supply bar, price per day and variant selection. The unit price stays visible at every level (legally required).",
+    "default": "theme",
+    "options": [
      {
-      "setting": null,
-      "label": "Show profile scales on product cards",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
+      "value": "theme",
+      "label": "As in theme settings"
+     },
      {
-      "setting": null,
-      "label": "Show profile scales on product cards",
-      "op": "on"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_unit_price",
-    "label": "Show unit price",
-    "info": "Price per unit of measure, e.g. €16.86/100 g. Usually required in the EU for goods sold by weight, volume or length: only turn off if it isn’t needed here.",
-    "default": true
-   },
-   {
-    "type": "checkbox",
-    "id": "show_compare",
-    "label": "Show “Compare” checkbox",
-    "info": "Only when the “Compare” checkbox is on in theme settings (product cards).",
-    "default": true,
-    "visible_if": [
+      "value": "compact",
+      "label": "Compact (no profile scales or “Compare”)"
+     },
      {
-      "setting": null,
-      "label": "“Compare” checkbox on product cards",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": null,
-      "label": "“Compare” checkbox on product cards",
-      "op": "on"
+      "value": "minimal",
+      "label": "Minimal (image, title and price only)"
      }
     ]
    },
@@ -98,6 +68,13 @@
       "setting": null,
       "label": "Choose variants on the card",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Card detail",
+      "op": "is_not",
+      "value": "Minimal (image, title and price only)"
      }
     ]
    },
@@ -132,7 +109,22 @@
     "id": "match_field",
     "label": "Ingredient field with the search term",
     "info": "Key of a text field in the ingredient metaobject, e.g. inci_name with “Butyrospermum Parkii Butter”. Empty or without value: the name of the ingredient.",
-    "default": "inci_name"
+    "default": "inci_name",
+    "visible_if": [
+     {
+      "setting": "text_metafield",
+      "label": "Metafield: ingredient list (text, optional)",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "text_metafield",
+      "label": "Metafield: ingredient list (text, optional)",
+      "op": "filled"
+     }
+    ]
    }
   ]
  },
@@ -169,53 +161,23 @@
     "step": 1
    },
    {
-    "type": "checkbox",
-    "id": "show_profile",
-    "label": "Profil-Skalen zeigen (z. B. Duft, Textur)",
-    "info": "Nur wenn „Profil-Skalen in Produktkarten zeigen“ in den Theme-Einstellungen aktiv ist.",
-    "default": true,
-    "visible_if": [
+    "type": "select",
+    "id": "card_detail",
+    "label": "Karten-Detail",
+    "info": "„Wie Theme-Einstellungen“ zeigt, was unter Theme-Einstellungen › Produktdaten an ist. „Minimal“ blendet auch Reichweiten-Strich, Preis pro Tag und Variantenwahl aus. Der Grundpreis bleibt in jeder Stufe sichtbar (Pflichtangabe).",
+    "default": "theme",
+    "options": [
      {
-      "setting": null,
-      "label": "Profil-Skalen in Produktkarten zeigen",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
+      "value": "theme",
+      "label": "Wie Theme-Einstellungen"
+     },
      {
-      "setting": null,
-      "label": "Profil-Skalen in Produktkarten zeigen",
-      "op": "on"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_unit_price",
-    "label": "Grundpreis zeigen",
-    "info": "Preis je Mengeneinheit, z. B. 16,86 €/100 g. In der EU für Waren nach Gewicht, Volumen oder Länge meist Pflicht: nur abschalten, wenn er hier nicht nötig ist.",
-    "default": true
-   },
-   {
-    "type": "checkbox",
-    "id": "show_compare",
-    "label": "Häkchen „Vergleichen“ zeigen",
-    "info": "Nur wenn das Häkchen „Vergleichen“ in den Theme-Einstellungen (Produktkarten) aktiv ist.",
-    "default": true,
-    "visible_if": [
+      "value": "compact",
+      "label": "Kompakt (ohne Profil-Skalen und „Vergleichen“)"
+     },
      {
-      "setting": null,
-      "label": "Häkchen „Vergleichen“ auf Produktkarten",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": null,
-      "label": "Häkchen „Vergleichen“ auf Produktkarten",
-      "op": "on"
+      "value": "minimal",
+      "label": "Minimal (nur Bild, Titel, Preis)"
      }
     ]
    },
@@ -230,6 +192,13 @@
       "setting": null,
       "label": "Varianten auf der Karte wählen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Karten-Detail",
+      "op": "is_not",
+      "value": "Minimal (nur Bild, Titel, Preis)"
      }
     ]
    },
@@ -264,7 +233,22 @@
     "id": "match_field",
     "label": "Feld des Inhaltsstoffs mit dem Suchbegriff",
     "info": "Schlüssel eines Textfelds im Metaobjekt Inhaltsstoff, z. B. inci_name mit „Butyrospermum Parkii Butter“. Leer oder ohne Wert: der Name des Inhaltsstoffs.",
-    "default": "inci_name"
+    "default": "inci_name",
+    "visible_if": [
+     {
+      "setting": "text_metafield",
+      "label": "Metafeld: Zutatenliste (Text, optional)",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "text_metafield",
+      "label": "Metafeld: Zutatenliste (Text, optional)",
+      "op": "filled"
+     }
+    ]
    }
   ]
  }

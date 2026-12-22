@@ -206,9 +206,9 @@ async function unlock(context, base) {
 }
 
 function langPath(p, lang) {
-  if (lang === 'de') return p;
+  if (lang === 'en') return p;  // Hauptsprache der Demo-Shops seit 1.12.2026: Englisch
   const [pathname, query] = p.split('?');
-  return '/en' + (pathname === '/' ? '' : pathname) + (query ? '?' + query : '');
+  return '/de' + (pathname === '/' ? '' : pathname) + (query ? '?' + query : '');
 }
 
 function withNoskip(p) {

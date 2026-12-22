@@ -2,7 +2,7 @@
  "slug": "product-grid",
  "kind": "block",
  "source": "blocks/product-grid.liquid",
- "source_sha1": "5c4b7c7d895e",
+ "source_sha1": "ba48804262a2",
  "accepts_blocks": true,
  "en": {
   "name": "Products from collection",
@@ -41,6 +41,23 @@
    },
    {
     "type": "select",
+    "id": "mobile_layout",
+    "label": "Layout on phones",
+    "info": "“Grid” (default): on phones the cards stay in the grid, with “Columns on small screens”. “Swipe row”: below a window width of 750 px all cards sit in one row you swipe sideways; each card snaps at its start and the next one peeks in. This saves height on home pages with several product rows. The cards are wider than in the two-column grid; there are no arrows and no counter, and the row works without JavaScript. From 750 px up it is always the grid. “Columns on small screens” is hidden with “Swipe row”. The setting is available in “Products from collection”, “Product recommendations” and “Recently viewed”.",
+    "default": "grid",
+    "options": [
+     {
+      "value": "grid",
+      "label": "Grid"
+     },
+     {
+      "value": "scroll",
+      "label": "Swipe row"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "columns_mobile",
     "label": "Columns on small screens",
     "default": "2",
@@ -52,6 +69,14 @@
      {
       "value": "2",
       "label": "2"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "mobile_layout",
+      "label": "Layout on phones",
+      "op": "is",
+      "value": "Grid"
      }
     ]
    },
@@ -97,36 +122,23 @@
     ]
    },
    {
-    "type": "checkbox",
-    "id": "show_metrics",
-    "label": "Show key figures (serving, servings)",
-    "info": "Uses the metafields set in theme settings › Product data. Price per day has its own switch.",
-    "default": true,
-    "visible_if": [
+    "type": "select",
+    "id": "card_detail",
+    "label": "Card detail",
+    "info": "“As in theme settings” shows what is turned on under theme settings › Product data. “Minimal” also hides the supply bar, price per day and variant selection. The unit price stays visible at every level (legally required).",
+    "default": "theme",
+    "options": [
      {
-      "setting": null,
-      "label": "Metafield: amount per serving",
-      "op": "filled"
+      "value": "theme",
+      "label": "As in theme settings"
      },
-     "or",
      {
-      "setting": null,
-      "label": "Metafield: servings per pack",
-      "op": "filled"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_reach",
-    "label": "Show supply bar",
-    "info": "How long a pack lasts, as a number and a short bar (full from 100 days). Needs servings in the product data.",
-    "default": true,
-    "visible_if": [
+      "value": "compact",
+      "label": "Compact (no profile scales or “Compare”)"
+     },
      {
-      "setting": null,
-      "label": "Metafield: servings per pack",
-      "op": "filled"
+      "value": "minimal",
+      "label": "Minimal (image, title and price only)"
      }
     ]
    },
@@ -141,57 +153,19 @@
       "setting": null,
       "label": "Metafield: servings per pack",
       "op": "filled"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_profile",
-    "label": "Show profile scales (e.g. scent, texture)",
-    "info": "Only when “Show profile scales on product cards” is on in theme settings.",
-    "default": true,
-    "visible_if": [
+     },
+     "and",
      {
       "setting": null,
-      "label": "Show profile scales on product cards",
+      "label": "Show price per day or serving",
       "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
+     },
+     "and",
      {
-      "setting": null,
-      "label": "Show profile scales on product cards",
-      "op": "on"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_unit_price",
-    "label": "Show unit price",
-    "info": "Price per unit of measure, e.g. €16.86/100 g. Usually required in the EU for goods sold by weight, volume or length: only turn off if it isn’t needed here.",
-    "default": true
-   },
-   {
-    "type": "checkbox",
-    "id": "show_compare",
-    "label": "Show “Compare” checkbox",
-    "info": "Only when the “Compare” checkbox is on in theme settings (product cards).",
-    "default": true,
-    "visible_if": [
-     {
-      "setting": null,
-      "label": "“Compare” checkbox on product cards",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": null,
-      "label": "“Compare” checkbox on product cards",
-      "op": "on"
+      "setting": "card_detail",
+      "label": "Card detail",
+      "op": "is_not",
+      "value": "Minimal (image, title and price only)"
      }
     ]
    },
@@ -206,6 +180,13 @@
       "setting": null,
       "label": "Choose variants on the card",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Card detail",
+      "op": "is_not",
+      "value": "Minimal (image, title and price only)"
      }
     ]
    }
@@ -248,6 +229,23 @@
    },
    {
     "type": "select",
+    "id": "mobile_layout",
+    "label": "Darstellung am Handy",
+    "info": "„Raster“ (Standard): Die Karten stehen auch am Handy im Raster, mit „Spalten auf kleinen Bildschirmen“. „Wischreihe“: Unter 750 px Fensterbreite stehen alle Karten in einer Zeile zum seitlichen Wischen; jede Karte rastet am Anfang ein, die nächste ist angeschnitten. Das spart Höhe auf Startseiten mit mehreren Produktreihen. Die Karten sind dabei breiter als im zweispaltigen Raster; es gibt keine Pfeile und keinen Zähler, und die Reihe funktioniert ohne JavaScript. Ab 750 px gilt immer das Raster. „Spalten auf kleinen Bildschirmen“ ist bei „Wischreihe“ ausgeblendet. Die Einstellung gibt es in „Produkte aus Kollektion“, „Produktempfehlungen“ und „Zuletzt angesehen“.",
+    "default": "grid",
+    "options": [
+     {
+      "value": "grid",
+      "label": "Raster"
+     },
+     {
+      "value": "scroll",
+      "label": "Wischreihe"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "columns_mobile",
     "label": "Spalten auf kleinen Bildschirmen",
     "default": "2",
@@ -259,6 +257,14 @@
      {
       "value": "2",
       "label": "2"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "mobile_layout",
+      "label": "Darstellung am Handy",
+      "op": "is",
+      "value": "Raster"
      }
     ]
    },
@@ -304,36 +310,23 @@
     ]
    },
    {
-    "type": "checkbox",
-    "id": "show_metrics",
-    "label": "Kennzahlen anzeigen (Portion, Portionen)",
-    "info": "Nutzt die Metafelder aus Theme-Einstellungen › Produktdaten. Der Preis pro Tag hat einen eigenen Schalter.",
-    "default": true,
-    "visible_if": [
+    "type": "select",
+    "id": "card_detail",
+    "label": "Karten-Detail",
+    "info": "„Wie Theme-Einstellungen“ zeigt, was unter Theme-Einstellungen › Produktdaten an ist. „Minimal“ blendet auch Reichweiten-Strich, Preis pro Tag und Variantenwahl aus. Der Grundpreis bleibt in jeder Stufe sichtbar (Pflichtangabe).",
+    "default": "theme",
+    "options": [
      {
-      "setting": null,
-      "label": "Metafeld: Menge je Portion",
-      "op": "filled"
+      "value": "theme",
+      "label": "Wie Theme-Einstellungen"
      },
-     "or",
      {
-      "setting": null,
-      "label": "Metafeld: Portionen pro Packung",
-      "op": "filled"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_reach",
-    "label": "Reichweiten-Strich zeigen",
-    "info": "Wie lange eine Packung reicht, als Zahl und kurzer Balken (voll ab 100 Tagen). Braucht Portionen in den Produktdaten.",
-    "default": true,
-    "visible_if": [
+      "value": "compact",
+      "label": "Kompakt (ohne Profil-Skalen und „Vergleichen“)"
+     },
      {
-      "setting": null,
-      "label": "Metafeld: Portionen pro Packung",
-      "op": "filled"
+      "value": "minimal",
+      "label": "Minimal (nur Bild, Titel, Preis)"
      }
     ]
    },
@@ -348,57 +341,19 @@
       "setting": null,
       "label": "Metafeld: Portionen pro Packung",
       "op": "filled"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_profile",
-    "label": "Profil-Skalen zeigen (z. B. Duft, Textur)",
-    "info": "Nur wenn „Profil-Skalen in Produktkarten zeigen“ in den Theme-Einstellungen aktiv ist.",
-    "default": true,
-    "visible_if": [
+     },
+     "and",
      {
       "setting": null,
-      "label": "Profil-Skalen in Produktkarten zeigen",
+      "label": "Preis pro Tag bzw. Portion anzeigen",
       "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
+     },
+     "and",
      {
-      "setting": null,
-      "label": "Profil-Skalen in Produktkarten zeigen",
-      "op": "on"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "show_unit_price",
-    "label": "Grundpreis zeigen",
-    "info": "Preis je Mengeneinheit, z. B. 16,86 €/100 g. In der EU für Waren nach Gewicht, Volumen oder Länge meist Pflicht: nur abschalten, wenn er hier nicht nötig ist.",
-    "default": true
-   },
-   {
-    "type": "checkbox",
-    "id": "show_compare",
-    "label": "Häkchen „Vergleichen“ zeigen",
-    "info": "Nur wenn das Häkchen „Vergleichen“ in den Theme-Einstellungen (Produktkarten) aktiv ist.",
-    "default": true,
-    "visible_if": [
-     {
-      "setting": null,
-      "label": "Häkchen „Vergleichen“ auf Produktkarten",
-      "op": "on"
-     }
-    ],
-    "hidden_by_default": true,
-    "hidden_by": [
-     {
-      "setting": null,
-      "label": "Häkchen „Vergleichen“ auf Produktkarten",
-      "op": "on"
+      "setting": "card_detail",
+      "label": "Karten-Detail",
+      "op": "is_not",
+      "value": "Minimal (nur Bild, Titel, Preis)"
      }
     ]
    },
@@ -413,6 +368,13 @@
       "setting": null,
       "label": "Varianten auf der Karte wählen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "card_detail",
+      "label": "Karten-Detail",
+      "op": "is_not",
+      "value": "Minimal (nur Bild, Titel, Preis)"
      }
     ]
    }

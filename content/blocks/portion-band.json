@@ -1,0 +1,201 @@
+{
+ "slug": "portion-band",
+ "kind": "block",
+ "source": "blocks/portion-band.liquid",
+ "source_sha1": "2982fa0cf996",
+ "accepts_blocks": false,
+ "en": {
+  "name": "Portion band",
+  "category": "Benefits and comparison",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Shows a pack as a row of portions: used ones empty, the rest full. Without your own images the theme draws a scoop."
+   },
+   {
+    "type": "range",
+    "id": "count",
+    "label": "Number of portions",
+    "default": 30,
+    "min": 2,
+    "max": 60,
+    "step": 1
+   },
+   {
+    "type": "range",
+    "id": "used",
+    "label": "Portions used",
+    "info": "The frame sits on the next portion.",
+    "default": 27,
+    "min": 0,
+    "max": 60,
+    "step": 1
+   },
+   {
+    "type": "text",
+    "id": "today_label",
+    "label": "Frame label",
+    "info": "Empty: no frame.",
+    "default": "Today"
+   },
+   {
+    "type": "image_picker",
+    "id": "image_empty",
+    "label": "Image: empty portion",
+    "info": "Cut out, both images in the same format. The full image lies on top of the empty one. With only one image, used portions appear faded."
+   },
+   {
+    "type": "image_picker",
+    "id": "image_full",
+    "label": "Image: full portion"
+   },
+   {
+    "type": "header",
+    "content": "End image"
+   },
+   {
+    "type": "image_picker",
+    "id": "end_image",
+    "label": "Image",
+    "info": "For example the next pack. Sits at the end of the band, below it on mobile."
+   },
+   {
+    "type": "text",
+    "id": "end_label",
+    "label": "Image tag"
+   },
+   {
+    "type": "text",
+    "id": "end_caption",
+    "label": "End line",
+    "info": "Shown on the right of the legend, next to the image on mobile."
+   },
+   {
+    "type": "header",
+    "content": "Legend and motion"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_legend",
+    "label": "Show legend",
+    "default": true
+   },
+   {
+    "type": "text",
+    "id": "legend_start",
+    "label": "Start text",
+    "visible_if": [
+     {
+      "setting": "show_legend",
+      "label": "Show legend",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "animate",
+    "label": "Play once on load",
+    "info": "The portions empty one after another. With “Reduce motion” the final state shows at once.",
+    "default": true
+   }
+  ]
+ },
+ "de": {
+  "name": "Portionsband",
+  "category": "Vorteile & Vergleich",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Zeigt eine Packung als Reihe von Portionen: verbrauchte leer, übrige voll. Ohne eigene Bilder zeichnet das Theme einen Löffel."
+   },
+   {
+    "type": "range",
+    "id": "count",
+    "label": "Anzahl Portionen",
+    "default": 30,
+    "min": 2,
+    "max": 60,
+    "step": 1
+   },
+   {
+    "type": "range",
+    "id": "used",
+    "label": "Davon verbraucht",
+    "info": "Der Rahmen steht auf der nächsten Portion.",
+    "default": 27,
+    "min": 0,
+    "max": 60,
+    "step": 1
+   },
+   {
+    "type": "text",
+    "id": "today_label",
+    "label": "Text am Rahmen",
+    "info": "Leer: kein Rahmen.",
+    "default": "Heute"
+   },
+   {
+    "type": "image_picker",
+    "id": "image_empty",
+    "label": "Bild: Portion leer",
+    "info": "Freigestellt, beide Bilder im selben Format. Das volle Bild liegt über dem leeren. Mit nur einem Bild erscheinen verbrauchte Portionen blass."
+   },
+   {
+    "type": "image_picker",
+    "id": "image_full",
+    "label": "Bild: Portion voll"
+   },
+   {
+    "type": "header",
+    "content": "Bild am Ende"
+   },
+   {
+    "type": "image_picker",
+    "id": "end_image",
+    "label": "Bild",
+    "info": "Zum Beispiel die nächste Packung. Steht am Ende des Bands, am Handy darunter."
+   },
+   {
+    "type": "text",
+    "id": "end_label",
+    "label": "Schild am Bild"
+   },
+   {
+    "type": "text",
+    "id": "end_caption",
+    "label": "Textzeile am Ende",
+    "info": "Steht rechts in der Legende, am Handy neben dem Bild."
+   },
+   {
+    "type": "header",
+    "content": "Legende und Bewegung"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_legend",
+    "label": "Legende zeigen",
+    "default": true
+   },
+   {
+    "type": "text",
+    "id": "legend_start",
+    "label": "Text am Anfang",
+    "visible_if": [
+     {
+      "setting": "show_legend",
+      "label": "Legende zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "animate",
+    "label": "Beim Laden einmal abspielen",
+    "info": "Die Portionen leeren sich der Reihe nach. Mit „Bewegung reduzieren“ steht sofort der Endzustand.",
+    "default": true
+   }
+  ]
+ }
+}

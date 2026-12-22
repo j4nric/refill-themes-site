@@ -2,7 +2,7 @@
  "slug": "icon-with-text",
  "kind": "block",
  "source": "blocks/icon-with-text.liquid",
- "source_sha1": "5096079e8bc4",
+ "source_sha1": "3e43476f5ad9",
  "accepts_blocks": false,
  "en": {
   "name": "Icon with text",
@@ -469,6 +469,14 @@
      {
       "value": "heading_row",
       "label": "Icon beside heading, text below"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "icon_source",
+      "label": "Icon source",
+      "op": "is_not",
+      "value": "No icon"
      }
     ]
    },
@@ -1031,6 +1039,14 @@
      {
       "value": "heading_row",
       "label": "Icon neben Überschrift, Text darunter"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "icon_source",
+      "label": "Icon-Quelle",
+      "op": "is_not",
+      "value": "Kein Icon"
      }
     ]
    },

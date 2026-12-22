@@ -2,7 +2,7 @@
  "slug": "carousel",
  "kind": "block",
  "source": "blocks/carousel.liquid",
- "source_sha1": "6aac7da9edb1",
+ "source_sha1": "f3cacf4a00c0",
  "accepts_blocks": true,
  "en": {
   "name": "Carousel",
@@ -25,11 +25,6 @@
     "min": 1,
     "max": 3,
     "step": 1
-   },
-   {
-    "type": "text",
-    "id": "label",
-    "label": "Name for screen readers"
    },
    {
     "type": "select",
@@ -173,6 +168,11 @@
       "label": "Bold"
      }
     ]
+   },
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Name for screen readers"
    }
   ]
  },
@@ -197,11 +197,6 @@
     "min": 1,
     "max": 3,
     "step": 1
-   },
-   {
-    "type": "text",
-    "id": "label",
-    "label": "Name für Screenreader"
    },
    {
     "type": "select",
@@ -345,6 +340,11 @@
       "label": "Fett"
      }
     ]
+   },
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Name für Screenreader"
    }
   ]
  }

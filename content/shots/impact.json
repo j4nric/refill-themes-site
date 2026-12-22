@@ -1,0 +1,123 @@
+{
+ "block": "impact",
+ "shop": "nordform",
+ "template": "page.about.json",
+ "section": "impact",
+ "id": "impact",
+ "de": {
+  "desktop": {
+   "file": "de/impact-desktop.webp",
+   "width": 1441,
+   "height": 565,
+   "bytes": 22964,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/impact-desktop-800.webp",
+   "width": 800,
+   "height": 314,
+   "bytes": 12642,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/impact.webp",
+   "width": 640,
+   "height": 251,
+   "bytes": 9766,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 10.7,
+    "box": [
+     0.7,
+     7.6,
+     98.6,
+     20.7
+    ],
+    "n": 1
+   },
+   {
+    "setting": "text",
+    "x": 2.1,
+    "y": 3.4,
+    "box": [
+     0.7,
+     1.8,
+     98.6,
+     3.2
+    ],
+    "n": 2
+   }
+  ],
+  "mobile": {
+   "file": "de/impact-mobile.webp",
+   "width": 732,
+   "height": 1462,
+   "bytes": 31576,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/impact-desktop.webp",
+   "width": 1441,
+   "height": 565,
+   "bytes": 21326,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/impact-desktop-800.webp",
+   "width": 800,
+   "height": 314,
+   "bytes": 11882,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/impact.webp",
+   "width": 640,
+   "height": 251,
+   "bytes": 9096,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 10.7,
+    "box": [
+     0.7,
+     7.6,
+     98.6,
+     20.7
+    ],
+    "n": 1
+   },
+   {
+    "setting": "text",
+    "x": 2.1,
+    "y": 3.4,
+    "box": [
+     0.7,
+     1.8,
+     98.6,
+     3.2
+    ],
+    "n": 2
+   }
+  ],
+  "mobile": {
+   "file": "en/impact-mobile.webp",
+   "width": 732,
+   "height": 1462,
+   "bytes": 29650,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

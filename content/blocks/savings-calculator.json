@@ -2,7 +2,7 @@
  "slug": "savings-calculator",
  "kind": "block",
  "source": "blocks/savings-calculator.liquid",
- "source_sha1": "c23a0853de4a",
+ "source_sha1": "c1d797aa8ea4",
  "accepts_blocks": false,
  "en": {
   "name": "Savings calculator",
@@ -46,6 +46,13 @@
       "value": "week",
       "label": "Week"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_usage",
+      "label": "Let customers enter their usage",
+      "op": "on"
+     }
     ]
    },
    {
@@ -87,7 +94,34 @@
     "type": "text",
     "id": "packaging_label",
     "label": "Label",
-    "info": "Empty: “Less packaging”."
+    "info": "Empty: “Less packaging”.",
+    "visible_if": [
+     {
+      "setting": "packaging_metafield",
+      "label": "Metafield: packaging saved per pack (g)",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "packaging_saved",
+      "label": "Packaging saved per pack (g)",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "packaging_metafield",
+      "label": "Metafield: packaging saved per pack (g)",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "packaging_saved",
+      "label": "Packaging saved per pack (g)",
+      "op": "filled"
+     }
+    ]
    }
   ]
  },
@@ -133,6 +167,13 @@
       "value": "week",
       "label": "Woche"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_usage",
+      "label": "Verbrauch eingeben lassen",
+      "op": "on"
+     }
     ]
    },
    {
@@ -174,7 +215,34 @@
     "type": "text",
     "id": "packaging_label",
     "label": "Bezeichnung",
-    "info": "Leer: „Weniger Verpackung“."
+    "info": "Leer: „Weniger Verpackung“.",
+    "visible_if": [
+     {
+      "setting": "packaging_metafield",
+      "label": "Metafeld: gesparte Verpackung je Packung (g)",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "packaging_saved",
+      "label": "Gesparte Verpackung je Packung (g)",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "packaging_metafield",
+      "label": "Metafeld: gesparte Verpackung je Packung (g)",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "packaging_saved",
+      "label": "Gesparte Verpackung je Packung (g)",
+      "op": "filled"
+     }
+    ]
    }
   ]
  }

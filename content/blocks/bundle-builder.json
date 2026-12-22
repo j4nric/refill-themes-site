@@ -2,7 +2,7 @@
  "slug": "bundle-builder",
  "kind": "block",
  "source": "blocks/bundle-builder.liquid",
- "source_sha1": "a2435425906e",
+ "source_sha1": "2aa24b84bb3b",
  "accepts_blocks": false,
  "en": {
   "name": "Build a set",
@@ -35,23 +35,6 @@
       "setting": "collection",
       "label": "Collection",
       "op": "filled"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "list_style",
-    "label": "Display",
-    "info": "Rows: rows of equal height, variants as buttons (a dropdown from three options). Tiles: image, name, price and variants stacked, columns adapt to the width.",
-    "default": "rows",
-    "options": [
-     {
-      "value": "rows",
-      "label": "Rows"
-     },
-     {
-      "value": "tiles",
-      "label": "Tiles"
      }
     ]
    },
@@ -140,6 +123,27 @@
    },
    {
     "type": "header",
+    "content": "Appearance"
+   },
+   {
+    "type": "select",
+    "id": "list_style",
+    "label": "Display",
+    "info": "Rows: rows of equal height, variants as buttons (a dropdown from three options). Tiles: image, name, price and variants stacked, columns adapt to the width.",
+    "default": "rows",
+    "options": [
+     {
+      "value": "rows",
+      "label": "Rows"
+     },
+     {
+      "value": "tiles",
+      "label": "Tiles"
+     }
+    ]
+   },
+   {
+    "type": "header",
     "content": "Set rules"
    },
    {
@@ -211,23 +215,6 @@
       "setting": "collection",
       "label": "Kollektion",
       "op": "filled"
-     }
-    ]
-   },
-   {
-    "type": "select",
-    "id": "list_style",
-    "label": "Darstellung",
-    "info": "Zeilen: gleich hohe Zeilen, Varianten als Schalter (ab drei Optionen als Auswahlliste). Kacheln: Bild, Name, Preis und Varianten untereinander, Spalten nach Breite.",
-    "default": "rows",
-    "options": [
-     {
-      "value": "rows",
-      "label": "Zeilen"
-     },
-     {
-      "value": "tiles",
-      "label": "Kacheln"
      }
     ]
    },
@@ -313,6 +300,27 @@
     "label": "Angebotstext",
     "info": "Beschreiben Sie den Rabatt, den Sie als automatischen Rabatt in Shopify angelegt haben. Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Wähle deine Produkte und lege das Set in den Warenkorb."
+   },
+   {
+    "type": "header",
+    "content": "Darstellung"
+   },
+   {
+    "type": "select",
+    "id": "list_style",
+    "label": "Darstellung",
+    "info": "Zeilen: gleich hohe Zeilen, Varianten als Schalter (ab drei Optionen als Auswahlliste). Kacheln: Bild, Name, Preis und Varianten untereinander, Spalten nach Breite.",
+    "default": "rows",
+    "options": [
+     {
+      "value": "rows",
+      "label": "Zeilen"
+     },
+     {
+      "value": "tiles",
+      "label": "Kacheln"
+     }
+    ]
    },
    {
     "type": "header",

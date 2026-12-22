@@ -2,7 +2,7 @@
  "slug": "header",
  "kind": "section",
  "source": "sections/header.liquid",
- "source_sha1": "1ec0943cfe1a",
+ "source_sha1": "62ddaf34be01",
  "accepts_blocks": true,
  "en": {
   "name": "Header",
@@ -19,6 +19,27 @@
     "id": "show_rule",
     "label": "Line below header",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "layout",
+    "label": "Layout",
+    "info": "“Logo left, menu next to it” (default): logo, menu and, on the right, search, account and cart. “Logo left, menu centered”: the menu sits in the middle of the bar; if the actions on the right need more room than the logo, it moves toward the logo. “Menu left, logo centered”: the logo sits exactly in the middle and the menu gets about half the bar. This suits short menus with about four items; longer ones wrap to two lines, and the expanded search field is narrower. The layout applies from a window width of 990 px; below that the header stays unchanged.",
+    "default": "logo_start",
+    "options": [
+     {
+      "value": "logo_start",
+      "label": "Logo left, menu next to it"
+     },
+     {
+      "value": "menu_center",
+      "label": "Logo left, menu centered"
+     },
+     {
+      "value": "logo_center",
+      "label": "Menu left, logo centered"
+     }
+    ]
    },
    {
     "type": "header",
@@ -119,7 +140,7 @@
    {
     "type": "color",
     "id": "sticky_background",
-    "label": "Background when sticky",
+    "label": "Custom background color",
     "info": "Empty: same as the color scheme. With transparency, the content underneath is blurred.",
     "visible_if": [
      {
@@ -141,6 +162,7 @@
     "type": "select",
     "id": "sticky_text_source",
     "label": "Text when sticky",
+    "info": "The black/white option only applies when the background is a brand color; otherwise the color scheme is used.",
     "default": "custom",
     "options": [
      {
@@ -188,7 +210,7 @@
    {
     "type": "color",
     "id": "sticky_text",
-    "label": "Text color when sticky",
+    "label": "Custom text color",
     "info": "Empty: same as the color scheme. Keep enough contrast to the background (at least 4.5:1).",
     "visible_if": [
      {
@@ -251,6 +273,27 @@
     "id": "show_rule",
     "label": "Linie unter der Kopfzeile",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "layout",
+    "label": "Anordnung",
+    "info": "„Logo links, Menü daneben“ (Standard): Logo, Menü und rechts Suche, Konto, Warenkorb. „Logo links, Menü mittig“: Das Menü steht in der Mitte der Leiste; brauchen die Aktionen rechts mehr Platz als das Logo, rückt es zum Logo. „Menü links, Logo mittig“: Das Logo steht genau in der Mitte, dem Menü bleibt etwa die halbe Leiste. Das passt für kurze Menüs mit etwa vier Punkten; längere brechen in zwei Zeilen um, und das ausgeklappte Suchfeld ist schmaler. Die Anordnung gilt ab 990 px Fensterbreite; darunter bleibt die Kopfzeile unverändert.",
+    "default": "logo_start",
+    "options": [
+     {
+      "value": "logo_start",
+      "label": "Logo links, Menü daneben"
+     },
+     {
+      "value": "menu_center",
+      "label": "Logo links, Menü mittig"
+     },
+     {
+      "value": "logo_center",
+      "label": "Menü links, Logo mittig"
+     }
+    ]
    },
    {
     "type": "header",
@@ -351,7 +394,7 @@
    {
     "type": "color",
     "id": "sticky_background",
-    "label": "Hintergrund beim Kleben",
+    "label": "Eigene Hintergrundfarbe",
     "info": "Leer: wie das Farbschema. Mit Transparenz wird der Inhalt darunter weichgezeichnet.",
     "visible_if": [
      {
@@ -373,6 +416,7 @@
     "type": "select",
     "id": "sticky_text_source",
     "label": "Text beim Kleben",
+    "info": "Die Option Schwarz/Weiß wirkt nur, wenn der Hintergrund eine Markenfarbe ist; sonst gilt das Farbschema.",
     "default": "custom",
     "options": [
      {
@@ -420,7 +464,7 @@
    {
     "type": "color",
     "id": "sticky_text",
-    "label": "Textfarbe beim Kleben",
+    "label": "Eigene Textfarbe",
     "info": "Leer: wie das Farbschema. Auf ausreichenden Kontrast zum Hintergrund achten (mindestens 4,5 : 1).",
     "visible_if": [
      {
@@ -473,7 +517,7 @@
    "slug": "_header-logo",
    "kind": "block",
    "source": "blocks/_header-logo.liquid",
-   "source_sha1": "435639f8b9c3",
+   "source_sha1": "06051ed36cc8",
    "accepts_blocks": false,
    "en": {
     "name": "Logo",
@@ -485,23 +529,6 @@
       "label": "Logo image"
      },
      {
-      "type": "select",
-      "id": "logo_sizing",
-      "label": "Size logo by",
-      "info": "Height: the logo always has the same height and its width follows the aspect ratio, so square logos fit too. Width: the previous setting.",
-      "default": "height",
-      "options": [
-       {
-        "value": "height",
-        "label": "Height (recommended)"
-       },
-       {
-        "value": "width",
-        "label": "Width (previous)"
-       }
-      ]
-     },
-     {
       "type": "range",
       "id": "logo_height",
       "label": "Logo height on desktop",
@@ -510,15 +537,7 @@
       "min": 16,
       "max": 120,
       "step": 2,
-      "unit": "px",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Size logo by",
-        "op": "is_not",
-        "value": "Width (previous)"
-       }
-      ]
+      "unit": "px"
      },
      {
       "type": "range",
@@ -529,43 +548,7 @@
       "min": 16,
       "max": 80,
       "step": 2,
-      "unit": "px",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Size logo by",
-        "op": "is_not",
-        "value": "Width (previous)"
-       }
-      ]
-     },
-     {
-      "type": "range",
-      "id": "width",
-      "label": "Logo width",
-      "info": "Applies to logo images, including the custom logo while stuck. Without an image, the store name appears as text.",
-      "default": 120,
-      "min": 60,
-      "max": 240,
-      "step": 4,
-      "unit": "px",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Size logo by",
-        "op": "is",
-        "value": "Width (previous)"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "logo_sizing",
-        "label": "Size logo by",
-        "op": "is",
-        "value": "Width (previous)"
-       }
-      ]
+      "unit": "px"
      },
      {
       "type": "header",
@@ -580,42 +563,7 @@
       "min": 16,
       "max": 80,
       "step": 2,
-      "unit": "px",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Size logo by",
-        "op": "is_not",
-        "value": "Width (previous)"
-       }
-      ]
-     },
-     {
-      "type": "range",
-      "id": "sticky_logo_scale",
-      "label": "Logo size when sticky",
-      "default": 100,
-      "min": 50,
-      "max": 100,
-      "step": 5,
-      "unit": "%",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Size logo by",
-        "op": "is",
-        "value": "Width (previous)"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "logo_sizing",
-        "label": "Size logo by",
-        "op": "is",
-        "value": "Width (previous)"
-       }
-      ]
+      "unit": "px"
      },
      {
       "type": "image_picker",
@@ -635,23 +583,6 @@
       "label": "Logo-Bild"
      },
      {
-      "type": "select",
-      "id": "logo_sizing",
-      "label": "Logo-Größe nach",
-      "info": "Höhe: Das Logo ist immer gleich hoch, die Breite ergibt sich aus dem Seitenverhältnis – auch quadratische Logos passen. Breite: bisherige Einstellung.",
-      "default": "height",
-      "options": [
-       {
-        "value": "height",
-        "label": "Höhe (empfohlen)"
-       },
-       {
-        "value": "width",
-        "label": "Breite (bisher)"
-       }
-      ]
-     },
-     {
       "type": "range",
       "id": "logo_height",
       "label": "Logo-Höhe Desktop",
@@ -660,15 +591,7 @@
       "min": 16,
       "max": 120,
       "step": 2,
-      "unit": "px",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Logo-Größe nach",
-        "op": "is_not",
-        "value": "Breite (bisher)"
-       }
-      ]
+      "unit": "px"
      },
      {
       "type": "range",
@@ -679,43 +602,7 @@
       "min": 16,
       "max": 80,
       "step": 2,
-      "unit": "px",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Logo-Größe nach",
-        "op": "is_not",
-        "value": "Breite (bisher)"
-       }
-      ]
-     },
-     {
-      "type": "range",
-      "id": "width",
-      "label": "Logo-Breite",
-      "info": "Gilt für Logo-Bilder, auch für das eigene Logo beim Kleben. Ohne Bild erscheint der Shopname als Text.",
-      "default": 120,
-      "min": 60,
-      "max": 240,
-      "step": 4,
-      "unit": "px",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Logo-Größe nach",
-        "op": "is",
-        "value": "Breite (bisher)"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "logo_sizing",
-        "label": "Logo-Größe nach",
-        "op": "is",
-        "value": "Breite (bisher)"
-       }
-      ]
+      "unit": "px"
      },
      {
       "type": "header",
@@ -730,42 +617,7 @@
       "min": 16,
       "max": 80,
       "step": 2,
-      "unit": "px",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Logo-Größe nach",
-        "op": "is_not",
-        "value": "Breite (bisher)"
-       }
-      ]
-     },
-     {
-      "type": "range",
-      "id": "sticky_logo_scale",
-      "label": "Logo-Größe beim Kleben",
-      "default": 100,
-      "min": 50,
-      "max": 100,
-      "step": 5,
-      "unit": "%",
-      "visible_if": [
-       {
-        "setting": "logo_sizing",
-        "label": "Logo-Größe nach",
-        "op": "is",
-        "value": "Breite (bisher)"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "logo_sizing",
-        "label": "Logo-Größe nach",
-        "op": "is",
-        "value": "Breite (bisher)"
-       }
-      ]
+      "unit": "px"
      },
      {
       "type": "image_picker",
@@ -783,7 +635,7 @@
    "slug": "_header-menu",
    "kind": "block",
    "source": "blocks/_header-menu.liquid",
-   "source_sha1": "08ee7fcd6217",
+   "source_sha1": "d9cd80bf73ad",
    "accepts_blocks": true,
    "en": {
     "name": "Menu",
@@ -794,6 +646,83 @@
       "id": "menu",
       "label": "Menu",
       "default": "main-menu"
+     },
+     {
+      "type": "header",
+      "content": "Appearance (desktop)"
+     },
+     {
+      "type": "select",
+      "id": "link_style",
+      "label": "Link style",
+      "default": "underline",
+      "options": [
+       {
+        "value": "text",
+        "label": "Text (accent color on hover)"
+       },
+       {
+        "value": "underline",
+        "label": "Underline on hover"
+       },
+       {
+        "value": "pill",
+        "label": "Filled (like buttons)"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "link_gap",
+      "label": "Spacing between items",
+      "default": "medium",
+      "options": [
+       {
+        "value": "small",
+        "label": "Small"
+       },
+       {
+        "value": "medium",
+        "label": "Medium"
+       },
+       {
+        "value": "large",
+        "label": "Large"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "text_size",
+      "label": "Font size",
+      "default": "medium",
+      "options": [
+       {
+        "value": "small",
+        "label": "Small"
+       },
+       {
+        "value": "medium",
+        "label": "Medium"
+       },
+       {
+        "value": "large",
+        "label": "Large"
+       }
+      ]
+     },
+     {
+      "type": "checkbox",
+      "id": "uppercase",
+      "label": "Uppercase",
+      "default": false
+     },
+     {
+      "type": "checkbox",
+      "id": "show_chevrons",
+      "label": "Show arrows for submenus",
+      "info": "Without arrows, submenus still open on click, keyboard or hover.",
+      "default": true
      },
      {
       "type": "header",
@@ -840,6 +769,14 @@
         "value": "content",
         "label": "Fit content, below the menu item"
        }
+      ],
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Submenu style",
+        "op": "is_not",
+        "value": "List like dropdowns"
+       }
       ]
      },
      {
@@ -868,6 +805,14 @@
         "value": "5",
         "label": "5"
        }
+      ],
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Submenu style",
+        "op": "is_not",
+        "value": "List like dropdowns"
+       }
       ]
      },
      {
@@ -884,6 +829,14 @@
        {
         "value": "hover",
         "label": "Expand on hover"
+       }
+      ],
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Submenu style",
+        "op": "is_not",
+        "value": "List like dropdowns"
        }
       ]
      },
@@ -919,7 +872,7 @@
       "type": "select",
       "id": "link_images",
       "label": "Images on links",
-      "info": "Image of the linked collection or product (second level). Other links have no image.",
+      "info": "Image of the linked collection or product. Other links have no image. “Small” also shows images on sub-items.",
       "default": "none",
       "options": [
        {
@@ -934,13 +887,29 @@
         "value": "tile",
         "label": "Large, above the title"
        }
+      ],
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Submenu style",
+        "op": "is_not",
+        "value": "List like dropdowns"
+       }
       ]
      },
      {
       "type": "text",
       "id": "tile_items",
       "label": "Image tiles for these menu items",
-      "info": "Titles or handles of top-level menu items, separated by commas. These submenus show large images of the linked collections or products above the title, at most four per row when Columns is “Automatic”. All others follow “Images on links”."
+      "info": "Titles or handles of top-level menu items, separated by commas. These submenus show large images of the linked collections or products above the title, at most four per row when Columns is “Automatic”. All others follow “Images on links”.",
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Submenu style",
+        "op": "is_not",
+        "value": "List like dropdowns"
+       }
+      ]
      },
      {
       "type": "select",
@@ -963,6 +932,13 @@
       ],
       "visible_if": [
        {
+        "setting": "submenu_style",
+        "label": "Submenu style",
+        "op": "is_not",
+        "value": "List like dropdowns"
+       },
+       "and",
+       {
         "setting": "link_images",
         "label": "Images on links",
         "op": "is",
@@ -977,6 +953,13 @@
       ],
       "hidden_by_default": true,
       "hidden_by": [
+       {
+        "setting": "submenu_style",
+        "label": "Submenu style",
+        "op": "is_not",
+        "value": "List like dropdowns"
+       },
+       "and",
        {
         "setting": "link_images",
         "label": "Images on links",
@@ -1003,161 +986,6 @@
      },
      {
       "type": "select",
-      "id": "feature_type",
-      "label": "Content",
-      "default": "product",
-      "options": [
-       {
-        "value": "product",
-        "label": "Product"
-       },
-       {
-        "value": "collection",
-        "label": "Collection"
-       },
-       {
-        "value": "image",
-        "label": "Image with link"
-       }
-      ]
-     },
-     {
-      "type": "product",
-      "id": "teaser_product",
-      "label": "Product",
-      "info": "Used with content “Product”. Empty: no feature."
-     },
-     {
-      "type": "collection",
-      "id": "feature_collection",
-      "label": "Collection",
-      "info": "Used with content “Collection”. Shows the collection image, title and product count."
-     },
-     {
-      "type": "image_picker",
-      "id": "feature_image",
-      "label": "Image",
-      "visible_if": [
-       {
-        "setting": "feature_type",
-        "label": "Content",
-        "op": "is",
-        "value": "Image with link"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "feature_type",
-        "label": "Content",
-        "op": "is",
-        "value": "Image with link"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "id": "feature_heading",
-      "label": "Heading",
-      "visible_if": [
-       {
-        "setting": "feature_type",
-        "label": "Content",
-        "op": "is",
-        "value": "Image with link"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "feature_type",
-        "label": "Content",
-        "op": "is",
-        "value": "Image with link"
-       }
-      ]
-     },
-     {
-      "type": "url",
-      "id": "feature_link",
-      "label": "Link",
-      "visible_if": [
-       {
-        "setting": "feature_type",
-        "label": "Content",
-        "op": "is",
-        "value": "Image with link"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "feature_type",
-        "label": "Content",
-        "op": "is",
-        "value": "Image with link"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "id": "teaser_label",
-      "label": "Eyebrow text",
-      "info": "Small line above the feature, for example “New in”. For a product without input: the vendor.",
-      "visible_if": [
-       {
-        "setting": "teaser_product",
-        "label": "Product",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Collection",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Image",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Heading",
-        "op": "filled"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "teaser_product",
-        "label": "Product",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Collection",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Image",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Heading",
-        "op": "filled"
-       }
-      ]
-     },
-     {
-      "type": "select",
       "id": "feature_position",
       "label": "Position",
       "default": "end",
@@ -1173,110 +1001,10 @@
       ],
       "visible_if": [
        {
-        "setting": "teaser_product",
-        "label": "Product",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Collection",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Image",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Heading",
-        "op": "filled"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "teaser_product",
-        "label": "Product",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Collection",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Image",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Heading",
-        "op": "filled"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "id": "feature_items",
-      "label": "Only for these menu items",
-      "info": "Titles or handles of top-level menu items, separated by commas. Empty: in all submenus.",
-      "visible_if": [
-       {
-        "setting": "teaser_product",
-        "label": "Product",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Collection",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Image",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Heading",
-        "op": "filled"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "teaser_product",
-        "label": "Product",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Collection",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Image",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Heading",
-        "op": "filled"
+        "setting": "submenu_style",
+        "label": "Submenu style",
+        "op": "is_not",
+        "value": "List like dropdowns"
        }
       ]
      },
@@ -1433,83 +1161,6 @@
      },
      {
       "type": "header",
-      "content": "Appearance (desktop)"
-     },
-     {
-      "type": "select",
-      "id": "link_style",
-      "label": "Link style",
-      "default": "underline",
-      "options": [
-       {
-        "value": "text",
-        "label": "Text (accent color on hover)"
-       },
-       {
-        "value": "underline",
-        "label": "Underline on hover"
-       },
-       {
-        "value": "pill",
-        "label": "Filled (like buttons)"
-       }
-      ]
-     },
-     {
-      "type": "select",
-      "id": "link_gap",
-      "label": "Spacing between items",
-      "default": "medium",
-      "options": [
-       {
-        "value": "small",
-        "label": "Small"
-       },
-       {
-        "value": "medium",
-        "label": "Medium"
-       },
-       {
-        "value": "large",
-        "label": "Large"
-       }
-      ]
-     },
-     {
-      "type": "select",
-      "id": "text_size",
-      "label": "Font size",
-      "default": "medium",
-      "options": [
-       {
-        "value": "small",
-        "label": "Small"
-       },
-       {
-        "value": "medium",
-        "label": "Medium"
-       },
-       {
-        "value": "large",
-        "label": "Large"
-       }
-      ]
-     },
-     {
-      "type": "checkbox",
-      "id": "uppercase",
-      "label": "Uppercase",
-      "default": false
-     },
-     {
-      "type": "checkbox",
-      "id": "show_chevrons",
-      "label": "Show arrows for submenus",
-      "info": "Without arrows, submenus still open on click, keyboard or hover.",
-      "default": true
-     },
-     {
-      "type": "header",
       "content": "Mobile menu"
      },
      {
@@ -1534,6 +1185,90 @@
        {
         "value": "none",
         "label": "Off"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "mobile_style",
+      "label": "Mobile menu",
+      "info": "List: items open one after another. Shelf: items with subitems become tabs, subitems become tiles with image, the menu item's feature appears below the tiles.",
+      "default": "list",
+      "options": [
+       {
+        "value": "list",
+        "label": "List"
+       },
+       {
+        "value": "shelf",
+        "label": "Shelf"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "mobile_tab_image",
+      "label": "Tabs",
+      "info": "Image: each tab shows the collection image of its menu item, otherwise that of the first collection below it.",
+      "default": "none",
+      "options": [
+       {
+        "value": "none",
+        "label": "Text only"
+       },
+       {
+        "value": "image",
+        "label": "With image"
+       }
+      ],
+      "visible_if": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobile menu",
+        "op": "is",
+        "value": "Shelf"
+       }
+      ],
+      "hidden_by_default": true,
+      "hidden_by": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobile menu",
+        "op": "is",
+        "value": "Shelf"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "mobile_tile_image",
+      "label": "Images in tiles",
+      "default": "thumb",
+      "options": [
+       {
+        "value": "thumb",
+        "label": "Small at the top"
+       },
+       {
+        "value": "cover",
+        "label": "Fill the tile"
+       }
+      ],
+      "visible_if": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobile menu",
+        "op": "is",
+        "value": "Shelf"
+       }
+      ],
+      "hidden_by_default": true,
+      "hidden_by": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobile menu",
+        "op": "is",
+        "value": "Shelf"
        }
       ]
      },
@@ -1570,6 +1305,13 @@
       "max": 10,
       "step": 1,
       "visible_if": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobile menu",
+        "op": "is_not",
+        "value": "Shelf"
+       },
+       "and",
        {
         "setting": "mobile_tiles_position",
         "label": "Image position",
@@ -1645,6 +1387,83 @@
      },
      {
       "type": "header",
+      "content": "Darstellung (Desktop)"
+     },
+     {
+      "type": "select",
+      "id": "link_style",
+      "label": "Link-Stil",
+      "default": "underline",
+      "options": [
+       {
+        "value": "text",
+        "label": "Text (Akzentfarbe beim Überfahren)"
+       },
+       {
+        "value": "underline",
+        "label": "Unterstrichen beim Überfahren"
+       },
+       {
+        "value": "pill",
+        "label": "Fläche (wie Buttons)"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "link_gap",
+      "label": "Abstand zwischen Menüpunkten",
+      "default": "medium",
+      "options": [
+       {
+        "value": "small",
+        "label": "Klein"
+       },
+       {
+        "value": "medium",
+        "label": "Mittel"
+       },
+       {
+        "value": "large",
+        "label": "Groß"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "text_size",
+      "label": "Schriftgröße",
+      "default": "medium",
+      "options": [
+       {
+        "value": "small",
+        "label": "Klein"
+       },
+       {
+        "value": "medium",
+        "label": "Mittel"
+       },
+       {
+        "value": "large",
+        "label": "Groß"
+       }
+      ]
+     },
+     {
+      "type": "checkbox",
+      "id": "uppercase",
+      "label": "Großbuchstaben",
+      "default": false
+     },
+     {
+      "type": "checkbox",
+      "id": "show_chevrons",
+      "label": "Pfeile bei Untermenüs zeigen",
+      "info": "Ohne Pfeile öffnen sich Untermenüs weiterhin per Klick, Tastatur oder beim Überfahren.",
+      "default": true
+     },
+     {
+      "type": "header",
       "content": "Untermenüs"
      },
      {
@@ -1688,6 +1507,14 @@
         "value": "content",
         "label": "Nach Inhalt, unter dem Menüpunkt"
        }
+      ],
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Darstellung der Untermenüs",
+        "op": "is_not",
+        "value": "Liste wie Auswahlfelder"
+       }
       ]
      },
      {
@@ -1716,6 +1543,14 @@
         "value": "5",
         "label": "5"
        }
+      ],
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Darstellung der Untermenüs",
+        "op": "is_not",
+        "value": "Liste wie Auswahlfelder"
+       }
       ]
      },
      {
@@ -1732,6 +1567,14 @@
        {
         "value": "hover",
         "label": "Beim Überfahren aufklappen"
+       }
+      ],
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Darstellung der Untermenüs",
+        "op": "is_not",
+        "value": "Liste wie Auswahlfelder"
        }
       ]
      },
@@ -1767,7 +1610,7 @@
       "type": "select",
       "id": "link_images",
       "label": "Bilder an Links",
-      "info": "Bild der verlinkten Kollektion bzw. des Produkts (zweite Ebene). Andere Links bleiben ohne Bild.",
+      "info": "Bild der verlinkten Kollektion bzw. des Produkts. Andere Links bleiben ohne Bild. „Klein“ zeigt auch an Unterpunkten ein Bild.",
       "default": "none",
       "options": [
        {
@@ -1782,13 +1625,29 @@
         "value": "tile",
         "label": "Groß über dem Titel"
        }
+      ],
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Darstellung der Untermenüs",
+        "op": "is_not",
+        "value": "Liste wie Auswahlfelder"
+       }
       ]
      },
      {
       "type": "text",
       "id": "tile_items",
       "label": "Bildkacheln bei diesen Menüpunkten",
-      "info": "Titel oder Handles der Hauptmenüpunkte, durch Komma getrennt. Diese Untermenüs zeigen große Bilder der verlinkten Kollektionen bzw. Produkte über dem Titel, bei Spalten „Automatisch“ höchstens vier nebeneinander. Die übrigen folgen „Bilder an Links“."
+      "info": "Titel oder Handles der Hauptmenüpunkte, durch Komma getrennt. Diese Untermenüs zeigen große Bilder der verlinkten Kollektionen bzw. Produkte über dem Titel, bei Spalten „Automatisch“ höchstens vier nebeneinander. Die übrigen folgen „Bilder an Links“.",
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Darstellung der Untermenüs",
+        "op": "is_not",
+        "value": "Liste wie Auswahlfelder"
+       }
+      ]
      },
      {
       "type": "select",
@@ -1811,6 +1670,13 @@
       ],
       "visible_if": [
        {
+        "setting": "submenu_style",
+        "label": "Darstellung der Untermenüs",
+        "op": "is_not",
+        "value": "Liste wie Auswahlfelder"
+       },
+       "and",
+       {
         "setting": "link_images",
         "label": "Bilder an Links",
         "op": "is",
@@ -1825,6 +1691,13 @@
       ],
       "hidden_by_default": true,
       "hidden_by": [
+       {
+        "setting": "submenu_style",
+        "label": "Darstellung der Untermenüs",
+        "op": "is_not",
+        "value": "Liste wie Auswahlfelder"
+       },
+       "and",
        {
         "setting": "link_images",
         "label": "Bilder an Links",
@@ -1851,161 +1724,6 @@
      },
      {
       "type": "select",
-      "id": "feature_type",
-      "label": "Inhalt",
-      "default": "product",
-      "options": [
-       {
-        "value": "product",
-        "label": "Produkt"
-       },
-       {
-        "value": "collection",
-        "label": "Kollektion"
-       },
-       {
-        "value": "image",
-        "label": "Bild mit Link"
-       }
-      ]
-     },
-     {
-      "type": "product",
-      "id": "teaser_product",
-      "label": "Produkt",
-      "info": "Gilt bei Inhalt „Produkt“. Leer: keine Hervorhebung."
-     },
-     {
-      "type": "collection",
-      "id": "feature_collection",
-      "label": "Kollektion",
-      "info": "Gilt bei Inhalt „Kollektion“. Zeigt Kollektionsbild, Titel und Produktanzahl."
-     },
-     {
-      "type": "image_picker",
-      "id": "feature_image",
-      "label": "Bild",
-      "visible_if": [
-       {
-        "setting": "feature_type",
-        "label": "Inhalt",
-        "op": "is",
-        "value": "Bild mit Link"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "feature_type",
-        "label": "Inhalt",
-        "op": "is",
-        "value": "Bild mit Link"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "id": "feature_heading",
-      "label": "Titel",
-      "visible_if": [
-       {
-        "setting": "feature_type",
-        "label": "Inhalt",
-        "op": "is",
-        "value": "Bild mit Link"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "feature_type",
-        "label": "Inhalt",
-        "op": "is",
-        "value": "Bild mit Link"
-       }
-      ]
-     },
-     {
-      "type": "url",
-      "id": "feature_link",
-      "label": "Link",
-      "visible_if": [
-       {
-        "setting": "feature_type",
-        "label": "Inhalt",
-        "op": "is",
-        "value": "Bild mit Link"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "feature_type",
-        "label": "Inhalt",
-        "op": "is",
-        "value": "Bild mit Link"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "id": "teaser_label",
-      "label": "Dachzeile",
-      "info": "Kleine Zeile über der Hervorhebung, z. B. „Neu im Sortiment“. Beim Produkt ohne Eingabe: Hersteller.",
-      "visible_if": [
-       {
-        "setting": "teaser_product",
-        "label": "Produkt",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Kollektion",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Bild",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Titel",
-        "op": "filled"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "teaser_product",
-        "label": "Produkt",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Kollektion",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Bild",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Titel",
-        "op": "filled"
-       }
-      ]
-     },
-     {
-      "type": "select",
       "id": "feature_position",
       "label": "Position",
       "default": "end",
@@ -2021,110 +1739,10 @@
       ],
       "visible_if": [
        {
-        "setting": "teaser_product",
-        "label": "Produkt",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Kollektion",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Bild",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Titel",
-        "op": "filled"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "teaser_product",
-        "label": "Produkt",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Kollektion",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Bild",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Titel",
-        "op": "filled"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "id": "feature_items",
-      "label": "Nur bei diesen Menüpunkten",
-      "info": "Titel oder Handles der Hauptmenüpunkte, durch Komma getrennt. Leer: bei allen Untermenüs.",
-      "visible_if": [
-       {
-        "setting": "teaser_product",
-        "label": "Produkt",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Kollektion",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Bild",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Titel",
-        "op": "filled"
-       }
-      ],
-      "hidden_by_default": true,
-      "hidden_by": [
-       {
-        "setting": "teaser_product",
-        "label": "Produkt",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_collection",
-        "label": "Kollektion",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_image",
-        "label": "Bild",
-        "op": "filled"
-       },
-       "or",
-       {
-        "setting": "feature_heading",
-        "label": "Titel",
-        "op": "filled"
+        "setting": "submenu_style",
+        "label": "Darstellung der Untermenüs",
+        "op": "is_not",
+        "value": "Liste wie Auswahlfelder"
        }
       ]
      },
@@ -2281,83 +1899,6 @@
      },
      {
       "type": "header",
-      "content": "Darstellung (Desktop)"
-     },
-     {
-      "type": "select",
-      "id": "link_style",
-      "label": "Link-Stil",
-      "default": "underline",
-      "options": [
-       {
-        "value": "text",
-        "label": "Text (Akzentfarbe beim Überfahren)"
-       },
-       {
-        "value": "underline",
-        "label": "Unterstrichen beim Überfahren"
-       },
-       {
-        "value": "pill",
-        "label": "Fläche (wie Buttons)"
-       }
-      ]
-     },
-     {
-      "type": "select",
-      "id": "link_gap",
-      "label": "Abstand zwischen Menüpunkten",
-      "default": "medium",
-      "options": [
-       {
-        "value": "small",
-        "label": "Klein"
-       },
-       {
-        "value": "medium",
-        "label": "Mittel"
-       },
-       {
-        "value": "large",
-        "label": "Groß"
-       }
-      ]
-     },
-     {
-      "type": "select",
-      "id": "text_size",
-      "label": "Schriftgröße",
-      "default": "medium",
-      "options": [
-       {
-        "value": "small",
-        "label": "Klein"
-       },
-       {
-        "value": "medium",
-        "label": "Mittel"
-       },
-       {
-        "value": "large",
-        "label": "Groß"
-       }
-      ]
-     },
-     {
-      "type": "checkbox",
-      "id": "uppercase",
-      "label": "Großbuchstaben",
-      "default": false
-     },
-     {
-      "type": "checkbox",
-      "id": "show_chevrons",
-      "label": "Pfeile bei Untermenüs zeigen",
-      "info": "Ohne Pfeile öffnen sich Untermenüs weiterhin per Klick, Tastatur oder beim Überfahren.",
-      "default": true
-     },
-     {
-      "type": "header",
       "content": "Mobiles Menü"
      },
      {
@@ -2382,6 +1923,90 @@
        {
         "value": "none",
         "label": "Aus"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "mobile_style",
+      "label": "Mobiles Menü",
+      "info": "Liste: Punkte öffnen sich nacheinander. Regal: Punkte mit Unterpunkten werden Reiter, Unterpunkte werden Kacheln mit Bild, die Hervorhebung des Menüpunkts steht unter den Kacheln.",
+      "default": "list",
+      "options": [
+       {
+        "value": "list",
+        "label": "Liste"
+       },
+       {
+        "value": "shelf",
+        "label": "Regal"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "mobile_tab_image",
+      "label": "Reiter",
+      "info": "Bild: Jeder Reiter zeigt das Kollektionsbild seines Menüpunkts, sonst das der ersten Kollektion darunter.",
+      "default": "none",
+      "options": [
+       {
+        "value": "none",
+        "label": "Nur Text"
+       },
+       {
+        "value": "image",
+        "label": "Mit Bild"
+       }
+      ],
+      "visible_if": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobiles Menü",
+        "op": "is",
+        "value": "Regal"
+       }
+      ],
+      "hidden_by_default": true,
+      "hidden_by": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobiles Menü",
+        "op": "is",
+        "value": "Regal"
+       }
+      ]
+     },
+     {
+      "type": "select",
+      "id": "mobile_tile_image",
+      "label": "Bilder in den Kacheln",
+      "default": "thumb",
+      "options": [
+       {
+        "value": "thumb",
+        "label": "Klein oben"
+       },
+       {
+        "value": "cover",
+        "label": "Kachel füllen"
+       }
+      ],
+      "visible_if": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobiles Menü",
+        "op": "is",
+        "value": "Regal"
+       }
+      ],
+      "hidden_by_default": true,
+      "hidden_by": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobiles Menü",
+        "op": "is",
+        "value": "Regal"
        }
       ]
      },
@@ -2418,6 +2043,13 @@
       "max": 10,
       "step": 1,
       "visible_if": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobiles Menü",
+        "op": "is_not",
+        "value": "Regal"
+       },
+       "and",
        {
         "setting": "mobile_tiles_position",
         "label": "Position der Bilder",
@@ -2503,7 +2135,7 @@
       "type": "text",
       "id": "menu_item",
       "label": "Menu item",
-      "info": "Title or handle of a top-level menu item with a submenu, for example “Tea”."
+      "info": "Title or handle of a top-level menu item with a submenu, for example “Tea”. Empty: applies to all submenus without their own feature."
      },
      {
       "type": "select",
@@ -2623,7 +2255,7 @@
       "type": "text",
       "id": "menu_item",
       "label": "Menüpunkt",
-      "info": "Titel oder Handle eines Hauptmenüpunkts mit Untermenü, z. B. „Tee“."
+      "info": "Titel oder Handle eines Hauptmenüpunkts mit Untermenü, z. B. „Tee“. Leer: gilt für alle Untermenüs ohne eigene Hervorhebung."
      },
      {
       "type": "select",
@@ -2809,7 +2441,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "c3edfd6864de",
+   "source_sha1": "cd703a67c049",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",
@@ -3077,6 +2709,18 @@
         "label": "Style",
         "op": "is_not",
         "value": "Two buttons"
+       },
+       "and",
+       {
+        "setting": "show_country",
+        "label": "Show country/region",
+        "op": "on"
+       },
+       "or",
+       {
+        "setting": "show_language",
+        "label": "Show language",
+        "op": "on"
        }
       ]
      },
@@ -3468,6 +3112,18 @@
         "label": "Darstellung",
         "op": "is_not",
         "value": "Zwei Knöpfe"
+       },
+       "and",
+       {
+        "setting": "show_country",
+        "label": "Land/Region anzeigen",
+        "op": "on"
+       },
+       "or",
+       {
+        "setting": "show_language",
+        "label": "Sprache anzeigen",
+        "op": "on"
        }
       ]
      },

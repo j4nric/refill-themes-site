@@ -2,7 +2,7 @@
  "slug": "product-rating",
  "kind": "block",
  "source": "blocks/product-rating.liquid",
- "source_sha1": "9682a91c83b5",
+ "source_sha1": "dade477db02e",
  "accepts_blocks": false,
  "en": {
   "name": "Rating stars",

@@ -1,0 +1,99 @@
+{
+ "block": "subscription-steps",
+ "shop": "nordform",
+ "template": "product.subscription.json",
+ "section": "abo-steps",
+ "id": "abo-steps",
+ "de": {
+  "desktop": {
+   "file": "de/subscription-steps-desktop.webp",
+   "width": 1441,
+   "height": 573,
+   "bytes": 37178,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/subscription-steps-desktop-800.webp",
+   "width": 800,
+   "height": 318,
+   "bytes": 19594,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/subscription-steps.webp",
+   "width": 640,
+   "height": 254,
+   "bytes": 14316,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 10.7,
+    "box": [
+     0.7,
+     7.7,
+     98.6,
+     20.4
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "de/subscription-steps-mobile.webp",
+   "width": 732,
+   "height": 1744,
+   "bytes": 53944,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/subscription-steps-desktop.webp",
+   "width": 1441,
+   "height": 573,
+   "bytes": 36210,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/subscription-steps-desktop-800.webp",
+   "width": 800,
+   "height": 318,
+   "bytes": 19488,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/subscription-steps.webp",
+   "width": 640,
+   "height": 254,
+   "bytes": 14204,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 10.7,
+    "box": [
+     0.7,
+     7.6,
+     98.6,
+     20.4
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "en/subscription-steps-mobile.webp",
+   "width": 732,
+   "height": 1858,
+   "bytes": 52072,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

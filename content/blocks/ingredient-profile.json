@@ -2,7 +2,7 @@
  "slug": "ingredient-profile",
  "kind": "block",
  "source": "blocks/ingredient-profile.liquid",
- "source_sha1": "08c2c583d6a9",
+ "source_sha1": "ee160c49e33e",
  "accepts_blocks": false,
  "en": {
   "name": "Ingredient: profile",
@@ -40,21 +40,22 @@
    },
    {
     "type": "text",
-    "id": "field_1_label",
-    "label": "Detail 1: label",
-    "info": "Empty: default label for form, source and vegan, otherwise the key."
-   },
-   {
-    "type": "text",
     "id": "field_1_key",
     "label": "Detail 1: field key",
     "default": "form"
    },
    {
     "type": "text",
-    "id": "field_2_label",
-    "label": "Detail 2: label",
-    "info": "Empty: default label for form, source and vegan, otherwise the key."
+    "id": "field_1_label",
+    "label": "Detail 1: label",
+    "info": "Empty: default label for form, source and vegan, otherwise the key.",
+    "visible_if": [
+     {
+      "setting": "field_1_key",
+      "label": "Detail 1: field key",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "text",
@@ -64,15 +65,35 @@
    },
    {
     "type": "text",
-    "id": "field_3_label",
-    "label": "Detail 3: label",
-    "info": "Empty: default label for form, source and vegan, otherwise the key."
+    "id": "field_2_label",
+    "label": "Detail 2: label",
+    "info": "Empty: default label for form, source and vegan, otherwise the key.",
+    "visible_if": [
+     {
+      "setting": "field_2_key",
+      "label": "Detail 2: field key",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "text",
     "id": "field_3_key",
     "label": "Detail 3: field key",
     "default": "vegan"
+   },
+   {
+    "type": "text",
+    "id": "field_3_label",
+    "label": "Detail 3: label",
+    "info": "Empty: default label for form, source and vegan, otherwise the key.",
+    "visible_if": [
+     {
+      "setting": "field_3_key",
+      "label": "Detail 3: field key",
+      "op": "filled"
+     }
+    ]
    }
   ]
  },
@@ -112,21 +133,22 @@
    },
    {
     "type": "text",
-    "id": "field_1_label",
-    "label": "Angabe 1: Beschriftung",
-    "info": "Leer: Standardbeschriftung bei form, source und vegan, sonst der Schlüssel."
-   },
-   {
-    "type": "text",
     "id": "field_1_key",
     "label": "Angabe 1: Feldschlüssel",
     "default": "form"
    },
    {
     "type": "text",
-    "id": "field_2_label",
-    "label": "Angabe 2: Beschriftung",
-    "info": "Leer: Standardbeschriftung bei form, source und vegan, sonst der Schlüssel."
+    "id": "field_1_label",
+    "label": "Angabe 1: Beschriftung",
+    "info": "Leer: Standardbeschriftung bei form, source und vegan, sonst der Schlüssel.",
+    "visible_if": [
+     {
+      "setting": "field_1_key",
+      "label": "Angabe 1: Feldschlüssel",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "text",
@@ -136,15 +158,35 @@
    },
    {
     "type": "text",
-    "id": "field_3_label",
-    "label": "Angabe 3: Beschriftung",
-    "info": "Leer: Standardbeschriftung bei form, source und vegan, sonst der Schlüssel."
+    "id": "field_2_label",
+    "label": "Angabe 2: Beschriftung",
+    "info": "Leer: Standardbeschriftung bei form, source und vegan, sonst der Schlüssel.",
+    "visible_if": [
+     {
+      "setting": "field_2_key",
+      "label": "Angabe 2: Feldschlüssel",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "text",
     "id": "field_3_key",
     "label": "Angabe 3: Feldschlüssel",
     "default": "vegan"
+   },
+   {
+    "type": "text",
+    "id": "field_3_label",
+    "label": "Angabe 3: Beschriftung",
+    "info": "Leer: Standardbeschriftung bei form, source und vegan, sonst der Schlüssel.",
+    "visible_if": [
+     {
+      "setting": "field_3_key",
+      "label": "Angabe 3: Feldschlüssel",
+      "op": "filled"
+     }
+    ]
    }
   ]
  }

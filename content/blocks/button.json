@@ -2,7 +2,7 @@
  "slug": "button",
  "kind": "block",
  "source": "blocks/button.liquid",
- "source_sha1": "b3efd8f7f663",
+ "source_sha1": "476b28ca62ed",
  "accepts_blocks": false,
  "en": {
   "name": "Button",
@@ -84,6 +84,66 @@
       "label": "Style",
       "op": "is_not",
       "value": "Text link"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "width",
+    "label": "Width",
+    "default": "auto",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Fit to text"
+     },
+     {
+      "value": "full",
+      "label": "Full width"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "label",
+      "label": "Label",
+      "op": "filled"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Text link"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Product"
+   },
+   {
+    "type": "product",
+    "id": "product",
+    "label": "Product",
+    "info": "Without a link of its own, the button leads to this product."
+   },
+   {
+    "type": "select",
+    "id": "product_price",
+    "label": "Price after the label",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "None"
+     },
+     {
+      "value": "price",
+      "label": "Price"
+     },
+     {
+      "value": "subscription",
+      "label": "Subscription price with delivery interval"
      }
     ]
    }
@@ -169,6 +229,66 @@
       "label": "Stil",
       "op": "is_not",
       "value": "Textlink"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "width",
+    "label": "Breite",
+    "default": "auto",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Nach Text"
+     },
+     {
+      "value": "full",
+      "label": "Volle Breite"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "label",
+      "label": "Beschriftung",
+      "op": "filled"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Stil",
+      "op": "is_not",
+      "value": "Textlink"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Produkt"
+   },
+   {
+    "type": "product",
+    "id": "product",
+    "label": "Produkt",
+    "info": "Ohne eigenen Link führt der Button zu diesem Produkt."
+   },
+   {
+    "type": "select",
+    "id": "product_price",
+    "label": "Preis hinter der Beschriftung",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "Keiner"
+     },
+     {
+      "value": "price",
+      "label": "Preis"
+     },
+     {
+      "value": "subscription",
+      "label": "Abo-Preis mit Lieferintervall"
      }
     ]
    }

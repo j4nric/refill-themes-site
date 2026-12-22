@@ -2,7 +2,7 @@
  "slug": "custom-code",
  "kind": "section",
  "source": "sections/custom-code.liquid",
- "source_sha1": "0891ee0f028a",
+ "source_sha1": "b76ade97d782",
  "accepts_blocks": false,
  "en": {
   "name": "Custom Liquid",

@@ -2,7 +2,7 @@
  "slug": "accordion",
  "kind": "block",
  "source": "blocks/accordion.liquid",
- "source_sha1": "efec75589926",
+ "source_sha1": "270543dc1569",
  "accepts_blocks": true,
  "en": {
   "name": "Collapsible content",

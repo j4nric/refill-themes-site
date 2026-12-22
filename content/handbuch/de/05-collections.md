@@ -10,7 +10,7 @@ Produktkarten erscheinen überall, wo Produkte in einem Raster stehen: Kollektio
 
 Den Preis pro Tag zeigt die Karte auch bei mehreren Packungsgrößen: Er gilt für die günstigste Variante (deren Preis steht als „ab …“ im Fuß), mit deren Portionen; sind die Portionen nur am Produkt hinterlegt, nur dann, wenn die günstigste Variante die erste ist (so legt der Import die Portionen am Produkt an).
 
-**Reichweiten-Strich:** Unter dem Titel zeigt jede Karte, wie lange eine Packung reicht („Reicht · 30 Tage“), dazu einen kurzen Balken (voll ab 100 Tagen). Die Zahl kommt aus den Portionen der Variante bzw. des Produkts (Theme-Einstellungen › Produktdaten). Abschalten je Raster mit **„Reichweiten-Strich zeigen“** (Produkte aus Kollektion, Kollektion, Suche, Empfehlungen, Zuletzt angesehen). Die frühere Kennzahlen-Zeile („Kennzahlen anzeigen“) ist in den mitgelieferten Vorlagen aus, bleibt aber einschaltbar. Mit **„Reichweite zählen in: Portionen“** (Theme-Einstellungen › Produktdaten) zeigt der Strich die Portionen je Packung, z. B. „Ergibt · 50 Tassen“, voll ab 100 Portionen (bei einer Portion am Tag dieselbe Füllung wie in Tagen), siehe [Produktdaten](09-product-data.md#reichweite-in-portionen-statt-tagen).
+**Reichweiten-Strich:** Unter dem Titel zeigt jede Karte, wie lange eine Packung reicht („Reicht · 30 Tage“), dazu einen kurzen Balken (voll ab 100 Tagen). Die Zahl kommt aus den Portionen der Variante bzw. des Produkts (Theme-Einstellungen › Produktdaten). Je Liste blendet ihn nur **„Karten-Detail“** → „Minimal“ aus (siehe unten). Die Kennzahlen-Zeile mit Portion und Portionen ist Standard aus und lässt sich in den Theme-Einstellungen einschalten (siehe unten). Mit **„Reichweite zählen in: Portionen“** (Theme-Einstellungen › Produktdaten) zeigt der Strich die Portionen je Packung, z. B. „Ergibt · 50 Tassen“, voll ab 100 Portionen (bei einer Portion am Tag dieselbe Füllung wie in Tagen), siehe [Produktdaten](09-product-data.md#reichweite-in-portionen-statt-tagen).
 
 
 | Einstellung | Wirkung | Standard |
@@ -22,17 +22,27 @@ Den Preis pro Tag zeigt die Karte auch bei mehreren Packungsgrößen: Er gilt f�
 | „Titel beim Überfahren unterstreichen“ | Unterstreicht den Produkttitel, sobald die Maus über der Karte steht. | an |
 | „Titelfarbe beim Überfahren“ | „Akzent“, „Text“ (keine Farbänderung) oder „Sekundärtext“ aus dem Farbschema der Karte, oder eine Markenfarbe. | Akzent |
 | **Kaufen auf Produktkarten** | | |
-| „Schnellkauf auf Produktkarten“ | Knopf „In den Warenkorb“ auf der Karte. | an |
 | „Varianten auf der Karte wählen“ | Geschmack, Farbe oder Packungsgröße direkt auf der Karte wählen. Aus: kompakte Karten, „In den Warenkorb“ öffnet eine Auswahl im Dialog (siehe [Kompakte Karten](#kompakte-karten-ohne-variantenwahl)). | an |
 | „Schnellkauf auf Produktkarten“ | Knopf „In den Warenkorb“ bzw. „Optionen wählen“ auf der Karte; ausverkaufte Produkte zeigen an derselben Stelle einen grauen, gesperrten Knopf „Ausverkauft“. | an |
-| „Varianten auf der Karte wählen“ | Geschmack, Farbe oder Packungsgröße direkt auf der Karte wählen. | an |
 | „Bevorzugte Option für Karten“, „Optionen für Packungsgrößen“ | Reihenfolge und Darstellung der Optionszeilen, siehe unten. | – |
 
 Darunter folgen eigene Badges und Badge-Farben (siehe [Badges](#badges)).
 
-Welche Kennzahlen eine Karte zeigt (Portion, Preis pro Tag), stellen Sie im jeweiligen Block ein (z. B. „Kollektion: Produktliste“ → **„Kennzahlen anzeigen (Portion, Portionen)“** und **„Preis pro Tag bzw. Portion anzeigen“**). Beide Schalter erscheinen erst, wenn unter Theme-Einstellungen → „Produktdaten“ die Metafelder für Menge je Portion bzw. Portionen pro Packung eingetragen sind.
+**Kennzahlen und Preis pro Tag:** Die Zeile mit Portion und Portionen schalten Sie für alle Listen gemeinsam ein: Theme-Einstellungen → „Produktdaten“ → **„Kennzahlen anzeigen (Portion, Portionen)“** (Standard aus; erscheint erst, wenn dort ein Metafeld für Menge je Portion oder Portionen pro Packung eingetragen ist). Sie gilt für die Kollektionsseite, „Produkte aus Kollektion“ und die Suche. **„Preis pro Tag bzw. Portion anzeigen“** gibt es in den Theme-Einstellungen und zusätzlich als Schalter in „Kollektion: Produktliste“ und „Produkte aus Kollektion“; der Schalter im Block erscheint nur, wenn die Theme-Einstellung an und das Metafeld für Portionen eingetragen ist.
 
-Ebenso lassen sich je Block einzelne Teile der Karte abschalten: **„Profil-Skalen zeigen (z. B. Duft, Textur)“**, **„Grundpreis zeigen“**, **„Häkchen ‚Vergleichen‘ zeigen“** und **„Variantenwahl auf der Karte“** (Standard: an, siehe [Kompakte Karten](#kompakte-karten-ohne-variantenwahl)). Die Schalter gibt es in „Produkte aus Kollektion“, „Kollektion: Produktliste“, „Suche: Ergebnisse“ (auch für die Vorschläge bei leerer Suche), „Inhaltsstoff: Produkte“, „Zuletzt angesehen“, „Produktfinder“ (Ergebnisse auf der Seite) und im Abschnitt „Produktempfehlungen“. Profil-Skalen und „Vergleichen“ erscheinen nur, wenn sie unter Theme-Einstellungen → „Produktdaten“ → „Produktkarten“ eingeschaltet sind; der Block kann sie dann für sich ausblenden. Den Grundpreis (z. B. „16,86 €/100 g“) verlangt die Preisangabenverordnung bei Waren nach Gewicht, Volumen oder Länge in der Regel überall, wo ein Preis steht – schalten Sie ihn nur ab, wo er nicht nötig ist.
+**Bildformat:** Theme-Einstellungen → „Produktdaten“ → „Produktkarten“ → **„Bildformat“** (20 : 21 als Standard, 1 : 1, 4 : 5, 9 : 16) und **„Bildanpassung“** („Ganzes Bild zeigen“ oder „Feld füllen (zuschneiden)“) gelten für alle Listen ohne eigenes Feld: Suche, Empfehlungen, „Zuletzt angesehen“, „Inhaltsstoff: Produkte“ und Produktfinder. „Kollektion: Produktliste“ und „Produkte aus Kollektion“ haben eigene Felder; sie haben Vorrang.
+
+**Karten-Detail:** Wie viel eine Karte zeigt, legen Sie je Liste mit **„Karten-Detail“** fest:
+
+| Wert | Die Karte zeigt |
+|---|---|
+| „Wie Theme-Einstellungen“ (Standard) | alles, was unter Theme-Einstellungen → „Produktdaten“ eingeschaltet ist |
+| „Kompakt (ohne Profil-Skalen und ‚Vergleichen‘)“ | wie oben, ohne Profil-Skalen und ohne das Häkchen „Vergleichen“ |
+| „Minimal (nur Bild, Titel, Preis)“ | zusätzlich ohne Reichweiten-Strich, Preis pro Tag, Kennzahlen und Variantenwahl |
+
+Der Grundpreis (z. B. „16,86 €/100 g“) bleibt in jeder Stufe sichtbar: Die Preisangabenverordnung verlangt ihn bei Waren nach Gewicht, Volumen oder Länge in der Regel überall, wo ein Preis steht. Das Feld gibt es in „Produkte aus Kollektion“, „Kollektion: Produktliste“, „Suche: Ergebnisse“ (auch für die Vorschläge bei leerer Suche), „Inhaltsstoff: Produkte“, „Zuletzt angesehen“, „Produktfinder“ (Ergebnisse auf der Seite) und im Abschnitt „Produktempfehlungen“. Eigener Schalter daneben bleibt **„Variantenwahl auf der Karte“** (Standard: an, siehe [Kompakte Karten](#kompakte-karten-ohne-variantenwahl)); er erscheint nicht bei „Minimal“.
+
+**Wischreihe am Handy:** „Produkte aus Kollektion“, „Zuletzt angesehen“ und „Produktempfehlungen“ haben **„Darstellung am Handy“**: „Raster“ (Standard) oder „Wischreihe“. Unter 750 px Fensterbreite stehen die Karten dann in einer Zeile zum seitlichen Wischen, die nächste Karte ist angeschnitten; ab 750 px bleibt das Raster. Das spart Höhe auf Startseiten mit mehreren Produktreihen. Die Karten sind in der Wischreihe breiter als im zweispaltigen Raster; „Spalten auf kleinen Bildschirmen“ ist bei „Wischreihe“ ausgeblendet.
 
 Lange Produkttitel stehen auf Karten in höchstens zwei Zeilen. Überschriften und Titel trennen Wörter nur, wenn ein Wort allein nicht in die Zeile passt.
 
@@ -73,7 +83,7 @@ Ohne JavaScript entfallen die Zeilen auf der Karte, und der Knopf führt auf die
 
 ### Kompakte Karten ohne Variantenwahl
 
-Wo die Optionszeilen zu viel Platz brauchen – etwa in einer schmalen Reihe auf der Startseite oder bei den Empfehlungen –, schalten Sie im Block **„Variantenwahl auf der Karte“** aus (Standard: an). Den Schalter gibt es in denselben Blöcken wie „Grundpreis zeigen“: „Produkte aus Kollektion“ (auch in Tabs), „Kollektion: Produktliste“, „Suche: Ergebnisse“, „Inhaltsstoff: Produkte“, „Zuletzt angesehen“, „Produktfinder“ (Ergebnisse auf der Seite) und im Abschnitt „Produktempfehlungen“. Er erscheint nur, wenn „Varianten auf der Karte wählen“ in den Theme-Einstellungen an ist; ist es dort aus, verhalten sich alle Karten so wie hier beschrieben.
+Wo die Optionszeilen zu viel Platz brauchen – etwa in einer schmalen Reihe auf der Startseite oder bei den Empfehlungen –, schalten Sie im Block **„Variantenwahl auf der Karte“** aus (Standard: an). Den Schalter gibt es in denselben Blöcken wie „Karten-Detail“: „Produkte aus Kollektion“ (auch in Tabs), „Kollektion: Produktliste“, „Suche: Ergebnisse“, „Inhaltsstoff: Produkte“, „Zuletzt angesehen“, „Produktfinder“ (Ergebnisse auf der Seite) und im Abschnitt „Produktempfehlungen“. Er erscheint nur, wenn „Varianten auf der Karte wählen“ in den Theme-Einstellungen an ist und „Karten-Detail“ nicht auf „Minimal“ steht; ist es dort aus, verhalten sich alle Karten so wie hier beschrieben.
 
 - Die Karte zeigt keine Optionszeilen und ist dadurch kürzer. Farbfelder (falls „Farbfelder anzeigen“ an ist) bleiben als kleine Vorschau.
 - **„In den Warenkorb“** öffnet bei Produkten mit mehreren Varianten die **Schnellansicht** als Dialog: Bild, Preis, dieselben Optionszeilen, Abo-Auswahl und Menge, in der Reihenfolge der Produktseite (ohne Datentafel). Am Handy schiebt sie sich als Blatt über die volle Breite von unten ins Bild, am Desktop steht sie mittig mit Galerie links und Kaufbereich rechts. Der Fokus springt in den Dialog auf die erste Optionszeile; Escape, das × oder ein Klick daneben schließen ihn, danach steht der Fokus wieder auf dem Knopf der Karte. Nach dem Hinzufügen schließt sich der Dialog und der Warenkorb öffnet sich.
@@ -98,9 +108,9 @@ Eigene Farben für bestimmte Badges: **Theme-Einstellungen → „Produktdaten�
 
 ## Kollektionsseite
 
-Die Vorlage `collection` enthält Brotkrumen, **„Kollektion: Kopfbereich“** (Titel, Beschreibung, Kollektionsbild – **„Kollektionsbild anzeigen“**, in der mitgelieferten Vorlage aus, im Block Standard an), **„Unterkollektionen“** und **„Kollektion: Produktliste“**.
+Die Vorlage `collection` enthält Brotkrumen, **„Kollektion: Kopfbereich“** (Titel, Beschreibung, Kollektionsbild – **„Bild“** steht in der mitgelieferten Vorlage auf „Kein Bild“, im Block ist „Kollektionsbild (sonst eigenes Bild)“ Standard), **„Unterkollektionen“** und **„Kollektion: Produktliste“**. Am Abschnitt „Kollektion“ selbst stellt **„Breite“** das Raster von „Seitenbreite“ (Standard) auf „Volle Breite“: Auf großen Bildschirmen nutzt es dann die ganze Fensterbreite, der Seitenrand bleibt.
 
-Im Stil „Etikett“ steht der Titel groß in der Überschriften-Schrift (am Desktop höchstens zwei Zeilen, längere Namen enden mit „…“; Screenreader lesen den ganzen Namen), die Anzahl („58 Produkte“) als kleines Etikett in der Leitfarbe daneben und die Beschreibung etwas größer darunter. Die mitgelieferte Vorlage zeigt die Anzahl und kein Bild; mit Bild steht es rechts neben dem Text. Ohne Bild im Kopf lädt die erste Kartenreihe sofort (**„Erste Reihe laden“** → „Sofort“ in der Produktliste).
+Im Stil „Etikett“ steht der Titel groß in der Überschriften-Schrift (am Desktop höchstens zwei Zeilen, längere Namen enden mit „…“; Screenreader lesen den ganzen Namen), die Anzahl („58 Produkte“) als kleines Etikett in der Leitfarbe daneben und die Beschreibung etwas größer darunter. Die mitgelieferte Vorlage zeigt die Anzahl und kein Bild; mit Bild steht es rechts neben dem Text. Ohne Bild im Kopf lädt die erste Kartenreihe sofort (**„Bilder der ersten Reihe“** → „Sofort“ in der Produktliste).
 
 ### Kopfbereich gestalten
 
@@ -109,7 +119,7 @@ Block **„Kollektion: Kopfbereich“** (Standard wie bisher: Text links, Bild r
 | Einstellung | Wirkung |
 |---|---|
 | „Anzahl der Produkte anzeigen“ | Kleines Etikett „12 Produkte“ neben dem Titel (bei mittiger oder rechter Ausrichtung darunter; Standard aus, in der mitgelieferten Vorlage an). |
-| „Bildquelle“ | „Kollektionsbild (sonst eigenes Bild)“ oder „Immer eigenes Bild“; **„Eigenes Bild“** springt bei Kollektionen ohne Bild ein. |
+| „Bild“ | „Kein Bild“, „Kollektionsbild (sonst eigenes Bild)“ (Standard) oder „Immer eigenes Bild“; **„Eigenes Bild“** springt bei Kollektionen ohne Bild ein. „Eigenes Bild“, „Bildposition“ und „Deckkraft der Überlagerung“ erscheinen nur mit Bild. |
 | „Bildposition“ | Rechts oder links neben dem Text, über dem Text oder **„Als Hintergrund hinter dem Text“**. |
 | „Deckkraft der Überlagerung“ | Nur beim Hintergrund: Fläche in der Hintergrundfarbe des Farbschemas zwischen Bild und Text, 65–95 % (Standard 75 %). Ab 65 % bleibt der Text auch auf sehr hellen oder dunklen Bildern lesbar. |
 | „Textausrichtung“ | Links, mittig oder rechts. |
@@ -122,7 +132,7 @@ Block **„Kollektion: Produktliste“**:
 
 | Gruppe | Einstellungen |
 |---|---|
-| „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5, Standard 4), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (20 : 21 = 1 : 1,05 als Standard, 1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), Kennzahlen und Preis pro Tag |
+| „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5, Standard 4), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (20 : 21 = 1 : 1,05 als Standard, 1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), „Karten-Detail“, „Preis pro Tag bzw. Portion anzeigen“, „Variantenwahl auf der Karte“ |
 | „Filter & Sortierung“ | „Filter anzeigen“, „Sortierung anzeigen“, „Standard-Sortierung“ |
 | „Seitennavigation“ | „Produkte pro Seite“, „Seitennavigation“ |
 
@@ -193,17 +203,17 @@ Die Chips stehen in einer Zeile, die sich bei vielen Einträgen waagerecht wisch
 
 ## Kollektionsliste
 
-Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Höchstanzahl“** je Seite). **„Bild-Seitenverhältnis“** (1 : 1, 4 : 5, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Lange Namen brechen in der Kachel um. Die Kacheln haben wie die Produktkarten einen 1-px-Rand (Stil-Schalter „Karten“ → „Kachel“: ohne Rand).
+Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Höchstanzahl“** je Seite). **„Spalten auf kleinen Bildschirmen“**: 2 (Standard) oder 1 für große Kacheln untereinander am Handy. **„Bild-Seitenverhältnis“** (1 : 1, 4 : 5, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Lange Namen brechen in der Kachel um. Die Kacheln haben wie die Produktkarten einen 1-px-Rand (Stil-Schalter „Karten“ → „Kachel“: ohne Rand).
 
 ## Suchseite
 
-Die Vorlage „Suche“ enthält **„Suche: Kopfbereich“** und **„Suche: Ergebnisse“** mit Filtern, Spalten, Kennzahlen und derselben **„Seitennavigation“** wie die Kollektion (Seitenzahlen, „Mehr laden“, „Automatisch beim Scrollen“). Unter **„Keine Treffer“** → **„Vorschläge, wenn leer“** wählen Sie eine Kollektion, aus der bei leerer Suche bis zu vier Produkte erscheinen. Die Schnellsuche in der Kopfzeile beschreibt [Kopfzeile und Navigation](04-header.md#suche).
+Die Vorlage „Suche“ enthält **„Suche: Kopfbereich“** und **„Suche: Ergebnisse“** mit Filtern, Spalten, „Karten-Detail“ und derselben **„Seitennavigation“** wie die Kollektion (Seitenzahlen, „Mehr laden“, „Automatisch beim Scrollen“). Bildformat und Kennzahlen der Karten kommen aus den Theme-Einstellungen (siehe [Produktkarten](#produktkarten)). Am Abschnitt „Suche“ stellt **„Breite“** das Raster auf „Volle Breite“, wie bei der Kollektion. Unter **„Keine Treffer“** → **„Vorschläge, wenn leer“** wählen Sie eine Kollektion, aus der bei leerer Suche bis zu vier Produkte erscheinen. Die Schnellsuche in der Kopfzeile beschreibt [Kopfzeile und Navigation](04-header.md#suche).
 
 ## Produktvergleich
 
 Kundinnen und Kunden stellen zwei bis vier Produkte nebeneinander: Preis, Grundpreis, Preis pro Tag oder Portion, Reichweite, Werte aus der Datentafel, beliebige Metafelder, Profil, Bewertung, Verfügbarkeit, Abo und „In den Warenkorb“.
 
-1. **Häkchen „Vergleichen“ einschalten:** Theme-Einstellungen → **„Produktdaten“** → **„Häkchen ‚Vergleichen‘ auf Produktkarten“** (in den Stilvarianten Mortar und Pumice an, in Refill und ohne Stilvariante aus; die Refill-Vorlage hat das Häkchen auf der Produktseite). Auf der Produktseite fügen Sie den Block **Häkchen „Vergleichen“** hinzu, z. B. unter den Kauf-Buttons. In einzelnen Blöcken mit Produktkarten schalten Sie das Häkchen mit **„Häkchen ‚Vergleichen‘ zeigen“** ab (siehe [Produktkarten](#produktkarten)).
+1. **Häkchen „Vergleichen“ einschalten:** Theme-Einstellungen → **„Produktdaten“** → **„Häkchen ‚Vergleichen‘ auf Produktkarten“** (in den Stilvarianten Mortar und Pumice an, in Refill und ohne Stilvariante aus; die Refill-Vorlage hat das Häkchen auf der Produktseite). Auf der Produktseite fügen Sie den Block **Häkchen „Vergleichen“** hinzu, z. B. unter den Kauf-Buttons. In einzelnen Blöcken mit Produktkarten blenden Sie das Häkchen mit **„Karten-Detail“** → „Kompakt“ aus (siehe [Produktkarten](#produktkarten)).
 2. **Vergleichsansicht gestalten:** Theme-Editor → Vorlagen → Suche → **compare**. Der Block **„Produktvergleich“** enthält die Zeilen als Blöcke (**„Vergleichszeile“**): Inhalt wählen, Bezeichnung optional. „Preis pro Tag oder Portion“ nutzt die Portionen-Metafelder aus Theme-Einstellungen → „Produktdaten“ (nur bei Produkten mit einem Preis).
 3. **Seite „Vergleich“ (optional):** Legen Sie eine Seite mit der Vorlage **compare** an. Sie zeigt die aktuelle Auswahl mit dem Knopf „Vergleichen“ und Ihre **„Vorgeschlagenen Vergleiche“**: eine Zeile je Vergleich im Format „Titel | handle-a, handle-b, handle-c“ (2–4 Produkt-Handles). Die Vorschläge sind Links und funktionieren ohne JavaScript. Die Seite eignet sich fürs Menü.
 

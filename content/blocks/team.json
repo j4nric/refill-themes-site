@@ -1,0 +1,155 @@
+{
+ "slug": "team",
+ "kind": "block",
+ "source": "blocks/team.liquid",
+ "source_sha1": "ceb01a2b3525",
+ "accepts_blocks": true,
+ "en": {
+  "name": "Team and experts",
+  "category": "Text",
+  "settings": [
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Eyebrow text",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Heading",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
+    "default": "The people behind it"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Size",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Small"
+     },
+     {
+      "value": "2xl",
+      "label": "Medium"
+     },
+     {
+      "value": "3xl",
+      "label": "Large"
+     },
+     {
+      "value": "4xl",
+      "label": "Extra large"
+     },
+     {
+      "value": "5xl",
+      "label": "Huge"
+     },
+     {
+      "value": "6xl",
+      "label": "Display"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "image_ratio",
+    "label": "Portrait format",
+    "default": "4 / 5",
+    "options": [
+     {
+      "value": "1 / 1",
+      "label": "Square (1:1)"
+     },
+     {
+      "value": "4 / 5",
+      "label": "Portrait (4:5)"
+     }
+    ]
+   }
+  ]
+ },
+ "de": {
+  "name": "Team und Fachleute",
+  "category": "Text",
+  "settings": [
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Dachzeile",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Überschrift",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
+    "default": "Die Menschen dahinter"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Größe",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Klein"
+     },
+     {
+      "value": "2xl",
+      "label": "Mittel"
+     },
+     {
+      "value": "3xl",
+      "label": "Groß"
+     },
+     {
+      "value": "4xl",
+      "label": "Sehr groß"
+     },
+     {
+      "value": "5xl",
+      "label": "Riesig"
+     },
+     {
+      "value": "6xl",
+      "label": "Aufmacher"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "image_ratio",
+    "label": "Format der Porträts",
+    "default": "4 / 5",
+    "options": [
+     {
+      "value": "1 / 1",
+      "label": "Quadrat (1:1)"
+     },
+     {
+      "value": "4 / 5",
+      "label": "Hochformat (4:5)"
+     }
+    ]
+   }
+  ]
+ }
+}

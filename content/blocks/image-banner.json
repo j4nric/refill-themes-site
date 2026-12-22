@@ -2,7 +2,7 @@
  "slug": "image-banner",
  "kind": "block",
  "source": "blocks/image-banner.liquid",
- "source_sha1": "3ba5bad232d4",
+ "source_sha1": "d7a900ed383c",
  "accepts_blocks": true,
  "en": {
   "name": "Image with text",
@@ -14,6 +14,45 @@
     "label": "Image"
    },
    {
+    "type": "image_picker",
+    "id": "image_mobile",
+    "label": "Image on mobile",
+    "info": "For screens narrower than 750 px, e.g. in portrait. Empty: the image above. With aspect ratio “Original”, phones use the shape of this image.",
+    "visible_if": [
+     {
+      "setting": "image",
+      "label": "Image",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video instead of image",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "image",
+      "label": "Image",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video instead of image",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "video",
+    "id": "video",
+    "label": "Video instead of image",
+    "info": "Plays muted on a loop once visible, with a pause button. The image above becomes the still image (before the start and with “Reduce motion”); empty: the video’s preview image. Recommended: under 30 seconds and 10 MB – some browsers load the whole file. With data saver on, only the still image is shown."
+   },
+   {
     "type": "text",
     "id": "alt",
     "label": "Alternative text",
@@ -23,6 +62,12 @@
       "setting": "image",
       "label": "Image",
       "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video instead of image",
+      "op": "filled"
      }
     ],
     "hidden_by_default": true,
@@ -30,6 +75,12 @@
      {
       "setting": "image",
       "label": "Image",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video instead of image",
       "op": "filled"
      }
     ]
@@ -67,12 +118,6 @@
       "op": "filled"
      }
     ]
-   },
-   {
-    "type": "video",
-    "id": "video",
-    "label": "Video instead of image",
-    "info": "Plays muted on a loop once visible, with a pause button. The image above becomes the still image (before the start and with “Reduce motion”); empty: the video’s preview image. Recommended: under 30 seconds and 10 MB – some browsers load the whole file. With data saver on, only the still image is shown."
    },
    {
     "type": "header",
@@ -362,6 +407,45 @@
     "label": "Bild"
    },
    {
+    "type": "image_picker",
+    "id": "image_mobile",
+    "label": "Bild am Handy",
+    "info": "Für Bildschirme unter 750 px Breite, z. B. im Hochformat. Leer: das Bild oben. Mit Seitenverhältnis „Original“ gilt am Handy das Format dieses Bilds.",
+    "visible_if": [
+     {
+      "setting": "image",
+      "label": "Bild",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video statt Bild",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "image",
+      "label": "Bild",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video statt Bild",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "video",
+    "id": "video",
+    "label": "Video statt Bild",
+    "info": "Läuft stumm in Schleife, sobald es sichtbar ist, mit Knopf zum Anhalten. Das Bild oben ist dann das Standbild (vor dem Start und bei „Bewegung reduzieren“); leer: Vorschaubild des Videos. Empfohlen: unter 30 Sekunden und 10 MB – manche Browser laden die ganze Datei. Im Datensparmodus steht nur das Standbild."
+   },
+   {
     "type": "text",
     "id": "alt",
     "label": "Alternativtext",
@@ -371,6 +455,12 @@
       "setting": "image",
       "label": "Bild",
       "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video statt Bild",
+      "op": "filled"
      }
     ],
     "hidden_by_default": true,
@@ -378,6 +468,12 @@
      {
       "setting": "image",
       "label": "Bild",
+      "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video statt Bild",
       "op": "filled"
      }
     ]
@@ -415,12 +511,6 @@
       "op": "filled"
      }
     ]
-   },
-   {
-    "type": "video",
-    "id": "video",
-    "label": "Video statt Bild",
-    "info": "Läuft stumm in Schleife, sobald es sichtbar ist, mit Knopf zum Anhalten. Das Bild oben ist dann das Standbild (vor dem Start und bei „Bewegung reduzieren“); leer: Vorschaubild des Videos. Empfohlen: unter 30 Sekunden und 10 MB – manche Browser laden die ganze Datei. Im Datensparmodus steht nur das Standbild."
    },
    {
     "type": "header",

@@ -44,17 +44,16 @@ The choice is stored in the visitor’s browser and applies from the first paint
 
 ## Creating an accessibility statement
 
-The theme includes the **`accessibility`** page template with a statement containing placeholders. Its text is written in German for the German Accessibility Strengthening Act (BFSG); for other markets, replace it with a statement in your language that follows your national rules.
+The theme includes the **`accessibility`** page template with a statement containing placeholders. It is deliberately neutral and names no law.
 
 1. Admin → **Online Store → Pages → Add page**.
 2. Title “Accessibility”. The page handle (search engine listing → URL) should be `accessibility` or `barrierefreiheit`.
 3. On the right under **“Theme template”**, choose **`accessibility`** and save.
 4. Theme editor → open the “Accessibility” page at the top.
-5. Replace all placeholders in square brackets: date, testing status, known limitations, contact method, response time.
-6. Delete the gray “note for merchants” at the end.
-7. Link the page in your footer menu.
+5. Replace all placeholders in square brackets: status and standard, date of the review, what you checked, known limitations, how to contact you and how soon you reply. Translate the texts if your store uses another language.
+6. Link the page in your footer menu.
 
-The template contains the sections “How accessible is this store?”, “What we do”, “Known limitations” and “Found a barrier?” (in German). It names the German market surveillance authority for the accessibility of products and services (MLBF) as the enforcement body. For stores outside Germany, enter the competent national authority.
+The template contains the sections “How accessible is this store?”, “What we do”, “Known limitations” and “Found a barrier?”. Many countries require the statement to name the responsible authority; add it for your country. In Germany this is the market surveillance authority of the federal states for the accessibility of products and services (MLBF).
 
 Under “Known limitations”, list honestly what is not yet accessible, such as content from third-party apps or videos without captions.
 

@@ -2,7 +2,7 @@
  "slug": "search",
  "kind": "section",
  "source": "sections/search.liquid",
- "source_sha1": "29b68a42ad53",
+ "source_sha1": "f62ab28c3d1e",
  "accepts_blocks": true,
  "en": {
   "name": "Search",
@@ -31,6 +31,22 @@
      {
       "value": "large",
       "label": "Large"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "width",
+    "label": "Width",
+    "default": "page",
+    "options": [
+     {
+      "value": "page",
+      "label": "Page width"
+     },
+     {
+      "value": "full",
+      "label": "Full width"
      }
     ]
    }
@@ -63,6 +79,22 @@
      {
       "value": "large",
       "label": "Groß"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "width",
+    "label": "Breite",
+    "default": "page",
+    "options": [
+     {
+      "value": "page",
+      "label": "Seitenbreite"
+     },
+     {
+      "value": "full",
+      "label": "Volle Breite"
      }
     ]
    }

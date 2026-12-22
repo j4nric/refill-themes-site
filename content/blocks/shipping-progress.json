@@ -1,0 +1,39 @@
+{
+ "slug": "shipping-progress",
+ "kind": "block",
+ "source": "blocks/shipping-progress.liquid",
+ "source_sha1": "763d339bd277",
+ "accepts_blocks": false,
+ "en": {
+  "name": "Free shipping progress",
+  "category": "Product: buying",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Shows how much is missing for free shipping. Threshold: Theme settings › Cart. Without a threshold the block is hidden."
+   },
+   {
+    "type": "checkbox",
+    "id": "show_icon",
+    "label": "Show icon",
+    "default": true
+   }
+  ]
+ },
+ "de": {
+  "name": "Versandkosten-Fortschritt",
+  "category": "Produkt: Kauf",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Zeigt, wie viel bis zum kostenlosen Versand fehlt. Schwelle: Theme-Einstellungen › Warenkorb. Ohne Schwelle entfällt der Block."
+   },
+   {
+    "type": "checkbox",
+    "id": "show_icon",
+    "label": "Icon zeigen",
+    "default": true
+   }
+  ]
+ }
+}

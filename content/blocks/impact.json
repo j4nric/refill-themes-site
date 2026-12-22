@@ -1,0 +1,141 @@
+{
+ "slug": "impact",
+ "kind": "block",
+ "source": "blocks/impact.liquid",
+ "source_sha1": "ac8f812ebf48",
+ "accepts_blocks": true,
+ "en": {
+  "name": "Sustainability balance",
+  "category": "Benefits and comparison",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Compares two values per entry, e.g. packaging per bottle and per refill. You enter the figures and are responsible for them."
+   },
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Eyebrow text",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Heading",
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
+    "default": "What a refill saves"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Size",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Small"
+     },
+     {
+      "value": "2xl",
+      "label": "Medium"
+     },
+     {
+      "value": "3xl",
+      "label": "Large"
+     },
+     {
+      "value": "4xl",
+      "label": "Extra large"
+     },
+     {
+      "value": "5xl",
+      "label": "Huge"
+     },
+     {
+      "value": "6xl",
+      "label": "Display"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "richtext",
+    "id": "text",
+    "label": "Text"
+   }
+  ]
+ },
+ "de": {
+  "name": "Nachhaltigkeits-Bilanz",
+  "category": "Vorteile & Vergleich",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Vergleicht je Eintrag zwei Werte, z. B. Verpackung je Flasche und je Nachfüllung. Die Zahlen sind Angaben des Händlers und von ihm zu belegen."
+   },
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Dachzeile",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Überschrift",
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
+    "default": "Was eine Nachfüllung spart"
+   },
+   {
+    "type": "select",
+    "id": "heading_size",
+    "label": "Größe",
+    "default": "3xl",
+    "options": [
+     {
+      "value": "xl",
+      "label": "Klein"
+     },
+     {
+      "value": "2xl",
+      "label": "Mittel"
+     },
+     {
+      "value": "3xl",
+      "label": "Groß"
+     },
+     {
+      "value": "4xl",
+      "label": "Sehr groß"
+     },
+     {
+      "value": "5xl",
+      "label": "Riesig"
+     },
+     {
+      "value": "6xl",
+      "label": "Aufmacher"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "richtext",
+    "id": "text",
+    "label": "Text"
+   }
+  ]
+ }
+}

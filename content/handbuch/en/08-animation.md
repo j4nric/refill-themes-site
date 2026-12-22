@@ -112,21 +112,19 @@ Every **“Section”** has an **“Accent”** group: a calm geometric pattern 
 | Setting | Effect |
 |---|---|
 | **“Shape”** | **“Waves”**, **“Circles”**, **“Lines”**, **“Topography”** (contour lines) or **“Triangles”**. |
-| **“Style”** | Circles and triangles only: **“Outline”** (default) or **“Filled”** – the shapes then become solid areas in the color. Filled shapes look stronger; choose a lower opacity. |
+| **“Style”** | Circles and triangles only: **“Outline”** (default) or **“Filled”** – the shapes then become solid areas in the color. Filled shapes look stronger; choose a lower “Strength”. |
 | **“Position”** | **“Background”** (the whole area), **“Right”** or **“Left”** (a strip at the edge that fades out toward the center). On phones, “Right” and “Left” become a quieter background at half opacity. In right-to-left languages the sides swap. |
 | **“Color”** | Any color. Empty: the color scheme’s muted text color. The elements appear in three variations of this color – the base color, slightly lighter and slightly darker. |
 | **“Single color”** | All elements in exactly the chosen color. |
-| **“Intensity”** | Level 1–5: the number of elements (more circles, lines, triangles, waves or contour lines). The pattern is fixed – it looks the same on every visit and in the editor. |
-| **“Size”** | 50–200 %: size of the elements. The lines stay equally fine. |
-| **“Opacity”** | 5–100 % (default 30 %). Keep it low behind text so the text stays easy to read. |
-| **“Animate”** | Off (default): the pattern stays still. On: **“Animation style”** – **“Fade in”** (appears as it scrolls into view), **“Parallax”** (the layers glide at different speeds) or **“Moving elements”** (they drift slightly across and turn). |
+| **“Strength”** | Number of elements, size and opacity in one step: **“Subtle”**, **“Medium”** (default) or **“Strong”** (more and larger elements, more opaque). Behind text, prefer “Subtle” or “Medium”. The pattern is fixed – it looks the same on every visit and in the editor. |
+| **“Animation”** | **“None”** (default): the pattern stays still. **“Fade in”** (appears as it scrolls into view), **“Parallax”** (the layers glide at different speeds) or **“Moving elements”** (they drift slightly across and turn). |
 | **“Show on phones”** | Off: the accent is hidden below a window width of 750 px. |
 
 - **All motion follows scrolling**; nothing moves on its own. With “Reduce motion” (system or [accessibility panel](13-accessibility.md#accessibility-panel-optional)) the pattern stays still. Browsers without scroll animations (Firefox, Safari before version 26) show it still as well.
 - The accent moves nothing, doesn’t catch clicks and is skipped by screen readers. With “High contrast” and in forced colors it is hidden.
 - With a background video, the accent lies above the video, both behind the content.
-- Tiles with text (e.g. counter bar, timeline) can get a **“Tile background”** so text over the pattern stays easy to read (see [Sections and blocks](03-sections-and-blocks.md#the-principle)).
-- The settings under “Theme settings → Animation” don’t apply here: turning on “Animate” is a deliberate choice.
+- Blocks with tiles (e.g. counter bar, timeline) have the setting **“Tile background”** for all their tiles, so text over the pattern stays easy to read (see [Sections and blocks](03-sections-and-blocks.md#the-principle)).
+- The settings under “Theme settings → Animation” don’t apply here: choosing a motion under “Animation” is a deliberate choice.
 
 Tip: one accent per screen height is enough. Calm shapes (topography, waves) work behind text; circles and triangles work better at the edge.
 
@@ -144,6 +142,7 @@ A section like a window in the page: behind it sits an image, a video, a color o
 | | “Overlay” | The scheme’s background color over the background, 0–90% (default 40%). |
 | “Background” | “Type” | “Image” (default), “Video”, “Color” or “Pattern”. |
 | | “Image”, “Image position” | Landscape, at least 1600 px. A focal point set in Shopify (Content › Files) takes priority over the image position. With video, the image is the still. |
+| | “Image on mobile” | Separate image for screens narrower than 750 px, e.g. portrait (1080 × 1920 px). Empty: the image above. With video it is the still on mobile. Phones load only this image, desktops only the one above. |
 | | “Load immediately (section at the top)” | Only for a window view on the first screen: the image loads with high priority and the content appears without animation. |
 | | “Pattern”, “Pattern size”, “Pattern color”, “Background color scheme” | Dots, grid, lines or diagonal lines in a scheme’s colors; “Color” uses that scheme’s background (gradients too). |
 | “Motion” | “On scroll” | “Fixed (page glides over it)” (default), “Parallax: moves slowly”, “Parallax: moves faster”, “None (scrolls along)”. |
@@ -174,7 +173,7 @@ These effects are set where they take effect. Reduced motion applies to them as 
 | Rolling numbers in the facts table | “Facts table” block → “Roll in numbers when first visible” |
 | Timeline entries one after another | “Timeline” block → “Entry animation speed”: “Fast”, “Same as theme setting” (default, follows “Text animation speed”), “Slow”, “Very slow” – how long the line, dot and text of each entry take to appear, and the pause between entries. Appears with text animation “Headings + accents” or “All text” |
 | Scrolling text | “Scrolling text” block (with a pause button). Scrolling text and the scrolling logo list show the button as an icon (default) or text: Theme settings → “Animation” → “Scrolling text” → “Pause button” |
-| Patterns on scroll | Section → “Accent” → “Animate”, see [Accents](#accents) |
+| Patterns on scroll | Section → “Accent” → “Animation”, see [Accents](#accents) |
 | Background video (with pause button) | Section → “Background” and “Image with text” block → “Video instead of image”, see [Sections and blocks](03-sections-and-blocks.md#the-principle) |
 
 Page transitions have one special touch: when someone clicks a product card, the product image travels into the product page gallery while the header stays put. That's part of “Page transition” and goes away with “No transition”.

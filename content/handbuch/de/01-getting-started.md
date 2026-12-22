@@ -36,14 +36,16 @@ Arbeiten Sie zuerst in der unveröffentlichten Kopie. Veröffentlichen Sie das T
 
 > Der Stil legt Farben, Schriften, Startseite, Produktvorlage, Kopf- und Fußzeile fest. Möchten Sie später einen anderen Stil, fügen Sie das Theme mit diesem Stil erneut aus dem Theme Store hinzu und übertragen Ihre Inhalte.
 
+**Beispieltexte:** Überschriften, Texte und Buttons in den Vorlagen sind englische Beispieltexte. Ersetzen Sie sie durch eigene Texte in der Sprache Ihres Shops.
+
 ## 2. Die ersten 10 Minuten
 
 ### Logo und Favicon
 
 1. Theme-Editor → Abschnitt **„Kopfzeile“** → Block **„Logo“**.
-2. Unter **„Logo-Bild“** Ihr Logo hochladen, mit **„Logo-Höhe Desktop“** (ab 990 px Fensterbreite) und **„Logo-Höhe Handy“** (darunter, also auch auf Tablets) die Größe einstellen; die Breite folgt dem Seitenverhältnis. Steht **„Logo-Größe nach“** auf „Breite (bisher)“, gilt stattdessen **„Logo-Breite“**. Ohne Bild erscheint der Shop-Name.
+2. Unter **„Logo-Bild“** Ihr Logo hochladen, mit **„Logo-Höhe Desktop“** (ab 990 px Fensterbreite) und **„Logo-Höhe Handy“** (darunter, also auch auf Tablets) die Größe einstellen; die Breite folgt dem Seitenverhältnis. Ohne Bild erscheint der Shop-Name.
 3. **Theme-Einstellungen** (Zahnrad-Symbol) → **„Layout“** → **„Favicon“**: quadratisches Bild, mindestens 180 × 180 px. Das Favicon erscheint im Browser-Tab, in Lesezeichen und im Verlauf (32 × 32 px) sowie auf dem Startbildschirm von Handys. Einfache Formen bleiben in dieser Größe am besten erkennbar.
-4. Optional im Block „Logo“ unter **„Beim Scrollen“**: **„Logo-Größe beim Kleben“** und **„Eigenes Logo beim Kleben“**, siehe [Kopfzeile und Navigation](04-header.md#logo-und-verhalten-beim-scrollen).
+4. Optional im Block „Logo“ unter **„Beim Scrollen“**: **„Logo-Höhe beim Kleben“** und **„Eigenes Logo beim Kleben“**, siehe [Kopfzeile und Navigation](04-header.md#logo-und-verhalten-beim-scrollen).
 
 ### Farben
 
@@ -116,6 +118,7 @@ Tipp: Ändern Sie zuerst „Akzent“ und „Text auf Akzent“ – das sind die
 | **„Regalbrett“** | Brett, Doppellinie oder Haarlinie |
 | **„Luft“** | Normal oder luftig (mehr Abstand zwischen Abschnitten und Karten) |
 | **„Preisschild“** | Schild oder Anhänger |
+| **„Aufklapper-Symbol“** | Plus / Minus (Standard) oder Pfeil – Akkordeon, FAQ, Aufklapper der Produktseite, Filter und die Zusatzfelder im Warenkorb (Notiz, Wunschtermin, Geschenk) |
 
 ### Buttons
 
@@ -131,11 +134,11 @@ Wie der Tertiär-Button aussieht, legen Sie unter **Theme-Einstellungen → „B
 
 > Prüfen Sie diesen Schritt beim Stil Refill besonders: Die Vorlage nennt Menüs aus dem Demo-Shop. Gibt es diese Menüs in Ihrem Shop nicht, bleibt das Menü leer, bis Sie Ihres auswählen.
 
-Bilder und Hervorhebungen im Mega-Menü, Bildkacheln im mobilen Menü, die Suche, Land und Sprache sowie das Verhalten der Kopfzeile beim Scrollen beschreibt [Kopfzeile und Navigation](04-header.md).
+Die Anordnung von Logo und Menü (Logo links oder mittig), Bilder und Hervorhebungen im Mega-Menü, Bildkacheln im mobilen Menü, die Suche, Land und Sprache sowie das Verhalten der Kopfzeile beim Scrollen beschreibt [Kopfzeile und Navigation](04-header.md).
 
 ### Button „Nach oben“
 
-Unter **Theme-Einstellungen → „Layout“** blenden Sie mit **Button „Nach oben“ anzeigen** auf langen Seiten einen Button zum Seitenanfang ein. Darunter: **„Darstellung“** („Symbol“: ein Quadrat mit Pfeil, Tippfläche mindestens 44 px, verdeckt am wenigsten Inhalt; „Symbol und Text“; oder „Symbol am Handy, Symbol und Text am Desktop“ – Screenreader lesen in jedem Fall „Nach oben“ vor), **„Farbe“** („Schema: Umriss“ wie bisher, „Schema: Akzent“ oder eine Markenfarbe als Fläche mit schwarzer oder weißer Schrift), **„Schrift“** (Daten-, Überschriften- oder Fließtext-Schrift; nur die Daten-Schrift steht in Versalien), **„Fett“** und **„Größe“** (S, M, L).
+Unter **Theme-Einstellungen → „Layout“** blenden Sie mit **Button „Nach oben“ anzeigen** auf langen Seiten einen Button zum Seitenanfang ein. Er erscheint nach zwei Bildschirmhöhen, sobald man wieder ein Stück nach oben scrollt. Darunter: **„Darstellung“** („Symbol“: ein Quadrat mit Pfeil, Tippfläche mindestens 44 px, verdeckt am wenigsten Inhalt; „Symbol und Text“; oder „Symbol am Handy, Symbol und Text am Desktop“ – Screenreader lesen in jedem Fall „Nach oben“ vor), **„Farbe“** („Schema: Umriss“ wie bisher, „Schema: Akzent“ oder eine Markenfarbe als Fläche mit schwarzer oder weißer Schrift), **„Schrift“** (Daten-, Überschriften- oder Fließtext-Schrift; nur die Daten-Schrift steht in Versalien), **„Fett“** und **„Größe“** (S, M, L).
 
 Der Button weicht fixierten Leisten aus: Er steht über der fixierten Kaufleiste, der Vergleichsleiste und dem Cookie-Banner, solange diese sichtbar sind. Auf der Produktseite am Handy erscheint er erst zusammen mit der fixierten Kaufleiste (über ihr), damit er im Kaufbereich keine Preise verdeckt.
 
@@ -160,7 +163,7 @@ Abschnitt **„Fußzeile“** mit Blöcken **„Text“**, **„Menü“**, **�
 
 Ganz oben steht der Shopname groß in der Überschriften-Schrift über die ganze Breite (lange Namen brechen um); auf dunklem Farbschema in der Leitfarbe. Abschalten mit **„Shopname groß oben zeigen“** im Abschnitt **„Fußzeile“**. Neue Shops starten mit Schema 4 (dunkel).
 
-Im Abschnitt **„Fußzeile“** selbst stellen Sie unter **„Spaltenüberschriften“** ein, wie die Überschriften der Spalten aussehen: **„Farbe“** (Schema-Farbe, Markenfarbe oder eigene Farbe; zu schwache Kontraste ersetzt das Theme durch die Schema-Farbe), **„Schrift“** (Daten-, Überschriften- oder Fließtext-Schrift), **„Größe“** (S, M, L), **„Fett“** und **„Versalien“**. Voreinstellung wie bisher: Daten-Schrift, klein, in Versalien, Sekundärtext.
+Im Abschnitt **„Fußzeile“** selbst stellen Sie unter **„Spaltenüberschriften“** ein, wie die Überschriften der Spalten aussehen: **„Farbe“** (Schema-Farbe, Markenfarbe oder eigene Farbe; zu schwache Kontraste ersetzt das Theme durch die Schema-Farbe) und **„Stil“**: „Etikett (Daten-Schrift, klein, Versalien)“ (Standard), „Überschrift (Überschriften-Schrift, groß)“ oder „Schlicht (Fließtext-Schrift, mittel)“.
 
 ### Social Media und „Follow on Shop“
 
@@ -173,7 +176,7 @@ Im Abschnitt **„Fußzeile“** selbst stellen Sie unter **„Spaltenüberschri
 
 **Theme-Einstellungen → „Sprache und Texte“ → „Anrede der Kundschaft“** legt fest, wie die Texte des Themes Ihre Kundschaft ansprechen: **„Persönlich (du)“** (Standard) oder **„Förmlich (Sie)“**. Die Einstellung gilt für alle Sprachen des Themes mit Höflichkeitsform – Deutsch (du/Sie), Französisch (tu/vous), Italienisch (tu/Lei), Spanisch (tú/usted), Niederländisch (je/u), Polnisch, Tschechisch (ty/vy) und Portugiesisch. Englisch und die nordischen Sprachen (Dänisch, Finnisch, Schwedisch) bleiben unverändert. Betroffen sind Sätze wie „Dein Warenkorb ist leer.“ / „Ihr Warenkorb ist leer.“, Bestätigungen nach Kontaktformular, Newsletter und Kommentar, Hinweise bei Suche, Lieferzeitleiste und Verfügbarkeits-Benachrichtigung.
 
-Texte, die Sie selbst in Abschnitten und Blöcken eingeben (Überschriften, Absätze, Button-Beschriftungen), ändert die Einstellung nicht. Einige Vorlagen und neue Blöcke starten mit Beispieltexten in der Du-Form, etwa „Abo nach deinem Takt“, „10 % auf deine erste Bestellung“, „Stell dein Set zusammen“, „Das könnte dir auch gefallen“ oder „Bist du mindestens 18 Jahre alt?“. Passen Sie diese bei förmlicher Anrede im Editor an. Passen Sie Shop-Texte unter Onlineshop → Themes → … → **Standard-Theme-Inhalte bearbeiten** an, finden Sie die förmlichen Fassungen dort unter **„Sections › Formal“**.
+Texte, die Sie selbst in Abschnitten und Blöcken eingeben (Überschriften, Absätze, Button-Beschriftungen), ändert die Einstellung nicht. Neue Blöcke starten mit Beispieltexten in der Du-Form, etwa „Stell dein Set zusammen“ oder „Das könnte dir auch gefallen“. Passen Sie diese bei förmlicher Anrede im Editor an. Passen Sie Shop-Texte unter Onlineshop → Themes → … → **Standard-Theme-Inhalte bearbeiten** an, finden Sie die förmlichen Fassungen dort unter **„Sections › Formal“**.
 
 ## 3. Vor dem Veröffentlichen
 

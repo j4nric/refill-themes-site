@@ -2,7 +2,7 @@
  "slug": "events",
  "kind": "block",
  "source": "blocks/events.liquid",
- "source_sha1": "8da1b3f2d0dd",
+ "source_sha1": "6bfa0412e738",
  "accepts_blocks": false,
  "en": {
   "name": "Events",
@@ -11,30 +11,6 @@
    {
     "type": "paragraph",
     "content": "Shows upcoming metaobjects of the type “Event” (event), sorted by start; past events disappear on their own. Definition and fields: theme documentation, “Events”. Up to 250 entries."
-   },
-   {
-    "type": "select",
-    "id": "heading_tag",
-    "label": "Heading level of event titles",
-    "default": "h3",
-    "options": [
-     {
-      "value": "h2",
-      "label": "H2 – Section"
-     },
-     {
-      "value": "h3",
-      "label": "H3 – Subsection"
-     },
-     {
-      "value": "h4",
-      "label": "H4 – Minor subsection"
-     },
-     {
-      "value": "p",
-      "label": "Normal text"
-     }
-    ]
    },
    {
     "type": "header",
@@ -170,6 +146,30 @@
     "label": "Structured data (Event)",
     "info": "Helps search engines recognize the date, location and tickets of each event.",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "heading_tag",
+    "label": "Heading level of event titles",
+    "default": "h3",
+    "options": [
+     {
+      "value": "h2",
+      "label": "H2 – Section"
+     },
+     {
+      "value": "h3",
+      "label": "H3 – Subsection"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Minor subsection"
+     },
+     {
+      "value": "p",
+      "label": "Normal text"
+     }
+    ]
    }
   ]
  },
@@ -180,30 +180,6 @@
    {
     "type": "paragraph",
     "content": "Zeigt kommende Metaobjekte vom Typ „Termin“ (event), nach Beginn sortiert; vergangene Termine verschwinden von selbst. Definition und Felder: Theme-Dokumentation, „Termine“. Bis zu 250 Einträge."
-   },
-   {
-    "type": "select",
-    "id": "heading_tag",
-    "label": "Gliederungsebene der Termintitel",
-    "default": "h3",
-    "options": [
-     {
-      "value": "h2",
-      "label": "H2 – Abschnitt"
-     },
-     {
-      "value": "h3",
-      "label": "H3 – Unterpunkt"
-     },
-     {
-      "value": "h4",
-      "label": "H4 – Unter-Unterpunkt"
-     },
-     {
-      "value": "p",
-      "label": "Normaler Text"
-     }
-    ]
    },
    {
     "type": "header",
@@ -339,6 +315,30 @@
     "label": "Strukturierte Daten (Event)",
     "info": "Hilft Suchmaschinen, Datum, Ort und Tickets jedes Termins zu erkennen.",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "heading_tag",
+    "label": "Gliederungsebene der Termintitel",
+    "default": "h3",
+    "options": [
+     {
+      "value": "h2",
+      "label": "H2 – Abschnitt"
+     },
+     {
+      "value": "h3",
+      "label": "H3 – Unterpunkt"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Unter-Unterpunkt"
+     },
+     {
+      "value": "p",
+      "label": "Normaler Text"
+     }
+    ]
    }
   ]
  }

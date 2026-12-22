@@ -2,7 +2,7 @@
  "slug": "routine",
  "kind": "block",
  "source": "blocks/routine.liquid",
- "source_sha1": "5d8dc41c412f",
+ "source_sha1": "78541d9b6784",
  "accepts_blocks": true,
  "en": {
   "name": "Routine with products",
@@ -66,6 +66,10 @@
      {
       "value": "row",
       "label": "Side by side"
+     },
+     {
+      "value": "tiles",
+      "label": "Tiles with large image"
      }
     ]
    },
@@ -74,6 +78,58 @@
     "id": "show_numbers",
     "label": "Number the steps",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "variant_picker",
+    "label": "Variants selectable",
+    "info": "Off: each step shows its first available variant as text.",
+    "default": true
+   },
+   {
+    "type": "select",
+    "id": "tile_background",
+    "label": "Tile background",
+    "info": "Surface behind the tile’s content so decor or a background doesn’t make the text hard to read.",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "None"
+     },
+     {
+      "value": "scheme",
+      "label": "Same as section background"
+     },
+     {
+      "value": "custom",
+      "label": "Custom color"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "tile_background_color",
+    "label": "Tile color",
+    "info": "Text in the tile automatically turns black or white, whichever is easier to read.",
+    "default": "#FFFFFF",
+    "visible_if": [
+     {
+      "setting": "tile_background",
+      "label": "Tile background",
+      "op": "is",
+      "value": "Custom color"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "tile_background",
+      "label": "Tile background",
+      "op": "is",
+      "value": "Custom color"
+     }
+    ]
    },
    {
     "type": "header",
@@ -85,6 +141,46 @@
     "label": "Show “Add all to cart”",
     "info": "Adds all available products of the steps to the cart with one click; sold-out ones are skipped. For a discount, create an automatic discount.",
     "default": true
+   },
+   {
+    "type": "text",
+    "id": "add_label",
+    "label": "Button label",
+    "info": "Empty: default label.",
+    "visible_if": [
+     {
+      "setting": "show_add_all",
+      "label": "Show “Add all to cart”",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "total_in_button",
+    "label": "Show total in the button",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_add_all",
+      "label": "Show “Add all to cart”",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_saver",
+    "label": "Show cheapest pack per use",
+    "info": "Shows one line under the button when another variant of a step costs less per use. Calculated from prices and uses per pack.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_add_all",
+      "label": "Show “Add all to cart”",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "select",
@@ -200,6 +296,10 @@
      {
       "value": "row",
       "label": "Nebeneinander"
+     },
+     {
+      "value": "tiles",
+      "label": "Kacheln mit großem Bild"
      }
     ]
    },
@@ -208,6 +308,58 @@
     "id": "show_numbers",
     "label": "Schritte nummerieren",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "variant_picker",
+    "label": "Varianten wählbar",
+    "info": "Aus: Jeder Schritt zeigt seine erste verfügbare Variante als Text.",
+    "default": true
+   },
+   {
+    "type": "select",
+    "id": "tile_background",
+    "label": "Kachel-Hintergrund",
+    "info": "Fläche hinter dem Inhalt der Kachel, damit Dekor oder ein Hintergrund die Schrift nicht unlesbar macht.",
+    "default": "none",
+    "options": [
+     {
+      "value": "none",
+      "label": "Keiner"
+     },
+     {
+      "value": "scheme",
+      "label": "Wie Hintergrund des Farbschemas"
+     },
+     {
+      "value": "custom",
+      "label": "Eigene Farbe"
+     }
+    ]
+   },
+   {
+    "type": "color",
+    "id": "tile_background_color",
+    "label": "Farbe der Kachel",
+    "info": "Die Schrift in der Kachel wird automatisch Schwarz oder Weiß, je nachdem, was besser lesbar ist.",
+    "default": "#FFFFFF",
+    "visible_if": [
+     {
+      "setting": "tile_background",
+      "label": "Kachel-Hintergrund",
+      "op": "is",
+      "value": "Eigene Farbe"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "tile_background",
+      "label": "Kachel-Hintergrund",
+      "op": "is",
+      "value": "Eigene Farbe"
+     }
+    ]
    },
    {
     "type": "header",
@@ -219,6 +371,46 @@
     "label": "„Alle in den Warenkorb“ zeigen",
     "info": "Legt alle verfügbaren Produkte der Schritte mit einem Klick in den Warenkorb; ausverkaufte werden übersprungen. Für einen Rabatt eine automatische Rabattaktion anlegen.",
     "default": true
+   },
+   {
+    "type": "text",
+    "id": "add_label",
+    "label": "Text auf dem Knopf",
+    "info": "Leer: Standardtext.",
+    "visible_if": [
+     {
+      "setting": "show_add_all",
+      "label": "„Alle in den Warenkorb“ zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "total_in_button",
+    "label": "Summe im Knopf zeigen",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_add_all",
+      "label": "„Alle in den Warenkorb“ zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_saver",
+    "label": "Günstigste Packung je Anwendung zeigen",
+    "info": "Zeigt eine Zeile unter dem Knopf, wenn eine andere Variante eines Schritts je Anwendung weniger kostet. Berechnet aus Preisen und Anwendungen je Packung.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_add_all",
+      "label": "„Alle in den Warenkorb“ zeigen",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "select",

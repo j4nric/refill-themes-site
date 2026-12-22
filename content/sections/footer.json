@@ -2,7 +2,7 @@
  "slug": "footer",
  "kind": "section",
  "source": "sections/footer.liquid",
- "source_sha1": "0847cdda950c",
+ "source_sha1": "9a953d0edef9",
  "accepts_blocks": true,
  "en": {
   "name": "Footer",
@@ -86,55 +86,23 @@
    },
    {
     "type": "select",
-    "id": "heading_font",
-    "label": "Font",
-    "default": "data",
+    "id": "heading_style",
+    "label": "Style",
+    "default": "label",
     "options": [
      {
-      "value": "data",
-      "label": "Data font"
+      "value": "label",
+      "label": "Label (data font, small, uppercase)"
      },
      {
       "value": "heading",
-      "label": "Heading font"
+      "label": "Heading (heading font, large)"
      },
      {
-      "value": "body",
-      "label": "Body font"
+      "value": "plain",
+      "label": "Plain (body font, medium)"
      }
     ]
-   },
-   {
-    "type": "select",
-    "id": "heading_size",
-    "label": "Size",
-    "default": "s",
-    "options": [
-     {
-      "value": "s",
-      "label": "Small"
-     },
-     {
-      "value": "m",
-      "label": "Medium"
-     },
-     {
-      "value": "l",
-      "label": "Large"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "heading_bold",
-    "label": "Bold",
-    "default": false
-   },
-   {
-    "type": "checkbox",
-    "id": "heading_uppercase",
-    "label": "Uppercase",
-    "default": true
    }
   ]
  },
@@ -220,55 +188,23 @@
    },
    {
     "type": "select",
-    "id": "heading_font",
-    "label": "Schrift",
-    "default": "data",
+    "id": "heading_style",
+    "label": "Stil",
+    "default": "label",
     "options": [
      {
-      "value": "data",
-      "label": "Daten-Schrift"
+      "value": "label",
+      "label": "Etikett (Daten-Schrift, klein, Versalien)"
      },
      {
       "value": "heading",
-      "label": "Überschriften-Schrift"
+      "label": "Überschrift (Überschriften-Schrift, groß)"
      },
      {
-      "value": "body",
-      "label": "Fließtext-Schrift"
+      "value": "plain",
+      "label": "Schlicht (Fließtext-Schrift, mittel)"
      }
     ]
-   },
-   {
-    "type": "select",
-    "id": "heading_size",
-    "label": "Größe",
-    "default": "s",
-    "options": [
-     {
-      "value": "s",
-      "label": "Klein"
-     },
-     {
-      "value": "m",
-      "label": "Mittel"
-     },
-     {
-      "value": "l",
-      "label": "Groß"
-     }
-    ]
-   },
-   {
-    "type": "checkbox",
-    "id": "heading_bold",
-    "label": "Fett",
-    "default": false
-   },
-   {
-    "type": "checkbox",
-    "id": "heading_uppercase",
-    "label": "Versalien",
-    "default": true
    }
   ]
  },
@@ -369,7 +305,7 @@
    "slug": "_footer-newsletter",
    "kind": "block",
    "source": "blocks/_footer-newsletter.liquid",
-   "source_sha1": "177e27f9df40",
+   "source_sha1": "e400308ae1ed",
    "accepts_blocks": false,
    "en": {
     "name": "Newsletter",
@@ -513,7 +449,7 @@
    "slug": "_footer-bottom",
    "kind": "block",
    "source": "blocks/_footer-bottom.liquid",
-   "source_sha1": "c20527f560b5",
+   "source_sha1": "1270942e8b4d",
    "accepts_blocks": false,
    "en": {
     "name": "Bottom bar",
@@ -524,12 +460,6 @@
       "id": "show_country",
       "label": "Show country/region selector",
       "info": "Shown when more than one country is set up in Markets.",
-      "default": true
-     },
-     {
-      "type": "checkbox",
-      "id": "show_language",
-      "label": "Show language selector",
       "default": true
      },
      {
@@ -605,6 +535,12 @@
      },
      {
       "type": "checkbox",
+      "id": "show_language",
+      "label": "Show language selector",
+      "default": true
+     },
+     {
+      "type": "checkbox",
       "id": "show_payment_icons",
       "label": "Show payment icons",
       "default": true
@@ -632,12 +568,6 @@
       "id": "show_country",
       "label": "Auswahl Land/Region anzeigen",
       "info": "Erscheint, wenn in Markets mehr als ein Land eingerichtet ist.",
-      "default": true
-     },
-     {
-      "type": "checkbox",
-      "id": "show_language",
-      "label": "Sprachauswahl anzeigen",
       "default": true
      },
      {
@@ -710,6 +640,12 @@
         "value": "Alle Länder der Märkte"
        }
       ]
+     },
+     {
+      "type": "checkbox",
+      "id": "show_language",
+      "label": "Sprachauswahl anzeigen",
+      "default": true
      },
      {
       "type": "checkbox",

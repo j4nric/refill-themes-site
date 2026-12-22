@@ -2,7 +2,7 @@
  "slug": "newsletter",
  "kind": "block",
  "source": "blocks/newsletter.liquid",
- "source_sha1": "64d61e000396",
+ "source_sha1": "173526f6966d",
  "accepts_blocks": false,
  "en": {
   "name": "Newsletter signup",

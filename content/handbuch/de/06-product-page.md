@@ -21,9 +21,9 @@ So ist die Vorlage `product` im Stil Refill bestückt (von oben nach unten in de
 | Häufig zusammen gekauft | Ergänzungen („Passt gut dazu“) | [unten](#häufig-zusammen-gekauft) |
 | Fixierte Kaufleiste | am Handy ab dem ersten Scrollen | [unten](#fixierte-kaufleiste) |
 
-Die Reihenfolge folgt dem Stil „Etikett“: Am Handy stehen Titel, Kennzahlen, Packungsgröße, Kaufart mit Füllbalken und der Kaufknopf direkt unter der Galerie; Anwendung, Vertrauen und die aufklappbaren Angaben folgen danach. Am Desktop steht die Galerie links (etwas breiter, sie bleibt beim Scrollen stehen), die Kaufspalte rechts.
+Die Reihenfolge folgt dem Stil „Etikett“: Am Handy stehen Titel, Kennzahlen, Packungsgröße, Kaufart mit Füllbalken und der Kaufknopf direkt unter der Galerie; Anwendung, Vertrauen und die aufklappbaren Angaben folgen danach. Am Desktop steht die Galerie links (etwas breiter, sie bleibt beim Scrollen stehen), die Kaufspalte rechts. Beides ändern Sie am Abschnitt **„Produkt“**: **„Aufteilung Bild / Inhalt“** („Standard“, etwa 52 / 48, oder 50 / 50, 60 / 40, 40 / 60, 67 / 33, 33 / 67) und **„Position der Medien“** („Links“, Standard, oder „Rechts“ – die gewählte Aufteilung bleibt bei den Medien). Beide wirken, sobald Galerie und Kaufbereich nebeneinander stehen (ab Tablet-Breite); am Handy bleibt die Galerie oben.
 
-Darunter folgen die Abschnitte „Datentafel und Inhaltsstoffe“, „Routine mit Produkten“, Produktempfehlungen und „Zuletzt angesehen“. „Produktempfehlungen“ hat wie jeder Abschnitt „Farbschema“ (Standard „Karton“, Schema 2: eine ruhige Fläche, die die Empfehlungen vom Kaufbereich absetzt), „Abstand oben und unten“, „Breite“ und „Linie über dem Abschnitt“. Die Überschriften von „Produktempfehlungen“ und „Zuletzt angesehen“ stehen groß als Abschnittstitel; für „Zuletzt angesehen“ wählen Sie „Karton“ im Farbschema des Abschnitts, in dem der Block steht. Mortar und Pumice ergänzen ein Info-Popup und eine andere Galerie, siehe [Stile](02-presets.md).
+Darunter folgen die Abschnitte „Datentafel und Inhaltsstoffe“, „Routine mit Produkten“, Produktempfehlungen und „Zuletzt angesehen“. „Produktempfehlungen“ hat wie jeder Abschnitt „Farbschema“ (Standard „Karton“, Schema 2: eine ruhige Fläche, die die Empfehlungen vom Kaufbereich absetzt), „Abstand oben und unten“, „Breite“ und „Linie über dem Abschnitt“. „Produktempfehlungen“ und „Zuletzt angesehen“ haben außerdem **„Darstellung am Handy“** („Raster“ oder „Wischreihe“) und **„Karten-Detail“**, siehe [Kollektionen](05-collections.md#produktkarten). Die Überschriften von „Produktempfehlungen“ und „Zuletzt angesehen“ stehen groß als Abschnittstitel; für „Zuletzt angesehen“ wählen Sie „Karton“ im Farbschema des Abschnitts, in dem der Block steht. Mortar und Pumice ergänzen ein Info-Popup und eine andere Galerie, siehe [Stile](02-presets.md).
 
 Aufklappbare Blöcke, die direkt untereinander stehen (Beschreibung, Metafeld-Inhalt, Pflichtangaben, Produktsicherheit), teilen sich eine Trennlinie und wirken wie ein gemeinsamer Stapel.
 
@@ -66,7 +66,7 @@ Das Vollbild lädt Bilder in der Auflösung, die der Bildschirm braucht. Bei „
 
 ## Titel und Preis
 
-**„Produkttitel“**: **„Etikett-Zeile anzeigen“** mit **„Position der Marke“** (über oder unter dem Titel), **„Text der Etikett-Zeile“** („Marke“ oder „Produkttyp“) und **„Marke verlinken“** (Seite mit allen Produkten der Marke). **„Bewertung in der Etikett-Zeile anzeigen“** setzt Sterne und Zahl in dieselbe Zeile („Pflanzenextrakte · ★ 4,5 (73)“); in den Vorlagen ist das an, der eigene Block „Bewertungssterne“ entfällt dort. Der Titel steht in der Überschriften-Schrift, am Handy 44 px. **„Unterzeile anzeigen“** erscheint, sobald unter Theme-Einstellungen → „Produktdaten“ ein **„Metafeld: Unterzeile“** eingetragen ist.
+**„Produkttitel“**: **„Etikett-Zeile anzeigen“** mit **„Position der Etikett-Zeile“** (über oder unter dem Titel), **„Text der Etikett-Zeile“** („Marke“ oder „Produkttyp“) und **„Marke verlinken“** (Seite mit allen Produkten der Marke). **„Bewertung in der Etikett-Zeile anzeigen“** setzt Sterne und Zahl in dieselbe Zeile („Pflanzenextrakte · ★ 4,5 (73)“); in den Vorlagen ist das an, der eigene Block „Bewertungssterne“ entfällt dort. Der Titel steht in der Überschriften-Schrift, am Handy 44 px. **„Unterzeile anzeigen“** erscheint, sobald unter Theme-Einstellungen → „Produktdaten“ ein **„Metafeld: Unterzeile“** eingetragen ist.
 
 **„Preis“**: **„Bei Abo-Produkten nur Hinweise zeigen“** (in den Vorlagen an): Bietet die gewählte Variante ein Abo an, steht der Preis in jeder Kaufart-Zeile und im Kaufknopf; der Block zeigt dann nur den Hinweis zu Steuern und Versand. Bei Produkten ohne Abo steht der Preis groß in der Überschriften-Schrift. Dazu **„Hinweis zu Steuern und Versand anzeigen“**, **„Shop Pay Ratenzahlung anzeigen“** (erscheint nur, wenn Ratenzahlung im Shop aktiv ist) und **„Farbe des Streichpreises“** (leer = Sekundärtext des Farbschemas).
 
@@ -105,7 +105,7 @@ Block **„Variantenauswahl“**:
 
 Die Packungsgröße steht als gleich breite Felder (zwei je Zeile am Handy), die gewählte in Tinte; Farbfelder sind 36 px groß und eckig. Kaufoptionen (Einmalkauf oder Abo, mit Füllbalken) beschreibt [Abo](10-subscriptions.md).
 
-**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 17,91 €“, Stückpreis); in schmalen Spalten steht der Preis unter dem Text. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**), **„Benachrichtigung bei Verfügbarkeit anbieten“** und unter **„Erweitert“** das Metafeld für den Vorbestell-Termin ein.
+**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 17,91 €“, Stückpreis); in schmalen Spalten steht der Preis unter dem Text. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
 
 ## Lieferdatum
 
@@ -161,6 +161,11 @@ Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ 
 |---|---|
 | „Überschrift“, „Einleitung“ | Kopf des Blocks; beides optional. |
 | „Anordnung“ | „Untereinander“ (Standard, nummerierte Liste mit Karte rechts ab 600 px Breite) oder „Nebeneinander“ (Spalten ab 600 px, schmaler untereinander). |
+| „Anordnung“: „Kacheln mit großem Bild“ | Ab 600 px Breite je Schritt eine Kachel mit großem Bild, Name, Variante, Anwendungen je Packung, Preis, Preis je Anwendung und Grundpreis; schmaler eine Liste aus Zeilen (Bild links, Preis rechts). Anwendungen und Preis je Anwendung erscheinen nur, wenn die [Portionen je Packung](09-product-data.md) gepflegt sind. Mit „Kachel-Hintergrund“ bekommen die Kacheln eine Fläche. |
+| „Varianten wählbar“ | Aus: Jeder Schritt zeigt seine erste verfügbare Variante als Text; in den Warenkorb kommt diese Variante. |
+| „Text auf dem Knopf“, „Summe im Knopf zeigen“ | Eigener Text statt „Alle in den Warenkorb“; die Summe steht im Knopf („… · 32,80 €“) statt in einer eigenen Zeile. |
+| „Günstigste Packung je Anwendung zeigen“ | Eine Zeile unter dem Knopf, wenn eine andere Variante eines Schritts je Anwendung weniger kostet, z. B. der Nachfüllbeutel. Das Theme rechnet sie aus Preis und Anwendungen je Packung; ohne günstigere Variante erscheint nichts. |
+| Schritt → „Bild“ | Ersetzt das Produktbild im Schritt, z. B. ein freigestelltes Packungsbild (PNG mit transparentem Grund) für die Kacheln. |
 | „Schritte nummerieren“ | „01“, „02“ … groß in der Überschriften-Schrift, links neben dem Schritt (nebeneinander: darüber). |
 | „„Alle in den Warenkorb“ zeigen“ | Gesamtpreis und Button unter den Schritten. |
 | „Button-Stil“, „Button-Größe“ | Standard Primär (seit 30.11.2026; vorher Sekundär). Die mitgelieferten Vorlagen setzen den Stil selbst. |
@@ -183,8 +188,6 @@ Ein Link oder Button öffnet ein Fenster mit Zusatzinformationen – etwa eine G
 |---|---|
 | „Art“ | „Allgemein“, „Dosiertabelle“ oder „Größentabelle“ – setzt Beschriftung und Symbol, solange „Beschriftung“ leer ist. |
 | „Beschriftung“, „Überschrift im Fenster“ | Text des Links und Überschrift im Fenster (leer = Beschriftung). |
-| „Darstellung“ | „Textlink“ oder „Button“; „Symbol zeigen“. |
-| „Beschriftung“, „Titel im Fenster“ | Text des Links und Überschrift im Fenster (leer = Beschriftung). |
 | „Darstellung“ | „Textlink“ oder „Button“; „Icon zeigen“. |
 | „Quelle“ | „Text“, „Seite“ oder „Produkt-Metafeld“. |
 | „Text“ | nur bei Quelle „Text“: formatierter Text ohne Tabellen. |
@@ -228,17 +231,21 @@ Im Block **„Datentafel“** ist **„Zahlen beim ersten Sichtbarwerden einroll
 Block **„Brotkrumen“** über dem Produkt: Startseite › Kollektion › Produkt. Die Kollektion wählt das Theme so:
 
 1. Produkt-Metafeld **„Metafeld: Eltern-Kollektion“** (Standard `custom.breadcrumb_collection`, Typ Kollektion),
-2. sonst die Kollektion, aus der die Person kommt (**„Zuletzt besuchte Kollektion verwenden“**, Standard an),
-3. sonst die erste Kollektion des Produkts.
+2. sonst die Kollektion, aus der die Person kommt (Adresse `/collections/…/products/…` oder, mit **„Zuletzt besuchte
+   Kollektion verwenden“**, Standard an, die zuletzt besuchte),
+3. sonst die Kollektion des Produkts mit dem alphabetisch ersten Handle – zuerst unter denen mit Kollektionsbild;
+   „frontpage“ und „all“ zählen nicht. So steht in jeder Sprache dieselbe Kollektion da, und Aktionen ohne Bild („Sale“)
+   rücken nach hinten.
 
-Suchmaschinen sehen immer Stufe 1 oder 3.
+Suchmaschinen sehen immer Stufe 1, die Kollektion aus der Adresse oder Stufe 3. Soll eine bestimmte Kollektion
+erscheinen, setzen Sie das Metafeld.
 
 ## Hervorgehobenes Produkt
 
 Block und Abschnitt-Vorlage **„Hervorgehobenes Produkt“** zeigen ein beliebiges Produkt auf jeder Seite, mit Galerie (inklusive Video und 3D), Titel, Preis, Variantenauswahl, Kaufoptionen und Kauf-Buttons wie auf der Produktseite.
 
 1. **„Produkt“** wählen. Ohne Produkt zeigt der Editor eine Aufforderung.
-2. Unter **„Inhalt“** die Teile ein- oder ausschalten: **„Galerie anzeigen“** (mit **„Anordnung auf großen Bildschirmen“** – „Slider“ mit Vorschaubildern, Standard, oder „Raster“ – und **„Seitenverhältnis“**), **„Titel anzeigen“** (mit **„Marke anzeigen“**), **„Preis anzeigen“**, **„Variantenauswahl anzeigen“** (mit **„Stil“**), **„Kaufoptionen (Abo) anzeigen“**, **„Kauf-Buttons anzeigen“** (mit **„Menge anzeigen“** und **„Dynamische Checkout-Buttons anzeigen“**) und **„Link „Details ansehen“ anzeigen“**.
+2. Unter **„Inhalt“** die Teile ein- oder ausschalten: **„Galerie anzeigen“** (mit **„Anordnung auf großen Bildschirmen“** – „Slider“ mit Vorschaubildern, Standard, oder „Raster“ –, **„Aufteilung Bild / Inhalt“**, **„Position der Medien“** („Links“ oder „Rechts“) und **„Seitenverhältnis“**), **„Titel anzeigen“** (mit **„Etikett-Zeile anzeigen“**), **„Preis anzeigen“**, **„Variantenauswahl anzeigen“** (mit **„Stil“**), **„Kaufoptionen (Abo) anzeigen“**, **„Kauf-Buttons anzeigen“** (mit **„Menge anzeigen“** und **„Dynamische Checkout-Buttons anzeigen“**) und **„Link „Details ansehen“ anzeigen“**.
 
 Eigene Texte oder Badges setzen Sie als weitere Blöcke daneben in denselben Abschnitt; innerhalb des Blocks sind nur App-Blöcke möglich.
 

@@ -28,7 +28,19 @@ Gehen Sie diese Punkte der Reihe nach durch:
 
 ## Eine Einstellung aus dem Handbuch fehlt im Editor
 
-Viele Einstellungen erscheinen erst, wenn sie etwas bewirken – etwa „Vorschaubilder“ nur bei der Galerie-Anordnung „Slider“ oder die Farben beim Kleben nur, wenn die Kopfzeile klebt. Prüfen Sie die Einstellung darüber. Eine Übersicht steht in [Abschnitte und Blöcke](03-sections-and-blocks.md#einstellungen-erscheinen-wenn-sie-relevant-sind).
+Viele Einstellungen erscheinen erst, wenn sie etwas bewirken – etwa „Vorschaubilder“ nur bei der Galerie-Anordnung „Slider“ die Farben beim Kleben nur, wenn die Kopfzeile klebt, oder die Felder des Mega-Menüs nur, wenn „Darstellung der Untermenüs“ nicht auf „Liste wie Auswahlfelder“ steht. Prüfen Sie die Einstellung darüber. Eine Übersicht steht in [Abschnitte und Blöcke](03-sections-and-blocks.md#einstellungen-erscheinen-wenn-sie-relevant-sind).
+
+## Wie zeige ich einen Abschnitt nur am Handy?
+
+Abschnitt → **„Sichtbarkeit“** → „Nur Handy (unter 750 px)“ bzw. „Nur Desktop und Tablet (ab 750 px)“. Für einen einzelnen Block: in eine „Gruppe“ legen und dort die „Sichtbarkeit“ wählen. Der Inhalt lädt trotzdem, siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#das-prinzip).
+
+## Wie zentriere ich das Logo?
+
+Abschnitt „Kopfzeile“ → **„Anordnung“** → „Menü links, Logo mittig“. Das gilt ab 990 px Fensterbreite und passt für kurze Menüs mit etwa vier Punkten; längere brechen in zwei Zeilen um. Siehe [Kopfzeile und Navigation](04-header.md#darstellung-am-desktop).
+
+## Wie mache ich Produktreihen am Handy wischbar?
+
+In „Produkte aus Kollektion“, „Zuletzt angesehen“ und „Produktempfehlungen“: **„Darstellung am Handy“** → „Wischreihe“. Siehe [Kollektionen und Produktkarten](05-collections.md#produktkarten).
 
 ## Bilder fehlen
 
