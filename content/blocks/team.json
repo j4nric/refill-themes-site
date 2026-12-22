@@ -2,7 +2,7 @@
  "slug": "team",
  "kind": "block",
  "source": "blocks/team.liquid",
- "source_sha1": "ceb01a2b3525",
+ "source_sha1": "2c7daf2dca07",
  "accepts_blocks": true,
  "en": {
   "name": "Team and experts",
@@ -63,7 +63,7 @@
    {
     "type": "select",
     "id": "image_ratio",
-    "label": "Portrait format",
+    "label": "Image aspect ratio",
     "default": "4 / 5",
     "options": [
      {
@@ -137,7 +137,7 @@
    {
     "type": "select",
     "id": "image_ratio",
-    "label": "Format der Porträts",
+    "label": "Bild-Seitenverhältnis",
     "default": "4 / 5",
     "options": [
      {

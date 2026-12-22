@@ -281,7 +281,7 @@ The block reads the variant metafields **“Metafield: products in the bundle”
 
 ## Reorder
 
-The **“Reorder”** block shows signed-in customers their last order (**“Items shown”**) and adds all available items back to the cart with one click. It is hidden for guests and customers without orders. Requirement: customer accounts are turned on. Items use the same row format as in a set: image, name, below it the variant, below that quantity and notes such as “Sold out”.
+The **“Reorder”** block shows signed-in customers their last order (**“Number of items”**) and adds all available items back to the cart with one click. It is hidden for guests and customers without orders. Requirement: customer accounts are turned on. Items use the same row format as in a set: image, name, below it the variant, below that quantity and notes such as “Sold out”.
 
 ## Dynamic checkout buttons
 

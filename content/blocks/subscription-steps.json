@@ -2,7 +2,7 @@
  "slug": "subscription-steps",
  "kind": "block",
  "source": "blocks/subscription-steps.liquid",
- "source_sha1": "4290492f4825",
+ "source_sha1": "d0252422141c",
  "accepts_blocks": true,
  "en": {
   "name": "Subscription in steps",
@@ -63,7 +63,7 @@
    {
     "type": "text",
     "id": "note",
-    "label": "Note below",
+    "label": "Note",
     "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
     "default": "Pause, skip or cancel at any time."
    },
@@ -79,6 +79,30 @@
     "default": true
    },
    {
+    "type": "select",
+    "id": "interval_unit",
+    "label": "Interval unit",
+    "info": "Same as your subscription plans: days for “every 30 days”, weeks for “every 4 weeks”.",
+    "default": "weeks",
+    "options": [
+     {
+      "value": "weeks",
+      "label": "Weeks"
+     },
+     {
+      "value": "days",
+      "label": "Days"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_calendar",
+      "label": "Show example schedule",
+      "op": "on"
+     }
+    ]
+   },
+   {
     "type": "range",
     "id": "interval_weeks",
     "label": "Interval in weeks",
@@ -91,6 +115,45 @@
       "setting": "show_calendar",
       "label": "Show example schedule",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "interval_unit",
+      "label": "Interval unit",
+      "op": "is_not",
+      "value": "Days"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "interval_days",
+    "label": "Interval in days",
+    "default": 30,
+    "min": 10,
+    "max": 120,
+    "step": 5,
+    "visible_if": [
+     {
+      "setting": "show_calendar",
+      "label": "Show example schedule",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "interval_unit",
+      "label": "Interval unit",
+      "op": "is",
+      "value": "Days"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "interval_unit",
+      "label": "Interval unit",
+      "op": "is",
+      "value": "Days"
      }
     ]
    },
@@ -171,7 +234,7 @@
    {
     "type": "text",
     "id": "note",
-    "label": "Hinweis darunter",
+    "label": "Hinweis",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Jederzeit pausieren, überspringen oder kündigen."
    },
@@ -187,6 +250,30 @@
     "default": true
    },
    {
+    "type": "select",
+    "id": "interval_unit",
+    "label": "Einheit des Abstands",
+    "info": "Wie bei Ihren Abo-Plänen: Tage bei „alle 30 Tage“, Wochen bei „alle 4 Wochen“.",
+    "default": "weeks",
+    "options": [
+     {
+      "value": "weeks",
+      "label": "Wochen"
+     },
+     {
+      "value": "days",
+      "label": "Tage"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_calendar",
+      "label": "Beispielkalender zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
     "type": "range",
     "id": "interval_weeks",
     "label": "Abstand in Wochen",
@@ -199,6 +286,45 @@
       "setting": "show_calendar",
       "label": "Beispielkalender zeigen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "interval_unit",
+      "label": "Einheit des Abstands",
+      "op": "is_not",
+      "value": "Tage"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "interval_days",
+    "label": "Abstand in Tagen",
+    "default": 30,
+    "min": 10,
+    "max": 120,
+    "step": 5,
+    "visible_if": [
+     {
+      "setting": "show_calendar",
+      "label": "Beispielkalender zeigen",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "interval_unit",
+      "label": "Einheit des Abstands",
+      "op": "is",
+      "value": "Tage"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "interval_unit",
+      "label": "Einheit des Abstands",
+      "op": "is",
+      "value": "Tage"
      }
     ]
    },

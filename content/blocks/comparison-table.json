@@ -2,7 +2,7 @@
  "slug": "comparison-table",
  "kind": "block",
  "source": "blocks/comparison-table.liquid",
- "source_sha1": "35768f289053",
+ "source_sha1": "5df5de787f7b",
  "accepts_blocks": false,
  "en": {
   "name": "Comparison table",
@@ -18,14 +18,14 @@
    {
     "type": "text",
     "id": "column_1",
-    "label": "Column 1",
+    "label": "Column header 1",
     "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
     "default": "Our product"
    },
    {
     "type": "text",
     "id": "column_2",
-    "label": "Column 2",
+    "label": "Column header 2",
     "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
     "default": "Typical alternative"
    },
@@ -121,14 +121,14 @@
    {
     "type": "text",
     "id": "column_1",
-    "label": "Spalte 1",
+    "label": "Spaltenkopf 1",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Unser Produkt"
    },
    {
     "type": "text",
     "id": "column_2",
-    "label": "Spalte 2",
+    "label": "Spaltenkopf 2",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Übliche Alternative"
    },

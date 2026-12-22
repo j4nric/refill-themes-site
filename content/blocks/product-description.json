@@ -2,7 +2,7 @@
  "slug": "product-description",
  "kind": "block",
  "source": "blocks/product-description.liquid",
- "source_sha1": "f0439ab0f6c3",
+ "source_sha1": "6d9e1164d5b9",
  "accepts_blocks": false,
  "en": {
   "name": "Product description",
@@ -65,7 +65,7 @@
    {
     "type": "checkbox",
     "id": "collapsible",
-    "label": "Einklappbar",
+    "label": "Aufklappbar",
     "default": false
    },
    {
@@ -76,7 +76,7 @@
     "visible_if": [
      {
       "setting": "collapsible",
-      "label": "Einklappbar",
+      "label": "Aufklappbar",
       "op": "on"
      }
     ],
@@ -84,7 +84,7 @@
     "hidden_by": [
      {
       "setting": "collapsible",
-      "label": "Einklappbar",
+      "label": "Aufklappbar",
       "op": "on"
      }
     ]
@@ -97,7 +97,7 @@
     "visible_if": [
      {
       "setting": "collapsible",
-      "label": "Einklappbar",
+      "label": "Aufklappbar",
       "op": "on"
      }
     ],
@@ -105,7 +105,7 @@
     "hidden_by": [
      {
       "setting": "collapsible",
-      "label": "Einklappbar",
+      "label": "Aufklappbar",
       "op": "on"
      }
     ]

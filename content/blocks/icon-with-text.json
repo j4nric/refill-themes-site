@@ -450,7 +450,7 @@
    {
     "type": "select",
     "id": "layout",
-    "label": "Direction",
+    "label": "Layout",
     "info": "“Side by side on mobile” applies below 600 px width of the surrounding area: in columns once they stack, otherwise in a group or section narrower than 600 px. The icon then sits in its own column before the text.",
     "default": "row",
     "options": [
@@ -503,14 +503,14 @@
     "visible_if": [
      {
       "setting": "layout",
-      "label": "Direction",
+      "label": "Layout",
       "op": "is_not",
       "value": "Stacked"
      },
      "and",
      {
       "setting": "layout",
-      "label": "Direction",
+      "label": "Layout",
       "op": "is_not",
       "value": "Icon beside heading, text below"
      },

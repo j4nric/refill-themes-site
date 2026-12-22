@@ -71,13 +71,13 @@
    {
     "type": "text",
     "id": "heading",
-    "label": "Title",
+    "label": "Heading",
     "default": "Refill facts"
    },
    {
     "type": "text",
     "id": "caption",
-    "label": "Line below the title",
+    "label": "Line below the heading",
     "info": "Empty: product · variant · price."
    },
    {
@@ -185,13 +185,13 @@
    {
     "type": "text",
     "id": "heading",
-    "label": "Titel",
+    "label": "Überschrift",
     "default": "Refill-Fakten"
    },
    {
     "type": "text",
     "id": "caption",
-    "label": "Zeile unter dem Titel",
+    "label": "Zeile unter der Überschrift",
     "info": "Leer: Produkt · Variante · Preis."
    },
    {

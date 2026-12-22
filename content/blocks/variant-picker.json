@@ -2,7 +2,7 @@
  "slug": "variant-picker",
  "kind": "block",
  "source": "blocks/variant-picker.liquid",
- "source_sha1": "8edd6d776ef1",
+ "source_sha1": "b181c427bc99",
  "accepts_blocks": false,
  "en": {
   "name": "Variant picker",
@@ -86,7 +86,7 @@
    {
     "type": "select",
     "id": "style",
-    "label": "Stil",
+    "label": "Darstellung",
     "info": "„Bilder“ zeigt bei Optionen mit unterschiedlichen Variantenbildern (z. B. Farbe) das Bild als Auswahl; andere Optionen bleiben Kacheln.",
     "default": "tiles",
     "options": [
@@ -132,7 +132,7 @@
     "visible_if": [
      {
       "setting": "style",
-      "label": "Stil",
+      "label": "Darstellung",
       "op": "is_not",
       "value": "Zeilen"
      }

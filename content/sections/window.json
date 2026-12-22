@@ -2,7 +2,7 @@
  "slug": "window",
  "kind": "section",
  "source": "sections/window.liquid",
- "source_sha1": "42489b1a84ab",
+ "source_sha1": "229c42c67a5a",
  "accepts_blocks": true,
  "en": {
   "name": "Window view",
@@ -471,7 +471,7 @@
    {
     "type": "select",
     "id": "padding",
-    "label": "Padding",
+    "label": "Inner spacing",
     "default": "medium",
     "options": [
      {
@@ -491,7 +491,7 @@
    {
     "type": "select",
     "id": "mobile_layout",
-    "label": "On mobile",
+    "label": "Layout on phones",
     "info": "Stacked: all content in sidebar order, full width. Placed freely: same position as on desktop, with “Width on mobile”.",
     "default": "stacked",
     "options": [
@@ -1000,7 +1000,7 @@
    {
     "type": "select",
     "id": "mobile_layout",
-    "label": "Am Handy",
+    "label": "Darstellung am Handy",
     "info": "Untereinander: alle Inhalte in der Reihenfolge der Seitenleiste, volle Breite. Frei platziert: Position wie am Desktop, mit „Breite am Handy“.",
     "default": "stacked",
     "options": [
@@ -1178,7 +1178,7 @@
       "type": "range",
       "id": "width_mobile",
       "label": "Width on mobile",
-      "info": "Only with “On mobile: Placed freely” in the section.",
+      "info": "Only with “Layout on phones: Placed freely” in the section.",
       "default": 90,
       "min": 40,
       "max": 100,
@@ -1405,7 +1405,7 @@
       "type": "range",
       "id": "width_mobile",
       "label": "Breite am Handy",
-      "info": "Nur mit „Am Handy: Frei platziert“ im Abschnitt.",
+      "info": "Nur mit „Darstellung am Handy: Frei platziert“ im Abschnitt.",
       "default": 90,
       "min": 40,
       "max": 100,

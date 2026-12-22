@@ -112,7 +112,7 @@
    {
     "type": "range",
     "id": "logo_height",
-    "label": "Logohöhe",
+    "label": "Logo-Höhe",
     "default": 28,
     "min": 16,
     "max": 64,

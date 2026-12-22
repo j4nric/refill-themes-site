@@ -2,7 +2,7 @@
  "slug": "blog-posts",
  "kind": "block",
  "source": "blocks/blog-posts.liquid",
- "source_sha1": "0284fb834066",
+ "source_sha1": "38a160165281",
  "accepts_blocks": false,
  "en": {
   "name": "Blog posts",
@@ -188,7 +188,8 @@
    {
     "type": "select",
     "id": "columns",
-    "label": "Columns",
+    "label": "Columns on large screens",
+    "info": "At most this many columns; fewer in narrow areas and on mobile, down to one.",
     "default": "auto",
     "options": [
      {
@@ -468,7 +469,7 @@
    {
     "type": "select",
     "id": "layout",
-    "label": "Darstellung",
+    "label": "Anordnung",
     "default": "grid",
     "options": [
      {
@@ -492,7 +493,8 @@
    {
     "type": "select",
     "id": "columns",
-    "label": "Spalten",
+    "label": "Spalten auf großen Bildschirmen",
+    "info": "Höchstens so viele Spalten; in schmalen Bereichen und am Handy weniger, bis zu einer.",
     "default": "auto",
     "options": [
      {
@@ -515,7 +517,7 @@
     "visible_if": [
      {
       "setting": "layout",
-      "label": "Darstellung",
+      "label": "Anordnung",
       "op": "is_not",
       "value": "Liste"
      }
@@ -552,7 +554,7 @@
     "visible_if": [
      {
       "setting": "layout",
-      "label": "Darstellung",
+      "label": "Anordnung",
       "op": "is",
       "value": "Erster Beitrag groß"
      }
@@ -561,7 +563,7 @@
     "hidden_by": [
      {
       "setting": "layout",
-      "label": "Darstellung",
+      "label": "Anordnung",
       "op": "is",
       "value": "Erster Beitrag groß"
      }

@@ -2,7 +2,7 @@
  "slug": "usp-list",
  "kind": "block",
  "source": "blocks/usp-list.liquid",
- "source_sha1": "163d24406149",
+ "source_sha1": "a4c315d93aab",
  "accepts_blocks": true,
  "en": {
   "name": "Benefit list (USPs)",
@@ -56,7 +56,7 @@
    {
     "type": "select",
     "id": "columns",
-    "label": "Columns",
+    "label": "Columns on large screens",
     "info": "At most this many columns; fewer in narrow areas and on mobile, down to one.",
     "default": "auto",
     "options": [
@@ -311,7 +311,7 @@
    {
     "type": "select",
     "id": "columns",
-    "label": "Spalten",
+    "label": "Spalten auf großen Bildschirmen",
     "info": "Höchstens so viele Spalten; in schmalen Bereichen und am Handy weniger, bis zu einer.",
     "default": "auto",
     "options": [

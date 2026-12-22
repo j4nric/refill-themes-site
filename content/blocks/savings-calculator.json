@@ -2,7 +2,7 @@
  "slug": "savings-calculator",
  "kind": "block",
  "source": "blocks/savings-calculator.liquid",
- "source_sha1": "c1d797aa8ea4",
+ "source_sha1": "6618715f7779",
  "accepts_blocks": false,
  "en": {
   "name": "Savings calculator",
@@ -21,7 +21,7 @@
    {
     "type": "inline_richtext",
     "id": "intro",
-    "label": "Text",
+    "label": "Introduction",
     "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
    },
    {
@@ -142,7 +142,7 @@
    {
     "type": "inline_richtext",
     "id": "intro",
-    "label": "Text",
+    "label": "Einleitung",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
    },
    {

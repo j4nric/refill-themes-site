@@ -28,7 +28,7 @@ Panel colors are set separately: **“Menu” block → “Menu panel color sche
 
 ## Logo and scroll behavior
 
-1. **“Logo” block**: **“Logo image”**, **“Logo height on desktop”** (default 32 px, from a window width of 990 px) and **“Logo height on mobile”** (default 28 px). The logo always has the same height and its width follows the image’s aspect ratio. Wide wordmarks and square logo marks fit equally well. Without an image, the store name appears as text; its font size follows the logo height.
+1. **“Logo” block**: **“Logo”**, **“Logo height on desktop”** (default 32 px, from a window width of 990 px) and **“Logo height on mobile”** (default 28 px). The logo always has the same height and its width follows the image’s aspect ratio. Wide wordmarks and square logo marks fit equally well. Without an image, the store name appears as text; its font size follows the logo height.
 2. **“Header” section → “On scroll” → “Sticky header”**: “Scrolls with the page”, “Always visible” or “Show when scrolling up” (default).
 3. As soon as the header is sticky, more settings appear below: **“Background when sticky”**, **“Text when sticky”** and **“Text and height when sticky”** (“Unchanged”, “Slightly smaller (90%)”, “Compact (80%)”).
 4. In the “Logo” block under **“On scroll”**: **“Logo height when sticky”** (default 28 px, desktop and mobile) and **“Separate logo when sticky”**, for example just your logo mark. Because height counts, a square mark does not end up larger than the wordmark.
@@ -143,7 +143,7 @@ More settings in the same group:
 
 | Setting | Effect |
 |---|---|
-| “Show country/region”, “Show language” | Turn either part on or off. |
+| “Show country/region selector”, “Show language selector” | Turn either part on or off. |
 | “Icon” | “Flag of the current country” (default), “Globe” or “No icon” (not with “Two buttons”, where “Flags in the country list” also controls the flag on the button). |
 | “Flags in the country list” | A flag before each country. |
 | “Also show in the header on phones” | Adds the icon to the mobile header as well (by default it's only in the mobile menu). |

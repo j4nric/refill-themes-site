@@ -2,7 +2,7 @@
  "slug": "cart-summary",
  "kind": "block",
  "source": "blocks/cart-summary.liquid",
- "source_sha1": "77d8d12debe5",
+ "source_sha1": "c5bbdc3a68a1",
  "accepts_blocks": false,
  "en": {
   "name": "Cart: summary",
@@ -31,6 +31,7 @@
     "type": "checkbox",
     "id": "show_dynamic_checkout",
     "label": "Show dynamic checkout buttons",
+    "info": "e.g. PayPal, Apple Pay, Shop Pay.",
     "default": true,
     "visible_if": [
      {
@@ -75,6 +76,7 @@
     "type": "checkbox",
     "id": "show_dynamic_checkout",
     "label": "Dynamische Checkout-Buttons anzeigen",
+    "info": "z. B. PayPal, Apple Pay, Shop Pay.",
     "default": true,
     "visible_if": [
      {

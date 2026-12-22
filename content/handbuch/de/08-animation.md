@@ -86,14 +86,14 @@ Die Text-Animation folgt einer Regel: **Alles, was beim Laden der Seite schon im
 Folien, die beim Scrollen ineinander übergehen: Die aktuelle Folie bleibt stehen, die nächste blendet darüber ein, der Text wechselt. Gut für Herkunft, Herstellung oder „So funktioniert das Abo“.
 
 1. **„Abschnitt hinzufügen“** → Kategorie **„Medien“** → **„Scroll-Story“**.
-2. Je **„Folie“**: **„Bild“**, **„Kleine Überschrift“**, **„Überschrift“**, **„Text“**, optional ein **„Button“** (erst **„Beschriftung“**, dann erscheinen **„Link“** und – mit Link – **„Stil“**) und unter **„Gestaltung“** ein **„Farbschema“**. Eine Folie ohne Bild wird zur Textfolie über die ganze Breite.
+2. Je **„Folie“**: **„Bild“**, **„Dachzeile“**, **„Überschrift“**, **„Text“**, optional ein **„Button“** (erst **„Beschriftung des Buttons“**, dann erscheinen **„Link“** und – mit Link – **„Button-Stil“**) und unter **„Gestaltung“** ein **„Farbschema“**. Eine Folie ohne Bild wird zur Textfolie über die ganze Breite.
 3. Abschnitt-Einstellungen:
 
 | Gruppe | Einstellung | Wirkung |
 |---|---|---|
 | „Animation“ | „Übergang“ | „Überblenden“, „Überblenden mit Bild-Zoom“ (Standard) oder „Bild gleitet herein“. |
 | | „Scrollweg je Folie“ | „Kurz“, „Mittel“ (Standard), „Lang“ – wie weit gescrollt wird, bis die nächste Folie vollständig da ist. |
-| „Gestaltung“ | „Bild (Desktop)“ | Bild „Vorne“ (Standard), „Hinten“ oder „Abwechselnd“ neben dem Text. |
+| „Gestaltung“ | „Position der Medien“ | Bild „Vorne“ (Standard), „Hinten“ oder „Abwechselnd“ neben dem Text. |
 | | „Folien nummerieren (01, 02 …)“ | Nummer mit Fortschrittslinie über jeder Folie (Standard an). |
 
 Die Gruppe „Animation“ erscheint nur, wenn unter Theme-Einstellungen → „Animation“ **„Animationen aktivieren“** eingeschaltet ist; sonst steht dort der Hinweis, dass die Folien untereinander stehen.
@@ -101,7 +101,7 @@ Die Gruppe „Animation“ erscheint nur, wenn unter Theme-Einstellungen → „
 Tipps:
 
 - Höchstens sechs Folien und kurze Texte – eine Aussage pro Folie. Jede Folie füllt den Bildschirm; am Handy steht der Text unter dem Bild.
-- Steht die Scroll-Story ganz oben auf der Seite, schalten Sie bei der ersten Folie **„Bild sofort laden“** ein (erscheint, sobald ein Bild gewählt ist).
+- Steht die Scroll-Story ganz oben auf der Seite, schalten Sie bei der ersten Folie **„Sofort laden (Bild ganz oben auf der Seite)“** ein (erscheint, sobald ein Bild gewählt ist).
 - Ist „Animationen aktivieren“ aus oder „Bewegung reduzieren“ eingestellt, stehen die Folien untereinander wie normale Abschnitte.
 - Im Theme-Editor springt die Vorschau beim Auswählen einer Folie an die Stelle, an der sie vollständig zu sehen ist.
 
@@ -149,9 +149,9 @@ Ein Abschnitt wie ein Fenster in der Seite: Dahinter liegt ein Bild, ein Video, 
 | „Fenster“ | „Höhe“ | „Klein“, „Mittel“ (Standard), „Groß“, „Bildschirmhöhe“ oder „Nach Inhalt“. Längerer Inhalt macht das Fenster immer höher, nichts wird abgeschnitten. |
 | | „Breite“ | „Volle Breite (randlos)“, „Mit Rand“ (Standard: rundum Abstand zum Seitenrand, das Fenster sitzt in der Seite) oder „Seitenbreite“. |
 | | „Form“ | „Rechteckig“, „Abgerundet“ oder „Bogen“ (oben gewölbt). |
-| | „Innenabstand“, „Am Handy“ | „Untereinander“ (Standard: alle Inhalte in der Reihenfolge der Seitenleiste, volle Breite) oder „Frei platziert“ (Position wie am Desktop mit „Breite am Handy“). |
+| | „Innenabstand“, „Darstellung am Handy“ | „Untereinander“ (Standard: alle Inhalte in der Reihenfolge der Seitenleiste, volle Breite) oder „Frei platziert“ (Position wie am Desktop mit „Breite am Handy“). |
 
-**„Platzierter Inhalt“:** **„Position“** „Am Raster (9 Punkte)“ mit **„Stelle im Fenster“** (oben links … unten rechts) oder „Frei (x/y)“ mit **„Waagerecht“** und **„Senkrecht“** in Prozent (0 % = links bzw. oben, 100 % = rechts bzw. unten; der Inhalt bleibt ganz im Fenster). **„Breite“** in Prozent der Fensterfläche, **„Breite am Handy“** (nur mit „Am Handy: Frei platziert“), **„Horizontale Ausrichtung“**, **„Abstand zwischen Blöcken“** und **„Fläche hinter dem Text“**: „Deckend“ (Standard seit 30.11.2026: Text steht nie frei auf dem Bild), „Durchscheinend“ oder „Keine“, jeweils mit **„Farbschema der Fläche“**. In Rechts-nach-links-Sprachen tauschen links und rechts die Seiten.
+**„Platzierter Inhalt“:** **„Position“** „Am Raster (9 Punkte)“ mit **„Stelle im Fenster“** (oben links … unten rechts) oder „Frei (x/y)“ mit **„Waagerecht“** und **„Senkrecht“** in Prozent (0 % = links bzw. oben, 100 % = rechts bzw. unten; der Inhalt bleibt ganz im Fenster). **„Breite“** in Prozent der Fensterfläche, **„Breite am Handy“** (nur mit „Darstellung am Handy: Frei platziert“), **„Horizontale Ausrichtung“**, **„Abstand zwischen Blöcken“** und **„Fläche hinter dem Text“**: „Deckend“ (Standard seit 30.11.2026: Text steht nie frei auf dem Bild), „Durchscheinend“ oder „Keine“, jeweils mit **„Farbschema der Fläche“**. In Rechts-nach-links-Sprachen tauschen links und rechts die Seiten.
 
 Tipps:
 

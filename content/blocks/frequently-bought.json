@@ -2,7 +2,7 @@
  "slug": "frequently-bought",
  "kind": "block",
  "source": "blocks/frequently-bought.liquid",
- "source_sha1": "f2c13735a332",
+ "source_sha1": "6e0a917833b7",
  "accepts_blocks": false,
  "en": {
   "name": "Often bought together",
@@ -55,8 +55,8 @@
    {
     "type": "text",
     "id": "metafield",
-    "label": "Metafield (namespace.key)",
-    "info": "Product metafield of type “Product” (list). Default: “Complementary products”, maintained by the Search & Discovery app.",
+    "label": "Metafield",
+    "info": "Format namespace.key. Product metafield of type “Product” (list). Default: “Complementary products”, maintained by the Search & Discovery app.",
     "default": "shopify--discovery--product_recommendation.complementary_products",
     "visible_if": [
      {
@@ -149,8 +149,8 @@
    {
     "type": "text",
     "id": "metafield",
-    "label": "Metafeld (namespace.key)",
-    "info": "Produkt-Metafeld vom Typ „Produkt“ (Liste). Standard: „Ergänzende Produkte“, das die App „Search & Discovery“ pflegt.",
+    "label": "Metafeld",
+    "info": "Format namespace.schlüssel. Produkt-Metafeld vom Typ „Produkt“ (Liste). Standard: „Ergänzende Produkte“, das die App „Search & Discovery“ pflegt.",
     "default": "shopify--discovery--product_recommendation.complementary_products",
     "visible_if": [
      {

@@ -2,7 +2,7 @@
  "slug": "store-locator",
  "kind": "block",
  "source": "blocks/store-locator.liquid",
- "source_sha1": "956fdd35a820",
+ "source_sha1": "d2dfb9e25094",
  "accepts_blocks": true,
  "en": {
   "name": "Store locator",
@@ -32,7 +32,7 @@
    {
     "type": "select",
     "id": "gap",
-    "label": "Space between parts",
+    "label": "Spacing between blocks",
     "info": "For more space at one spot, add a Spacer block between two parts.",
     "default": "6",
     "options": [
@@ -88,7 +88,7 @@
    {
     "type": "select",
     "id": "gap",
-    "label": "Abstand zwischen den Teilen",
+    "label": "Abstand zwischen Blöcken",
     "info": "Für mehr Abstand an einer Stelle einen Block Leerraum zwischen zwei Teile setzen.",
     "default": "6",
     "options": [

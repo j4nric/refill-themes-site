@@ -138,7 +138,7 @@ The **“Often bought together”** block (category “Product: buying”) shows
 | “Offer text” | E.g. “Save 10% when bought together” – only if you've set up the discount (see below). |
 | “Source” | “Automatic (Shopify recommendations)”, “Fixed selection” or “Product list metafield”. |
 | “Fixed selection” | Up to three products; with “Automatic” they fill any empty slots. |
-| “Metafield (namespace.key)” | Only with “Product list metafield”; prefilled with Shopify's complementary products metafield. |
+| “Metafield” | Only with “Product list metafield”, format `namespace.key`; prefilled with Shopify's complementary products metafield. |
 | “Number of add-ons” | 1–3, default 2. |
 | “Preselect add-ons” | Checkboxes start ticked. |
 
@@ -155,7 +155,7 @@ The page's product follows the selected variant and purchase option (one-time or
 
 The **“Routine with products”** block (category “Products and collections”) shows steps with linked products and adds them all to the cart with one click – e.g. a morning and evening routine, a tea ritual or a skincare routine. It works on any page, including the product page (in the styles as its own section below the facts table).
 
-Each **“Step”** has **“Time”** (a short label like “Morning” or “Step 1”), **“Title”**, **“Text”** and optionally a **“Product”**. With a product, a product row appears with image, title (link to the product page), price and – with several available variants – a compact picker.
+Each **“Step”** has **“Time”** (a short label like “Morning” or “Step 1”), **“Heading”**, **“Text”** and optionally a **“Product”**. With a product, a product row appears with image, title (link to the product page), price and – with several available variants – a compact picker.
 
 | Setting | Effect |
 |---|---|
@@ -192,7 +192,7 @@ A link or button opens a window with extra information – a size chart, a dosag
 | “Source” | “Text”, “Page” or “Product metafield”. |
 | “Text” | Only with source “Text”: formatted text without tables. |
 | “Page” | A Shopify page whose content appears in the window. |
-| “Metafield (namespace.key)”, “Metaobject field” | Only with source “Product metafield”. |
+| “Metafield”, “Metaobject field” | Only with source “Product metafield”; metafield in the format `namespace.key`. |
 
 **One size chart for all products (page):**
 
@@ -205,7 +205,7 @@ Without content the block stays hidden. The window closes with ×, Escape or a c
 
 ## Benefit list (USPs)
 
-**“Benefit list (USPs)”** block – short points such as “Ships within 24 hours” or “Lab tested”, e.g. below the buy buttons. **“Layout”**: “Stacked” or “Side by side”. Side by side, **“Columns”** sets the number of columns: “Automatic” (as many as fit), 2 or 3 – one column on phones. **“Center icon and text”** puts the icon above the text, both centered.
+**“Benefit list (USPs)”** block – short points such as “Ships within 24 hours” or “Lab tested”, e.g. below the buy buttons. **“Layout”**: “Stacked” or “Side by side”. Side by side, **“Columns on large screens”** sets the number of columns: “Automatic” (as many as fit), 2 or 3 – one column on phones. **“Center icon and text”** puts the icon above the text, both centered.
 
 - **Same for every product:** “Benefit” child blocks with **“Text”** and **“Icon”**.
 - **Per product:** metafield `custom.usps` (list of single line texts or multi-line text, one line per benefit). When it's filled, it replaces the child blocks, and the **“Icon”** setting under “Data source” applies to all its entries.

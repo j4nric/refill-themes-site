@@ -2,7 +2,7 @@
  "slug": "testimonials",
  "kind": "block",
  "source": "blocks/testimonials.liquid",
- "source_sha1": "ee28df63d094",
+ "source_sha1": "b33817472565",
  "accepts_blocks": true,
  "en": {
   "name": "Customer voices",
@@ -63,7 +63,7 @@
    {
     "type": "select",
     "id": "layout",
-    "label": "Display",
+    "label": "Layout",
     "info": "Wall: cards flow in columns. Row: one line to swipe through.",
     "default": "wall",
     "options": [
@@ -138,7 +138,7 @@
    {
     "type": "select",
     "id": "layout",
-    "label": "Darstellung",
+    "label": "Anordnung",
     "info": "Wand: Karten fließen in Spalten. Reihe: eine Zeile zum Wischen.",
     "default": "wall",
     "options": [

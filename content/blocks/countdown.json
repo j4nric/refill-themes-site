@@ -2,7 +2,7 @@
  "slug": "countdown",
  "kind": "block",
  "source": "blocks/countdown.liquid",
- "source_sha1": "52c8266b1c22",
+ "source_sha1": "abdbd5842046",
  "accepts_blocks": false,
  "en": {
   "name": "Countdown",
@@ -260,7 +260,7 @@
    {
     "type": "text",
     "id": "label",
-    "label": "Label",
+    "label": "Beschriftung",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Angebot endet in"
    },

@@ -2,7 +2,7 @@
  "slug": "origin-map",
  "kind": "block",
  "source": "blocks/origin-map.liquid",
- "source_sha1": "dcdc13c1eb94",
+ "source_sha1": "b13c28b0605d",
  "accepts_blocks": false,
  "en": {
   "name": "Origin map",
@@ -140,7 +140,7 @@
    {
     "type": "select",
     "id": "heading_tag",
-    "label": "Detail card heading",
+    "label": "Heading level of the detail card",
     "default": "h3",
     "options": [
      {
@@ -327,7 +327,7 @@
    {
     "type": "select",
     "id": "heading_tag",
-    "label": "Überschrift der Detailkarte",
+    "label": "Gliederungsebene der Detailkarte",
     "default": "h3",
     "options": [
      {
@@ -351,13 +351,13 @@
    {
     "type": "checkbox",
     "id": "show_image",
-    "label": "Bild zeigen",
+    "label": "Bild anzeigen",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_products",
-    "label": "Produkte zeigen",
+    "label": "Produkte anzeigen",
     "default": true
    },
    {
@@ -371,7 +371,7 @@
     "visible_if": [
      {
       "setting": "show_products",
-      "label": "Produkte zeigen",
+      "label": "Produkte anzeigen",
       "op": "on"
      }
     ]

@@ -124,7 +124,7 @@ Block **“Collection: header”** (default as before: text left, image right):
 | “Overlay opacity” | Background only: a layer in the color scheme’s background color between image and text, 65–95% (default 75%). From 65% on, text stays readable even on very light or dark images. |
 | “Text alignment” | Left, center or right. |
 | “Height” | “Fit content” (default) or Small / Medium / Large – minimum height of the image or header, based on screen height. |
-| “Own color scheme” | Header as a panel in the chosen scheme; with the background image it also sets the overlay and text color. |
+| “Use own color scheme” | Header as a panel in the chosen scheme; with the background image it also sets the overlay and text color. |
 
 ### Product list
 
@@ -203,7 +203,7 @@ The chips sit in one row that scrolls sideways when there are many (on desktop t
 
 ## Collection list
 
-**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Maximum number”** per page). **“Columns on small screens”**: 2 (default) or 1 for large stacked tiles on phones. **“Image aspect ratio”** (1 : 1, 4 : 5, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). Long names wrap inside the tile. Like product cards, the tiles have a 1 px border (style switch “Cards” → “Tile”: no border).
+**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Number of collections”** per page). **“Columns on small screens”**: 2 (default) or 1 for large stacked tiles on phones. **“Image aspect ratio”** (1 : 1, 4 : 5, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). Long names wrap inside the tile. Like product cards, the tiles have a 1 px border (style switch “Cards” → “Tile”: no border).
 
 ## Search page
 

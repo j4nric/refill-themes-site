@@ -43,7 +43,7 @@ Work in the unpublished copy first. Publish the theme once you have completed th
 ### Logo and favicon
 
 1. Theme editor → **“Header”** section → **“Logo”** block.
-2. Upload your logo under **“Logo image”** and set its size with **“Logo height on desktop”** (from a window width of 990 px) and **“Logo height on mobile”** (below that, including tablets); the width follows the aspect ratio. Without an image, the store name is shown.
+2. Upload your logo under **“Logo”** and set its size with **“Logo height on desktop”** (from a window width of 990 px) and **“Logo height on mobile”** (below that, including tablets); the width follows the aspect ratio. Without an image, the store name is shown.
 3. **Theme settings** (gear icon) → **“Layout”** → **“Favicon”**: square image, at least 180 × 180 px. The favicon appears in the browser tab, bookmarks and history (32 × 32 px) and on phone home screens. Simple shapes stay recognizable best at that size.
 4. Optional, in the “Logo” block under **“On scroll”**: **“Logo height when sticky”** and **“Separate logo when sticky”**, see [Header and navigation](04-header.md#logo-and-scroll-behavior).
 
@@ -122,7 +122,7 @@ Wherever a block offers a color, choose between **“Scheme color”**, a **bran
 
 ### Buttons
 
-There are three button styles: **“Primary”** (filled in the accent color – the one prominent spot of a view), **“Secondary”** (outline) and **“Tertiary”** (the quietest). Choose the style and **“Button size”** (“Normal” or “Small”) for each button in its block, e.g. the “Button” block, scroll story slides and the “All posts” link of the blog posts. Small buttons are a little lower but still easy to tap.
+There are three button styles: **“Primary”** (filled in the accent color – the one prominent spot of a view), **“Secondary”** (outline) and **“Tertiary”** (the quietest). Choose the style and **“Size”** (“Normal” or “Small”) for each button in its block, e.g. the “Button” block, scroll story slides and the “All posts” link of the blog posts. Small buttons are a little lower but still easy to tap.
 
 Set how the tertiary button looks under **Theme settings → “Buttons”**: **“Style”** “Text with arrow” (default: underlined text with →) or “Tinted fill” (lightly tinted area without outline), plus the **“Color”** from the color scheme (“Scheme: text” is the default, “Scheme: accent”) or a brand color. If a brand color is too weak as text on a color scheme (below 4.5 : 1), the theme uses the scheme’s text color there.
 

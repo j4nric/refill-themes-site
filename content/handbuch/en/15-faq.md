@@ -93,7 +93,7 @@ Set entries to “Active”, turn on “Web pages” for the metaobject, check t
 
 ## Country or language selector is missing
 
-It only appears when more than one country is active under **Settings → Markets** or more than one language under **Settings → Languages**. In the footer it must be turned on in the “Bottom bar”; in the header in the “Search, account, cart” block (**“Show country/region”**, **“Show language”**). If a specific country is missing, check **“Countries in the selector”** and **“Country codes”**, see [Header and navigation](04-header.md#country-and-language).
+It only appears when more than one country is active under **Settings → Markets** or more than one language under **Settings → Languages**. In the footer it must be turned on in the “Bottom bar”; in the header in the “Search, account, cart” block (**“Show country/region selector”**, **“Show language selector”**). If a specific country is missing, check **“Countries in the selector”** and **“Country codes”**, see [Header and navigation](04-header.md#country-and-language).
 
 ## Account or “Manage subscriptions” is missing
 

@@ -21,7 +21,7 @@
    {
     "type": "range",
     "id": "limit",
-    "label": "Items shown",
+    "label": "Number of items",
     "default": 6,
     "min": 2,
     "max": 12,
@@ -53,7 +53,7 @@
    {
     "type": "range",
     "id": "limit",
-    "label": "Angezeigte Positionen",
+    "label": "Anzahl Positionen",
     "default": 6,
     "min": 2,
     "max": 12,

@@ -93,7 +93,7 @@ Einträge auf „Aktiv“ stellen, „Webseiten“ für das Metaobjekt aktiviere
 
 ## Land- oder Sprachauswahl fehlt
 
-Sie erscheint erst, wenn unter **Einstellungen → Märkte** mehr als ein Land bzw. unter **Einstellungen → Sprachen** mehr als eine Sprache aktiv ist. In der Fußzeile muss sie in der „Unteren Leiste“ eingeschaltet sein, in der Kopfzeile im Block „Suche, Konto, Warenkorb“ (**„Land/Region anzeigen“**, **„Sprache anzeigen“**). Fehlt ein bestimmtes Land, prüfen Sie **„Länder in der Auswahl“** und **„Ländercodes“**, siehe [Kopfzeile und Navigation](04-header.md#land-und-sprache).
+Sie erscheint erst, wenn unter **Einstellungen → Märkte** mehr als ein Land bzw. unter **Einstellungen → Sprachen** mehr als eine Sprache aktiv ist. In der Fußzeile muss sie in der „Unteren Leiste“ eingeschaltet sein, in der Kopfzeile im Block „Suche, Konto, Warenkorb“ (**„Auswahl Land/Region anzeigen“**, **„Sprachauswahl anzeigen“**). Fehlt ein bestimmtes Land, prüfen Sie **„Länder in der Auswahl“** und **„Ländercodes“**, siehe [Kopfzeile und Navigation](04-header.md#land-und-sprache).
 
 ## Das Konto oder „Abos verwalten“ fehlt
 

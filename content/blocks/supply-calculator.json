@@ -2,7 +2,7 @@
  "slug": "supply-calculator",
  "kind": "block",
  "source": "blocks/supply-calculator.liquid",
- "source_sha1": "d086dc9dec53",
+ "source_sha1": "d676bd85d3e7",
  "accepts_blocks": false,
  "en": {
   "name": "Supply calculator",
@@ -21,7 +21,7 @@
    {
     "type": "inline_richtext",
     "id": "intro",
-    "label": "Text",
+    "label": "Introduction",
     "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
    },
    {
@@ -73,7 +73,7 @@
    {
     "type": "inline_richtext",
     "id": "intro",
-    "label": "Text",
+    "label": "Einleitung",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
    },
    {

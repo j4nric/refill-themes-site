@@ -2,7 +2,7 @@
  "slug": "search-header",
  "kind": "block",
  "source": "blocks/search-header.liquid",
- "source_sha1": "ee6d9dda8a23",
+ "source_sha1": "5bbb704be888",
  "accepts_blocks": false,
  "en": {
   "name": "Search: header",
@@ -15,7 +15,7 @@
    {
     "type": "checkbox",
     "id": "show_title",
-    "label": "Show title",
+    "label": "Show page title",
     "info": "Off: search field only, e.g. on the 404 page (which already has a main heading). Tabs by result type only appear with the title.",
     "default": true
    }
@@ -32,7 +32,7 @@
    {
     "type": "checkbox",
     "id": "show_title",
-    "label": "Titel zeigen",
+    "label": "Seitentitel anzeigen",
     "info": "Aus: nur das Suchfeld, z. B. auf der 404-Seite (dort gibt es schon eine Hauptüberschrift). Reiter nach Art der Ergebnisse erscheinen nur mit Titel.",
     "default": true
    }

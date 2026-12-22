@@ -2,7 +2,7 @@
  "slug": "search-results",
  "kind": "block",
  "source": "blocks/search-results.liquid",
- "source_sha1": "5069d3c96dce",
+ "source_sha1": "bd95a6c7c937",
  "accepts_blocks": false,
  "en": {
   "name": "Search: results",

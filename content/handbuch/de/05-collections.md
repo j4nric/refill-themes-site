@@ -124,7 +124,7 @@ Block **„Kollektion: Kopfbereich“** (Standard wie bisher: Text links, Bild r
 | „Deckkraft der Überlagerung“ | Nur beim Hintergrund: Fläche in der Hintergrundfarbe des Farbschemas zwischen Bild und Text, 65–95 % (Standard 75 %). Ab 65 % bleibt der Text auch auf sehr hellen oder dunklen Bildern lesbar. |
 | „Textausrichtung“ | Links, mittig oder rechts. |
 | „Höhe“ | „Nach Inhalt“ (Standard) oder Klein / Mittel / Groß – Mindesthöhe von Bild bzw. Kopf je nach Bildschirmhöhe. |
-| „Eigenes Farbschema“ | Kopf als Fläche im gewählten Schema; beim Hintergrund bestimmt es auch Überlagerung und Textfarbe. |
+| „Eigenes Farbschema verwenden“ | Kopf als Fläche im gewählten Schema; beim Hintergrund bestimmt es auch Überlagerung und Textfarbe. |
 
 ### Produktliste
 
@@ -166,7 +166,7 @@ Eine Kachel mitten im Produktraster – für eine Aktion, einen Ratgeber oder ei
 
 1. Block aufklappen → **„Block hinzufügen“** → **„Brecher-Kachel“**.
 2. **„Platzierung“**: **„Nach Produkt Nr.“** (0 = vor dem ersten Produkt) und **„Breite“** („1 Spalte“ oder „2 Spalten“).
-3. **„Inhalt“**: **„Bild“** (mit **„Bildanpassung“**, sobald ein Bild gewählt ist), **„Überschrift“**, **„Text“**, **„Link“** und – sobald ein Link eingetragen ist – **„Beschriftung des Knopfs“**.
+3. **„Inhalt“**: **„Bild“** (mit **„Bildanpassung“**, sobald ein Bild gewählt ist), **„Überschrift“**, **„Text“**, **„Link“** und – sobald ein Link eingetragen ist – **„Beschriftung des Buttons“**.
 4. **„Darstellung“** → **„Farbschema“** (Standard Schema 5 „Etikett“: die Leitfarbe; ruhiger ist Schema 4 „Tinte“).
 
 Gut zu wissen:
@@ -203,7 +203,7 @@ Die Chips stehen in einer Zeile, die sich bei vielen Einträgen waagerecht wisch
 
 ## Kollektionsliste
 
-Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Höchstanzahl“** je Seite). **„Spalten auf kleinen Bildschirmen“**: 2 (Standard) oder 1 für große Kacheln untereinander am Handy. **„Bild-Seitenverhältnis“** (1 : 1, 4 : 5, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Lange Namen brechen in der Kachel um. Die Kacheln haben wie die Produktkarten einen 1-px-Rand (Stil-Schalter „Karten“ → „Kachel“: ohne Rand).
+Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Anzahl Kollektionen“** je Seite). **„Spalten auf kleinen Bildschirmen“**: 2 (Standard) oder 1 für große Kacheln untereinander am Handy. **„Bild-Seitenverhältnis“** (1 : 1, 4 : 5, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Lange Namen brechen in der Kachel um. Die Kacheln haben wie die Produktkarten einen 1-px-Rand (Stil-Schalter „Karten“ → „Kachel“: ohne Rand).
 
 ## Suchseite
 
@@ -222,7 +222,7 @@ Kundinnen und Kunden stellen zwei bis vier Produkte nebeneinander: Preis, Grundp
 - Die Auswahl gilt für die Sitzung im Browser, höchstens vier Produkte. Eine Leiste am unteren Rand zeigt sie und führt zur Vergleichsansicht. Im Stil „Etikett“ ist die Leiste eine Tintenfläche mit den Produkten als kleinen Kacheln und „Vergleichen“ in der Leitfarbe; das Häkchen auf der Karte steht unter dem Namen.
 - Das Häkchen braucht JavaScript; ohne JavaScript ist es ausgeblendet. Die Vergleichsansicht selbst lädt auch ohne JavaScript.
 - **Bester Wert:** In den Zeilen „Preis pro Tag oder Portion“ und „Grundpreis“ trägt der niedrigste Wert ein kleines Etikett **„Günstigster“**, in der Zeile **„Reichweite (Tage je Packung)“** der höchste **„Reicht am längsten“** – nur, wenn sich die Werte unterscheiden, beim Grundpreis nur bei derselben Bezugsmenge (z. B. je 100 g). Die Reichweite rechnet wie die Produktkarte: Portionen je Packung geteilt durch Portionen pro Tag.
-- Zeilen ohne Wert bei allen gezeigten Produkten blendet der Shop aus. **„Unterschiede standardmäßig hervorheben“** hinterlegt Zeilen mit unterschiedlichen Werten (Fläche Karton, fett). Mit **„Schalter ‚Unterschiede hervorheben‘ zeigen“** können Kunden das selbst umschalten; ohne Schalter gilt Ihre Einstellung dauerhaft.
+- Zeilen ohne Wert bei allen gezeigten Produkten blendet der Shop aus. **„Unterschiede standardmäßig hervorheben“** hinterlegt Zeilen mit unterschiedlichen Werten (Fläche Karton, fett). Mit **„Schalter ‚Unterschiede hervorheben‘ anzeigen“** können Kunden das selbst umschalten; ohne Schalter gilt Ihre Einstellung dauerhaft.
 - Die Vergleichsansicht hat eine eigene Adresse wie `/search?view=compare&type=product&q=handle:a OR handle:b`. Sie können sie selbst verlinken, z. B. aus einem Blogartikel. Suchmaschinen indexieren sie nicht.
 - Es erscheinen nur veröffentlichte Produkte; unbekannte Handles fallen weg.
 - **„Spaltenabstand“** und **„Zeilenabstand“** (Bereich „Gestaltung“) stellen den Abstand zwischen den Zellen ein; „Standard“ wird am Handy etwas enger. Dieselben Einstellungen hat der Block **„Vergleichstabelle“**.

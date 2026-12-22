@@ -86,14 +86,14 @@ Text animation follows one rule: **whatever is already on screen when the page l
 Slides that blend into each other as you scroll: the current slide stays in place, the next fades in on top and the text changes. Good for origin, production or “How the subscription works”.
 
 1. **“Add section”** → category **“Media”** → **“Scroll story”**.
-2. For each **“Slide”**: **“Image”**, **“Label”**, **“Heading”**, **“Text”**, an optional **“Button”** (first the **“Label”**, then **“Link”** appears and – with a link – **“Style”**) and, under **“Design”**, a **“Color scheme”**. A slide without an image becomes a full-width text slide.
+2. For each **“Slide”**: **“Image”**, **“Eyebrow text”**, **“Heading”**, **“Text”**, an optional **“Button”** (first the **“Button label”**, then **“Link”** appears and – with a link – **“Button style”**) and, under **“Design”**, a **“Color scheme”**. A slide without an image becomes a full-width text slide.
 3. Section settings:
 
 | Group | Setting | Effect |
 |---|---|---|
 | “Animation” | “Transition” | “Crossfade”, “Crossfade with image zoom” (default) or “Image slides in”. |
 | | “Scroll distance per slide” | “Short”, “Medium” (default), “Long” – how far visitors scroll until the next slide is fully shown. |
-| “Design” | “Image (desktop)” | Image “First” (default), “Last” or “Alternating” next to the text. |
+| “Design” | “Media position” | Image “First” (default), “Last” or “Alternating” next to the text. |
 | | “Number slides (01, 02 …)” | A number with a progress line above each slide (on by default). |
 
 The “Animation” group only appears when **“Enable animations”** is on under Theme settings → “Animation”; otherwise a note says that the slides are stacked.
@@ -101,7 +101,7 @@ The “Animation” group only appears when **“Enable animations”** is on un
 Tips:
 
 - Up to six slides and short texts – one statement per slide. Each slide fills the screen; on phones the text sits below the image.
-- If the scroll story is at the very top of the page, turn on **“Load image immediately”** for the first slide (shown once an image is chosen).
+- If the scroll story is at the very top of the page, turn on **“Load immediately (image at the top of the page)”** for the first slide (shown once an image is chosen).
 - With “Enable animations” off or reduced motion set, the slides are stacked like normal sections.
 - In the theme editor, selecting a slide scrolls the preview to where it's fully visible.
 
@@ -149,9 +149,9 @@ A section like a window in the page: behind it sits an image, a video, a color o
 | “Window” | “Height” | “Small”, “Medium” (default), “Large”, “Full screen” or “Fit content”. Longer content always makes the window taller; nothing is cut off. |
 | | “Width” | “Full width (edge to edge)”, “With margin” (default: space to the page edge all around, the window sits within the page) or “Page width”. |
 | | “Shape” | “Rectangle”, “Rounded” or “Arch” (curved top). |
-| | “Padding”, “On mobile” | “Stacked” (default: all content in sidebar order, full width) or “Placed freely” (same position as on desktop, with “Width on mobile”). |
+| | “Inner spacing”, “Layout on phones” | “Stacked” (default: all content in sidebar order, full width) or “Placed freely” (same position as on desktop, with “Width on mobile”). |
 
-**“Placed content”:** **“Position”** “On the grid (9 points)” with **“Spot in the window”** (top left … bottom right) or “Free (x/y)” with **“Horizontal”** and **“Vertical”** in percent (0% = left or top, 100% = right or bottom; the content always stays inside the window). **“Width”** in percent of the window area, **“Width on mobile”** (only with “On mobile: Placed freely”), **“Horizontal alignment”**, **“Spacing between blocks”** and **“Panel behind the text”**: “Solid” (default since 30 Nov 2026: text never sits freely on the image), “Translucent” or “None”, each with **“Panel color scheme”**. In right-to-left languages, left and right swap sides.
+**“Placed content”:** **“Position”** “On the grid (9 points)” with **“Spot in the window”** (top left … bottom right) or “Free (x/y)” with **“Horizontal”** and **“Vertical”** in percent (0% = left or top, 100% = right or bottom; the content always stays inside the window). **“Width”** in percent of the window area, **“Width on mobile”** (only with “Layout on phones: Placed freely”), **“Horizontal alignment”**, **“Spacing between blocks”** and **“Panel behind the text”**: “Solid” (default since 30 Nov 2026: text never sits freely on the image), “Translucent” or “None”, each with **“Panel color scheme”**. In right-to-left languages, left and right swap sides.
 
 Tips:
 

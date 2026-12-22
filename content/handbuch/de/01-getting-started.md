@@ -43,7 +43,7 @@ Arbeiten Sie zuerst in der unveröffentlichten Kopie. Veröffentlichen Sie das T
 ### Logo und Favicon
 
 1. Theme-Editor → Abschnitt **„Kopfzeile“** → Block **„Logo“**.
-2. Unter **„Logo-Bild“** Ihr Logo hochladen, mit **„Logo-Höhe Desktop“** (ab 990 px Fensterbreite) und **„Logo-Höhe Handy“** (darunter, also auch auf Tablets) die Größe einstellen; die Breite folgt dem Seitenverhältnis. Ohne Bild erscheint der Shop-Name.
+2. Unter **„Logo“** Ihr Logo hochladen, mit **„Logo-Höhe Desktop“** (ab 990 px Fensterbreite) und **„Logo-Höhe Handy“** (darunter, also auch auf Tablets) die Größe einstellen; die Breite folgt dem Seitenverhältnis. Ohne Bild erscheint der Shop-Name.
 3. **Theme-Einstellungen** (Zahnrad-Symbol) → **„Layout“** → **„Favicon“**: quadratisches Bild, mindestens 180 × 180 px. Das Favicon erscheint im Browser-Tab, in Lesezeichen und im Verlauf (32 × 32 px) sowie auf dem Startbildschirm von Handys. Einfache Formen bleiben in dieser Größe am besten erkennbar.
 4. Optional im Block „Logo“ unter **„Beim Scrollen“**: **„Logo-Höhe beim Kleben“** und **„Eigenes Logo beim Kleben“**, siehe [Kopfzeile und Navigation](04-header.md#logo-und-verhalten-beim-scrollen).
 
@@ -122,7 +122,7 @@ Tipp: Ändern Sie zuerst „Akzent“ und „Text auf Akzent“ – das sind die
 
 ### Buttons
 
-Es gibt drei Button-Stile: **„Primär“** (Fläche in der Akzentfarbe – die eine auffällige Stelle einer Ansicht), **„Sekundär“** (Rahmen) und **„Tertiär“** (am leisesten). Stil und **„Button-Größe“** („Normal“ oder „Klein“) wählen Sie je Button im Block, z. B. im Block „Button“, in Scroll-Story-Folien und beim Link „Alle Beiträge“ der Blogbeiträge. Kleine Buttons sind etwas niedriger, bleiben aber mit dem Finger gut zu treffen.
+Es gibt drei Button-Stile: **„Primär“** (Fläche in der Akzentfarbe – die eine auffällige Stelle einer Ansicht), **„Sekundär“** (Rahmen) und **„Tertiär“** (am leisesten). Stil und **„Größe“** („Normal“ oder „Klein“) wählen Sie je Button im Block, z. B. im Block „Button“, in Scroll-Story-Folien und beim Link „Alle Beiträge“ der Blogbeiträge. Kleine Buttons sind etwas niedriger, bleiben aber mit dem Finger gut zu treffen.
 
 Wie der Tertiär-Button aussieht, legen Sie unter **Theme-Einstellungen → „Buttons“** fest: **„Stil“** „Text mit Pfeil“ (Standard: unterstrichener Text mit →) oder „Getönte Fläche“ (leicht eingefärbte Fläche ohne Rahmen), dazu die **„Farbe“** aus dem Farbschema („Schema: Text“ ist Standard, „Schema: Akzent“) oder einer Markenfarbe. Ist eine Markenfarbe auf einem Farbschema als Text zu schwach (unter 4,5 : 1), nimmt das Theme dort die Textfarbe des Schemas.
 

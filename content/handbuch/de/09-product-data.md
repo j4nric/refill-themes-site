@@ -20,7 +20,7 @@ Jeder datengetriebene Block arbeitet in drei Stufen:
 | Etikett an der Karte (z. B. Brühangabe „90 °C · 3 min“) | „Etikett an der Karte“ = „Metafeld“ → „Metafelder des Etiketts“ | eigene Schlüssel, z. B. `custom.brew_temperature, custom.brew_time` | Einzeiliger Text oder Liste |
 | Abo vorauswählen je Produkt | „Metafeld: Abo vorauswählen“ | `custom.subscription_default` | Wahr oder falsch |
 | Datentafel | Block „Datentafel“ → „Metafeld: Zeilen (Liste von Metaobjekten)“ | `custom.data_table` | Liste von Metaobjekt-Einträgen |
-| Profil-Skalen (Geschmack, Textur, Löslichkeit …) | „Metafeld: Profil-Skalen“ bzw. Block „Profil-Skalen“ → „Metafeld (namespace.key)“ | `custom.profile` | JSON, Liste von einzeiligen Texten oder mehrzeiliger Text |
+| Profil-Skalen (Geschmack, Textur, Löslichkeit …) | „Metafeld: Profil-Skalen“ bzw. Block „Profil-Skalen“ → „Metafeld“ | `custom.profile` | JSON, Liste von einzeiligen Texten oder mehrzeiliger Text |
 | Hauptinhaltsstoffe | Block „Inhaltsstoffe: Im Fokus“ → „Metafeld: Inhaltsstoffe (Liste von Metaobjekten)“ | `custom.key_ingredients` | Liste von Metaobjekt-Einträgen „Inhaltsstoff“ |
 | Anwendung / Zubereitung | Block „Anwendung“ → „Metafeld: Schritte“ | `custom.usage` | Mehrzeiliger Text |
 | Siegel | Block „Siegel & Zertifikate“ → „Metafeld: Siegel (Liste von Texten)“ | `custom.certifications` | Liste von einzeiligen Texten |
@@ -31,7 +31,7 @@ Jeder datengetriebene Block arbeitet in drei Stufen:
 | Vorteile (USPs) | Block „Vorteilsliste (USPs)“ → „Metafeld: Vorteile“ | `custom.usps` | Liste von einzeiligen Texten oder mehrzeiliger Text |
 | Eltern-Kollektion in den Brotkrumen | Block „Brotkrumen“ → „Metafeld: Eltern-Kollektion“ | `custom.breadcrumb_collection` | Kollektion |
 | Bewertung | Block „Bewertungssterne“ (fester Schlüssel) | `reviews.rating`, `reviews.rating_count` | Bewertung, Ganzzahl – befüllt die Bewertungs-App |
-| Ergänzungen für „Häufig zusammen gekauft“ | Block „Häufig zusammen gekauft“ → „Metafeld (namespace.key)“ | eigener Schlüssel, z. B. `custom.bought_together` | Produkt (Liste) |
+| Ergänzungen für „Häufig zusammen gekauft“ | Block „Häufig zusammen gekauft“ → „Metafeld“ | eigener Schlüssel, z. B. `custom.bought_together` | Produkt (Liste) |
 | Freie Angaben (Pflege, Material, Größentabelle …) | Blöcke „Metafeld-Inhalt“ und „Info-Popup“ → „Metafeld“ | eigener Schlüssel, z. B. `custom.care` | je nach Inhalt |
 
 **Kollektions-Metafeld:** `custom.subcollections` (Kollektion, Liste) für die Leiste „Unterkollektionen“, siehe [Kollektionen und Produktkarten](05-collections.md#unterkollektionen). Wofür die Metafelder der Produktseite im Einzelnen dienen, beschreibt [Produktseite](06-product-page.md#metafelder-der-produktseite).
@@ -172,7 +172,7 @@ Dieselben Einträge speisen das [Inhaltsstoff-Lexikon](12-ingredient-glossary.md
 
 **Steckbrief:** Der Block **„Inhaltsstoff: Steckbrief“** zeigt bis zu drei Angaben. Unter **„Angaben“** tragen Sie je Angabe eine **Beschriftung** und den **Feldschlüssel** des Metaobjekts ein. Standard sind Form (`form`), Herkunft (`source`) und Vegan (`vegan`); für Naturkosmetik etwa „Funktion“ (`function`), für Tee „Anbaugebiet“ (`region`) und „Höhe“ (`altitude`). Ein leerer Schlüssel blendet die Angabe aus.
 
-**Produkte zum Inhaltsstoff über die INCI-Liste:** Im Block **„Inhaltsstoff: Produkte“** unter „Metafeld: Zutatenliste (Text, optional)“ `custom.inci` eintragen. Ein Produkt passt, wenn seine Liste den Wert aus dem Feld `inci_name` des Inhaltsstoffs enthält (z. B. „Butyrospermum Parkii Butter“), ohne dieses Feld den Namen.
+**Produkte zum Inhaltsstoff über die INCI-Liste:** Im Block **„Inhaltsstoff: Produkte“** unter „Metafeld: Zutatenliste (Text)“ `custom.inci` eintragen. Ein Produkt passt, wenn seine Liste den Wert aus dem Feld `inci_name` des Inhaltsstoffs enthält (z. B. „Butyrospermum Parkii Butter“), ohne dieses Feld den Namen.
 
 **Ohne Metaobjekte:** Ist das Metafeld leer, zeigt der Block seine Unterblöcke **„Inhaltsstoff“** mit „Bild“, „Name“, „Form und Herkunft“ und „Beschreibung“.
 

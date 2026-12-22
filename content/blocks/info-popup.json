@@ -2,7 +2,7 @@
  "slug": "info-popup",
  "kind": "block",
  "source": "blocks/info-popup.liquid",
- "source_sha1": "354a011baf6d",
+ "source_sha1": "7d4bbc6f659b",
  "accepts_blocks": false,
  "en": {
   "name": "Info pop-up",
@@ -119,8 +119,8 @@
    {
     "type": "text",
     "id": "metafield",
-    "label": "Metafield (namespace.key)",
-    "info": "Product metafield of type rich text, multi-line text, page, file (image) or metaobject, e.g. custom.dosage_table.",
+    "label": "Metafield",
+    "info": "Format namespace.key. Product metafield of type rich text, multi-line text, page, file (image) or metaobject, e.g. custom.dosage_table.",
     "visible_if": [
      {
       "setting": "source",
@@ -280,8 +280,8 @@
    {
     "type": "text",
     "id": "metafield",
-    "label": "Metafeld (namespace.key)",
-    "info": "Produkt-Metafeld vom Typ Rich Text, mehrzeiliger Text, Seite, Datei (Bild) oder Metaobjekt, z. B. custom.dosage_table.",
+    "label": "Metafeld",
+    "info": "Format namespace.schlüssel. Produkt-Metafeld vom Typ Rich Text, mehrzeiliger Text, Seite, Datei (Bild) oder Metaobjekt, z. B. custom.dosage_table.",
     "visible_if": [
      {
       "setting": "source",

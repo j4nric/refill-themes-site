@@ -517,7 +517,7 @@
    "slug": "_header-logo",
    "kind": "block",
    "source": "blocks/_header-logo.liquid",
-   "source_sha1": "06051ed36cc8",
+   "source_sha1": "2caa75e7c692",
    "accepts_blocks": false,
    "en": {
     "name": "Logo",
@@ -526,7 +526,7 @@
      {
       "type": "image_picker",
       "id": "logo",
-      "label": "Logo image"
+      "label": "Logo"
      },
      {
       "type": "range",
@@ -580,7 +580,7 @@
      {
       "type": "image_picker",
       "id": "logo",
-      "label": "Logo-Bild"
+      "label": "Logo"
      },
      {
       "type": "range",
@@ -2314,7 +2314,7 @@
      {
       "type": "text",
       "id": "heading",
-      "label": "Titel",
+      "label": "Überschrift",
       "visible_if": [
        {
         "setting": "type",
@@ -2419,7 +2419,7 @@
      {
       "type": "text",
       "id": "heading",
-      "label": "Titel"
+      "label": "Überschrift"
      },
      {
       "type": "text",
@@ -2441,7 +2441,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "cd703a67c049",
+   "source_sha1": "f23d155c763f",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",
@@ -2637,13 +2637,13 @@
      {
       "type": "checkbox",
       "id": "show_country",
-      "label": "Show country/region",
+      "label": "Show country/region selector",
       "default": true
      },
      {
       "type": "checkbox",
       "id": "show_language",
-      "label": "Show language",
+      "label": "Show language selector",
       "default": true
      },
      {
@@ -2673,13 +2673,13 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Show country/region",
+        "label": "Show country/region selector",
         "op": "on"
        },
        "or",
        {
         "setting": "show_language",
-        "label": "Show language",
+        "label": "Show language selector",
         "op": "on"
        }
       ]
@@ -2713,13 +2713,13 @@
        "and",
        {
         "setting": "show_country",
-        "label": "Show country/region",
+        "label": "Show country/region selector",
         "op": "on"
        },
        "or",
        {
         "setting": "show_language",
-        "label": "Show language",
+        "label": "Show language selector",
         "op": "on"
        }
       ]
@@ -2732,7 +2732,7 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Show country/region",
+        "label": "Show country/region selector",
         "op": "on"
        }
       ]
@@ -2746,13 +2746,13 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Show country/region",
+        "label": "Show country/region selector",
         "op": "on"
        },
        "or",
        {
         "setting": "show_language",
-        "label": "Show language",
+        "label": "Show language selector",
         "op": "on"
        }
       ]
@@ -2779,7 +2779,7 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Show country/region",
+        "label": "Show country/region selector",
         "op": "on"
        }
       ]
@@ -2793,7 +2793,7 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Show country/region",
+        "label": "Show country/region selector",
         "op": "on"
        },
        "and",
@@ -2833,13 +2833,13 @@
        "or",
        {
         "setting": "show_country",
-        "label": "Show country/region",
+        "label": "Show country/region selector",
         "op": "on"
        },
        "or",
        {
         "setting": "show_language",
-        "label": "Show language",
+        "label": "Show language selector",
         "op": "on"
        }
       ]
@@ -3040,13 +3040,13 @@
      {
       "type": "checkbox",
       "id": "show_country",
-      "label": "Land/Region anzeigen",
+      "label": "Auswahl Land/Region anzeigen",
       "default": true
      },
      {
       "type": "checkbox",
       "id": "show_language",
-      "label": "Sprache anzeigen",
+      "label": "Sprachauswahl anzeigen",
       "default": true
      },
      {
@@ -3076,13 +3076,13 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Land/Region anzeigen",
+        "label": "Auswahl Land/Region anzeigen",
         "op": "on"
        },
        "or",
        {
         "setting": "show_language",
-        "label": "Sprache anzeigen",
+        "label": "Sprachauswahl anzeigen",
         "op": "on"
        }
       ]
@@ -3116,13 +3116,13 @@
        "and",
        {
         "setting": "show_country",
-        "label": "Land/Region anzeigen",
+        "label": "Auswahl Land/Region anzeigen",
         "op": "on"
        },
        "or",
        {
         "setting": "show_language",
-        "label": "Sprache anzeigen",
+        "label": "Sprachauswahl anzeigen",
         "op": "on"
        }
       ]
@@ -3135,7 +3135,7 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Land/Region anzeigen",
+        "label": "Auswahl Land/Region anzeigen",
         "op": "on"
        }
       ]
@@ -3149,13 +3149,13 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Land/Region anzeigen",
+        "label": "Auswahl Land/Region anzeigen",
         "op": "on"
        },
        "or",
        {
         "setting": "show_language",
-        "label": "Sprache anzeigen",
+        "label": "Sprachauswahl anzeigen",
         "op": "on"
        }
       ]
@@ -3182,7 +3182,7 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Land/Region anzeigen",
+        "label": "Auswahl Land/Region anzeigen",
         "op": "on"
        }
       ]
@@ -3196,7 +3196,7 @@
       "visible_if": [
        {
         "setting": "show_country",
-        "label": "Land/Region anzeigen",
+        "label": "Auswahl Land/Region anzeigen",
         "op": "on"
        },
        "and",
@@ -3236,13 +3236,13 @@
        "or",
        {
         "setting": "show_country",
-        "label": "Land/Region anzeigen",
+        "label": "Auswahl Land/Region anzeigen",
         "op": "on"
        },
        "or",
        {
         "setting": "show_language",
-        "label": "Sprache anzeigen",
+        "label": "Sprachauswahl anzeigen",
         "op": "on"
        }
       ]

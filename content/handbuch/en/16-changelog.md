@@ -14,15 +14,32 @@ First version for the Theme Store. From now on settings and block types are only
 - **Less data:** Changing variants, adding to the cart and changing quantities load only the sections they need instead
   of the whole page.
 - **Scrolling:** Pages scroll more smoothly, especially when the header doesn’t stick.
+- **Ready sooner:** On slow connections page features such as the gallery, variant picker and buy button are ready
+  earlier. Next to a header that shrinks while scrolling, columns that scroll along (such as the gallery) sit about 7 pixels lower.
 - **Animations:** Pages now load only the motion they need. Look and settings stay the same.
 - **Images:** Product pages and product cards load better-fitting image sizes, above all on desktop and on iPhones. Search
   loads the first results right away, “Recently viewed” only when someone scrolls near it.
 - **Second image on hover:** It now loads only on devices with a mouse.
 - **“Back to top”:** on desktop, too, the button now only appears when scrolling up and no longer covers links while reading.
 - **Customer voices:** new entries start without stars. Saved values stay as they are.
+- **Theme editor:** The same setting now has the same label in every block. Your values stay, only the label changes, for
+  example:
+  - **“Show image”** and **“Show description”** everywhere instead of “Image”, “Show images” or “Description”.
+  - **Header:** “Logo” instead of “Logo image”, “Show country/region selector” and “Show language selector” as in the
+    footer.
+  - **Customer voices:** “Layout” instead of “Display”. **Collection list:** “Number of collections” instead of
+    “Maximum number”.
+  - **Scroll story:** “Eyebrow text” instead of “Label”, “Media position” instead of “Image (desktop)”.
+    **Window view:** “Layout on phones” instead of “On mobile”.
+
+**New**
+- **Subscription in steps:** The example schedule can now count in days. For plans such as “every 30 days”, set
+  **“Interval unit”** to “Days” and **“Interval in days”** to 30. Existing blocks keep counting in weeks.
 
 **Fixed**
 - **Background video on phones:** The still image appears at full size right away instead of as a narrow strip first.
+- **Menu and cart right after loading:** If someone taps right away, they no longer appear unstyled for a moment; they
+  open as soon as their styling has loaded. The search field in the header shows at full width right away on desktop.
 - **Mega menu:** Clicking a menu item no longer closes the menu you just opened with the mouse.
 - **Cart without a response:** If the store doesn’t respond, a message appears after 20 seconds and further changes
   remain possible.

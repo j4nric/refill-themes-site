@@ -2,7 +2,7 @@
  "slug": "quick-order",
  "kind": "block",
  "source": "blocks/quick-order.liquid",
- "source_sha1": "84a3fd28c37e",
+ "source_sha1": "1e6556b2037c",
  "accepts_blocks": false,
  "en": {
   "name": "Quick order list",
@@ -41,7 +41,7 @@
    {
     "type": "select",
     "id": "source",
-    "label": "Products",
+    "label": "Source",
     "default": "product",
     "options": [
      {
@@ -70,7 +70,7 @@
     "visible_if": [
      {
       "setting": "source",
-      "label": "Products",
+      "label": "Source",
       "op": "is",
       "value": "Products of a collection"
      }
@@ -79,7 +79,7 @@
     "hidden_by": [
      {
       "setting": "source",
-      "label": "Products",
+      "label": "Source",
       "op": "is",
       "value": "Products of a collection"
      }
@@ -94,7 +94,7 @@
     "visible_if": [
      {
       "setting": "source",
-      "label": "Products",
+      "label": "Source",
       "op": "is",
       "value": "Products of a collection"
      }
@@ -103,7 +103,7 @@
     "hidden_by": [
      {
       "setting": "source",
-      "label": "Products",
+      "label": "Source",
       "op": "is",
       "value": "Products of a collection"
      }
@@ -112,7 +112,7 @@
    {
     "type": "checkbox",
     "id": "show_image",
-    "label": "Show images",
+    "label": "Show image",
     "default": true
    },
    {
@@ -166,7 +166,7 @@
    {
     "type": "select",
     "id": "source",
-    "label": "Produkte",
+    "label": "Quelle",
     "default": "product",
     "options": [
      {
@@ -195,7 +195,7 @@
     "visible_if": [
      {
       "setting": "source",
-      "label": "Produkte",
+      "label": "Quelle",
       "op": "is",
       "value": "Produkte einer Kollektion"
      }
@@ -204,7 +204,7 @@
     "hidden_by": [
      {
       "setting": "source",
-      "label": "Produkte",
+      "label": "Quelle",
       "op": "is",
       "value": "Produkte einer Kollektion"
      }
@@ -219,7 +219,7 @@
     "visible_if": [
      {
       "setting": "source",
-      "label": "Produkte",
+      "label": "Quelle",
       "op": "is",
       "value": "Produkte einer Kollektion"
      }
@@ -228,7 +228,7 @@
     "hidden_by": [
      {
       "setting": "source",
-      "label": "Produkte",
+      "label": "Quelle",
       "op": "is",
       "value": "Produkte einer Kollektion"
      }
@@ -237,19 +237,19 @@
    {
     "type": "checkbox",
     "id": "show_image",
-    "label": "Bilder zeigen",
+    "label": "Bild anzeigen",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_sku",
-    "label": "Artikelnummer zeigen",
+    "label": "Artikelnummer anzeigen",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_unavailable",
-    "label": "Ausverkaufte Varianten zeigen",
+    "label": "Ausverkaufte Varianten anzeigen",
     "default": true
    }
   ]

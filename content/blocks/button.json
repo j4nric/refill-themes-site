@@ -2,7 +2,7 @@
  "slug": "button",
  "kind": "block",
  "source": "blocks/button.liquid",
- "source_sha1": "476b28ca62ed",
+ "source_sha1": "8ac12954d452",
  "accepts_blocks": false,
  "en": {
   "name": "Button",
@@ -60,7 +60,7 @@
    {
     "type": "select",
     "id": "size",
-    "label": "Button size",
+    "label": "Size",
     "default": "normal",
     "options": [
      {
@@ -205,7 +205,7 @@
    {
     "type": "select",
     "id": "size",
-    "label": "Button-Größe",
+    "label": "Größe",
     "default": "normal",
     "options": [
      {

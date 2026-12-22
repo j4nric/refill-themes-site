@@ -20,7 +20,7 @@ Every data-driven block works in three steps:
 | Card tag (e.g. brewing “90 °C · 3 min”) | “Card tag” = “Metafield” → “Tag metafields” | your own keys, e.g. `custom.brew_temperature, custom.brew_time` | Single line text or list |
 | Preselect subscription per product | “Metafield: preselect subscription” | `custom.subscription_default` | True or false |
 | Facts table | “Facts table” block → “Metafield: rows (list of metaobjects)” | `custom.data_table` | List of metaobject entries |
-| Profile scales (taste, texture, solubility …) | “Metafield: profile scales” or block “Profile scales” → “Metafield (namespace.key)” | `custom.profile` | JSON, list of single line texts or multi-line text |
+| Profile scales (taste, texture, solubility …) | “Metafield: profile scales” or block “Profile scales” → “Metafield” | `custom.profile` | JSON, list of single line texts or multi-line text |
 | Key ingredients | “Ingredients: spotlight” block → “Metafield: ingredients (list of metaobjects)” | `custom.key_ingredients` | List of “Ingredient” metaobject entries |
 | Usage / preparation | “Usage” block → “Metafield: steps” | `custom.usage` | Multi-line text |
 | Trust badges | “Badges and certificates” block → “Metafield: badges (list of texts)” | `custom.certifications` | List of single line texts |
@@ -31,7 +31,7 @@ Every data-driven block works in three steps:
 | Benefits (USPs) | “Benefit list (USPs)” block → “Metafield: benefits” | `custom.usps` | List of single line texts or multi-line text |
 | Parent collection in breadcrumbs | “Breadcrumbs” block → “Metafield: parent collection” | `custom.breadcrumb_collection` | Collection |
 | Rating | “Rating stars” block (fixed key) | `reviews.rating`, `reviews.rating_count` | Rating, integer – filled by your reviews app |
-| Add-ons for “Often bought together” | “Often bought together” block → “Metafield (namespace.key)” | your own key, e.g. `custom.bought_together` | Product (list) |
+| Add-ons for “Often bought together” | “Often bought together” block → “Metafield” | your own key, e.g. `custom.bought_together` | Product (list) |
 | Free-form details (care, material, size chart …) | “Metafield content” and “Info pop-up” blocks → “Metafield” | your own key, e.g. `custom.care` | Depends on the content |
 
 **Collection metafield:** `custom.subcollections` (collection, list) for the “Subcollections” bar, see [Collections and product cards](05-collections.md#subcollections). What each product page metafield does is described in [Product page](06-product-page.md#product-page-metafields).
@@ -172,7 +172,7 @@ The same entries power the [Ingredient glossary](12-ingredient-glossary.md). The
 
 **Profile:** The **“Ingredient: profile”** block shows up to three details. Under **“Details”** enter a **label** and the metaobject **field key** for each. Defaults are form (`form`), source (`source`) and vegan (`vegan`); for skincare e.g. “Function” (`function`), for tea “Growing region” (`region`) and “Altitude” (`altitude`). An empty key hides the detail.
 
-**Products for an ingredient via the INCI list:** In the **“Ingredient: products”** block enter `custom.inci` under “Metafield: ingredient list (text, optional)”. A product matches if its list contains the value of the ingredient's `inci_name` field (e.g. “Butyrospermum Parkii Butter”), otherwise the name.
+**Products for an ingredient via the INCI list:** In the **“Ingredient: products”** block enter `custom.inci` under “Metafield: ingredient list (text)”. A product matches if its list contains the value of the ingredient's `inci_name` field (e.g. “Butyrospermum Parkii Butter”), otherwise the name.
 
 **Without metaobjects:** if the metafield is empty, the block shows its **“Ingredient”** sub-blocks with “Image”, “Name”, “Form and source” and “Description”.
 

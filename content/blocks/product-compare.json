@@ -2,7 +2,7 @@
  "slug": "product-compare",
  "kind": "block",
  "source": "blocks/product-compare.liquid",
- "source_sha1": "4f9f9ce88e92",
+ "source_sha1": "047a2478584c",
  "accepts_blocks": true,
  "en": {
   "name": "Product comparison",
@@ -41,7 +41,7 @@
    {
     "type": "checkbox",
     "id": "show_image",
-    "label": "Show product images",
+    "label": "Show image",
     "default": true
    },
    {
@@ -171,13 +171,13 @@
    {
     "type": "checkbox",
     "id": "show_image",
-    "label": "Produktbilder zeigen",
+    "label": "Bild anzeigen",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_toggle",
-    "label": "Schalter „Unterschiede hervorheben“ zeigen",
+    "label": "Schalter „Unterschiede hervorheben“ anzeigen",
     "default": true
    },
    {

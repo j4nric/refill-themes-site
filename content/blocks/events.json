@@ -2,7 +2,7 @@
  "slug": "events",
  "kind": "block",
  "source": "blocks/events.liquid",
- "source_sha1": "6bfa0412e738",
+ "source_sha1": "b54edfc59d04",
  "accepts_blocks": false,
  "en": {
   "name": "Events",
@@ -99,37 +99,37 @@
    {
     "type": "checkbox",
     "id": "show_image",
-    "label": "Image",
+    "label": "Show image",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_location",
-    "label": "Location",
+    "label": "Show location",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_seats",
-    "label": "Places",
+    "label": "Show places",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_description",
-    "label": "Description",
+    "label": "Show description",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_product",
-    "label": "Linked product (e.g. ticket)",
+    "label": "Show linked product (e.g. ticket)",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_add_to_calendar",
-    "label": "“Add to calendar”",
+    "label": "Show “Add to calendar”",
     "info": "Downloads an .ics file for Apple Calendar, Outlook and Google Calendar. Without JavaScript, the link opens a Google Calendar template.",
     "default": true
    },
@@ -268,37 +268,37 @@
    {
     "type": "checkbox",
     "id": "show_image",
-    "label": "Bild",
+    "label": "Bild anzeigen",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_location",
-    "label": "Ort",
+    "label": "Ort anzeigen",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_seats",
-    "label": "Plätze",
+    "label": "Plätze anzeigen",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_description",
-    "label": "Beschreibung",
+    "label": "Beschreibung anzeigen",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_product",
-    "label": "Verknüpftes Produkt (z. B. Ticket)",
+    "label": "Verknüpftes Produkt anzeigen (z. B. Ticket)",
     "default": true
    },
    {
     "type": "checkbox",
     "id": "show_add_to_calendar",
-    "label": "„In den Kalender“",
+    "label": "„In den Kalender“ anzeigen",
     "info": "Lädt eine .ics-Datei für Apple Kalender, Outlook und Google Kalender herunter. Ohne JavaScript öffnet der Link eine Vorlage in Google Kalender.",
     "default": true
    },

@@ -44,7 +44,7 @@
    {
     "type": "range",
     "id": "limit",
-    "label": "Maximum number",
+    "label": "Number of collections",
     "info": "On the All collections page without a selection: collections per page, with page navigation.",
     "default": 12,
     "min": 2,
@@ -172,7 +172,7 @@
    {
     "type": "range",
     "id": "limit",
-    "label": "Höchstanzahl",
+    "label": "Anzahl Kollektionen",
     "info": "Auf der Seite „Alle Kollektionen“ ohne Auswahl: Kollektionen je Seite, mit Seitennavigation.",
     "default": 12,
     "min": 2,

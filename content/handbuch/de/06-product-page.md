@@ -96,7 +96,7 @@ Block **„Variantenauswahl“**:
 
 | Einstellung | Wirkung |
 |---|---|
-| „Stil“ | „Kacheln“, „Zeilen“ oder „Bilder (Variantenbilder)“ – Bildkacheln für Optionen, deren Varianten eigene Bilder haben; am Handy vier Bilder je Zeile. |
+| „Darstellung“ | „Kacheln“, „Zeilen“ oder „Bilder (Variantenbilder)“ – Bildkacheln für Optionen, deren Varianten eigene Bilder haben; am Handy vier Bilder je Zeile. |
 | „Größe“ | Klein, Mittel, Groß (Trefferfläche immer mindestens 44 px). |
 | „Kacheln ohne Rahmen“ | Fläche statt Rahmen; nicht bei „Zeilen“. |
 | „Bei Farbfeldern nur das Feld zeigen“ | Nur das Farbfeld, der Name erscheint beim Überfahren und über der Auswahl; nur sichtbar, wenn „Farbfelder anzeigen“ in den Theme-Einstellungen an ist. |
@@ -138,7 +138,7 @@ Der Block **„Häufig zusammen gekauft“** (Kategorie „Produkt: Kauf“) zei
 | „Angebotstext“ | z. B. „Zusammen 10 % günstiger“ – nur, wenn Sie den Rabatt angelegt haben (siehe unten). |
 | „Quelle“ | „Automatisch (Shopify-Empfehlungen)“, „Feste Auswahl“ oder „Produktlisten-Metafeld“. |
 | „Feste Auswahl“ | bis zu drei Produkte; bei „Automatisch“ füllt sie fehlende Plätze auf. |
-| „Metafeld (namespace.key)“ | nur bei „Produktlisten-Metafeld“; vorbelegt mit Shopifys Metafeld für ergänzende Produkte. |
+| „Metafeld“ | nur bei „Produktlisten-Metafeld“, Format `namespace.schlüssel`; vorbelegt mit Shopifys Metafeld für ergänzende Produkte. |
 | „Anzahl Ergänzungen“ | 1–3, Standard 2. |
 | „Ergänzungen vorab auswählen“ | Kästchen sind beim Laden angehakt. |
 
@@ -155,7 +155,7 @@ Das Produkt der Seite folgt der gewählten Variante und Kaufoption (Einmalkauf o
 
 Der Block **„Routine mit Produkten“** (Kategorie „Produkte & Kollektionen“) zeigt Schritte mit verknüpften Produkten und legt alle mit einem Klick in den Warenkorb – etwa eine Morgen- und Abendroutine, ein Tee-Ritual oder eine Gesichtsroutine. Er funktioniert auf jeder Seite, auch auf der Produktseite (in den Stilen als eigener Abschnitt unter der Datentafel).
 
-Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ oder „Schritt 1“), **„Titel“**, **„Text“** und optional ein **„Produkt“**. Mit Produkt erscheint eine Produktzeile mit Bild, Titel (Link zur Produktseite), Preis und – bei mehreren verfügbaren Varianten – einer kompakten Auswahl.
+Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ oder „Schritt 1“), **„Überschrift“**, **„Text“** und optional ein **„Produkt“**. Mit Produkt erscheint eine Produktzeile mit Bild, Titel (Link zur Produktseite), Preis und – bei mehreren verfügbaren Varianten – einer kompakten Auswahl.
 
 | Einstellung | Wirkung |
 |---|---|
@@ -192,7 +192,7 @@ Ein Link oder Button öffnet ein Fenster mit Zusatzinformationen – etwa eine G
 | „Quelle“ | „Text“, „Seite“ oder „Produkt-Metafeld“. |
 | „Text“ | nur bei Quelle „Text“: formatierter Text ohne Tabellen. |
 | „Seite“ | Shopify-Seite, deren Inhalt im Fenster erscheint. |
-| „Metafeld (namespace.key)“, „Feld im Metaobjekt“ | nur bei Quelle „Produkt-Metafeld“. |
+| „Metafeld“, „Feld im Metaobjekt“ | nur bei Quelle „Produkt-Metafeld“; Metafeld im Format `namespace.schlüssel`. |
 
 **Größentabelle für alle Produkte (Seite):**
 
@@ -205,7 +205,7 @@ Ohne Inhalt bleibt der Block unsichtbar. Das Fenster schließt mit ×, Escape od
 
 ## Vorteilsliste (USPs)
 
-Block **„Vorteilsliste (USPs)“** – kurze Punkte wie „Versand in 24 h“ oder „Laborgeprüft“, z. B. unter den Kauf-Buttons. **„Anordnung“**: „Untereinander“ oder „Nebeneinander“. Nebeneinander legt **„Spalten“** die Spaltenzahl fest: „Automatisch“ (so viele, wie Platz ist), 2 oder 3 – am Handy steht eine Spalte. **„Icon und Text zentrieren“** stellt das Icon über den Text, beides mittig.
+Block **„Vorteilsliste (USPs)“** – kurze Punkte wie „Versand in 24 h“ oder „Laborgeprüft“, z. B. unter den Kauf-Buttons. **„Anordnung“**: „Untereinander“ oder „Nebeneinander“. Nebeneinander legt **„Spalten auf großen Bildschirmen“** die Spaltenzahl fest: „Automatisch“ (so viele, wie Platz ist), 2 oder 3 – am Handy steht eine Spalte. **„Icon und Text zentrieren“** stellt das Icon über den Text, beides mittig.
 
 - **Für alle Produkte gleich:** Unterblöcke **„Vorteil“** mit **„Text“** und **„Icon“**.
 - **Je Produkt:** Metafeld `custom.usps` (Liste von einzeiligen Texten oder mehrzeiliger Text, eine Zeile je Vorteil). Ist es befüllt, ersetzt es die Unterblöcke; dann gilt das **„Icon“** im Block unter „Datenquelle“ für alle Einträge.
@@ -245,7 +245,7 @@ erscheinen, setzen Sie das Metafeld.
 Block und Abschnitt-Vorlage **„Hervorgehobenes Produkt“** zeigen ein beliebiges Produkt auf jeder Seite, mit Galerie (inklusive Video und 3D), Titel, Preis, Variantenauswahl, Kaufoptionen und Kauf-Buttons wie auf der Produktseite.
 
 1. **„Produkt“** wählen. Ohne Produkt zeigt der Editor eine Aufforderung.
-2. Unter **„Inhalt“** die Teile ein- oder ausschalten: **„Galerie anzeigen“** (mit **„Anordnung auf großen Bildschirmen“** – „Slider“ mit Vorschaubildern, Standard, oder „Raster“ –, **„Aufteilung Bild / Inhalt“**, **„Position der Medien“** („Links“ oder „Rechts“) und **„Seitenverhältnis“**), **„Titel anzeigen“** (mit **„Etikett-Zeile anzeigen“**), **„Preis anzeigen“**, **„Variantenauswahl anzeigen“** (mit **„Stil“**), **„Kaufoptionen (Abo) anzeigen“**, **„Kauf-Buttons anzeigen“** (mit **„Menge anzeigen“** und **„Dynamische Checkout-Buttons anzeigen“**) und **„Link „Details ansehen“ anzeigen“**.
+2. Unter **„Inhalt“** die Teile ein- oder ausschalten: **„Galerie anzeigen“** (mit **„Anordnung auf großen Bildschirmen“** – „Slider“ mit Vorschaubildern, Standard, oder „Raster“ –, **„Aufteilung Bild / Inhalt“**, **„Position der Medien“** („Links“ oder „Rechts“) und **„Seitenverhältnis“**), **„Titel anzeigen“** (mit **„Etikett-Zeile anzeigen“**), **„Preis anzeigen“**, **„Variantenauswahl anzeigen“** (mit **„Darstellung“**), **„Kaufoptionen (Abo) anzeigen“**, **„Kauf-Buttons anzeigen“** (mit **„Menge anzeigen“** und **„Dynamische Checkout-Buttons anzeigen“**) und **„Link „Details ansehen“ anzeigen“**.
 
 Eigene Texte oder Badges setzen Sie als weitere Blöcke daneben in denselben Abschnitt; innerhalb des Blocks sind nur App-Blöcke möglich.
 

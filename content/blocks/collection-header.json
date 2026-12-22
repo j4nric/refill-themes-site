@@ -2,7 +2,7 @@
  "slug": "collection-header",
  "kind": "block",
  "source": "blocks/collection-header.liquid",
- "source_sha1": "e2ffe9f0f016",
+ "source_sha1": "5db863e91275",
  "accepts_blocks": false,
  "en": {
   "name": "Collection: header",
@@ -159,7 +159,7 @@
    {
     "type": "checkbox",
     "id": "use_color_scheme",
-    "label": "Own color scheme",
+    "label": "Use own color scheme",
     "info": "Header as a panel in the chosen scheme. With the image as background, the scheme also sets the overlay and text color.",
     "default": false
    },
@@ -171,7 +171,7 @@
     "visible_if": [
      {
       "setting": "use_color_scheme",
-      "label": "Own color scheme",
+      "label": "Use own color scheme",
       "op": "on"
      }
     ],
@@ -179,7 +179,7 @@
     "hidden_by": [
      {
       "setting": "use_color_scheme",
-      "label": "Own color scheme",
+      "label": "Use own color scheme",
       "op": "on"
      }
     ]
@@ -341,7 +341,7 @@
    {
     "type": "checkbox",
     "id": "use_color_scheme",
-    "label": "Eigenes Farbschema",
+    "label": "Eigenes Farbschema verwenden",
     "info": "Kopfbereich als Fläche im gewählten Schema. Beim Bild als Hintergrund bestimmt das Schema auch Überlagerung und Textfarbe.",
     "default": false
    },
@@ -353,7 +353,7 @@
     "visible_if": [
      {
       "setting": "use_color_scheme",
-      "label": "Eigenes Farbschema",
+      "label": "Eigenes Farbschema verwenden",
       "op": "on"
      }
     ],
@@ -361,7 +361,7 @@
     "hidden_by": [
      {
       "setting": "use_color_scheme",
-      "label": "Eigenes Farbschema",
+      "label": "Eigenes Farbschema verwenden",
       "op": "on"
      }
     ]

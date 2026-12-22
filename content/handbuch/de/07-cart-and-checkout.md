@@ -280,7 +280,7 @@ Der Block liest die Varianten-Metafelder **„Metafeld: Produkte im Bundle“** 
 
 ## Erneut bestellen
 
-Der Block **„Erneut bestellen“** zeigt angemeldeten Kunden ihre letzte Bestellung (**„Angezeigte Positionen“**) und legt alle verfügbaren Positionen mit einem Klick erneut in den Warenkorb. Für Gäste und Kunden ohne Bestellung blendet er sich aus. Voraussetzung: Kundenkonten sind aktiviert. Die Positionen stehen im selben Zeilenformat wie im Set: Bild, Name, darunter die Variante, darunter Menge und Hinweise wie „Ausverkauft“.
+Der Block **„Erneut bestellen“** zeigt angemeldeten Kunden ihre letzte Bestellung (**„Anzahl Positionen“**) und legt alle verfügbaren Positionen mit einem Klick erneut in den Warenkorb. Für Gäste und Kunden ohne Bestellung blendet er sich aus. Voraussetzung: Kundenkonten sind aktiviert. Die Positionen stehen im selben Zeilenformat wie im Set: Bild, Name, darunter die Variante, darunter Menge und Hinweise wie „Ausverkauft“.
 
 ## Dynamische Checkout-Buttons
 

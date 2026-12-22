@@ -2,7 +2,7 @@
  "slug": "profile-scales",
  "kind": "block",
  "source": "blocks/profile-scales.liquid",
- "source_sha1": "72a318b30376",
+ "source_sha1": "506e005d7884",
  "accepts_blocks": true,
  "en": {
   "name": "Profile scales",
@@ -112,7 +112,7 @@
    {
     "type": "text",
     "id": "metafield",
-    "label": "Metafield (namespace.key)",
+    "label": "Metafield",
     "info": "Empty = theme settings › Product data › “Metafield: profile scales” (default custom.profile). If the product has values there, they replace the entries of this block."
    },
    {
@@ -239,7 +239,7 @@
    {
     "type": "text",
     "id": "metafield",
-    "label": "Metafeld (namespace.key)",
+    "label": "Metafeld",
     "info": "Leer = Theme-Einstellungen › Produktdaten › „Metafeld: Profil-Skalen“ (Standard custom.profile). Hat das Produkt dort Werte, ersetzen sie die Einträge dieses Blocks."
    },
    {

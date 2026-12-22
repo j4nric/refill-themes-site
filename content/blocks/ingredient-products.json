@@ -2,7 +2,7 @@
  "slug": "ingredient-products",
  "kind": "block",
  "source": "blocks/ingredient-products.liquid",
- "source_sha1": "64136ee3c5fe",
+ "source_sha1": "2de82fe37ff0",
  "accepts_blocks": false,
  "en": {
   "name": "Ingredient: products",
@@ -24,7 +24,7 @@
    {
     "type": "collection",
     "id": "collection",
-    "label": "Products from collection",
+    "label": "Collection",
     "info": "Empty: all products. Up to 250 products are searched."
    },
    {
@@ -101,7 +101,7 @@
    {
     "type": "text",
     "id": "text_metafield",
-    "label": "Metafield: ingredient list (text, optional)",
+    "label": "Metafield: ingredient list (text)",
     "info": "E.g. custom.inci. A product also matches if this list contains the search term of the ingredient (not case-sensitive). Empty: not used."
    },
    {
@@ -113,7 +113,7 @@
     "visible_if": [
      {
       "setting": "text_metafield",
-      "label": "Metafield: ingredient list (text, optional)",
+      "label": "Metafield: ingredient list (text)",
       "op": "filled"
      }
     ],
@@ -121,7 +121,7 @@
     "hidden_by": [
      {
       "setting": "text_metafield",
-      "label": "Metafield: ingredient list (text, optional)",
+      "label": "Metafield: ingredient list (text)",
       "op": "filled"
      }
     ]
@@ -148,7 +148,7 @@
    {
     "type": "collection",
     "id": "collection",
-    "label": "Produkte aus Kollektion",
+    "label": "Kollektion",
     "info": "Leer: alle Produkte. Durchsucht werden höchstens 250 Produkte."
    },
    {
@@ -225,7 +225,7 @@
    {
     "type": "text",
     "id": "text_metafield",
-    "label": "Metafeld: Zutatenliste (Text, optional)",
+    "label": "Metafeld: Zutatenliste (Text)",
     "info": "Z. B. custom.inci. Ein Produkt passt auch, wenn diese Liste den Suchbegriff des Inhaltsstoffs enthält (Groß-/Kleinschreibung egal). Leer: nicht verwendet."
    },
    {
@@ -237,7 +237,7 @@
     "visible_if": [
      {
       "setting": "text_metafield",
-      "label": "Metafeld: Zutatenliste (Text, optional)",
+      "label": "Metafeld: Zutatenliste (Text)",
       "op": "filled"
      }
     ],
@@ -245,7 +245,7 @@
     "hidden_by": [
      {
       "setting": "text_metafield",
-      "label": "Metafeld: Zutatenliste (Text, optional)",
+      "label": "Metafeld: Zutatenliste (Text)",
       "op": "filled"
      }
     ]

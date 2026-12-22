@@ -2,7 +2,7 @@
  "slug": "portion-band",
  "kind": "block",
  "source": "blocks/portion-band.liquid",
- "source_sha1": "2982fa0cf996",
+ "source_sha1": "22cb05bfc7df",
  "accepts_blocks": false,
  "en": {
   "name": "Portion band",
@@ -174,7 +174,7 @@
    {
     "type": "checkbox",
     "id": "show_legend",
-    "label": "Legende zeigen",
+    "label": "Legende anzeigen",
     "default": true
    },
    {
@@ -184,7 +184,7 @@
     "visible_if": [
      {
       "setting": "show_legend",
-      "label": "Legende zeigen",
+      "label": "Legende anzeigen",
       "op": "on"
      }
     ]

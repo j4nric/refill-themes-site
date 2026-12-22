@@ -2,7 +2,7 @@
  "slug": "scroll-story",
  "kind": "section",
  "source": "sections/scroll-story.liquid",
- "source_sha1": "746a35f46a5d",
+ "source_sha1": "bfd5ccb6537d",
  "accepts_blocks": true,
  "en": {
   "name": "Scroll story",
@@ -120,7 +120,8 @@
    {
     "type": "select",
     "id": "media_position",
-    "label": "Image (desktop)",
+    "label": "Media position",
+    "info": "“Left” (default): gallery on the left, buy area on the right. “Right” swaps the two columns; the chosen split (e.g. 60 / 40) stays with the media. Applies once media and content sit side by side (from about 765 px window width); on phones the media stay on top. Keyboard and screen reader users still reach the media first. In right-to-left languages the page is mirrored.",
     "default": "start",
     "options": [
      {
@@ -261,7 +262,8 @@
    {
     "type": "select",
     "id": "media_position",
-    "label": "Bild (Desktop)",
+    "label": "Position der Medien",
+    "info": "„Links“ (Standard): Galerie links, Kaufbereich rechts. „Rechts“ tauscht die beiden Spalten, die gewählte Aufteilung (z. B. 60 / 40) bleibt bei den Medien. Wirkt, sobald Medien und Inhalt nebeneinander stehen (ab etwa 765 px Fensterbreite); am Handy stehen die Medien weiter oben. Tastatur und Screenreader erreichen die Medien weiter zuerst. In Sprachen mit Schreibrichtung von rechts nach links ist die Seite gespiegelt.",
     "default": "start",
     "options": [
      {
@@ -291,7 +293,7 @@
    "slug": "_story-slide",
    "kind": "block",
    "source": "blocks/_story-slide.liquid",
-   "source_sha1": "7061343a68b1",
+   "source_sha1": "a42e7eba1d23",
    "accepts_blocks": false,
    "en": {
     "name": "Slide",
@@ -305,7 +307,7 @@
      {
       "type": "checkbox",
       "id": "priority",
-      "label": "Load image immediately",
+      "label": "Load immediately (image at the top of the page)",
       "info": "Only for the first slide when the scroll story is at the very top of the page.",
       "default": false,
       "visible_if": [
@@ -327,7 +329,7 @@
      {
       "type": "text",
       "id": "label",
-      "label": "Label",
+      "label": "Eyebrow text",
       "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
      },
      {
@@ -382,7 +384,7 @@
      {
       "type": "text",
       "id": "button_label",
-      "label": "Label"
+      "label": "Button label"
      },
      {
       "type": "url",
@@ -391,7 +393,7 @@
       "visible_if": [
        {
         "setting": "button_label",
-        "label": "Label",
+        "label": "Button label",
         "op": "filled"
        }
       ],
@@ -399,7 +401,7 @@
       "hidden_by": [
        {
         "setting": "button_label",
-        "label": "Label",
+        "label": "Button label",
         "op": "filled"
        }
       ]
@@ -407,7 +409,7 @@
      {
       "type": "select",
       "id": "button_style",
-      "label": "Style",
+      "label": "Button style",
       "default": "primary",
       "options": [
        {
@@ -426,7 +428,7 @@
       "visible_if": [
        {
         "setting": "button_label",
-        "label": "Label",
+        "label": "Button label",
         "op": "filled"
        },
        "and",
@@ -440,7 +442,7 @@
       "hidden_by": [
        {
         "setting": "button_label",
-        "label": "Label",
+        "label": "Button label",
         "op": "filled"
        }
       ]
@@ -463,7 +465,7 @@
       "visible_if": [
        {
         "setting": "button_label",
-        "label": "Label",
+        "label": "Button label",
         "op": "filled"
        },
        "and",
@@ -477,7 +479,7 @@
       "hidden_by": [
        {
         "setting": "button_label",
-        "label": "Label",
+        "label": "Button label",
         "op": "filled"
        }
       ]
@@ -506,7 +508,7 @@
      {
       "type": "checkbox",
       "id": "priority",
-      "label": "Bild sofort laden",
+      "label": "Sofort laden (Bild ganz oben auf der Seite)",
       "info": "Nur für die erste Folie, wenn die Scroll-Story ganz oben auf der Seite steht.",
       "default": false,
       "visible_if": [
@@ -528,7 +530,7 @@
      {
       "type": "text",
       "id": "label",
-      "label": "Kleine Überschrift",
+      "label": "Dachzeile",
       "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
      },
      {
@@ -583,7 +585,7 @@
      {
       "type": "text",
       "id": "button_label",
-      "label": "Beschriftung"
+      "label": "Beschriftung des Buttons"
      },
      {
       "type": "url",
@@ -592,7 +594,7 @@
       "visible_if": [
        {
         "setting": "button_label",
-        "label": "Beschriftung",
+        "label": "Beschriftung des Buttons",
         "op": "filled"
        }
       ],
@@ -600,7 +602,7 @@
       "hidden_by": [
        {
         "setting": "button_label",
-        "label": "Beschriftung",
+        "label": "Beschriftung des Buttons",
         "op": "filled"
        }
       ]
@@ -608,7 +610,7 @@
      {
       "type": "select",
       "id": "button_style",
-      "label": "Stil",
+      "label": "Button-Stil",
       "default": "primary",
       "options": [
        {
@@ -627,7 +629,7 @@
       "visible_if": [
        {
         "setting": "button_label",
-        "label": "Beschriftung",
+        "label": "Beschriftung des Buttons",
         "op": "filled"
        },
        "and",
@@ -641,7 +643,7 @@
       "hidden_by": [
        {
         "setting": "button_label",
-        "label": "Beschriftung",
+        "label": "Beschriftung des Buttons",
         "op": "filled"
        }
       ]
@@ -664,7 +666,7 @@
       "visible_if": [
        {
         "setting": "button_label",
-        "label": "Beschriftung",
+        "label": "Beschriftung des Buttons",
         "op": "filled"
        },
        "and",
@@ -678,7 +680,7 @@
       "hidden_by": [
        {
         "setting": "button_label",
-        "label": "Beschriftung",
+        "label": "Beschriftung des Buttons",
         "op": "filled"
        }
       ]

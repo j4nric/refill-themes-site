@@ -2,7 +2,7 @@
  "slug": "announcement-bar",
  "kind": "section",
  "source": "sections/announcement-bar.liquid",
- "source_sha1": "87a92f14b694",
+ "source_sha1": "da80b9c48006",
  "accepts_blocks": true,
  "en": {
   "name": "Announcement bar",
@@ -103,7 +103,7 @@
    {
     "type": "select",
     "id": "transition",
-    "label": "Wechsel",
+    "label": "Übergang",
     "info": "Seitlich: am Handy wischbar, am Desktop alle Meldungen nebeneinander. Vertikal: auf allen Breiten eine Meldung, die nächste kommt von unten; Pfeile und Wischen wechseln ebenso.",
     "default": "horizontal",
     "options": [
@@ -126,7 +126,7 @@
     "visible_if": [
      {
       "setting": "transition",
-      "label": "Wechsel",
+      "label": "Übergang",
       "op": "is",
       "value": "Vertikal (überblenden nach oben)"
      }
@@ -135,7 +135,7 @@
     "hidden_by": [
      {
       "setting": "transition",
-      "label": "Wechsel",
+      "label": "Übergang",
       "op": "is",
       "value": "Vertikal (überblenden nach oben)"
      }
@@ -153,7 +153,7 @@
     "visible_if": [
      {
       "setting": "transition",
-      "label": "Wechsel",
+      "label": "Übergang",
       "op": "is",
       "value": "Vertikal (überblenden nach oben)"
      },
@@ -168,7 +168,7 @@
     "hidden_by": [
      {
       "setting": "transition",
-      "label": "Wechsel",
+      "label": "Übergang",
       "op": "is",
       "value": "Vertikal (überblenden nach oben)"
      }

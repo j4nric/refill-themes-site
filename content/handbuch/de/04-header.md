@@ -28,7 +28,7 @@ Die Farben der Panels stellen Sie getrennt ein: **Block „Menü“ → „Farbs
 
 ## Logo und Verhalten beim Scrollen
 
-1. **Block „Logo“**: **„Logo-Bild“**, **„Logo-Höhe Desktop“** (Standard 32 px, ab 990 px Fensterbreite) und **„Logo-Höhe Handy“** (Standard 28 px). Das Logo ist immer gleich hoch, die Breite ergibt sich aus dem Seitenverhältnis des Bildes. So passen breite Wortmarken und quadratische Bildmarken gleichermaßen. Ohne Bild erscheint der Shopname als Text; seine Schriftgröße richtet sich nach der Logo-Höhe.
+1. **Block „Logo“**: **„Logo“**, **„Logo-Höhe Desktop“** (Standard 32 px, ab 990 px Fensterbreite) und **„Logo-Höhe Handy“** (Standard 28 px). Das Logo ist immer gleich hoch, die Breite ergibt sich aus dem Seitenverhältnis des Bildes. So passen breite Wortmarken und quadratische Bildmarken gleichermaßen. Ohne Bild erscheint der Shopname als Text; seine Schriftgröße richtet sich nach der Logo-Höhe.
 2. **Abschnitt „Kopfzeile“ → „Beim Scrollen“ → „Kopfzeile beim Scrollen“**: „Scrollt mit“, „Immer sichtbar“ oder „Beim Hochscrollen einblenden“ (Standard).
 3. Sobald die Kopfzeile klebt, erscheinen darunter **„Hintergrund beim Kleben“** und **„Text beim Kleben“** – jeweils „Schema-Farbe“, eine der [Markenfarben](01-getting-started.md) oder „Eigene Farbe“ (Standard). Bei „Eigene Farbe“ erscheint der Farbwähler **„Eigene Hintergrundfarbe“** bzw. **„Eigene Textfarbe“** (leer = Farben des Farbschemas, ein halbtransparenter Hintergrund zeichnet den Inhalt darunter weich). Für den Text gibt es zusätzlich **„Passend zur Markenfarbe des Hintergrunds (Schwarz/Weiß)“**; das wirkt nur, wenn der Hintergrund eine Markenfarbe ist, sonst gilt das Farbschema. Dazu **„Text und Höhe beim Kleben“** („Unverändert“, „Etwas kleiner (90 %)“, „Kompakt (80 %)“).
 4. Im Block „Logo“ unter **„Beim Scrollen“**: **„Logo-Höhe beim Kleben“** (Standard 28 px, auf Desktop und Handy) und **„Eigenes Logo beim Kleben“**, z. B. nur die Bildmarke. Weil die Höhe zählt, wird ein quadratisches Signet nicht größer als die Wortmarke.
@@ -65,7 +65,7 @@ Eine eigene Spalte im Mega-Menü für ein Angebot. Den Inhalt legt ein Block **�
 
 1. **„Menüpunkt“**: Titel oder Handle des Hauptmenüpunkts, in dessen Untermenü die Spalte steht, z. B. `Tee`. Leer: Der Block gilt für alle Untermenüs ohne eigene Hervorhebung.
 2. **„Inhalt“** wählen: „Produkt“, „Kollektion“ oder „Bild mit Link“.
-3. Je nach Inhalt **„Produkt“** bzw. **„Kollektion“** auswählen (Bild, Titel und Produktanzahl kommen aus der Kollektion) oder bei „Bild mit Link“ **„Bild“**, **„Titel“** und **„Link“** eintragen.
+3. Je nach Inhalt **„Produkt“** bzw. **„Kollektion“** auswählen (Bild, Titel und Produktanzahl kommen aus der Kollektion) oder bei „Bild mit Link“ **„Bild“**, **„Überschrift“** und **„Link“** eintragen.
 4. Optional **„Dachzeile“**, z. B. „Neu im Sortiment“.
 
 Die Auswahlfelder für Produkt und Kollektion bleiben immer sichtbar (Shopify kann sie nicht ausblenden); es zählt nur das Feld, das zum gewählten „Inhalt“ passt.
@@ -101,7 +101,7 @@ Unter 990 px Breite zeigt die Kopfzeile nur Logo, Menü-Symbol und Warenkorb (mi
 Bildkacheln mit Titel, Text und Link, z. B. für Kategorien oder eine Aktion:
 
 1. Block „Menü“ aufklappen → **„Block hinzufügen“** → **„Bild“**.
-2. **„Bild“**, **„Titel“**, **„Text“** und **„Link“** eintragen. Mehrere Bilder sind möglich.
+2. **„Bild“**, **„Überschrift“**, **„Text“** und **„Link“** eintragen. Mehrere Bilder sind möglich.
 3. Im Block „Menü“ unter **„Mobiles Menü“**: **„Position der Bilder“** („Vor dem Menü“, „Zwischen den Menüpunkten“, „Nach dem Menü“), bei „Zwischen“ zusätzlich **„Nach Menüpunkt“**, dazu **„Spalten der Bilder“** (1–3) und **„Bildformat“**.
 
 Die Bilder erscheinen nur im mobilen Menü, nicht im Mega-Menü am Desktop. Ein „Bild“ ohne Bilddatei erscheint als Textkachel mit Titel und Text.
@@ -141,7 +141,7 @@ Block „Suche, Konto, Warenkorb“ → **„Land und Sprache“**:
 
 | Einstellung | Wirkung |
 |---|---|
-| „Land/Region anzeigen“, „Sprache anzeigen“ | Teile der Auswahl ein- oder ausschalten. |
+| „Auswahl Land/Region anzeigen“, „Sprachauswahl anzeigen“ | Teile der Auswahl ein- oder ausschalten. |
 | „Symbol“ | „Flagge des aktuellen Landes“ (Standard), „Globus“ oder „Kein Symbol“ (nicht bei „Zwei Knöpfe“; dort steuert „Flaggen in der Länderliste“ auch die Flagge im Knopf). |
 | „Flaggen in der Länderliste“ | Flagge vor jedem Land. |
 | „Auch am Handy in der Kopfzeile zeigen“ | Symbol zusätzlich in der mobilen Kopfzeile (Standard: nur im mobilen Menü). |
@@ -186,6 +186,6 @@ Das Theme zeigt den Code nur an und kopiert ihn; ob er gilt, entscheidet der Rab
 
 Mehrere Ankündigungen stehen am Handy in einer wischbaren Leiste; am Desktop brechen sie in eine zweite Zeile um, wenn sie nicht nebeneinander passen.
 
-**„Wechsel“** (Abschnitt „Ankündigungsleiste“): **„Seitlich (wischen)“** ist die Darstellung oben. **„Vertikal (überblenden nach oben)“** zeigt auf allen Breiten eine Meldung; die nächste kommt von unten, die alte geht nach oben. Kleine Pfeile links und rechts der Meldung wechseln vor und zurück, am Handy auch waagerechtes Wischen (senkrechtes Wischen scrollt weiter die Seite). Mit **„Automatisch wechseln“** (Standard an) wechselt die Meldung nach **„Zeit je Meldung“** (3–10 s, Standard 5 s); ein Knopf hält den Wechsel an (Pflicht für Barrierefreiheit), ebenso Mauszeiger oder Tastaturfokus auf der Leiste. Bei „Bewegung reduzieren“ wechselt nichts von selbst, Pfeile und Wischen wechseln ohne Bewegung. Screenreader lesen nur Wechsel vor, die jemand selbst auslöst. Die Höhe der Leiste richtet sich nach der längsten Meldung, damit nichts springt.
+**„Übergang“** (Abschnitt „Ankündigungsleiste“): **„Seitlich (wischen)“** ist die Darstellung oben. **„Vertikal (überblenden nach oben)“** zeigt auf allen Breiten eine Meldung; die nächste kommt von unten, die alte geht nach oben. Kleine Pfeile links und rechts der Meldung wechseln vor und zurück, am Handy auch waagerechtes Wischen (senkrechtes Wischen scrollt weiter die Seite). Mit **„Automatisch wechseln“** (Standard an) wechselt die Meldung nach **„Zeit je Meldung“** (3–10 s, Standard 5 s); ein Knopf hält den Wechsel an (Pflicht für Barrierefreiheit), ebenso Mauszeiger oder Tastaturfokus auf der Leiste. Bei „Bewegung reduzieren“ wechselt nichts von selbst, Pfeile und Wischen wechseln ohne Bewegung. Screenreader lesen nur Wechsel vor, die jemand selbst auslöst. Die Höhe der Leiste richtet sich nach der längsten Meldung, damit nichts springt.
 
 Passen Sie Texte wie „Kostenloser Versand ab 49 €“ an Ihre tatsächlichen Bedingungen an oder löschen Sie den Block.

@@ -2,7 +2,7 @@
  "slug": "featured-product",
  "kind": "block",
  "source": "blocks/featured-product.liquid",
- "source_sha1": "6b3b898a9653",
+ "source_sha1": "fc6ee6e612bd",
  "accepts_blocks": true,
  "en": {
   "name": "Featured product",
@@ -438,7 +438,7 @@
    {
     "type": "select",
     "id": "picker_style",
-    "label": "Stil",
+    "label": "Darstellung",
     "default": "tiles",
     "options": [
      {

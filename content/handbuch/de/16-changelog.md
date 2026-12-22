@@ -14,15 +14,33 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Weniger Daten:** Variantenwechsel, Hinzufügen und Mengenänderungen laden nur noch die nötigen Abschnitte statt der
   ganzen Seite.
 - **Scrollen:** Seiten laufen flüssiger, vor allem wenn die Kopfzeile nicht oben stehen bleibt.
+- **Früher bedienbar:** Bei langsamer Verbindung sind die Funktionen der Seite früher bereit, zum Beispiel Galerie,
+  Variantenauswahl und Kaufknopf. Neben einer Kopfzeile, die beim Scrollen kleiner wird, stehen mitlaufende Spalten
+  (z. B. die Galerie) etwa 7 Pixel tiefer.
 - **Animationen:** Seiten laden nur noch die Bewegungen, die sie brauchen. Aussehen und Einstellungen bleiben gleich.
 - **Bilder:** Produktseite und Produktkarten laden passendere Bildgrößen, vor allem am Desktop und auf iPhones. Die Suche
   lädt die ersten Treffer sofort, „Zuletzt angesehen“ erst beim Heranscrollen.
 - **Zweites Bild beim Überfahren:** Es lädt nur noch auf Geräten mit Maus.
 - **„Nach oben“:** Der Button erscheint jetzt auch am Desktop nur beim Hochscrollen und verdeckt beim Lesen keine Links.
 - **Kundenstimmen:** Neue Einträge starten ohne Sterne. Bereits gespeicherte Werte bleiben.
+- **Theme-Editor:** Dieselbe Einstellung heißt jetzt in allen Blöcken gleich. Ihre Werte bleiben, nur die Beschriftung
+  ändert sich, zum Beispiel:
+  - **„Bild anzeigen“** und **„Beschreibung anzeigen“** überall statt „Bild“, „Bild zeigen“ oder „Beschreibung“.
+  - **Kopfzeile:** „Logo“ statt „Logo-Bild“, „Auswahl Land/Region anzeigen“ und „Sprachauswahl anzeigen“ wie in der
+    Fußzeile; im Menü „Überschrift“ statt „Titel“. **Ankündigungsleiste:** „Übergang“ statt „Wechsel“.
+  - **Variantenauswahl:** „Darstellung“ statt „Stil“. **Blogbeiträge** und **Kundenstimmen:** „Anordnung“ statt
+    „Darstellung“. **Kollektionsliste:** „Anzahl Kollektionen“ statt „Höchstanzahl“.
+  - **Scroll-Story:** „Dachzeile“ statt „Kleine Überschrift“, „Position der Medien“ statt „Bild (Desktop)“.
+    **Durchblick:** „Darstellung am Handy“ statt „Am Handy“.
+
+**Neu**
+- **Abo in Schritten:** Der Beispielkalender rechnet auf Wunsch in Tagen. Für Pläne wie „alle 30 Tage“ stellen Sie
+  **„Einheit des Abstands“** auf „Tage“ und **„Abstand in Tagen“** auf 30. Bestehende Blöcke rechnen weiter in Wochen.
 
 **Behoben**
 - **Hintergrundvideo am Handy:** Das Standbild erscheint gleich in voller Größe, statt erst als schmaler Streifen.
+- **Menü und Warenkorb gleich nach dem Laden:** Wer sofort tippt, sieht sie nicht mehr kurz ungestaltet; sie öffnen sich,
+  sobald ihre Gestaltung geladen ist. Das Suchfeld in der Kopfzeile erscheint am Desktop gleich in voller Breite.
 - **Mega-Menü:** Ein Klick auf den Menüpunkt schließt das eben per Maus geöffnete Menü nicht mehr.
 - **Warenkorb ohne Antwort:** Reagiert der Shop nicht, erscheint nach 20 Sekunden eine Meldung; weitere Änderungen
   bleiben möglich.
