@@ -2,7 +2,7 @@
  "slug": "product-title",
  "kind": "block",
  "source": "blocks/product-title.liquid",
- "source_sha1": "4ac62cf3e05c",
+ "source_sha1": "086cd89ddd38",
  "accepts_blocks": false,
  "en": {
   "name": "Product title",
@@ -11,7 +11,7 @@
    {
     "type": "checkbox",
     "id": "show_vendor",
-    "label": "Show brand",
+    "label": "Show label line",
     "default": true
    },
    {
@@ -32,10 +32,40 @@
     "visible_if": [
      {
       "setting": "show_vendor",
-      "label": "Show brand",
+      "label": "Show label line",
       "op": "on"
      }
     ]
+   },
+   {
+    "type": "select",
+    "id": "label_source",
+    "label": "Label line text",
+    "default": "vendor",
+    "options": [
+     {
+      "value": "vendor",
+      "label": "Brand"
+     },
+     {
+      "value": "type",
+      "label": "Product type"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_vendor",
+      "label": "Show label line",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_rating",
+    "label": "Show rating in the label line",
+    "info": "Stars and number from your review app’s metafields, like the “Rating stars” block. Hidden when there are no reviews.",
+    "default": false
    },
    {
     "type": "checkbox",
@@ -46,8 +76,15 @@
     "visible_if": [
      {
       "setting": "show_vendor",
-      "label": "Show brand",
+      "label": "Show label line",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "label_source",
+      "label": "Label line text",
+      "op": "is_not",
+      "value": "Product type"
      }
     ]
    },
@@ -74,7 +111,7 @@
    {
     "type": "checkbox",
     "id": "show_vendor",
-    "label": "Marke anzeigen",
+    "label": "Etikett-Zeile anzeigen",
     "default": true
    },
    {
@@ -95,10 +132,40 @@
     "visible_if": [
      {
       "setting": "show_vendor",
-      "label": "Marke anzeigen",
+      "label": "Etikett-Zeile anzeigen",
       "op": "on"
      }
     ]
+   },
+   {
+    "type": "select",
+    "id": "label_source",
+    "label": "Text der Etikett-Zeile",
+    "default": "vendor",
+    "options": [
+     {
+      "value": "vendor",
+      "label": "Marke"
+     },
+     {
+      "value": "type",
+      "label": "Produkttyp"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_vendor",
+      "label": "Etikett-Zeile anzeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_rating",
+    "label": "Bewertung in der Etikett-Zeile anzeigen",
+    "info": "Sterne und Zahl aus den Metafeldern Ihrer Bewertungs-App, wie der Block „Bewertungssterne“. Ohne Bewertungen entfällt die Angabe.",
+    "default": false
    },
    {
     "type": "checkbox",
@@ -109,8 +176,15 @@
     "visible_if": [
      {
       "setting": "show_vendor",
-      "label": "Marke anzeigen",
+      "label": "Etikett-Zeile anzeigen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "label_source",
+      "label": "Text der Etikett-Zeile",
+      "op": "is_not",
+      "value": "Produkttyp"
      }
     ]
    },

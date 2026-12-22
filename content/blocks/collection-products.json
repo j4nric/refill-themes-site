@@ -2,7 +2,7 @@
  "slug": "collection-products",
  "kind": "block",
  "source": "blocks/collection-products.liquid",
- "source_sha1": "ee9dfbad97ed",
+ "source_sha1": "3744acd77299",
  "accepts_blocks": true,
  "en": {
   "name": "Collection: product list",
@@ -16,7 +16,7 @@
     "type": "range",
     "id": "columns",
     "label": "Columns on large screens",
-    "default": 3,
+    "default": 4,
     "min": 2,
     "max": 5,
     "step": 1
@@ -41,11 +41,15 @@
     "type": "select",
     "id": "image_ratio",
     "label": "Image aspect ratio",
-    "default": "1 / 1",
+    "default": "20 / 21",
     "options": [
      {
       "value": "1 / 1",
       "label": "1 : 1"
+     },
+     {
+      "value": "20 / 21",
+      "label": "20 : 21"
      },
      {
       "value": "4 / 5",
@@ -108,6 +112,20 @@
       "op": "filled"
      },
      "or",
+     {
+      "setting": null,
+      "label": "Metafield: servings per pack",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_reach",
+    "label": "Show supply bar",
+    "info": "How long a pack lasts, as a number and a short bar (full from 100 days). Needs servings in the product data.",
+    "default": true,
+    "visible_if": [
      {
       "setting": null,
       "label": "Metafield: servings per pack",
@@ -257,7 +275,7 @@
    },
    {
     "type": "paragraph",
-    "content": "Pages load fastest with the collection's own sorting (Admin › Collection › Products › Sort). A different choice here is applied through an instant redirect when the collection is opened (one extra page request)."
+    "content": "Recommended: set the sorting on the collection itself (Admin › Collection › Products › Sort) – pages load fastest that way. A different choice here is applied through an instant redirect when the collection is opened (one extra page request). Shopify's robots.txt blocks sorted addresses for search engines, so the collection can drop out of search results. The theme editor preview shows the collection's own sorting."
    },
    {
     "type": "header",
@@ -310,7 +328,7 @@
     "type": "range",
     "id": "columns",
     "label": "Spalten auf großen Bildschirmen",
-    "default": 3,
+    "default": 4,
     "min": 2,
     "max": 5,
     "step": 1
@@ -335,11 +353,15 @@
     "type": "select",
     "id": "image_ratio",
     "label": "Bild-Seitenverhältnis",
-    "default": "1 / 1",
+    "default": "20 / 21",
     "options": [
      {
       "value": "1 / 1",
       "label": "1 : 1"
+     },
+     {
+      "value": "20 / 21",
+      "label": "20 : 21"
      },
      {
       "value": "4 / 5",
@@ -402,6 +424,20 @@
       "op": "filled"
      },
      "or",
+     {
+      "setting": null,
+      "label": "Metafeld: Portionen pro Packung",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_reach",
+    "label": "Reichweiten-Strich zeigen",
+    "info": "Wie lange eine Packung reicht, als Zahl und kurzer Balken (voll ab 100 Tagen). Braucht Portionen in den Produktdaten.",
+    "default": true,
+    "visible_if": [
      {
       "setting": null,
       "label": "Metafeld: Portionen pro Packung",
@@ -551,7 +587,7 @@
    },
    {
     "type": "paragraph",
-    "content": "Am schnellsten laden Seiten mit der Sortierung der Kollektion (Verwaltung › Kollektion › Produkte › Sortieren). Eine abweichende Auswahl hier wird beim Öffnen der Kollektion über eine sofortige Weiterleitung angewendet (zusätzliche Seitenanfrage)."
+    "content": "Empfehlung: Sortierung an der Kollektion setzen (Verwaltung › Kollektion › Produkte › Sortieren) – so laden Seiten am schnellsten. Eine abweichende Auswahl hier wird beim Öffnen der Kollektion über eine sofortige Weiterleitung angewendet (zusätzliche Seitenanfrage). Sortierte Adressen sperrt Shopifys robots.txt für Suchmaschinen; die Kollektion kann dann aus den Suchergebnissen fallen. Die Vorschau im Theme-Editor zeigt die Sortierung der Kollektion."
    },
    {
     "type": "header",

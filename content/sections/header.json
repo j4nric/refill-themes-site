@@ -783,7 +783,7 @@
    "slug": "_header-menu",
    "kind": "block",
    "source": "blocks/_header-menu.liquid",
-   "source_sha1": "c50f72f23037",
+   "source_sha1": "08ee7fcd6217",
    "accepts_blocks": true,
    "en": {
     "name": "Menu",
@@ -2809,7 +2809,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "aef5dfb88fe4",
+   "source_sha1": "c3edfd6864de",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",
@@ -2958,6 +2958,19 @@
         "label": "Live search in the header"
        }
       ],
+      "visible_if": [
+       {
+        "setting": "show_search",
+        "label": "Show search",
+        "op": "on"
+       }
+      ]
+     },
+     {
+      "type": "textarea",
+      "id": "search_terms",
+      "label": "Popular searches",
+      "info": "One term per line or separated by commas. Shown as buttons when the search field is empty and next to “no results”; each one searches for the term.",
       "visible_if": [
        {
         "setting": "show_search",
@@ -3336,6 +3349,19 @@
         "label": "Live-Suche in der Kopfzeile"
        }
       ],
+      "visible_if": [
+       {
+        "setting": "show_search",
+        "label": "Suche anzeigen",
+        "op": "on"
+       }
+      ]
+     },
+     {
+      "type": "textarea",
+      "id": "search_terms",
+      "label": "Beliebte Suchen",
+      "info": "Ein Begriff je Zeile oder durch Kommas getrennt. Erscheinen als Knöpfe bei leerem Suchfeld und neben „keine Treffer“; jeder sucht nach dem Begriff.",
       "visible_if": [
        {
         "setting": "show_search",

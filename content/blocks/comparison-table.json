@@ -2,7 +2,7 @@
  "slug": "comparison-table",
  "kind": "block",
  "source": "blocks/comparison-table.liquid",
- "source_sha1": "38eba901a073",
+ "source_sha1": "35768f289053",
  "accepts_blocks": false,
  "en": {
   "name": "Comparison table",

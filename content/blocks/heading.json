@@ -2,7 +2,7 @@
  "slug": "heading",
  "kind": "block",
  "source": "blocks/heading.liquid",
- "source_sha1": "f65454efe3a2",
+ "source_sha1": "051c8e952ffe",
  "accepts_blocks": false,
  "en": {
   "name": "Heading",
@@ -42,6 +42,14 @@
      {
       "value": "4xl",
       "label": "Extra large"
+     },
+     {
+      "value": "5xl",
+      "label": "Huge"
+     },
+     {
+      "value": "6xl",
+      "label": "Display"
      }
     ]
    },
@@ -123,6 +131,14 @@
      {
       "value": "4xl",
       "label": "Sehr groß"
+     },
+     {
+      "value": "5xl",
+      "label": "Riesig"
+     },
+     {
+      "value": "6xl",
+      "label": "Aufmacher"
      }
     ]
    },

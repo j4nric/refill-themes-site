@@ -1,0 +1,225 @@
+{
+ "slug": "fill-bar",
+ "kind": "block",
+ "source": "blocks/fill-bar.liquid",
+ "source_sha1": "9a4e00f32610",
+ "accepts_blocks": false,
+ "en": {
+  "name": "Fill bar",
+  "category": "Product: content",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Shows how long a pack lasts and when the next one arrives. With “Product”, taken from the servings and subscription interval of the selected variant."
+   },
+   {
+    "type": "select",
+    "id": "source",
+    "label": "Source",
+    "default": "product",
+    "options": [
+     {
+      "value": "product",
+      "label": "Product: supply and subscription interval"
+     },
+     {
+      "value": "custom",
+      "label": "Custom values"
+     }
+    ]
+   },
+   {
+    "type": "number",
+    "id": "value",
+    "label": "Fill level",
+    "default": 19,
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Custom values"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Custom values"
+     }
+    ]
+   },
+   {
+    "type": "number",
+    "id": "max",
+    "label": "Maximum",
+    "default": 22,
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Custom values"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Custom values"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Text in the bar",
+    "info": "Empty: automatic with “Product”, e.g. “Refill on day 30”."
+   },
+   {
+    "type": "text",
+    "id": "mark_start",
+    "label": "Start mark"
+   },
+   {
+    "type": "text",
+    "id": "mark_next",
+    "label": "Next delivery mark"
+   },
+   {
+    "type": "text",
+    "id": "mark_end",
+    "label": "End mark"
+   },
+   {
+    "type": "select",
+    "id": "size",
+    "label": "Size",
+    "default": "md",
+    "options": [
+     {
+      "value": "md",
+      "label": "Medium"
+     },
+     {
+      "value": "lg",
+      "label": "Large"
+     }
+    ]
+   }
+  ]
+ },
+ "de": {
+  "name": "Füllbalken",
+  "category": "Produkt: Inhalte",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Zeigt, wie lange eine Packung reicht und wann die nächste kommt. Mit „Produkt“ aus Portionen und Abo-Intervall der gewählten Variante."
+   },
+   {
+    "type": "select",
+    "id": "source",
+    "label": "Quelle",
+    "default": "product",
+    "options": [
+     {
+      "value": "product",
+      "label": "Produkt: Reichweite und Abo-Intervall"
+     },
+     {
+      "value": "custom",
+      "label": "Eigene Werte"
+     }
+    ]
+   },
+   {
+    "type": "number",
+    "id": "value",
+    "label": "Füllstand",
+    "default": 19,
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Eigene Werte"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Eigene Werte"
+     }
+    ]
+   },
+   {
+    "type": "number",
+    "id": "max",
+    "label": "Höchstwert",
+    "default": 22,
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Eigene Werte"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Eigene Werte"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Text im Balken",
+    "info": "Leer: bei „Produkt“ automatisch, z. B. „Nachschub an Tag 30“."
+   },
+   {
+    "type": "text",
+    "id": "mark_start",
+    "label": "Marke am Anfang"
+   },
+   {
+    "type": "text",
+    "id": "mark_next",
+    "label": "Marke nächste Lieferung"
+   },
+   {
+    "type": "text",
+    "id": "mark_end",
+    "label": "Marke am Ende"
+   },
+   {
+    "type": "select",
+    "id": "size",
+    "label": "Größe",
+    "default": "md",
+    "options": [
+     {
+      "value": "md",
+      "label": "Mittel"
+     },
+     {
+      "value": "lg",
+      "label": "Groß"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -2,7 +2,7 @@
  "slug": "search-results",
  "kind": "block",
  "source": "blocks/search-results.liquid",
- "source_sha1": "ef94067718f9",
+ "source_sha1": "d6ea95675318",
  "accepts_blocks": false,
  "en": {
   "name": "Search: results",
@@ -43,6 +43,20 @@
     "label": "Show key figures (serving, servings)",
     "info": "Uses the metafields set in theme settings › Product data. Price per day has its own switch.",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "show_reach",
+    "label": "Show supply bar",
+    "info": "How long a pack lasts, as a number and a short bar (full from 100 days). Needs servings in the product data.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": null,
+      "label": "Metafield: servings per pack",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -155,6 +169,12 @@
     "id": "empty_collection",
     "label": "Suggestions when empty",
     "info": "Shows up to four products from this collection when nothing was found or the cart is empty."
+   },
+   {
+    "type": "link_list",
+    "id": "suggestions_menu",
+    "label": "Suggestions without results (menu)",
+    "info": "Shown as chips below the hint, up to eight. Empty: the store’s product types."
    }
   ]
  },
@@ -197,6 +217,20 @@
     "label": "Kennzahlen anzeigen (Portion, Portionen)",
     "info": "Nutzt die Metafelder aus Theme-Einstellungen › Produktdaten. Der Preis pro Tag hat einen eigenen Schalter.",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "show_reach",
+    "label": "Reichweiten-Strich zeigen",
+    "info": "Wie lange eine Packung reicht, als Zahl und kurzer Balken (voll ab 100 Tagen). Braucht Portionen in den Produktdaten.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": null,
+      "label": "Metafeld: Portionen pro Packung",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -309,6 +343,12 @@
     "id": "empty_collection",
     "label": "Vorschläge, wenn leer",
     "info": "Zeigt bis zu vier Produkte dieser Kollektion, wenn nichts gefunden wurde bzw. der Warenkorb leer ist."
+   },
+   {
+    "type": "link_list",
+    "id": "suggestions_menu",
+    "label": "Vorschläge ohne Treffer (Menü)",
+    "info": "Erscheinen als Chips unter dem Hinweis, höchstens acht. Leer: die Produktarten des Shops."
    }
   ]
  }

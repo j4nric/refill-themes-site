@@ -2,7 +2,7 @@
  "slug": "timeline",
  "kind": "block",
  "source": "blocks/timeline.liquid",
- "source_sha1": "5b5820ae924b",
+ "source_sha1": "3cf42d1187ba",
  "accepts_blocks": true,
  "en": {
   "name": "Timeline",
@@ -51,6 +51,140 @@
     "id": "note",
     "label": "Note",
     "info": "Optional, e.g. “Deliveries on working days”. Text in double square brackets is highlighted, e.g. [[refill]]."
+   },
+   {
+    "type": "select",
+    "id": "layout",
+    "label": "Style",
+    "info": "“Steps”: the point in time large in the heading font; one row per step on mobile, all side by side on wide screens.",
+    "default": "line",
+    "options": [
+     {
+      "value": "line",
+      "label": "Line with dots"
+     },
+     {
+      "value": "steps",
+      "label": "Steps"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Fill bar"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_fill",
+    "label": "Show fill bar above the entries",
+    "info": "Shows e.g. a subscription interval: how far the pack lasts and when the next one arrives. Fixed values, not a statement about a customer’s supply.",
+    "default": false
+   },
+   {
+    "type": "number",
+    "id": "fill_value",
+    "label": "Fill up to",
+    "default": 27,
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "number",
+    "id": "fill_max",
+    "label": "Maximum",
+    "info": "Same unit as the fill, e.g. days. At 0 the bar is hidden.",
+    "default": 30,
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "fill_label",
+    "label": "Text in the bar",
+    "default": "Day 27: reminder",
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "fill_mark_start",
+    "label": "Mark at the start",
+    "default": "Day 0",
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "fill_mark_end",
+    "label": "Mark at the end",
+    "default": "Day 30: next delivery",
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Show fill bar above the entries",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "select",
@@ -181,6 +315,140 @@
     "id": "note",
     "label": "Hinweis",
     "info": "Optional, z. B. „Lieferung an Werktagen“. Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
+   },
+   {
+    "type": "select",
+    "id": "layout",
+    "label": "Darstellung",
+    "info": "„Schritte“: Zeitpunkt groß in der Überschriften-Schrift; am Handy je Schritt eine Zeile, auf breiten Bildschirmen alle nebeneinander.",
+    "default": "line",
+    "options": [
+     {
+      "value": "line",
+      "label": "Linie mit Punkten"
+     },
+     {
+      "value": "steps",
+      "label": "Schritte"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Füllbalken"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_fill",
+    "label": "Füllbalken über den Einträgen zeigen",
+    "info": "Zeigt z. B. ein Abo-Intervall: wie weit die Packung reicht und wann die nächste kommt. Feste Werte, keine Angabe über den Vorrat eines Kunden.",
+    "default": false
+   },
+   {
+    "type": "number",
+    "id": "fill_value",
+    "label": "Füllung bis",
+    "default": 27,
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "number",
+    "id": "fill_max",
+    "label": "Höchstwert",
+    "info": "Gleiche Einheit wie die Füllung, z. B. Tage. Bei 0 entfällt der Balken.",
+    "default": 30,
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "fill_label",
+    "label": "Text im Balken",
+    "default": "Tag 27: Erinnerung",
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "fill_mark_start",
+    "label": "Marke am Anfang",
+    "default": "Tag 0",
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "fill_mark_end",
+    "label": "Marke am Ende",
+    "default": "Tag 30: nächste Lieferung",
+    "visible_if": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_fill",
+      "label": "Füllbalken über den Einträgen zeigen",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "select",

@@ -1,0 +1,171 @@
+{
+ "slug": "shelf",
+ "kind": "block",
+ "source": "blocks/shelf.liquid",
+ "source_sha1": "ea92176be361",
+ "accepts_blocks": true,
+ "en": {
+  "name": "Shelf",
+  "category": "Products and collections",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Packs on a shelf board, each with a price tag below. A “Gap” shows an example in its place, with the highlighted tag."
+   },
+   {
+    "type": "select",
+    "id": "image_ground",
+    "label": "Image background",
+    "info": "“Cut out” for images without a background (PNG or WebP with transparency, pack at the bottom of the image). “With background” places each image on the board as a tile.",
+    "default": "cutout",
+    "options": [
+     {
+      "value": "cutout",
+      "label": "Cut out"
+     },
+     {
+      "value": "tile",
+      "label": "With background"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "item_width",
+    "label": "Pack width",
+    "default": "m",
+    "options": [
+     {
+      "value": "s",
+      "label": "Small"
+     },
+     {
+      "value": "m",
+      "label": "Medium"
+     },
+     {
+      "value": "l",
+      "label": "Large"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "align",
+    "label": "Alignment",
+    "default": "center",
+    "options": [
+     {
+      "value": "center",
+      "label": "Center"
+     },
+     {
+      "value": "left",
+      "label": "Left"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_tags",
+    "label": "Show price tags",
+    "default": true
+   },
+   {
+    "type": "collection",
+    "id": "collection",
+    "label": "Collection",
+    "info": "Only without packs of its own in this shelf: the first three products of this collection then stand on the board, without a gap (e.g. on the 404 page)."
+   },
+   {
+    "type": "text",
+    "id": "example_note",
+    "label": "Note above the shelf",
+    "info": "Only appears when the shelf contains a gap. The gap is a fixed example, not a statement about a customer’s supply.",
+    "default": "Example"
+   }
+  ]
+ },
+ "de": {
+  "name": "Regal",
+  "category": "Produkte & Kollektionen",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Packungen auf einem Brett, darunter je ein Preisschild. Eine „Lücke“ zeigt an ihrer Stelle ein Beispiel mit dem hervorgehobenen Schild."
+   },
+   {
+    "type": "select",
+    "id": "image_ground",
+    "label": "Bildgrund",
+    "info": "„Freigestellt“ für Bilder ohne Hintergrund (PNG oder WebP mit Transparenz, Packung unten im Bild). „Mit Hintergrund“ setzt jedes Bild als Kachel auf das Brett.",
+    "default": "cutout",
+    "options": [
+     {
+      "value": "cutout",
+      "label": "Freigestellt"
+     },
+     {
+      "value": "tile",
+      "label": "Mit Hintergrund"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "item_width",
+    "label": "Breite der Packungen",
+    "default": "m",
+    "options": [
+     {
+      "value": "s",
+      "label": "Klein"
+     },
+     {
+      "value": "m",
+      "label": "Mittel"
+     },
+     {
+      "value": "l",
+      "label": "Groß"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "align",
+    "label": "Ausrichtung",
+    "default": "center",
+    "options": [
+     {
+      "value": "center",
+      "label": "Mittig"
+     },
+     {
+      "value": "left",
+      "label": "Links"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_tags",
+    "label": "Preisschilder zeigen",
+    "default": true
+   },
+   {
+    "type": "collection",
+    "id": "collection",
+    "label": "Kollektion",
+    "info": "Nur ohne eigene Packungen in diesem Regal: Dann stehen die ersten drei Produkte dieser Kollektion auf dem Brett, ohne Lücke (z. B. auf der 404-Seite)."
+   },
+   {
+    "type": "text",
+    "id": "example_note",
+    "label": "Hinweis über dem Regal",
+    "info": "Erscheint nur, wenn eine Lücke im Regal steht. Die Lücke ist ein festes Beispiel, keine Angabe über den Vorrat eines Kunden.",
+    "default": "Beispiel"
+   }
+  ]
+ }
+}

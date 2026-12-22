@@ -2,7 +2,7 @@
  "slug": "data-table",
  "kind": "block",
  "source": "blocks/data-table.liquid",
- "source_sha1": "013e7b768d6d",
+ "source_sha1": "56c58a87d035",
  "accepts_blocks": false,
  "en": {
   "name": "Facts table",
@@ -38,6 +38,23 @@
      {
       "value": "custom",
       "label": "Custom columns"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "tone",
+    "label": "Surface",
+    "info": "On pages with several tables, choose “Paper with frame” so the lead color appears only once per screen.",
+    "default": "label",
+    "options": [
+     {
+      "value": "label",
+      "label": "Label (lead color)"
+     },
+     {
+      "value": "paper",
+      "label": "Paper with frame"
      }
     ]
    },
@@ -243,6 +260,23 @@
      {
       "value": "custom",
       "label": "Eigene Spalten"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "tone",
+    "label": "Fläche",
+    "info": "Für Seiten mit mehreren Tafeln „Papier mit Rahmen“ wählen, damit die Leitfarbe nur einmal je Bildschirm erscheint.",
+    "default": "label",
+    "options": [
+     {
+      "value": "label",
+      "label": "Etikett (Leitfarbe)"
+     },
+     {
+      "value": "paper",
+      "label": "Papier mit Rahmen"
      }
     ]
    },

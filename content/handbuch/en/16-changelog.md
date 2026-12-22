@@ -6,6 +6,152 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 5, 2026 – Firefox 115
+
+**Fixed**
+- In Firefox 115 (ESR) the close button of the search panel was missing on desktop, the rating above the name overlapped
+  the product name, and “Highlight differences” in the product comparison, the names in the quick order list and the
+  country menu on phones were missing their styling. All now look as in other browsers.
+
+### December 5, 2026 – Cart tag, headings, page transition
+
+**Fixed** (only with a motion character, except for the page transition)
+- **“Just added” tag** now only marks the item added last. Before, with “Notification” as the cart type, on the cart
+  page and after adding another item from the open cart drawer, every item added before carried it too. If a customer
+  adds the same item again while the drawer is open, the tag appears again with its motion.
+- **Headings:** Descenders (g, p, y, j) are no longer cut off until the end of the build-up and no longer jump back at
+  the end; they show as soon as their line has arrived. Visible mostly with “As typed” as the heading case and in
+  Fraunces or Jost.
+- **Page transition “Rise” and “Slide”:** The “Animation tempo” now also applies to the product image that moves from
+  the card into the gallery (before, it always ran at the same speed).
+
+### December 4, 2026 – Animation tempo, fast feedback
+
+**New**
+- **“Animation tempo”** (Theme settings › Animation): “Slow”, “Medium” or “Fast” for everything that appears while
+  scrolling and for the page transition. “Medium” is the previous tempo and the default – your store looks the same
+  after the update. “Fast” takes about half as long, “Slow” about one and a half times as long.
+
+**Changed** (only with a motion character; “Standard (as before)” is unchanged apart from the animation tempo)
+- **Feedback is as fast again as before the doubling,** whatever the animation tempo: confirmation in the buy button,
+  cart counter, rolling prices when the plan, size or quantity changes, delivery details, the fill bar when it changes,
+  quantity tiers, sticky buy bar and “Back to top”, tabs, carousel, calculators, and errors and success in the contact
+  form and newsletter.
+- **“Add to cart”:** The button no longer turns grey while waiting; a small bar shows that the store is working. The cart
+  drawer shows the item right away (the lines no longer build up one after another), and the subtotal rolls at once.
+- **Stars** appear together with the number and fill right afterwards in one sweep (before, the number briefly stood
+  next to empty or half-filled stars).
+- **No animation takes longer than 4 seconds** from appearing to its final state.
+
+**Fixed** (only with a motion character)
+- The frame of the facts panel and the tags on the shelf were complete only seconds after the motion had ended.
+- Headings with several lines briefly lay over the content below while building up (for example the fill bar of the
+  timeline); in Safari, headings outside sections jumped in height while building up.
+- Cart: after a quantity change the line moved (the “Just added” tag disappeared, “each” appeared from two items on, in
+  Safari the line jumped when the numbers stopped rolling). The tag now stays while the drawer is open; “each” sits to
+  the right of “Remove”.
+
+### December 3, 2026 – Small texts, fill bar marks, right to left
+
+**Fixed**
+- **Marks below the fill bar** no longer run past the bar (e.g. “Day 21: next bag” at 84% on phones). A mark now sits proportionally at its position: left-aligned at the start, centered in the middle, right-aligned at the end.
+- **Corner radius “20” (style Flakon):** price tags on the shelf, image tiles of the size picker and the fields of the supply calculator no longer cut off text. Tags and image tiles are rounded like cards instead of as a pill, the fields indent their text a little further.
+- **Key figures:** labels only break between words, no longer in the middle of a word (“APPLICATIO / N”). In narrow cells on phones the label is slightly smaller for that (not below 11 px).
+- **Supply calculator:** if the label of the number field (“Number of daily doses”) does not fit next to the period selector, the two fields stack instead of shortening the label.
+- **“Frequently bought together”:** the name of the product being viewed is shown in full; “This item” now sits next to the variant instead of before the name.
+- With a motion character: rolling prices keep the right digit order in right-to-left languages, and after clicking a jump link the sections further down appear with their motion again.
+
+**Changed**
+- **Sticky buy bar on phones:** the purchase type (“90 capsules · Every 30 days · 10% off”) now spans the full width of the bar, with price and button below. Before, it was shortened next to the button (“90 CAPSULES · EVERY 30…”). The bar gets about 15 px taller. On desktop it is unchanged.
+
+### December 3, 2026 – Compact product card shows the subscription price
+
+**Changed**
+- **Product cards without variant selection** (section switch “Variant selection on the card” off or theme setting “Choose variants on the card” off) for products with several variants: with “Preselect subscription” on, or for subscription-only products, the card now shows the subscription price (one-time price struck through, unit price and price per day or serving at the subscription price) – the same amount the quick view shows after “Add to cart”. Before, the card showed the one-time price (e.g. €10.90) and the quick view then the preselected subscription at €9.27. The button still reads “Add to cart”, because it only opens the quick view. Cards with a “From …” price are unchanged. Previous look: turn off “Preselect subscription” (Theme settings › Product data, or the product's metafield); card and quick view then show the one-time price.
+
+### December 3, 2026 – Rolling prices and purchase form
+
+**Fixed**
+- With a motion character, rolling prices briefly showed wrong characters: a doubled currency sign (“€€8.42”) when a price gains a digit, and letters instead of the price on product cards with a size picker. Even when the store answers again while a price is rolling, it now rolls cleanly to the new amount.
+- When switching plans, the rolling number in the add-to-cart button stopped after a fraction of a second and jumped to the new price, because the purchase form was rebuilt with every answer from the store. It now stays in place; only what changed is updated.
+- Anyone who raised the quantity, picked a quantity break or entered a gift card recipient right after switching plan or size lost that input as soon as the store answered (the cart then got the old quantity). These inputs are now kept.
+
+### December 3, 2026 – Hover and closing fast again, fixes
+
+**Changed** (only with a motion character; “Standard (as before)” stays unchanged)
+- **Hover, closing and loading run as fast as before the doubling again:** cards on hover and the hover fill of buttons (“Calm” 384 ms instead of 768 ms, “Soft” 510 ms instead of 1020 ms, buttons with “Cut” 180 ms), closing the newsletter pop-up, age verification, info pop-up, quick view and country/language (“Cut” 261 ms, “Calm” 420 ms, “Soft” 520 ms) and the loading bar (one run half as long). They respond to an input and are therefore not doubled. Opening dialogs and all other gestures stay twice as long.
+
+**Fixed** (only with a motion character)
+- Printing: headings, paragraphs, images and videos further down the page were missing from the printout unless you had scrolled to the end first.
+- Headings outside sections (e.g. product page, blog post) turned briefly transparent while appearing; they now only slide in from the edge, as in sections.
+- Country and language picker in older browsers (Safari 16.4 to 16.x, Firefox 115 to 124): the open list stayed invisible with “Calm” and “Soft” and sat too high with “Cut”. There it now opens without motion.
+- “Load more” and quick view buttons with “Hover and buttons”: with the mouse on the button while it was loading, its label could not be read (text in the color of the background). The button now keeps its hover color, the loading bar runs on top.
+
+### December 3, 2026 – Quick buy with subscription in hotspots, reels and comparison
+
+**Fixed**
+- **Subscription-only products:** hotspots (“Shoppable image”), video reels and the product comparison now show the subscription price in quick buy (one-time price struck through) and the button “Subscribe” – like the product card. Before, they showed the one-time price and “Add to cart”, but the cart then held the subscription at the subscription price (e.g. €24.90 shown, €22.41 in the cart). In the product comparison, unit price, price per day or serving and the “Lowest” label follow the subscription price. Products with one-time purchase and products with several variants (“Choose options”) are unchanged.
+
+**Changed**
+- Template “Collection with the collection image in the header” (`collection.featured`): default sorting “As set in the collection” instead of “Price, low to high”. After installation, the template no longer redirects to a sorted address (one extra page request, blocked for search engines). Set a different order on the collection itself in the admin (Products › Collections › collection › Sort).
+
+### December 3, 2026 – Cards and search show the same pack
+
+**Fixed**
+- **Supply on the card matches the price:** when a product card shows the subscription price of a size (subscription preselected), supply and key figures now refer to that size as well. Before, products with a cheaper size without subscription (e.g. a travel size) took them from that size, such as “12 days” next to the price of the large bottle.
+- **Search suggestions follow “Price on the card”:** with the setting on “Preselected variant”, predictive search and the suggestions in the header show its price and unit price like the cards, no longer “From …” of the cheapest size (e.g. a sample).
+- On narrow cards, the “Add to cart” button of a card without size picker now shows the short form for long labels (German “Dazu +”) also when a subscription is preselected, like the other cards in the same row.
+- Home page after installing: example amounts have no currency sign (“0.00 a day” instead of “$0.00 a day”).
+
+### December 3, 2026 – Prices roll everywhere
+
+**Changed** (only with a motion character; “Standard (as before)” stays unchanged)
+- **Every price that changes rolls:** not only on the product page and in the cart, but also in “Frequently bought together” (also when you pick another size above), the routine, the bundle, quick view and quick order, on product cards with a size picker, in the free-shipping progress and in the calculators. All amounts of one change roll together; prices that appear new simply show up. With “Reduce motion” and in the theme editor they change without motion; screen readers read the real amount as before.
+- Fixed: “Frequently bought together” did not always follow another size in the product form (the price of its own line and the total stayed).
+
+### December 3, 2026 – Purchase area folds open, motion twice as long
+
+**Please check** (only with a motion character; “Standard (as before)” stays unchanged)
+- **All gestures of the motion character take twice as long** (provisional, approval still pending): sections, shelf, panel, fill bar, rolling numbers (Etikett 560 ms instead of 280 ms), line changes, confirmation in the add-to-cart button, dialogs, sticky buy bar, images, videos, cards, tabs, carousel and page transition. With “Cut”, a section is complete after about 1.8 s instead of 0.9 s. Hovering over cards and the hover fill of buttons belong to the motion character and take twice as long as well; other hover effects (links, fields), focus and waiting times (the store's answer, sending a quantity change, how long “Added” stays) remain the same. There is no setting for the previous length; “Intensity: Subtle” shortens it by about a seventh, “Standard (as before)” turns the motion character off entirely.
+
+**Changed**
+- With a motion character: when switching between one-time purchase and a plan, the fill bar and supply note fold open or closed right after the click instead of jumping. If the add-to-cart button sits at the bottom edge, the page scrolls along so it stays in view. With “Reduce motion”, the area changes at once.
+
+**Fixed**
+- The sticky buy bar follows the add-to-cart button on slow devices too while the purchase area folds open or closed: it sometimes stayed over the visible button or did not appear although the button had left the screen.
+
+### December 3, 2026 – Instant plan changes
+
+**Changed**
+- **Choosing another plan takes effect at once:** the price on the add-to-cart button, price and purchase type in the sticky buy bar, the price block, the fill bar and the supply note show the new plan right after the click, without waiting for the server. Syncing with the store happens in the background. With several quick clicks, the last one wins.
+- The sticky buy bar stays in place when the plan or size changes and no longer slides in again.
+- Key figures no longer jump to a larger font for a moment after a change.
+- With a motion character: the fill bar moves to its new level without an intermediate state. Numbers roll more evenly and visibly (Etikett 280 ms), also from plan to plan; they start as soon as the new value has been drawn.
+
+### December 2, 2026 – Size and plan changes without stalling
+
+**Changed** (with every animation setting, including “Standard (as before)”)
+- **Changing size or plan on the product page hardly stalls any more:** new prices and details are inserted without the browser recalculating the whole page several times. On slower phones the page now freezes for a much shorter time than before.
+- Focus stays on the selected size or plan (the same control); the announcement of price and availability is unchanged. The sticky buy bar no longer disappears briefly during the change.
+- Only details that actually change are replaced; everything else is left untouched. Opened mandatory information stays open during the change, and with a motion character the price in the visible sticky buy bar rolls as well.
+
+### December 2, 2026 – Calmer numbers and images
+
+**Changed** (only with a motion character; “Standard (as before)” is unchanged)
+- **Smoother size and plan changes:** rolling numbers now cost hardly any processing time, so the page no longer stalls because of the motion. All numbers of one change roll at the same time and settle within half a second; numbers outside the visible area show the new value right away. Key figures keep their size while rolling, the purchase area keeps its height.
+- **Images without bounce:** with “Cut”, the image of a product card (and of a line in the cart drawer) is uncovered from below in one go instead of being set in with a bounce. Images that load later appear in one go instead of in steps with “Cut”, and only move if they are in the visible area when they load. Dialogs and the packs on the shelf still settle briefly.
+
+### December 2, 2026 – Cards, page changes, tabs, calculators, carousel and hero
+
+**New**
+- With a motion character and “Hover and buttons”, **cards and tiles respond on hover** (“Cut” jumps into an offset, “Calm” and “Soft” lift slightly); the hover color of buttons slides in per motion character, carousel arrows give when pressed. See [Animation](08-animation.md#motion-character).
+- **Page transition per motion character:** hard cut (“Cut”), the new page lifts (“Calm”) or fades in slightly enlarged (“Soft”). The product image still travels into the gallery.
+- **Tabs, calculators and carousel** move per motion character: the line travels to the new tab, calculator results and the carousel page number roll, with “Cut” the carousel jumps hard and sets the slides in.
+- **The shelf in the hero greets once per visit**, shortly after loading; nothing is hidden for it.
+
+**Please check**
+- With “Standard (as before)” nothing changes. With a motion character, only “No transition” applies under “Page transition”; the kind (crossfade, rise, slide) is set by the motion character. In the Pumice style “Hover and buttons” is now on (applies to new installs; your saved setting stays).
+
 ### December 2, 2026 – States in motion
 
 **New**
@@ -128,6 +274,7 @@ First version for the Theme Store. From now on settings and block types are only
 - **Facts label and “Fill bar” block** use the subscription plan the customer picks (“45 days’ supply”, “Day 60: next delivery”) instead of always the preselected plan; the facts label’s “With subscription” row shows the price of the chosen plan. Without a choice the preselected plan applies as before; a facts label with a fixed product keeps it.
 - **Fill bar and facts label after a size change:** now appear even if the starting size has no values (before, only after reloading the page).
 - **Cart, “Lasts … days” for several packs:** multiplies by the quantity first and rounds down afterwards (two packs of 45 servings at 2 a day: 45 days, before 44).
+
 ### December 1, 2026 – Code review: quantity, calculators, quick view, header, focus
 
 **Changed**
@@ -342,6 +489,7 @@ Applies to new installs with the Refill preset; existing stores keep their setti
 - **Nordform:** circle around “buying new” in “Refill instead of buying new”, arrow at the “View offer” button of the subscription week.
 - **Kessel & Blatt:** swash under “origin” in the hero, floating letter on “The harvest letter”.
 - **OSTRA:** circle around “the bottles”, letter above “News from the bathroom”, sparkle on hover on “Discover the range”.
+
 ### November 27, 2026 – compact product cards
 
 **New**
@@ -349,6 +497,7 @@ Applies to new installs with the Refill preset; existing stores keep their setti
 
 **Changed**
 - **Theme setting “Choose variants on the card” off:** the button on cards with several variants now reads “Add to cart” instead of “Choose options” and opens quick view as before. Subscription-only products with option rows keep “Choose options”.
+
 ### November 27, 2026 – text animation
 
 **New**
@@ -360,6 +509,7 @@ Applies to new installs with the Refill preset; existing stores keep their setti
 
 **Please check**
 - **More headings build up** (text animation from “Headings only”): one rule now applies on every page – what is visible when the page loads stays still, what scrolls into view later builds up ([What builds up](08-animation.md#what-builds-up)). Newly included are headings on product and collection pages outside “Section” sections (e.g. calculators, timeline, “You might also like”), headings at level “H3”, and the small heading (label) above a heading, which used to fade in only with “All text”. Text and accents now start at the same point as the heading (slightly earlier than before). For less motion, choose “Text animation” → “Off”, or a slower or faster “Text animation speed”.
+
 ### November 27, 2026 – details and settings (merchant feedback)
 
 **New**
@@ -373,6 +523,7 @@ Applies to new installs with the Refill preset; existing stores keep their setti
 
 **Changed**
 - **Variant picker “Images (variant images)”** (Featured product, product page): the image tiles sit in a grid with slightly less spacing; on phones four images per row, all the same size. On desktop the tiles keep their size.
+
 ### November 27, 2026 – “Window view” section
 
 **New**
@@ -380,6 +531,7 @@ Applies to new installs with the Refill preset; existing stores keep their setti
 
 **Demo stores**
 - **OSTRA:** home page with a “Window view” onto the refill station after the “Three steps to a full bottle” section.
+
 ### November 27, 2026 – product rows of equal height
 
 **Changed**
@@ -394,6 +546,7 @@ Applies to new installs with the Refill preset; existing stores keep their setti
 
 **Demo stores**
 - **OSTRA:** “Everything on the shelf” on the home page shows the products as tiles. Nordform (set on the subscription page) stays with rows.
+
 ### November 28, 2026 – scrollbars, announcement bar, header
 
 **New**
@@ -435,6 +588,7 @@ Applies to new installs with the Refill preset; existing stores keep their setti
 - **Announcement bar on mobile:** text, arrow, discount code and copy button are centered, also when the announcement wraps; the code no longer starts indented on a new line, and the arrow never wraps on its own. Code and button are slightly narrower, so an announcement with a code usually fits on two lines. Several announcements can be swiped endlessly – after the last one comes the first again and vice versa – and two small arrows on the left and right do the same (usable without a swipe gesture). No automatic movement. On desktop the bar is unchanged.
 - **Theme editor, “Show “Only visible in the editor” notes” turned off:** blocks without content (e.g. “Purchase options” for a product without subscription plans, “Info pop-up” without content, “Key figures” without values) no longer leave an empty gap in the preview – it looks like the store. The purchase options note “Appears when the product has subscription plans” now follows this setting too.
 - **Nordform demo:** shorter announcement “Subscription week: 5% extra on first delivery”.
+
 ### November 27, 2026 – Change subscriptions in the cart, translated plan names
 
 **New**

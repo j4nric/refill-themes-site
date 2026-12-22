@@ -2,7 +2,7 @@
  "slug": "age-verification",
  "kind": "section",
  "source": "sections/age-verification.liquid",
- "source_sha1": "237d935a2526",
+ "source_sha1": "be2adf680fae",
  "accepts_blocks": false,
  "en": {
   "name": "Age verification",

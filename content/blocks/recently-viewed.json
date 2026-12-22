@@ -2,12 +2,26 @@
  "slug": "recently-viewed",
  "kind": "block",
  "source": "blocks/recently-viewed.liquid",
- "source_sha1": "914d93008c41",
+ "source_sha1": "ed22fec80760",
  "accepts_blocks": false,
  "en": {
   "name": "Recently viewed",
   "category": "Products and collections",
   "settings": [
+   {
+    "type": "checkbox",
+    "id": "show_reach",
+    "label": "Show supply bar",
+    "info": "How long a pack lasts, as a number and a short bar (full from 100 days). Needs servings in the product data.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": null,
+      "label": "Metafield: servings per pack",
+      "op": "filled"
+     }
+    ]
+   },
    {
     "type": "checkbox",
     "id": "editor_preview",
@@ -106,6 +120,20 @@
   "name": "Zuletzt angesehen",
   "category": "Produkte & Kollektionen",
   "settings": [
+   {
+    "type": "checkbox",
+    "id": "show_reach",
+    "label": "Reichweiten-Strich zeigen",
+    "info": "Wie lange eine Packung reicht, als Zahl und kurzer Balken (voll ab 100 Tagen). Braucht Portionen in den Produktdaten.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": null,
+      "label": "Metafeld: Portionen pro Packung",
+      "op": "filled"
+     }
+    ]
+   },
    {
     "type": "checkbox",
     "id": "editor_preview",

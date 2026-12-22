@@ -2,7 +2,7 @@
  "slug": "metafield-content",
  "kind": "block",
  "source": "blocks/metafield-content.liquid",
- "source_sha1": "5ebaa01c3b72",
+ "source_sha1": "8cf10edc66bf",
  "accepts_blocks": false,
  "en": {
   "name": "Metafield content",

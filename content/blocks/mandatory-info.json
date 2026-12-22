@@ -2,7 +2,7 @@
  "slug": "mandatory-info",
  "kind": "block",
  "source": "blocks/mandatory-info.liquid",
- "source_sha1": "c3e3d516d3a4",
+ "source_sha1": "4d1792548f05",
  "accepts_blocks": false,
  "en": {
   "name": "Mandatory information",

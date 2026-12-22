@@ -2,7 +2,7 @@
  "slug": "divider",
  "kind": "block",
  "source": "blocks/divider.liquid",
- "source_sha1": "a6b70e132531",
+ "source_sha1": "80636ebec6da",
  "accepts_blocks": false,
  "en": {
   "name": "Divider",
@@ -25,6 +25,10 @@
      {
       "value": "heavy",
       "label": "Heavy"
+     },
+     {
+      "value": "bar",
+      "label": "Bar"
      }
     ]
    }
@@ -51,6 +55,10 @@
      {
       "value": "heavy",
       "label": "Kräftig"
+     },
+     {
+      "value": "bar",
+      "label": "Balken"
      }
     ]
    }

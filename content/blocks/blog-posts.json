@@ -2,7 +2,7 @@
  "slug": "blog-posts",
  "kind": "block",
  "source": "blocks/blog-posts.liquid",
- "source_sha1": "5d5f723de0fd",
+ "source_sha1": "7fc2992f59e8",
  "accepts_blocks": false,
  "en": {
   "name": "Blog posts",
@@ -178,6 +178,10 @@
      {
       "value": "lead",
       "label": "First post large"
+     },
+     {
+      "value": "feature",
+      "label": "First post double width"
      }
     ]
    },
@@ -447,6 +451,10 @@
      {
       "value": "lead",
       "label": "Erster Beitrag groß"
+     },
+     {
+      "value": "feature",
+      "label": "Erster Beitrag doppelt breit"
      }
     ]
    },

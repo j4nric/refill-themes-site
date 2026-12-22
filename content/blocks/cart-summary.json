@@ -2,7 +2,7 @@
  "slug": "cart-summary",
  "kind": "block",
  "source": "blocks/cart-summary.liquid",
- "source_sha1": "049b0d40e811",
+ "source_sha1": "b468d6981b29",
  "accepts_blocks": false,
  "en": {
   "name": "Cart: summary",

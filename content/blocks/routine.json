@@ -2,7 +2,7 @@
  "slug": "routine",
  "kind": "block",
  "source": "blocks/routine.liquid",
- "source_sha1": "213d234b0eac",
+ "source_sha1": "5d8dc41c412f",
  "accepts_blocks": true,
  "en": {
   "name": "Routine with products",
@@ -90,7 +90,7 @@
     "type": "select",
     "id": "button_style",
     "label": "Button style",
-    "default": "secondary",
+    "default": "primary",
     "options": [
      {
       "value": "primary",
@@ -224,7 +224,7 @@
     "type": "select",
     "id": "button_style",
     "label": "Button-Stil",
-    "default": "secondary",
+    "default": "primary",
     "options": [
      {
       "value": "primary",
