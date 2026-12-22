@@ -27,7 +27,20 @@
    "bytes": 17652,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "block": "group",
+    "x": 2.1,
+    "y": 4.2,
+    "box": [
+     0.7,
+     1.7,
+     47.2,
+     97
+    ],
+    "n": 1
+   }
+  ],
   "mobile": {
    "file": "de/columns-mobile.webp",
    "width": 732,
@@ -60,7 +73,20 @@
    "bytes": 18338,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "block": "group",
+    "x": 2.1,
+    "y": 4.1,
+    "box": [
+     0.7,
+     1.5,
+     47.2,
+     97
+    ],
+    "n": 1
+   }
+  ],
   "mobile": {
    "file": "en/columns-mobile.webp",
    "width": 732,

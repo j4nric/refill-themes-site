@@ -7,93 +7,93 @@
  "de": {
   "desktop": {
    "file": "de/recently-viewed-desktop.webp",
-   "width": 1521,
-   "height": 844,
-   "bytes": 39466,
+   "width": 1581,
+   "height": 908,
+   "bytes": 37626,
    "quality": 80,
-   "how": "block"
+   "how": "section"
   },
   "desktop_small": {
    "file": "de/recently-viewed-desktop-800.webp",
    "width": 800,
-   "height": 444,
-   "bytes": 17390,
+   "height": 459,
+   "bytes": 17628,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/recently-viewed.webp",
    "width": 640,
-   "height": 355,
-   "bytes": 13062,
+   "height": 368,
+   "bytes": 13472,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 3.4,
+    "x": 3.8,
+    "y": 6.4,
     "box": [
-     0.7,
-     1.3,
-     98.7,
-     5
+     5.1,
+     4.5,
+     89.9,
+     11.9
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/recently-viewed-mobile.webp",
-   "width": 748,
-   "height": 2102,
-   "bytes": 51728,
+   "width": 780,
+   "height": 2128,
+   "bytes": 48406,
    "quality": 80,
-   "how": "block"
+   "how": "section"
   }
  },
  "en": {
   "desktop": {
    "file": "en/recently-viewed-desktop.webp",
-   "width": 1521,
-   "height": 844,
-   "bytes": 37016,
+   "width": 1581,
+   "height": 879,
+   "bytes": 37702,
    "quality": 80,
-   "how": "block"
+   "how": "section"
   },
   "desktop_small": {
    "file": "en/recently-viewed-desktop-800.webp",
    "width": 800,
-   "height": 444,
-   "bytes": 16512,
+   "height": 445,
+   "bytes": 17514,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/recently-viewed.webp",
    "width": 640,
-   "height": 355,
-   "bytes": 12324,
+   "height": 356,
+   "bytes": 13266,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 3.3,
+    "x": 3.8,
+    "y": 6.6,
     "box": [
-     0.7,
-     1.3,
-     98.7,
-     5
+     5.1,
+     4.6,
+     89.9,
+     12.3
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/recently-viewed-mobile.webp",
-   "width": 748,
-   "height": 2140,
-   "bytes": 49254,
+   "width": 780,
+   "height": 2024,
+   "bytes": 48706,
    "quality": 80,
-   "how": "block"
+   "how": "section"
   }
  }
 }

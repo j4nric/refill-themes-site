@@ -40,6 +40,60 @@
     ],
     "n": 1
    }
-  ]
+  ],
+  "mobile": {
+   "file": "de/ingredient-products-mobile.webp",
+   "width": 732,
+   "height": 986,
+   "bytes": 34530,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/ingredient-products-desktop.webp",
+   "width": 1441,
+   "height": 755,
+   "bytes": 29122,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/ingredient-products-desktop-800.webp",
+   "width": 800,
+   "height": 419,
+   "bytes": 13262,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/ingredient-products.webp",
+   "width": 640,
+   "height": 335,
+   "bytes": 10240,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 3.8,
+    "box": [
+     0.7,
+     1.5,
+     98.6,
+     5.7
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "en/ingredient-products-mobile.webp",
+   "width": 732,
+   "height": 986,
+   "bytes": 35672,
+   "quality": 80,
+   "how": "block"
+  }
  }
 }

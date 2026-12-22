@@ -8,7 +8,7 @@
    "file": "de/sections/popup-desktop.webp",
    "width": 1600,
    "height": 1125,
-   "bytes": 71460,
+   "bytes": 56226,
    "quality": 80,
    "how": "dialog"
   },
@@ -16,50 +16,50 @@
    "file": "de/sections/popup-desktop-800.webp",
    "width": 800,
    "height": 562,
-   "bytes": 27864,
+   "bytes": 22784,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/popup.webp",
    "width": 640,
    "height": 450,
-   "bytes": 20724,
+   "bytes": 16766,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image",
     "x": 23.2,
-    "y": 32.1,
+    "y": 30.7,
     "box": [
      24.5,
-     30.6,
+     29.2,
      19.9,
-     38.9
+     41.7
     ],
     "n": 1
    },
    {
     "block": "heading",
     "x": 45.1,
-    "y": 35.7,
+    "y": 34.3,
     "box": [
      46.3,
-     34.1,
-     26.2,
-     8.7
+     32.7,
+     19.3,
+     8.3
     ],
     "n": 2
    },
    {
     "block": "newsletter",
     "x": 45.1,
-    "y": 56.1,
+    "y": 57.1,
     "box": [
      46.3,
-     54.6,
+     55.6,
      26.2,
-     12.2
+     12.6
     ],
     "n": 3
    }
@@ -68,7 +68,7 @@
    "file": "de/sections/popup-mobile.webp",
    "width": 780,
    "height": 1688,
-   "bytes": 57918,
+   "bytes": 44508,
    "quality": 80,
    "how": "dialog"
   }
@@ -78,7 +78,7 @@
    "file": "en/sections/popup-desktop.webp",
    "width": 1600,
    "height": 1125,
-   "bytes": 71202,
+   "bytes": 51084,
    "quality": 80,
    "how": "dialog"
   },
@@ -86,50 +86,50 @@
    "file": "en/sections/popup-desktop-800.webp",
    "width": 800,
    "height": 562,
-   "bytes": 27694,
+   "bytes": 21960,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/popup.webp",
    "width": 640,
    "height": 450,
-   "bytes": 20490,
+   "bytes": 16746,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image",
     "x": 23.2,
-    "y": 32.1,
+    "y": 28.7,
     "box": [
      24.5,
-     30.6,
+     27.1,
      19.9,
-     38.9
+     45.8
     ],
     "n": 1
    },
    {
     "block": "heading",
     "x": 45.1,
-    "y": 35.7,
+    "y": 32.2,
     "box": [
      46.3,
-     34.1,
-     26.2,
-     8.7
+     30.7,
+     19.3,
+     12.4
     ],
     "n": 2
    },
    {
     "block": "newsletter",
     "x": 45.1,
-    "y": 56.1,
+    "y": 59.2,
     "box": [
      46.3,
-     54.6,
+     57.6,
      26.2,
-     12.2
+     12.6
     ],
     "n": 3
    }
@@ -138,7 +138,7 @@
    "file": "en/sections/popup-mobile.webp",
    "width": 780,
    "height": 1688,
-   "bytes": 56752,
+   "bytes": 41888,
    "quality": 80,
    "how": "dialog"
   }

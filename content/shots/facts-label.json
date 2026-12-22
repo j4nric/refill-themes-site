@@ -1,0 +1,123 @@
+{
+ "block": "facts-label",
+ "shop": "nordform",
+ "template": "index.json",
+ "section": "facts",
+ "id": "facts-table",
+ "de": {
+  "desktop": {
+   "file": "de/facts-label-desktop.webp",
+   "width": 701,
+   "height": 565,
+   "bytes": 22236,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/facts-label-desktop-800.webp",
+   "width": 701,
+   "height": 565,
+   "bytes": 22236,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/facts-label.webp",
+   "width": 640,
+   "height": 480,
+   "bytes": 19482,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 7.6,
+    "y": 9.1,
+    "box": [
+     4.7,
+     6,
+     90.6,
+     14
+    ],
+    "n": 1
+   },
+   {
+    "setting": "caption",
+    "x": 7.6,
+    "y": 23.1,
+    "box": [
+     4.7,
+     20,
+     90.6,
+     7.4
+    ],
+    "n": 2
+   }
+  ],
+  "mobile": {
+   "file": "de/facts-label-mobile.webp",
+   "width": 732,
+   "height": 900,
+   "bytes": 33102,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/facts-label-desktop.webp",
+   "width": 701,
+   "height": 565,
+   "bytes": 22418,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/facts-label-desktop-800.webp",
+   "width": 701,
+   "height": 565,
+   "bytes": 22418,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/facts-label.webp",
+   "width": 640,
+   "height": 480,
+   "bytes": 19432,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 7.6,
+    "y": 8.9,
+    "box": [
+     4.7,
+     5.8,
+     90.6,
+     14
+    ],
+    "n": 1
+   },
+   {
+    "setting": "caption",
+    "x": 7.6,
+    "y": 22.9,
+    "box": [
+     4.7,
+     19.8,
+     90.6,
+     7.4
+    ],
+    "n": 2
+   }
+  ],
+  "mobile": {
+   "file": "en/facts-label-mobile.webp",
+   "width": 732,
+   "height": 900,
+   "bytes": 34350,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

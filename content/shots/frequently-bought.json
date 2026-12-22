@@ -7,45 +7,45 @@
  "de": {
   "desktop": {
    "file": "de/frequently-bought-desktop.webp",
-   "width": 621,
-   "height": 408,
-   "bytes": 14242,
+   "width": 669,
+   "height": 533,
+   "bytes": 18326,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/frequently-bought-desktop-800.webp",
-   "width": 621,
-   "height": 408,
-   "bytes": 14242,
+   "width": 669,
+   "height": 533,
+   "bytes": 18326,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/frequently-bought.webp",
-   "width": 621,
-   "height": 408,
-   "bytes": 14242,
+   "width": 640,
+   "height": 480,
+   "bytes": 17346,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 4.9,
-    "y": 6.7,
+    "x": 4.6,
+    "y": 4.8,
     "box": [
-     1.7,
-     2.8,
-     96.7,
-     7.9
+     1.6,
+     2,
+     96.9,
+     5.8
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/frequently-bought-mobile.webp",
-   "width": 748,
-   "height": 718,
-   "bytes": 22210,
+   "width": 732,
+   "height": 824,
+   "bytes": 24660,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/frequently-bought-desktop.webp",
-   "width": 621,
-   "height": 408,
-   "bytes": 13510,
+   "width": 669,
+   "height": 533,
+   "bytes": 16288,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/frequently-bought-desktop-800.webp",
-   "width": 621,
-   "height": 408,
-   "bytes": 13510,
+   "width": 669,
+   "height": 533,
+   "bytes": 16288,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/frequently-bought.webp",
-   "width": 621,
-   "height": 408,
-   "bytes": 13510,
+   "width": 640,
+   "height": 480,
+   "bytes": 15538,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 4.9,
-    "y": 6.6,
+    "x": 4.6,
+    "y": 4.8,
     "box": [
-     1.7,
-     2.7,
-     96.7,
-     7.9
+     1.6,
+     1.9,
+     96.9,
+     5.8
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/frequently-bought-mobile.webp",
-   "width": 748,
-   "height": 644,
-   "bytes": 21034,
+   "width": 732,
+   "height": 824,
+   "bytes": 24800,
    "quality": 80,
    "how": "block"
   }

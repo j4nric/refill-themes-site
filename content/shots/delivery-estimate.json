@@ -7,32 +7,32 @@
  "de": {
   "desktop": {
    "file": "de/delivery-estimate-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 21904,
+   "bytes": 22688,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/delivery-estimate-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 21904,
+   "bytes": 22688,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/delivery-estimate.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 19792,
+   "bytes": 15784,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/delivery-estimate-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 33080,
+   "bytes": 26930,
    "quality": 80,
    "how": "context"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/delivery-estimate-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 22528,
+   "bytes": 21422,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/delivery-estimate-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 22528,
+   "bytes": 21422,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/delivery-estimate.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 19924,
+   "bytes": 14942,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/delivery-estimate-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 28372,
+   "bytes": 26450,
    "quality": 80,
    "how": "context"
   }

@@ -9,7 +9,7 @@
    "file": "de/product-finder-desktop.webp",
    "width": 1360,
    "height": 1250,
-   "bytes": 97550,
+   "bytes": 97866,
    "quality": 80,
    "how": "block"
   },
@@ -17,17 +17,66 @@
    "file": "de/product-finder-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 39482,
+   "bytes": 39774,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-finder.webp",
    "width": 640,
    "height": 480,
-   "bytes": 27200,
+   "bytes": 27214,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "label",
+    "x": 2.3,
+    "y": 3,
+    "box": [
+     0.8,
+     0.9,
+     67.9,
+     1.5
+    ],
+    "n": 1
+   },
+   {
+    "setting": "sentence",
+    "x": 6.3,
+    "y": 5,
+    "box": [
+     0.8,
+     3.6,
+     67.9,
+     44.2
+    ],
+    "n": 2
+   },
+   {
+    "setting": "show_best_match",
+    "x": 64.5,
+    "y": 31.8,
+    "box": [
+     65.9,
+     30.4,
+     16.9,
+     6.7
+    ],
+    "n": 3
+   },
+   {
+    "setting": "collection",
+    "x": 2.3,
+    "y": 52.4,
+    "box": [
+     0.8,
+     51,
+     98.5,
+     54.1
+    ],
+    "n": 4
+   }
+  ],
   "mobile": {
    "file": "de/product-finder-mobile.webp",
    "width": 732,
@@ -42,7 +91,7 @@
    "file": "en/product-finder-desktop.webp",
    "width": 1360,
    "height": 1250,
-   "bytes": 98238,
+   "bytes": 97612,
    "quality": 80,
    "how": "block"
   },
@@ -50,17 +99,66 @@
    "file": "en/product-finder-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 38132,
+   "bytes": 38234,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-finder.webp",
    "width": 640,
    "height": 480,
-   "bytes": 26032,
+   "bytes": 26076,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "label",
+    "x": 2.3,
+    "y": 3,
+    "box": [
+     0.8,
+     0.8,
+     67.9,
+     1.5
+    ],
+    "n": 1
+   },
+   {
+    "setting": "sentence",
+    "x": 6.3,
+    "y": 4.9,
+    "box": [
+     0.8,
+     3.5,
+     67.9,
+     44.2
+    ],
+    "n": 2
+   },
+   {
+    "setting": "show_best_match",
+    "x": 64.5,
+    "y": 32.1,
+    "box": [
+     65.9,
+     30.7,
+     13.1,
+     6.4
+    ],
+    "n": 3
+   },
+   {
+    "setting": "collection",
+    "x": 2.3,
+    "y": 52.4,
+    "box": [
+     0.8,
+     51,
+     98.5,
+     51.8
+    ],
+    "n": 4
+   }
+  ],
   "mobile": {
    "file": "en/product-finder-mobile.webp",
    "width": 732,

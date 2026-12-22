@@ -1,51 +1,51 @@
 {
  "block": "quick-order",
  "shop": "nordform",
- "template": "product.multipack.json",
- "section": "quick-order",
+ "template": "page.quick-order.json",
+ "section": "main",
  "id": "quick-order",
  "de": {
   "desktop": {
    "file": "de/quick-order-desktop.webp",
-   "width": 1521,
-   "height": 505,
-   "bytes": 21046,
+   "width": 1441,
+   "height": 1250,
+   "bytes": 56294,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/quick-order-desktop-800.webp",
    "width": 800,
-   "height": 266,
-   "bytes": 9482,
+   "height": 625,
+   "bytes": 23314,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/quick-order.webp",
    "width": 640,
-   "height": 212,
-   "bytes": 6790,
+   "height": 480,
+   "bytes": 16110,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 5.4,
+    "x": 2.1,
+    "y": 3,
     "box": [
      0.7,
-     2.2,
-     98.7,
-     6.4
+     0.9,
+     98.6,
+     2.5
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/quick-order-mobile.webp",
-   "width": 748,
-   "height": 1724,
-   "bytes": 37422,
+   "width": 732,
+   "height": 2800,
+   "bytes": 84554,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/quick-order-desktop.webp",
-   "width": 1521,
-   "height": 505,
-   "bytes": 19134,
+   "width": 1441,
+   "height": 1250,
+   "bytes": 53764,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/quick-order-desktop-800.webp",
    "width": 800,
-   "height": 266,
-   "bytes": 8506,
+   "height": 625,
+   "bytes": 21868,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/quick-order.webp",
    "width": 640,
-   "height": 212,
-   "bytes": 6148,
+   "height": 480,
+   "bytes": 14762,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 5.3,
+    "x": 2.1,
+    "y": 3,
     "box": [
      0.7,
-     2.1,
-     98.7,
-     6.4
+     0.9,
+     98.6,
+     2.5
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/quick-order-mobile.webp",
-   "width": 748,
-   "height": 1724,
-   "bytes": 33982,
+   "width": 732,
+   "height": 2800,
+   "bytes": 80060,
    "quality": 80,
    "how": "block"
   }

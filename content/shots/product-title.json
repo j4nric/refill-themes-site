@@ -7,57 +7,57 @@
  "de": {
   "desktop": {
    "file": "de/product-title-desktop.webp",
-   "width": 621,
-   "height": 609,
-   "bytes": 27114,
+   "width": 669,
+   "height": 270,
+   "bytes": 10928,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "de/product-title-desktop-800.webp",
-   "width": 621,
-   "height": 609,
-   "bytes": 27114,
+   "width": 669,
+   "height": 270,
+   "bytes": 10928,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-title.webp",
-   "width": 621,
-   "height": 480,
-   "bytes": 24376,
+   "width": 640,
+   "height": 258,
+   "bytes": 10842,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_vendor",
-    "x": 4.9,
-    "y": 3.2,
+    "x": 4.6,
+    "y": 7.6,
     "box": [
-     1.7,
-     1.8,
-     96.7,
-     3
+     1.6,
+     3.8,
+     96.9,
+     7.7
     ],
     "n": 1
    },
    {
     "setting": "show_subtitle",
-    "x": 4.9,
-    "y": 20.3,
+    "x": 4.6,
+    "y": 88.5,
     "box": [
-     1.7,
-     17.5,
-     96.7,
-     6.3
+     1.6,
+     82,
+     96.9,
+     14.1
     ],
     "n": 2
    }
   ],
   "mobile": {
    "file": "de/product-title-mobile.webp",
-   "width": 748,
-   "height": 264,
-   "bytes": 10784,
+   "width": 732,
+   "height": 388,
+   "bytes": 14218,
    "quality": 80,
    "how": "block"
   }
@@ -65,57 +65,57 @@
  "en": {
   "desktop": {
    "file": "en/product-title-desktop.webp",
-   "width": 621,
-   "height": 609,
-   "bytes": 26714,
+   "width": 669,
+   "height": 270,
+   "bytes": 10420,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "en/product-title-desktop-800.webp",
-   "width": 621,
-   "height": 609,
-   "bytes": 26714,
+   "width": 669,
+   "height": 270,
+   "bytes": 10420,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-title.webp",
-   "width": 621,
-   "height": 480,
-   "bytes": 25464,
+   "width": 640,
+   "height": 258,
+   "bytes": 10432,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_vendor",
-    "x": 4.9,
-    "y": 3.2,
+    "x": 4.6,
+    "y": 7.6,
     "box": [
-     1.7,
-     1.7,
-     96.7,
-     3
+     1.6,
+     3.8,
+     96.9,
+     7.7
     ],
     "n": 1
    },
    {
     "setting": "show_subtitle",
-    "x": 4.9,
-    "y": 20.3,
+    "x": 4.6,
+    "y": 88.5,
     "box": [
-     1.7,
-     17.4,
-     96.7,
-     6.3
+     1.6,
+     82,
+     96.9,
+     14.1
     ],
     "n": 2
    }
   ],
   "mobile": {
    "file": "en/product-title-mobile.webp",
-   "width": 748,
-   "height": 264,
-   "bytes": 10810,
+   "width": 732,
+   "height": 388,
+   "bytes": 13354,
    "quality": 80,
    "how": "block"
   }

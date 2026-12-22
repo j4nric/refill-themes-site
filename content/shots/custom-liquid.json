@@ -8,31 +8,31 @@
   "desktop": {
    "file": "de/custom-liquid-desktop.webp",
    "width": 1600,
-   "height": 224,
-   "bytes": 16426,
+   "height": 226,
+   "bytes": 18042,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/custom-liquid-desktop-800.webp",
    "width": 800,
-   "height": 112,
-   "bytes": 6530,
+   "height": 113,
+   "bytes": 7040,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/custom-liquid.webp",
    "width": 640,
    "height": 90,
-   "bytes": 4414,
+   "bytes": 4804,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/custom-liquid-mobile.webp",
-   "width": 780,
-   "height": 444,
-   "bytes": 25908,
+   "width": 732,
+   "height": 492,
+   "bytes": 29924,
    "quality": 80,
    "how": "context"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/custom-liquid-desktop.webp",
    "width": 1600,
-   "height": 224,
-   "bytes": 16510,
+   "height": 226,
+   "bytes": 18328,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/custom-liquid-desktop-800.webp",
    "width": 800,
-   "height": 112,
-   "bytes": 6338,
+   "height": 113,
+   "bytes": 7066,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/custom-liquid.webp",
    "width": 640,
    "height": 90,
-   "bytes": 4120,
+   "bytes": 4652,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/custom-liquid-mobile.webp",
-   "width": 780,
-   "height": 444,
-   "bytes": 25308,
+   "width": 732,
+   "height": 492,
+   "bytes": 29506,
    "quality": 80,
    "how": "context"
   }

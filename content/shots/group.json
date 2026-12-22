@@ -2,50 +2,50 @@
  "block": "group",
  "shop": "nordform",
  "template": "index.json",
- "section": "hero",
- "id": "hero-buttons",
+ "section": "quick-order",
+ "id": "quick-order-row",
  "de": {
   "desktop": {
    "file": "de/group-desktop.webp",
-   "width": 771,
-   "height": 575,
-   "bytes": 25268,
+   "width": 1441,
+   "height": 486,
+   "bytes": 34224,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "de/group-desktop-800.webp",
-   "width": 771,
-   "height": 575,
-   "bytes": 25268,
+   "width": 800,
+   "height": 270,
+   "bytes": 18984,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/group.webp",
    "width": 640,
-   "height": 477,
-   "bytes": 20170,
+   "height": 216,
+   "bytes": 14646,
    "quality": 80
   },
   "markers": [
    {
     "block": "button",
-    "x": 3.9,
-    "y": 65.9,
+    "x": 77,
+    "y": 87.9,
     "box": [
-     6.5,
-     62.8,
-     31.7,
-     11
+     78.4,
+     84.3,
+     20.9,
+     13.7
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/group-mobile.webp",
-   "width": 652,
-   "height": 252,
-   "bytes": 6532,
+   "width": 732,
+   "height": 888,
+   "bytes": 44302,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/group-desktop.webp",
-   "width": 771,
-   "height": 575,
-   "bytes": 24634,
+   "width": 1441,
+   "height": 370,
+   "bytes": 27032,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "en/group-desktop-800.webp",
-   "width": 771,
-   "height": 575,
-   "bytes": 24634,
+   "width": 800,
+   "height": 205,
+   "bytes": 15380,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/group.webp",
    "width": 640,
-   "height": 477,
-   "bytes": 21752,
+   "height": 164,
+   "bytes": 11472,
    "quality": 80
   },
   "markers": [
    {
     "block": "button",
-    "x": 3.9,
-    "y": 65.8,
+    "x": 80.6,
+    "y": 83.9,
     "box": [
-     6.5,
-     62.8,
-     26.9,
-     11
+     82,
+     79.1,
+     17.3,
+     18.1
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/group-mobile.webp",
-   "width": 652,
-   "height": 252,
-   "bytes": 6048,
+   "width": 732,
+   "height": 774,
+   "bytes": 35676,
    "quality": 80,
    "how": "block"
   }

@@ -1,38 +1,38 @@
 {
  "block": "ingredient-profile",
- "shop": "kessel-und-blatt",
- "template": "page.ingredients.json",
- "section": "beispiele",
- "id": "darjeeling",
+ "shop": "nordform",
+ "template": "metaobject/ingredient.json",
+ "section": "main",
+ "id": "profile",
  "de": {
   "desktop": {
    "file": "de/ingredient-profile-desktop.webp",
-   "width": 700,
-   "height": 463,
-   "bytes": 21358,
+   "width": 1441,
+   "height": 573,
+   "bytes": 21838,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/ingredient-profile-desktop-800.webp",
-   "width": 700,
-   "height": 463,
-   "bytes": 21358,
+   "width": 800,
+   "height": 318,
+   "bytes": 9314,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/ingredient-profile.webp",
    "width": 640,
-   "height": 423,
-   "bytes": 20132,
+   "height": 254,
+   "bytes": 6436,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/ingredient-profile-mobile.webp",
-   "width": 748,
-   "height": 1644,
-   "bytes": 51018,
+   "width": 732,
+   "height": 1426,
+   "bytes": 33074,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/ingredient-profile-desktop.webp",
-   "width": 700,
-   "height": 463,
-   "bytes": 20476,
+   "width": 1441,
+   "height": 573,
+   "bytes": 21444,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/ingredient-profile-desktop-800.webp",
-   "width": 700,
-   "height": 463,
-   "bytes": 20476,
+   "width": 800,
+   "height": 318,
+   "bytes": 9074,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/ingredient-profile.webp",
    "width": 640,
-   "height": 423,
-   "bytes": 19634,
+   "height": 254,
+   "bytes": 6236,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/ingredient-profile-mobile.webp",
-   "width": 748,
-   "height": 1592,
-   "bytes": 49788,
+   "width": 732,
+   "height": 1426,
+   "bytes": 32548,
    "quality": 80,
    "how": "block"
   }

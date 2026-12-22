@@ -7,32 +7,32 @@
  "de": {
   "desktop": {
    "file": "de/product-safety-desktop.webp",
-   "width": 621,
-   "height": 203,
-   "bytes": 7150,
+   "width": 669,
+   "height": 218,
+   "bytes": 7058,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/product-safety-desktop-800.webp",
-   "width": 621,
-   "height": 203,
-   "bytes": 7150,
+   "width": 669,
+   "height": 218,
+   "bytes": 7058,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-safety.webp",
-   "width": 621,
-   "height": 203,
-   "bytes": 7150,
+   "width": 640,
+   "height": 209,
+   "bytes": 6994,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/product-safety-mobile.webp",
-   "width": 748,
-   "height": 324,
-   "bytes": 11576,
+   "width": 732,
+   "height": 384,
+   "bytes": 11226,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/product-safety-desktop.webp",
-   "width": 621,
-   "height": 203,
-   "bytes": 6326,
+   "width": 669,
+   "height": 218,
+   "bytes": 6714,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/product-safety-desktop-800.webp",
-   "width": 621,
-   "height": 203,
-   "bytes": 6326,
+   "width": 669,
+   "height": 218,
+   "bytes": 6714,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-safety.webp",
-   "width": 621,
-   "height": 203,
-   "bytes": 6326,
+   "width": 640,
+   "height": 209,
+   "bytes": 6510,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/product-safety-mobile.webp",
-   "width": 748,
-   "height": 324,
-   "bytes": 10578,
+   "width": 732,
+   "height": 384,
+   "bytes": 10700,
    "quality": 80,
    "how": "block"
   }

@@ -1,51 +1,51 @@
 {
  "block": "carousel",
- "shop": "nordform",
+ "shop": "ostra",
  "template": "index.json",
- "section": "principles",
- "id": "principles-carousel",
+ "section": "voices",
+ "id": "voices-list",
  "de": {
   "desktop": {
    "file": "de/carousel-desktop.webp",
-   "width": 1521,
-   "height": 183,
-   "bytes": 18370,
+   "width": 1360,
+   "height": 301,
+   "bytes": 27230,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/carousel-desktop-800.webp",
    "width": 800,
-   "height": 96,
-   "bytes": 8478,
+   "height": 177,
+   "bytes": 15026,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/carousel.webp",
    "width": 640,
-   "height": 77,
-   "bytes": 5934,
+   "height": 142,
+   "bytes": 11394,
    "quality": 80
   },
   "markers": [
    {
     "block": "quote",
-    "x": 2,
-    "y": 15.7,
+    "x": 2.3,
+    "y": 9.2,
     "box": [
-     0.7,
-     6.1,
-     31.6,
-     47.8
+     0.8,
+     3.3,
+     48.2,
+     68.2
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/carousel-mobile.webp",
-   "width": 748,
-   "height": 286,
-   "bytes": 11014,
+   "width": 732,
+   "height": 490,
+   "bytes": 18120,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/carousel-desktop.webp",
-   "width": 1521,
-   "height": 183,
-   "bytes": 18426,
+   "width": 1360,
+   "height": 301,
+   "bytes": 27230,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/carousel-desktop-800.webp",
    "width": 800,
-   "height": 96,
-   "bytes": 8416,
+   "height": 177,
+   "bytes": 15026,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/carousel.webp",
    "width": 640,
-   "height": 77,
-   "bytes": 5916,
+   "height": 142,
+   "bytes": 11394,
    "quality": 80
   },
   "markers": [
    {
     "block": "quote",
-    "x": 2,
-    "y": 15.7,
+    "x": 2.3,
+    "y": 9.2,
     "box": [
-     0.7,
-     6.1,
-     31.6,
-     47.8
+     0.8,
+     3.4,
+     48.2,
+     68.2
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/carousel-mobile.webp",
-   "width": 748,
-   "height": 286,
-   "bytes": 11250,
+   "width": 732,
+   "height": 490,
+   "bytes": 18076,
    "quality": 80,
    "how": "block"
   }

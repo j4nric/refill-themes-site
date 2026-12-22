@@ -7,45 +7,45 @@
  "de": {
   "desktop": {
    "file": "de/variant-picker-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 25068,
+   "bytes": 32768,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/variant-picker-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 25068,
+   "bytes": 32768,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/variant-picker.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 20370,
+   "bytes": 28412,
    "quality": 80
   },
   "markers": [
    {
     "setting": "style",
-    "x": 4.9,
-    "y": 45.2,
+    "x": 4.6,
+    "y": 45.5,
     "box": [
-     1.7,
-     42.1,
-     96.7,
-     16
+     1.6,
+     42.5,
+     96.9,
+     15.3
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/variant-picker-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 32176,
+   "bytes": 40296,
    "quality": 80,
    "how": "context"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/variant-picker-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 24488,
+   "bytes": 32004,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/variant-picker-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 24488,
+   "bytes": 32004,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/variant-picker.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 19936,
+   "bytes": 27832,
    "quality": 80
   },
   "markers": [
    {
     "setting": "style",
-    "x": 4.9,
-    "y": 45.1,
+    "x": 4.6,
+    "y": 45.5,
     "box": [
-     1.7,
-     42.1,
-     96.7,
-     16
+     1.6,
+     42.5,
+     96.9,
+     15.3
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/variant-picker-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 31346,
+   "bytes": 39102,
    "quality": 80,
    "how": "context"
   }

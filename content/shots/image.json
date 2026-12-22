@@ -1,51 +1,51 @@
 {
  "block": "image",
- "shop": "kessel-und-blatt",
- "template": "index.json",
- "section": "ernte",
- "id": "ernte-image",
+ "shop": "nordform",
+ "template": "page.abo.json",
+ "section": "image",
+ "id": "abo-image",
  "de": {
   "desktop": {
    "file": "de/image-desktop.webp",
-   "width": 700,
-   "height": 403,
-   "bytes": 47054,
+   "width": 1441,
+   "height": 820,
+   "bytes": 41580,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/image-desktop-800.webp",
-   "width": 700,
-   "height": 403,
-   "bytes": 47054,
+   "width": 800,
+   "height": 455,
+   "bytes": 19208,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/image.webp",
    "width": 640,
-   "height": 368,
-   "bytes": 42098,
+   "height": 364,
+   "bytes": 14382,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image",
-    "x": 4.4,
-    "y": 6.9,
+    "x": 2.1,
+    "y": 3.4,
     "box": [
-     1.5,
-     2.5,
-     97.1,
-     95
+     0.7,
+     1.3,
+     98.6,
+     97.5
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/image-mobile.webp",
-   "width": 748,
-   "height": 436,
-   "bytes": 53742,
+   "width": 732,
+   "height": 426,
+   "bytes": 16026,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/image-desktop.webp",
-   "width": 700,
-   "height": 403,
-   "bytes": 48048,
+   "width": 1441,
+   "height": 820,
+   "bytes": 41574,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/image-desktop-800.webp",
-   "width": 700,
-   "height": 403,
-   "bytes": 48048,
+   "width": 800,
+   "height": 455,
+   "bytes": 19330,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/image.webp",
    "width": 640,
-   "height": 368,
-   "bytes": 42054,
+   "height": 364,
+   "bytes": 14398,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image",
-    "x": 4.4,
-    "y": 7,
+    "x": 2.1,
+    "y": 3.4,
     "box": [
-     1.5,
-     2.7,
-     97.1,
-     95
+     0.7,
+     1.3,
+     98.6,
+     97.5
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/image-mobile.webp",
-   "width": 748,
-   "height": 436,
-   "bytes": 53558,
+   "width": 732,
+   "height": 426,
+   "bytes": 15790,
    "quality": 80,
    "how": "block"
   }

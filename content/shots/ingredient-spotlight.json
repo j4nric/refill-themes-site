@@ -1,51 +1,51 @@
 {
  "block": "ingredient-spotlight",
- "shop": "nordform",
+ "shop": "ostra",
  "template": "index.json",
  "section": "ingredients",
- "id": "ingredients-spotlight",
+ "id": "ing-spotlight",
  "de": {
   "desktop": {
    "file": "de/ingredient-spotlight-desktop.webp",
-   "width": 1521,
-   "height": 451,
-   "bytes": 36104,
+   "width": 1360,
+   "height": 511,
+   "bytes": 47564,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/ingredient-spotlight-desktop-800.webp",
    "width": 800,
-   "height": 237,
-   "bytes": 14882,
+   "height": 301,
+   "bytes": 22732,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/ingredient-spotlight.webp",
    "width": 640,
-   "height": 190,
-   "bytes": 10922,
+   "height": 240,
+   "bytes": 16370,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 57.7,
+    "x": 2.3,
+    "y": 77.7,
     "box": [
-     0.7,
-     54.1,
-     18.2,
-     7.1
+     0.8,
+     75.3,
+     31.4,
+     4.8
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/ingredient-spotlight-mobile.webp",
-   "width": 748,
-   "height": 2800,
-   "bytes": 57358,
+   "width": 732,
+   "height": 1462,
+   "bytes": 66496,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/ingredient-spotlight-desktop.webp",
-   "width": 1521,
-   "height": 424,
-   "bytes": 35098,
+   "width": 1360,
+   "height": 511,
+   "bytes": 46254,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/ingredient-spotlight-desktop-800.webp",
    "width": 800,
-   "height": 223,
-   "bytes": 14924,
+   "height": 301,
+   "bytes": 22034,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/ingredient-spotlight.webp",
    "width": 640,
-   "height": 178,
-   "bytes": 10656,
+   "height": 240,
+   "bytes": 16054,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 61.4,
+    "x": 2.3,
+    "y": 77.8,
     "box": [
-     0.7,
-     57.6,
-     18.2,
-     7.6
+     0.8,
+     75.4,
+     31.4,
+     4.8
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/ingredient-spotlight-mobile.webp",
-   "width": 748,
-   "height": 2800,
-   "bytes": 55554,
+   "width": 732,
+   "height": 1462,
+   "bytes": 64316,
    "quality": 80,
    "how": "block"
   }

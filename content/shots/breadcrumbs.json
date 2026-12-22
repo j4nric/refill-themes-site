@@ -9,7 +9,7 @@
    "file": "de/breadcrumbs-desktop.webp",
    "width": 1600,
    "height": 74,
-   "bytes": 9246,
+   "bytes": 8852,
    "quality": 80,
    "how": "context"
   },
@@ -17,14 +17,14 @@
    "file": "de/breadcrumbs-desktop-800.webp",
    "width": 800,
    "height": 37,
-   "bytes": 3742,
+   "bytes": 3546,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/breadcrumbs.webp",
    "width": 640,
    "height": 30,
-   "bytes": 3050,
+   "bytes": 2450,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/breadcrumbs-mobile.webp",
    "width": 780,
    "height": 156,
-   "bytes": 8518,
+   "bytes": 7464,
    "quality": 80,
    "how": "context"
   }
@@ -42,7 +42,7 @@
    "file": "en/breadcrumbs-desktop.webp",
    "width": 1600,
    "height": 74,
-   "bytes": 8508,
+   "bytes": 9320,
    "quality": 80,
    "how": "context"
   },
@@ -50,14 +50,14 @@
    "file": "en/breadcrumbs-desktop-800.webp",
    "width": 800,
    "height": 37,
-   "bytes": 3392,
+   "bytes": 3640,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/breadcrumbs.webp",
    "width": 640,
    "height": 30,
-   "bytes": 2724,
+   "bytes": 2604,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/breadcrumbs-mobile.webp",
    "width": 780,
    "height": 156,
-   "bytes": 8004,
+   "bytes": 7866,
    "quality": 80,
    "how": "context"
   }

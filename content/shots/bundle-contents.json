@@ -7,45 +7,45 @@
  "de": {
   "desktop": {
    "file": "de/bundle-contents-desktop.webp",
-   "width": 621,
-   "height": 391,
-   "bytes": 12860,
+   "width": 669,
+   "height": 515,
+   "bytes": 17776,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/bundle-contents-desktop-800.webp",
-   "width": 621,
-   "height": 391,
-   "bytes": 12860,
+   "width": 669,
+   "height": 515,
+   "bytes": 17776,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/bundle-contents.webp",
-   "width": 621,
-   "height": 391,
-   "bytes": 12860,
+   "width": 640,
+   "height": 480,
+   "bytes": 16432,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 4.9,
-    "y": 5,
+    "x": 4.6,
+    "y": 3.8,
     "box": [
-     1.7,
-     2.7,
-     96.7,
-     4.6
+     1.6,
+     2.1,
+     96.9,
+     3.5
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/bundle-contents-mobile.webp",
-   "width": 748,
-   "height": 740,
-   "bytes": 20770,
+   "width": 732,
+   "height": 776,
+   "bytes": 29652,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/bundle-contents-desktop.webp",
-   "width": 621,
-   "height": 391,
-   "bytes": 13556,
+   "width": 669,
+   "height": 515,
+   "bytes": 19500,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/bundle-contents-desktop-800.webp",
-   "width": 621,
-   "height": 391,
-   "bytes": 13556,
+   "width": 669,
+   "height": 515,
+   "bytes": 19500,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/bundle-contents.webp",
-   "width": 621,
-   "height": 391,
-   "bytes": 13556,
+   "width": 640,
+   "height": 480,
+   "bytes": 17682,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 4.9,
-    "y": 4.9,
+    "x": 4.6,
+    "y": 3.8,
     "box": [
-     1.7,
-     2.6,
-     96.7,
-     4.6
+     1.6,
+     2.1,
+     96.9,
+     3.5
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/bundle-contents-mobile.webp",
-   "width": 748,
-   "height": 740,
-   "bytes": 22886,
+   "width": 732,
+   "height": 824,
+   "bytes": 32982,
    "quality": 80,
    "how": "block"
   }

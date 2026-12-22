@@ -7,45 +7,57 @@
  "de": {
   "desktop": {
    "file": "de/heading-desktop.webp",
-   "width": 691,
-   "height": 218,
-   "bytes": 8888,
+   "width": 711,
+   "height": 288,
+   "bytes": 9018,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/heading-desktop-800.webp",
-   "width": 691,
-   "height": 218,
-   "bytes": 8888,
+   "width": 711,
+   "height": 288,
+   "bytes": 9018,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/heading.webp",
    "width": 640,
-   "height": 202,
-   "bytes": 8426,
+   "height": 259,
+   "bytes": 8302,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 4.3,
-    "y": 28.2,
+    "x": 4.2,
+    "y": 21.3,
     "box": [
      1.4,
-     20.2,
-     97,
-     75.6
+     15.2,
+     97.1,
+     81.4
     ],
     "n": 1
+   },
+   {
+    "setting": "screen_reader_text",
+    "x": 4.2,
+    "y": 6.9,
+    "box": [
+     1.4,
+     3.7,
+     97.1,
+     6.3
+    ],
+    "n": 2
    }
   ],
   "mobile": {
    "file": "de/heading-mobile.webp",
-   "width": 652,
-   "height": 246,
-   "bytes": 9174,
+   "width": 732,
+   "height": 312,
+   "bytes": 9732,
    "quality": 80,
    "how": "block"
   }
@@ -53,47 +65,59 @@
  "en": {
   "desktop": {
    "file": "en/heading-desktop.webp",
-   "width": 691,
-   "height": 218,
-   "bytes": 6584,
+   "width": 698,
+   "height": 171,
+   "bytes": 7714,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/heading-desktop-800.webp",
-   "width": 691,
-   "height": 218,
-   "bytes": 6584,
+   "width": 698,
+   "height": 171,
+   "bytes": 7714,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/heading.webp",
    "width": 640,
-   "height": 202,
-   "bytes": 6772,
+   "height": 157,
+   "bytes": 7018,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 4.3,
-    "y": 28,
+    "y": 35.8,
     "box": [
      1.4,
-     20,
-     97,
-     75.6
+     25.5,
+     97.1,
+     68.4
     ],
     "n": 1
+   },
+   {
+    "setting": "screen_reader_text",
+    "x": 4.3,
+    "y": 11.5,
+    "box": [
+     1.4,
+     6.3,
+     97.1,
+     10.5
+    ],
+    "n": 2
    }
   ],
   "mobile": {
    "file": "en/heading-mobile.webp",
-   "width": 652,
-   "height": 246,
-   "bytes": 7380,
+   "width": 780,
+   "height": 412,
+   "bytes": 16762,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   }
  }
 }

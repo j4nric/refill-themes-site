@@ -7,68 +7,56 @@
   "desktop": {
    "file": "de/sections/custom-section-desktop.webp",
    "width": 1581,
-   "height": 503,
-   "bytes": 31086,
+   "height": 890,
+   "bytes": 38226,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "de/sections/custom-section-desktop-800.webp",
    "width": 800,
-   "height": 255,
-   "bytes": 12790,
+   "height": 450,
+   "bytes": 18084,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/custom-section.webp",
    "width": 640,
-   "height": 204,
-   "bytes": 8844,
+   "height": 360,
+   "bytes": 13990,
    "quality": 80
   },
   "markers": [
    {
     "setting": "color_scheme",
     "x": 2,
-    "y": 3.6,
+    "y": 3,
     "box": [
      0,
-     0.2,
+     0,
      100,
-     99.9
+     100
     ],
     "n": 1
    },
    {
     "setting": "width",
-    "x": 9.3,
-    "y": 3.6,
+    "x": 7.8,
+    "y": 3,
     "box": [
-     2.5,
-     0.2,
-     94.9,
-     99.9
+     5.1,
+     0,
+     89.9,
+     100
     ],
     "n": 2
-   },
-   {
-    "setting": "decor_motif",
-    "x": 13.3,
-    "y": 3.6,
-    "box": [
-     0,
-     0.2,
-     100,
-     99.9
-    ],
-    "n": 3
    }
   ],
   "mobile": {
    "file": "de/sections/custom-section-mobile.webp",
    "width": 780,
-   "height": 1570,
-   "bytes": 51140,
+   "height": 1864,
+   "bytes": 51682,
    "quality": 80,
    "how": "section"
   }
@@ -77,33 +65,33 @@
   "desktop": {
    "file": "en/sections/custom-section-desktop.webp",
    "width": 1581,
-   "height": 471,
-   "bytes": 30152,
+   "height": 890,
+   "bytes": 37156,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "en/sections/custom-section-desktop-800.webp",
    "width": 800,
-   "height": 238,
-   "bytes": 12564,
+   "height": 450,
+   "bytes": 16756,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/custom-section.webp",
    "width": 640,
-   "height": 191,
-   "bytes": 8888,
+   "height": 360,
+   "bytes": 12862,
    "quality": 80
   },
   "markers": [
    {
     "setting": "color_scheme",
     "x": 2,
-    "y": 3.8,
+    "y": 3,
     "box": [
      0,
-     0,
+     0.1,
      100,
      100
     ],
@@ -111,34 +99,22 @@
    },
    {
     "setting": "width",
-    "x": 9.3,
-    "y": 3.8,
+    "x": 7.8,
+    "y": 3,
     "box": [
-     2.5,
-     0,
-     94.9,
+     5.1,
+     0.1,
+     89.9,
      100
     ],
     "n": 2
-   },
-   {
-    "setting": "decor_motif",
-    "x": 13.3,
-    "y": 3.8,
-    "box": [
-     0,
-     0,
-     100,
-     100
-    ],
-    "n": 3
    }
   ],
   "mobile": {
    "file": "en/sections/custom-section-mobile.webp",
    "width": 780,
-   "height": 1472,
-   "bytes": 49978,
+   "height": 1716,
+   "bytes": 47976,
    "quality": 80,
    "how": "section"
   }

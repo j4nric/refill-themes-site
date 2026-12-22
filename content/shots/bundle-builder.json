@@ -9,7 +9,7 @@
    "file": "de/bundle-builder-desktop.webp",
    "width": 701,
    "height": 1250,
-   "bytes": 39704,
+   "bytes": 40084,
    "quality": 80,
    "how": "block"
   },
@@ -17,17 +17,30 @@
    "file": "de/bundle-builder-desktop-800.webp",
    "width": 701,
    "height": 625,
-   "bytes": 18876,
+   "bytes": 18850,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/bundle-builder.webp",
    "width": 640,
    "height": 480,
-   "bytes": 14506,
+   "bytes": 14530,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "list_style",
+    "x": 4.4,
+    "y": 6.3,
+    "box": [
+     1.5,
+     4.9,
+     97.1,
+     114.7
+    ],
+    "n": 1
+   }
+  ],
   "mobile": {
    "file": "de/bundle-builder-mobile.webp",
    "width": 732,
@@ -60,7 +73,20 @@
    "bytes": 13762,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "list_style",
+    "x": 4.4,
+    "y": 6.3,
+    "box": [
+     1.5,
+     4.9,
+     97.1,
+     114.7
+    ],
+    "n": 1
+   }
+  ],
   "mobile": {
    "file": "en/bundle-builder-mobile.webp",
    "width": 732,

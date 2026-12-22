@@ -23,7 +23,8 @@
    "article.json": "/blogs/news/magnesium-formen",
    "collection.json": "/collections/nahrungsergaenzung",
    "password.json": "/password",
-   "metaobject/ingredient.json": "/pages/inhaltsstoffe/magnesium"
+   "metaobject/ingredient.json": "/pages/inhaltsstoffe/magnesium",
+   "search.compare.json": "/search?view=compare&type=product&options%5Bprefix%5D=none&q=handle%3Amagnesium-bisglycinat%20OR%20handle%3Amagnesium-taurat%20OR%20handle%3Amagnesium-komplex-hochdosiert"
   },
   "kessel-und-blatt": {
    "product.json": "/products/darjeeling-ff",
@@ -87,7 +88,9 @@
     "/products/vitamin-d3-k2-tropfen",
     "/products/set-basis",
     "/products/magnesium-bisglycinat"
-   ]
+   ],
+   "wait": 4000,
+   "scope": "section"
   },
   "reorder": {
    "unavailable": "account"
@@ -124,6 +127,61 @@
    "template": "search.json",
    "section": "main",
    "block": "search-header",
+   "scope": "block"
+  },
+  "group": {
+   "shop": "nordform",
+   "template": "index.json",
+   "section": "quick-order",
+   "block": "quick-order-row",
+   "scope": "block"
+  },
+  "accordion": {
+   "shop": "nordform",
+   "template": "page.abo.json",
+   "section": "rules",
+   "block": "rules-accordion",
+   "scope": "block"
+  },
+  "counter-bar": {
+   "shop": "nordform",
+   "template": "page.abo.json",
+   "section": "timeline",
+   "block": "timeline-counters",
+   "scope": "block"
+  },
+  "image-hotspots": {
+   "shop": "nordform",
+   "template": "page.about.json",
+   "section": "label",
+   "block": "label-hotspots",
+   "scope": "block"
+  },
+  "profile-scales": {
+   "shop": "kessel-und-blatt",
+   "template": "product.json",
+   "section": "main",
+   "block": "profile-scales",
+   "scope": "block"
+  },
+  "product-price": {
+   "shop": "nordform",
+   "template": "product.bundle.json",
+   "section": "main",
+   "block": "product-price"
+  },
+  "product-compare": {
+   "shop": "nordform",
+   "template": "search.compare.json",
+   "section": "main",
+   "block": "compare",
+   "scope": "block"
+  },
+  "events": {
+   "shop": "kessel-und-blatt",
+   "template": "page.termine.json",
+   "section": "main",
+   "block": "events",
    "scope": "block"
   }
  },
@@ -260,12 +318,64 @@
     "setting": "layout",
     "sel": "img"
    }
+  ],
+  "product-finder": [
+   {
+    "setting": "label",
+    "sel": ".finder__label"
+   },
+   {
+    "setting": "sentence",
+    "sel": ".finder__sentence"
+   },
+   {
+    "setting": "show_best_match",
+    "sel": ".finder__best"
+   },
+   {
+    "setting": "collection",
+    "sel": ".finder__results"
+   }
+  ],
+  "routine": [
+   {
+    "setting": "show_numbers",
+    "sel": ".routine__step"
+   },
+   {
+    "setting": "show_add_all",
+    "sel": ".routine__add"
+   },
+   {
+    "setting": "show_saver",
+    "sel": ".routine__saver"
+   }
+  ],
+  "bundle-builder": [
+   {
+    "setting": "list_style",
+    "sel": ".bundle__list"
+   },
+   {
+    "setting": "visible_count",
+    "sel": ".bundle__more-toggle"
+   },
+   {
+    "setting": "min_items",
+    "sel": ".bundle__progress"
+   }
   ]
  },
  "selectors": {
   "button": [
    "a.button",
    "a.button-link"
+  ],
+  "product-grid": [
+   ".product-grid"
+  ],
+  "group": [
+   ".group"
   ]
  },
  "sections": {
@@ -522,10 +632,6 @@
     {
      "setting": "width",
      "sel": ".custom-section__content"
-    },
-    {
-     "setting": "decor_motif",
-     "sel": ".section-decor"
     }
    ]
   },

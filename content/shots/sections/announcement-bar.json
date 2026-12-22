@@ -7,49 +7,49 @@
   "desktop": {
    "file": "de/sections/announcement-bar-desktop.webp",
    "width": 1581,
-   "height": 131,
-   "bytes": 14944,
+   "height": 148,
+   "bytes": 10690,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "de/sections/announcement-bar-desktop-800.webp",
    "width": 800,
-   "height": 66,
-   "bytes": 6350,
+   "height": 75,
+   "bytes": 4574,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/announcement-bar.webp",
    "width": 640,
-   "height": 53,
-   "bytes": 4354,
+   "height": 60,
+   "bytes": 3106,
    "quality": 80
   },
   "markers": [
    {
     "block": "_announcement",
     "setting": "text",
-    "x": 5.7,
-    "y": 19,
+    "x": 33.2,
+    "y": 15.7,
     "box": [
-     7,
-     10.2,
-     31.5,
-     17.7
+     34.5,
+     8.9,
+     24.6,
+     13.6
     ],
     "n": 1
    },
    {
     "block": "_announcement",
     "setting": "code",
-    "x": 38.1,
-    "y": 19,
+    "x": 57.8,
+    "y": 16.4,
     "box": [
-     39.4,
-     7.6,
-     13.2,
-     22.9
+     59.1,
+     6.8,
+     6.4,
+     19.1
     ],
     "n": 2
    }
@@ -57,8 +57,8 @@
   "mobile": {
    "file": "de/sections/announcement-bar-mobile.webp",
    "width": 780,
-   "height": 286,
-   "bytes": 9786,
+   "height": 238,
+   "bytes": 8050,
    "quality": 80,
    "how": "section"
   }
@@ -67,49 +67,49 @@
   "desktop": {
    "file": "en/sections/announcement-bar-desktop.webp",
    "width": 1581,
-   "height": 160,
-   "bytes": 16562,
+   "height": 148,
+   "bytes": 10880,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "en/sections/announcement-bar-desktop-800.webp",
    "width": 800,
-   "height": 81,
-   "bytes": 6616,
+   "height": 75,
+   "bytes": 4618,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/announcement-bar.webp",
    "width": 640,
-   "height": 65,
-   "bytes": 5012,
+   "height": 60,
+   "bytes": 3142,
    "quality": 80
   },
   "markers": [
    {
     "block": "_announcement",
     "setting": "text",
-    "x": 9.2,
-    "y": 15.6,
+    "x": 34.5,
+    "y": 15.7,
     "box": [
-     10.5,
-     8.4,
-     43.4,
-     14.5
+     35.7,
+     8.9,
+     22.1,
+     13.6
     ],
     "n": 1
    },
    {
     "block": "_announcement",
     "setting": "code",
-    "x": 53.6,
-    "y": 15.6,
+    "x": 56.6,
+    "y": 16.4,
     "box": [
-     54.8,
-     6.3,
-     10.7,
-     18.8
+     57.8,
+     6.8,
+     6.4,
+     19.1
     ],
     "n": 2
    }
@@ -117,8 +117,8 @@
   "mobile": {
    "file": "en/sections/announcement-bar-mobile.webp",
    "width": 780,
-   "height": 322,
-   "bytes": 11314,
+   "height": 238,
+   "bytes": 7148,
    "quality": 80,
    "how": "section"
   }

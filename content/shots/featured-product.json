@@ -1,15 +1,15 @@
 {
  "block": "featured-product",
- "shop": "kessel-und-blatt",
+ "shop": "nordform",
  "template": "index.json",
- "section": "tee-des-monats",
- "id": "monat-product",
+ "section": "featured",
+ "id": "featured-product",
  "de": {
   "desktop": {
    "file": "de/featured-product-desktop.webp",
-   "width": 1440,
+   "width": 1441,
    "height": 1250,
-   "bytes": 82524,
+   "bytes": 64832,
    "quality": 80,
    "how": "block"
   },
@@ -17,83 +17,83 @@
    "file": "de/featured-product-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 34980,
+   "bytes": 28252,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/featured-product.webp",
    "width": 640,
    "height": 480,
-   "bytes": 22842,
+   "bytes": 19510,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_media",
     "x": 2.1,
-    "y": 22.5,
+    "y": 33.2,
     "box": [
      0.7,
-     21.1,
-     55.1,
-     72.3
+     31.8,
+     47.2,
+     63.3
     ],
     "n": 1
    },
    {
     "setting": "show_title",
-    "x": 58.6,
+    "x": 50.7,
     "y": 3,
     "box": [
-     60,
-     0.8,
-     39.4,
-     5.1
+     52.1,
+     0.9,
+     47.2,
+     13.6
     ],
     "n": 2
    },
    {
     "setting": "show_price",
-    "x": 58.6,
-    "y": 9.7,
+    "x": 50.7,
+    "y": 18.3,
     "box": [
-     60,
-     8.3,
-     39.4,
-     8.7
+     52.1,
+     16.9,
+     47.2,
+     9.4
     ],
     "n": 3
    },
    {
     "setting": "show_picker",
-    "x": 58.6,
-    "y": 20.8,
+    "x": 50.7,
+    "y": 30.2,
     "box": [
-     60,
-     19.4,
-     39.4,
-     7.5
+     52.1,
+     28.8,
+     47.2,
+     7.1
     ],
     "n": 4
    },
    {
     "setting": "show_purchase_options",
-    "x": 58.6,
-    "y": 30.7,
+    "x": 50.7,
+    "y": 39.6,
     "box": [
-     60,
-     29.3,
-     39.4,
-     32.3
+     52.1,
+     38.2,
+     47.2,
+     46.3
     ],
     "n": 5
    }
   ],
   "mobile": {
    "file": "de/featured-product-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 2800,
-   "bytes": 66290,
+   "bytes": 82562,
    "quality": 80,
    "how": "block"
   }
@@ -101,9 +101,9 @@
  "en": {
   "desktop": {
    "file": "en/featured-product-desktop.webp",
-   "width": 1440,
+   "width": 1441,
    "height": 1250,
-   "bytes": 62522,
+   "bytes": 65386,
    "quality": 80,
    "how": "block"
   },
@@ -111,83 +111,83 @@
    "file": "en/featured-product-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 25846,
+   "bytes": 28236,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/featured-product.webp",
    "width": 640,
    "height": 480,
-   "bytes": 17938,
+   "bytes": 20190,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_media",
     "x": 2.1,
-    "y": 23.3,
+    "y": 33.1,
     "box": [
      0.7,
-     21.9,
-     55.1,
-     72.3
+     31.7,
+     47.2,
+     63.3
     ],
     "n": 1
    },
    {
     "setting": "show_title",
-    "x": 58.6,
+    "x": 50.7,
     "y": 3,
     "box": [
-     60,
-     0.9,
-     39.4,
-     5.1
+     52.1,
+     0.8,
+     47.2,
+     13.6
     ],
     "n": 2
    },
    {
     "setting": "show_price",
-    "x": 58.6,
-    "y": 9.7,
+    "x": 50.7,
+    "y": 18.3,
     "box": [
-     60,
-     8.3,
-     39.4,
-     8.7
+     52.1,
+     16.9,
+     47.2,
+     9.4
     ],
     "n": 3
    },
    {
     "setting": "show_picker",
-    "x": 58.6,
-    "y": 20.9,
+    "x": 50.7,
+    "y": 30.1,
     "box": [
-     60,
-     19.5,
-     39.4,
-     7.5
+     52.1,
+     28.7,
+     47.2,
+     7.1
     ],
     "n": 4
    },
    {
     "setting": "show_purchase_options",
-    "x": 58.6,
-    "y": 30.7,
+    "x": 50.7,
+    "y": 39.6,
     "box": [
-     60,
-     29.3,
-     39.4,
-     32.3
+     52.1,
+     38.2,
+     47.2,
+     46.3
     ],
     "n": 5
    }
   ],
   "mobile": {
    "file": "en/featured-product-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 2800,
-   "bytes": 68794,
+   "bytes": 88266,
    "quality": 80,
    "how": "block"
   }

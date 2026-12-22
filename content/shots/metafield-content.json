@@ -7,35 +7,35 @@
  "de": {
   "desktop": {
    "file": "de/metafield-content-desktop.webp",
-   "width": 700,
+   "width": 660,
    "height": 575,
-   "bytes": 21016,
+   "bytes": 25946,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/metafield-content-desktop-800.webp",
-   "width": 700,
+   "width": 660,
    "height": 575,
-   "bytes": 21016,
+   "bytes": 25946,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/metafield-content.webp",
    "width": 640,
    "height": 480,
-   "bytes": 17010,
+   "bytes": 20708,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 2.2,
-    "y": 55.4,
+    "x": 4.6,
+    "y": 57.3,
     "box": [
-     5.1,
-     52.4,
-     90,
+     1.6,
+     54.3,
+     97,
      20.5
     ],
     "n": 1
@@ -43,9 +43,9 @@
   ],
   "mobile": {
    "file": "de/metafield-content-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 30992,
+   "bytes": 33600,
    "quality": 80,
    "how": "context"
   }
@@ -53,35 +53,35 @@
  "en": {
   "desktop": {
    "file": "en/metafield-content-desktop.webp",
-   "width": 700,
+   "width": 660,
    "height": 575,
-   "bytes": 18950,
+   "bytes": 25556,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/metafield-content-desktop-800.webp",
-   "width": 700,
+   "width": 660,
    "height": 575,
-   "bytes": 18950,
+   "bytes": 25556,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/metafield-content.webp",
    "width": 640,
    "height": 480,
-   "bytes": 15752,
+   "bytes": 18238,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 2.2,
-    "y": 55.5,
+    "x": 4.6,
+    "y": 57.3,
     "box": [
-     5.1,
-     52.4,
-     90,
+     1.6,
+     54.3,
+     97,
      20.5
     ],
     "n": 1
@@ -89,9 +89,9 @@
   ],
   "mobile": {
    "file": "en/metafield-content-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 28516,
+   "bytes": 31656,
    "quality": 80,
    "how": "context"
   }

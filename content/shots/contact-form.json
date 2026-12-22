@@ -8,31 +8,31 @@
   "desktop": {
    "file": "de/contact-form-desktop.webp",
    "width": 820,
-   "height": 495,
-   "bytes": 3858,
+   "height": 609,
+   "bytes": 3648,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/contact-form-desktop-800.webp",
    "width": 800,
-   "height": 483,
-   "bytes": 3864,
+   "height": 594,
+   "bytes": 3806,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/contact-form.webp",
    "width": 640,
-   "height": 386,
-   "bytes": 2874,
+   "height": 475,
+   "bytes": 2828,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/contact-form-mobile.webp",
-   "width": 748,
-   "height": 962,
-   "bytes": 6450,
+   "width": 732,
+   "height": 970,
+   "bytes": 5356,
    "quality": 80,
    "how": "block"
   }
@@ -41,7 +41,7 @@
   "desktop": {
    "file": "en/contact-form-desktop.webp",
    "width": 820,
-   "height": 495,
+   "height": 609,
    "bytes": 3408,
    "quality": 80,
    "how": "block"
@@ -49,23 +49,23 @@
   "desktop_small": {
    "file": "en/contact-form-desktop-800.webp",
    "width": 800,
-   "height": 483,
-   "bytes": 3386,
+   "height": 594,
+   "bytes": 3474,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/contact-form.webp",
    "width": 640,
-   "height": 386,
-   "bytes": 2528,
+   "height": 475,
+   "bytes": 2600,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/contact-form-mobile.webp",
-   "width": 748,
-   "height": 962,
-   "bytes": 5990,
+   "width": 732,
+   "height": 970,
+   "bytes": 4938,
    "quality": 80,
    "how": "block"
   }

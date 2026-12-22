@@ -7,35 +7,35 @@
  "de": {
   "desktop": {
    "file": "de/usp-list-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 576,
-   "bytes": 26424,
+   "bytes": 25956,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/usp-list-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 576,
-   "bytes": 26424,
+   "bytes": 25956,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/usp-list.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 21504,
+   "bytes": 19876,
    "quality": 80
   },
   "markers": [
    {
     "setting": "icon",
-    "x": 3.7,
-    "y": 43.5,
+    "x": 3.4,
+    "y": 43.4,
     "box": [
-     1.7,
-     41.4,
-     4,
+     1.6,
+     41.2,
+     3.7,
      4.3
     ],
     "n": 1
@@ -43,9 +43,9 @@
   ],
   "mobile": {
    "file": "de/usp-list-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 922,
-   "bytes": 38450,
+   "bytes": 35428,
    "quality": 80,
    "how": "context"
   }
@@ -53,35 +53,35 @@
  "en": {
   "desktop": {
    "file": "en/usp-list-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 576,
-   "bytes": 26202,
+   "bytes": 27972,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/usp-list-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 576,
-   "bytes": 26202,
+   "bytes": 27972,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/usp-list.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 20460,
+   "bytes": 20674,
    "quality": 80
   },
   "markers": [
    {
     "setting": "icon",
-    "x": 3.7,
-    "y": 43.5,
+    "x": 3.4,
+    "y": 43.6,
     "box": [
-     1.7,
-     41.3,
-     4,
+     1.6,
+     41.4,
+     3.7,
      4.3
     ],
     "n": 1
@@ -89,9 +89,9 @@
   ],
   "mobile": {
    "file": "en/usp-list-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 922,
-   "bytes": 39114,
+   "bytes": 35908,
    "quality": 80,
    "how": "context"
   }

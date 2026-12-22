@@ -7,32 +7,32 @@
  "de": {
   "desktop": {
    "file": "de/product-compare-toggle-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 23926,
+   "bytes": 23082,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/product-compare-toggle-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 23926,
+   "bytes": 23082,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-compare-toggle.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 20124,
+   "bytes": 19470,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/product-compare-toggle-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 37316,
+   "bytes": 29390,
    "quality": 80,
    "how": "context"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/product-compare-toggle-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 22912,
+   "bytes": 20836,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/product-compare-toggle-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 22912,
+   "bytes": 20836,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-compare-toggle.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 20866,
+   "bytes": 17020,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/product-compare-toggle-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 33336,
+   "bytes": 25538,
    "quality": 80,
    "how": "context"
   }

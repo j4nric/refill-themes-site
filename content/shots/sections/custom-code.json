@@ -8,7 +8,7 @@
    "file": "de/sections/custom-code-desktop.webp",
    "width": 1581,
    "height": 123,
-   "bytes": 4466,
+   "bytes": 4632,
    "quality": 80,
    "how": "section"
   },
@@ -16,24 +16,24 @@
    "file": "de/sections/custom-code-desktop-800.webp",
    "width": 800,
    "height": 62,
-   "bytes": 1714,
+   "bytes": 1870,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/custom-code.webp",
    "width": 640,
    "height": 50,
-   "bytes": 1280,
+   "bytes": 1492,
    "quality": 80
   },
   "markers": [
    {
     "setting": "custom_liquid",
-    "x": 2,
-    "y": 47.3,
+    "x": 3.8,
+    "y": 47.6,
     "box": [
-     0,
-     33,
+     5.1,
+     33.3,
      57,
      34.3
     ],
@@ -44,7 +44,7 @@
    "file": "de/sections/custom-code-mobile.webp",
    "width": 780,
    "height": 234,
-   "bytes": 6636,
+   "bytes": 6886,
    "quality": 80,
    "how": "section"
   }
@@ -54,7 +54,7 @@
    "file": "en/sections/custom-code-desktop.webp",
    "width": 1581,
    "height": 123,
-   "bytes": 4402,
+   "bytes": 4540,
    "quality": 80,
    "how": "section"
   },
@@ -62,24 +62,24 @@
    "file": "en/sections/custom-code-desktop-800.webp",
    "width": 800,
    "height": 62,
-   "bytes": 1738,
+   "bytes": 1836,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/custom-code.webp",
    "width": 640,
    "height": 50,
-   "bytes": 1308,
+   "bytes": 1406,
    "quality": 80
   },
   "markers": [
    {
     "setting": "custom_liquid",
-    "x": 2,
-    "y": 47.9,
+    "x": 3.8,
+    "y": 47.6,
     "box": [
-     0,
-     33.6,
+     5.1,
+     33.4,
      57,
      34.3
     ],
@@ -90,7 +90,7 @@
    "file": "en/sections/custom-code-mobile.webp",
    "width": 780,
    "height": 234,
-   "bytes": 6750,
+   "bytes": 7044,
    "quality": 80,
    "how": "section"
   }

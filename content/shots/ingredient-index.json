@@ -7,9 +7,9 @@
  "de": {
   "desktop": {
    "file": "de/ingredient-index-desktop.webp",
-   "width": 1521,
+   "width": 1441,
    "height": 1250,
-   "bytes": 36510,
+   "bytes": 42164,
    "quality": 80,
    "how": "block"
   },
@@ -17,35 +17,35 @@
    "file": "de/ingredient-index-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 14862,
+   "bytes": 22008,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/ingredient-index.webp",
    "width": 640,
    "height": 480,
-   "bytes": 10414,
+   "bytes": 16854,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 10.7,
+    "x": 2.1,
+    "y": 12.5,
     "box": [
      0.7,
-     9.3,
-     3.9,
-     6.8
+     11.1,
+     4.2,
+     2.8
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/ingredient-index-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 2800,
-   "bytes": 56876,
+   "bytes": 55750,
    "quality": 80,
    "how": "block"
   }
@@ -53,9 +53,9 @@
  "en": {
   "desktop": {
    "file": "en/ingredient-index-desktop.webp",
-   "width": 1521,
+   "width": 1441,
    "height": 1250,
-   "bytes": 41112,
+   "bytes": 43876,
    "quality": 80,
    "how": "block"
   },
@@ -63,35 +63,35 @@
    "file": "en/ingredient-index-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 16220,
+   "bytes": 23434,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/ingredient-index.webp",
    "width": 640,
    "height": 480,
-   "bytes": 11208,
+   "bytes": 14878,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 10.8,
+    "x": 2.1,
+    "y": 12.5,
     "box": [
      0.7,
-     9.4,
-     3.9,
-     6.8
+     11.1,
+     4.2,
+     2.8
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/ingredient-index-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 2800,
-   "bytes": 60854,
+   "bytes": 57262,
    "quality": 80,
    "how": "block"
   }

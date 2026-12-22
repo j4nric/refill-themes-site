@@ -7,45 +7,45 @@
  "de": {
   "desktop": {
    "file": "de/profile-scales-desktop.webp",
-   "width": 588,
-   "height": 516,
-   "bytes": 10110,
+   "width": 630,
+   "height": 508,
+   "bytes": 10412,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/profile-scales-desktop-800.webp",
-   "width": 588,
-   "height": 516,
-   "bytes": 10110,
+   "width": 630,
+   "height": 508,
+   "bytes": 10412,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/profile-scales.webp",
-   "width": 588,
+   "width": 630,
    "height": 480,
-   "bytes": 8436,
+   "bytes": 8816,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 5.1,
-    "y": 5.3,
+    "x": 4.9,
+    "y": 4.6,
     "box": [
-     1.7,
+     1.8,
      2,
-     96.5,
-     6.9
+     96.8,
+     5.1
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/profile-scales-mobile.webp",
-   "width": 748,
-   "height": 818,
-   "bytes": 15240,
+   "width": 732,
+   "height": 806,
+   "bytes": 16238,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/profile-scales-desktop.webp",
-   "width": 588,
-   "height": 516,
-   "bytes": 9452,
+   "width": 630,
+   "height": 508,
+   "bytes": 9696,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/profile-scales-desktop-800.webp",
-   "width": 588,
-   "height": 516,
-   "bytes": 9452,
+   "width": 630,
+   "height": 508,
+   "bytes": 9696,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/profile-scales.webp",
-   "width": 588,
+   "width": 630,
    "height": 480,
-   "bytes": 8308,
+   "bytes": 8544,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 5.1,
-    "y": 5.3,
+    "x": 4.9,
+    "y": 4.7,
     "box": [
-     1.7,
-     2,
-     96.5,
-     6.9
+     1.8,
+     2.1,
+     96.8,
+     5.1
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/profile-scales-mobile.webp",
-   "width": 748,
-   "height": 818,
-   "bytes": 14208,
+   "width": 732,
+   "height": 806,
+   "bytes": 15308,
    "quality": 80,
    "how": "block"
   }

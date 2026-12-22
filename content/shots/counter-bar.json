@@ -1,38 +1,38 @@
 {
  "block": "counter-bar",
  "shop": "nordform",
- "template": "index.json",
- "section": "hero",
- "id": "hero-counters",
+ "template": "page.abo.json",
+ "section": "timeline",
+ "id": "timeline-counters",
  "de": {
   "desktop": {
    "file": "de/counter-bar-desktop.webp",
-   "width": 691,
-   "height": 195,
-   "bytes": 4846,
+   "width": 711,
+   "height": 235,
+   "bytes": 7596,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/counter-bar-desktop-800.webp",
-   "width": 691,
-   "height": 195,
-   "bytes": 4846,
+   "width": 711,
+   "height": 235,
+   "bytes": 7596,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/counter-bar.webp",
    "width": 640,
-   "height": 181,
-   "bytes": 4306,
+   "height": 212,
+   "bytes": 7048,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/counter-bar-mobile.webp",
-   "width": 652,
-   "height": 304,
-   "bytes": 7190,
+   "width": 732,
+   "height": 376,
+   "bytes": 10968,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/counter-bar-desktop.webp",
-   "width": 691,
-   "height": 195,
-   "bytes": 5646,
+   "width": 711,
+   "height": 216,
+   "bytes": 7612,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/counter-bar-desktop-800.webp",
-   "width": 691,
-   "height": 195,
-   "bytes": 5646,
+   "width": 711,
+   "height": 216,
+   "bytes": 7612,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/counter-bar.webp",
    "width": 640,
-   "height": 181,
-   "bytes": 5274,
+   "height": 194,
+   "bytes": 7126,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/counter-bar-mobile.webp",
-   "width": 652,
-   "height": 332,
-   "bytes": 8274,
+   "width": 732,
+   "height": 376,
+   "bytes": 10974,
    "quality": 80,
    "how": "block"
   }

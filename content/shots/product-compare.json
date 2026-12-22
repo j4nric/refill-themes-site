@@ -1,51 +1,51 @@
 {
  "block": "product-compare",
  "shop": "nordform",
- "template": "page.compare.json",
+ "template": "search.compare.json",
  "section": "main",
  "id": "compare",
  "de": {
   "desktop": {
    "file": "de/product-compare-desktop.webp",
-   "width": 1521,
-   "height": 326,
-   "bytes": 13780,
+   "width": 1441,
+   "height": 1250,
+   "bytes": 55452,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/product-compare-desktop-800.webp",
    "width": 800,
-   "height": 171,
-   "bytes": 5872,
+   "height": 625,
+   "bytes": 24030,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-compare.webp",
    "width": 640,
-   "height": 137,
-   "bytes": 4184,
+   "height": 480,
+   "bytes": 17452,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 8.5,
+    "x": 2.1,
+    "y": 3,
     "box": [
      0.7,
-     3.1,
-     98.7,
-     13
+     0.8,
+     98.6,
+     3.4
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/product-compare-mobile.webp",
-   "width": 748,
-   "height": 550,
-   "bytes": 20200,
+   "width": 732,
+   "height": 1666,
+   "bytes": 53900,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/product-compare-desktop.webp",
-   "width": 1521,
-   "height": 326,
-   "bytes": 13034,
+   "width": 1441,
+   "height": 1250,
+   "bytes": 53124,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/product-compare-desktop-800.webp",
    "width": 800,
-   "height": 171,
-   "bytes": 5352,
+   "height": 625,
+   "bytes": 23136,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-compare.webp",
    "width": 640,
-   "height": 137,
-   "bytes": 3842,
+   "height": 480,
+   "bytes": 16780,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2,
-    "y": 8.7,
+    "x": 2.1,
+    "y": 3,
     "box": [
      0.7,
-     3.3,
-     98.7,
-     13
+     0.8,
+     98.6,
+     3.4
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/product-compare-mobile.webp",
-   "width": 748,
-   "height": 550,
-   "bytes": 18692,
+   "width": 732,
+   "height": 1672,
+   "bytes": 51432,
    "quality": 80,
    "how": "block"
   }

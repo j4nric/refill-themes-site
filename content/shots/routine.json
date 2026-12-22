@@ -2,50 +2,74 @@
  "block": "routine",
  "shop": "ostra",
  "template": "index.json",
- "section": "routine",
- "id": "routine",
+ "section": "hero",
+ "id": "am-routine",
  "de": {
   "desktop": {
    "file": "de/routine-desktop.webp",
-   "width": 1440,
-   "height": 636,
-   "bytes": 40628,
+   "width": 691,
+   "height": 361,
+   "bytes": 18312,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/routine-desktop-800.webp",
-   "width": 800,
-   "height": 353,
-   "bytes": 18914,
+   "width": 691,
+   "height": 361,
+   "bytes": 18312,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/routine.webp",
    "width": 640,
-   "height": 283,
-   "bytes": 13716,
+   "height": 334,
+   "bytes": 16762,
    "quality": 80
   },
   "markers": [
    {
-    "setting": "heading",
-    "x": 2.1,
-    "y": 4.4,
+    "setting": "show_numbers",
+    "x": 4.3,
+    "y": 7.7,
     "box": [
-     0.7,
-     1.6,
-     98.6,
-     7.7
+     1.4,
+     2.8,
+     97,
+     26.6
     ],
     "n": 1
+   },
+   {
+    "setting": "show_add_all",
+    "x": 4.3,
+    "y": 72,
+    "box": [
+     1.4,
+     67.1,
+     97,
+     18.5
+    ],
+    "n": 2
+   },
+   {
+    "setting": "show_saver",
+    "x": 4.3,
+    "y": 93.5,
+    "box": [
+     1.4,
+     89.8,
+     97,
+     7.5
+    ],
+    "n": 3
    }
   ],
   "mobile": {
    "file": "de/routine-mobile.webp",
-   "width": 748,
-   "height": 2438,
-   "bytes": 66438,
+   "width": 732,
+   "height": 712,
+   "bytes": 30530,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +77,69 @@
  "en": {
   "desktop": {
    "file": "en/routine-desktop.webp",
-   "width": 1440,
-   "height": 579,
-   "bytes": 36364,
+   "width": 691,
+   "height": 361,
+   "bytes": 15192,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/routine-desktop-800.webp",
-   "width": 800,
-   "height": 322,
-   "bytes": 16880,
+   "width": 691,
+   "height": 361,
+   "bytes": 15192,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/routine.webp",
    "width": 640,
-   "height": 257,
-   "bytes": 12348,
+   "height": 334,
+   "bytes": 13916,
    "quality": 80
   },
   "markers": [
    {
-    "setting": "heading",
-    "x": 2.1,
-    "y": 4.8,
+    "setting": "show_numbers",
+    "x": 4.3,
+    "y": 7.7,
     "box": [
-     0.7,
-     1.8,
-     98.6,
-     8.4
+     1.4,
+     2.8,
+     97,
+     26.6
     ],
     "n": 1
+   },
+   {
+    "setting": "show_add_all",
+    "x": 4.3,
+    "y": 72,
+    "box": [
+     1.4,
+     67.1,
+     97,
+     18.5
+    ],
+    "n": 2
+   },
+   {
+    "setting": "show_saver",
+    "x": 4.3,
+    "y": 93.5,
+    "box": [
+     1.4,
+     89.8,
+     97,
+     7.5
+    ],
+    "n": 3
    }
   ],
   "mobile": {
    "file": "en/routine-mobile.webp",
-   "width": 748,
-   "height": 2264,
-   "bytes": 59708,
+   "width": 732,
+   "height": 576,
+   "bytes": 24662,
    "quality": 80,
    "how": "block"
   }

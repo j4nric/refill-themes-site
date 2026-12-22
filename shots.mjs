@@ -193,7 +193,7 @@ function blockData(slug) {
 
 // ----------------------------------------------------------------------------- Shop
 
-async function unlock(context, base) {
+async function unlock(context, base, tries = 0) {
   const page = await context.newPage();
   await page.goto(base + '/', { waitUntil: 'domcontentloaded' });
   if (/\/password/.test(page.url())) {
@@ -201,7 +201,13 @@ async function unlock(context, base) {
     await page.fill('form[action*="password"] input[type="password"]', process.env.STOREFRONT_PASSWORD);
     await Promise.all([page.waitForURL((u) => !/\/password/.test(u.pathname), { timeout: 30000 }).catch(() => {}),
       page.click('form[action*="password"] [type="submit"]')]);
-    if (/\/password/.test(page.url())) throw new Error(`${base}: Passwort abgelehnt`);
+    if (/\/password/.test(page.url())) {
+      // Shopify drosselt Anmeldungen kurzzeitig: mit Pause höchstens zweimal wiederholen
+      await page.close();
+      if (tries >= 2) throw new Error(`${base}: Passwort abgelehnt`);
+      await new Promise((r) => setTimeout(r, 30000 * (tries + 1)));
+      return unlock(context, base, tries + 1);
+    }
   }
   await page.close();
 }
@@ -379,6 +385,21 @@ async function settle(page, el) {
     document.querySelectorAll('dialog[open]').forEach((d) => d.close());
   }, el);
   await page.waitForTimeout(600);
+}
+
+// Lage eines Elements, sobald sie dreimal hintereinander gleich ist (höchstens rund 6 Sekunden)
+async function stableBox(page, handle) {
+  let last = null;
+  let same = 0;
+  let box = null;
+  for (let i = 0; i < 15 && same < 2; i++) {
+    if (i) await page.waitForTimeout(400);
+    box = await boxOf(page, handle);
+    const key = box && [box.x, box.y, box.width, box.height].map(Math.round).join(' ');
+    same = key === last ? same + 1 : 0;
+    last = key;
+  }
+  return box;
 }
 
 // Vor der nächsten Aufnahme auf derselben Seite: ausgeblendete Elemente wieder zeigen
@@ -589,8 +610,16 @@ class Shooter {
       for (const pth of job.cart) {
         await p.goto(base + pth, { waitUntil: 'load', timeout: 90000 });
         // Klick auf „In den Warenkorb“ (das Theme legt per JavaScript in den Warenkorb, ohne Seitenwechsel)
-        await p.locator('form[action*="/cart/add"] [type="submit"]:visible').first().click({ timeout: 15000 }).catch(() => {});
-        await p.waitForTimeout(2500);
+        // und nachsehen, ob es angekommen ist (sonst noch einmal, höchstens dreimal)
+        const count = async () => (await (await ctx.request.get(base + '/cart.js')).json().catch(() => ({}))).item_count || 0;
+        const before = await count();
+        for (let i = 0; i < 3; i++) {
+          await p.waitForTimeout(1500);
+          await p.locator('form[action*="/cart/add"] [type="submit"]:visible').first().click({ timeout: 15000 }).catch(() => {});
+          await p.waitForTimeout(3000);
+          if (await count() > before) break;
+          if (i === 2) throw new Error(`nicht in den Warenkorb gelegt: ${pth}`);
+        }
       }
       await p.close();
       this.cartFilled = { ...(this.cartFilled || {}), [key]: true };
@@ -640,6 +669,12 @@ class Shooter {
       await page.waitForTimeout(1200);
     }
     let bbox = await boxOf(page, blockEl);
+    if (!bbox && job.wait) {
+      // Inhalt kommt erst beim Heranscrollen („Zuletzt angesehen“): Abschnitt ins Bild holen und warten
+      await found.section.evaluate((n) => window.scrollTo(0, Math.max(0, n.getBoundingClientRect().top + scrollY - 300)));
+      await page.waitForTimeout(job.wait);
+      bbox = await boxOf(page, blockEl);
+    }
     if (!bbox) return { error: 'Block ohne Größe (unsichtbar oder leer)' };
     if (job.scope === 'section') {
       target = found.section; how = 'section';
@@ -664,8 +699,9 @@ class Shooter {
     }
     await settle(page, target);
     if (marks.length) await setHighlight(page, marks, true);
+    // Seite kann sich noch verschieben (nachgeladene Teile darüber): erst messen, wenn die Lage steht
+    let box = await stableBox(page, target);
     bbox = await boxOf(page, blockEl);
-    let box = await boxOf(page, target);
     if (!box) return { error: 'Element ohne Größe' };
     if (focus) focus = bbox;
     let png;
@@ -793,7 +829,7 @@ async function grabSection(sh, job, variant, lang) {
         if (!last || (h && await boxOf(page, h))) break;
       }
     }
-    let box = await boxOf(page, el);
+    let box = await stableBox(page, el);
     if (!box) return { error: 'Abschnitt ohne Größe (leer oder ausgeblendet)' };
     for (const u of job.union?.[variant] || []) {
       const h = await page.$(u);

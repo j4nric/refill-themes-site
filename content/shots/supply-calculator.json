@@ -7,45 +7,45 @@
  "de": {
   "desktop": {
    "file": "de/supply-calculator-desktop.webp",
-   "width": 621,
-   "height": 544,
-   "bytes": 23616,
+   "width": 669,
+   "height": 526,
+   "bytes": 20024,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/supply-calculator-desktop-800.webp",
-   "width": 621,
-   "height": 544,
-   "bytes": 23616,
+   "width": 669,
+   "height": 526,
+   "bytes": 20024,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/supply-calculator.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 22138,
+   "bytes": 19680,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 4.9,
+    "x": 4.6,
     "y": 4.8,
     "box": [
-     1.7,
-     1.8,
-     96.7,
-     5.9
+     1.6,
+     1.9,
+     96.9,
+     5.8
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/supply-calculator-mobile.webp",
-   "width": 748,
-   "height": 964,
-   "bytes": 37940,
+   "width": 732,
+   "height": 886,
+   "bytes": 31046,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/supply-calculator-desktop.webp",
-   "width": 621,
-   "height": 490,
-   "bytes": 20746,
+   "width": 669,
+   "height": 499,
+   "bytes": 18716,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/supply-calculator-desktop-800.webp",
-   "width": 621,
-   "height": 490,
-   "bytes": 20746,
+   "width": 669,
+   "height": 499,
+   "bytes": 18716,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/supply-calculator.webp",
-   "width": 621,
-   "height": 480,
-   "bytes": 20734,
+   "width": 640,
+   "height": 477,
+   "bytes": 17644,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 4.9,
-    "y": 5.3,
+    "x": 4.6,
+    "y": 5.1,
     "box": [
-     1.7,
-     2.1,
-     96.7,
-     6.6
+     1.6,
+     2,
+     96.9,
+     6.2
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/supply-calculator-mobile.webp",
-   "width": 748,
-   "height": 920,
-   "bytes": 33444,
+   "width": 732,
+   "height": 1014,
+   "bytes": 27874,
    "quality": 80,
    "how": "block"
   }

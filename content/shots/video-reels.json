@@ -1,51 +1,51 @@
 {
  "block": "video-reels",
- "shop": "nordform",
+ "shop": "ostra",
  "template": "index.json",
  "section": "reels",
- "id": "reels-carousel",
+ "id": "reels-list",
  "de": {
   "desktop": {
    "file": "de/video-reels-desktop.webp",
-   "width": 1521,
-   "height": 900,
-   "bytes": 33892,
+   "width": 1360,
+   "height": 1024,
+   "bytes": 48746,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/video-reels-desktop-800.webp",
    "width": 800,
-   "height": 473,
-   "bytes": 15388,
+   "height": 602,
+   "bytes": 25122,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/video-reels.webp",
    "width": 640,
-   "height": 379,
-   "bytes": 11650,
+   "height": 480,
+   "bytes": 18234,
    "quality": 80
   },
   "markers": [
    {
     "setting": "label",
-    "x": 2,
-    "y": 95.9,
+    "x": 2.3,
+    "y": 94.8,
     "box": [
-     0.7,
-     93.9,
-     23.2,
-     5
+     0.8,
+     93.1,
+     31.4,
+     4.4
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/video-reels-mobile.webp",
-   "width": 748,
-   "height": 1168,
-   "bytes": 28196,
+   "width": 732,
+   "height": 1784,
+   "bytes": 25286,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/video-reels-desktop.webp",
-   "width": 1521,
-   "height": 900,
-   "bytes": 34072,
+   "width": 1360,
+   "height": 1024,
+   "bytes": 48380,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/video-reels-desktop-800.webp",
    "width": 800,
-   "height": 473,
-   "bytes": 15344,
+   "height": 602,
+   "bytes": 24714,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/video-reels.webp",
    "width": 640,
-   "height": 379,
-   "bytes": 11264,
+   "height": 480,
+   "bytes": 18126,
    "quality": 80
   },
   "markers": [
    {
     "setting": "label",
-    "x": 2,
-    "y": 95.8,
+    "x": 2.3,
+    "y": 94.8,
     "box": [
-     0.7,
-     93.9,
-     23.2,
-     5
+     0.8,
+     93.1,
+     31.4,
+     4.4
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/video-reels-mobile.webp",
-   "width": 748,
-   "height": 1168,
-   "bytes": 28566,
+   "width": 732,
+   "height": 1784,
+   "bytes": 24180,
    "quality": 80,
    "how": "block"
   }

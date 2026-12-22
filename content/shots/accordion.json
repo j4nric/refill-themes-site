@@ -1,38 +1,38 @@
 {
  "block": "accordion",
- "shop": "ostra",
- "template": "product.json",
- "section": "details",
- "id": "more",
+ "shop": "nordform",
+ "template": "page.abo.json",
+ "section": "rules",
+ "id": "rules-accordion",
  "de": {
   "desktop": {
    "file": "de/accordion-desktop.webp",
-   "width": 700,
-   "height": 280,
-   "bytes": 5544,
+   "width": 701,
+   "height": 489,
+   "bytes": 15512,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/accordion-desktop-800.webp",
-   "width": 700,
-   "height": 280,
-   "bytes": 5544,
+   "width": 701,
+   "height": 489,
+   "bytes": 15512,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/accordion.webp",
    "width": 640,
-   "height": 256,
-   "bytes": 4906,
+   "height": 446,
+   "bytes": 13016,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/accordion-mobile.webp",
-   "width": 748,
-   "height": 448,
-   "bytes": 9254,
+   "width": 732,
+   "height": 832,
+   "bytes": 20126,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/accordion-desktop.webp",
-   "width": 700,
-   "height": 280,
-   "bytes": 4950,
+   "width": 701,
+   "height": 520,
+   "bytes": 15656,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/accordion-desktop-800.webp",
-   "width": 700,
-   "height": 280,
-   "bytes": 4950,
+   "width": 701,
+   "height": 520,
+   "bytes": 15656,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/accordion.webp",
    "width": 640,
-   "height": 256,
-   "bytes": 4500,
+   "height": 475,
+   "bytes": 13484,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/accordion-mobile.webp",
-   "width": 748,
-   "height": 448,
-   "bytes": 8392,
+   "width": 732,
+   "height": 832,
+   "bytes": 21232,
    "quality": 80,
    "how": "block"
   }

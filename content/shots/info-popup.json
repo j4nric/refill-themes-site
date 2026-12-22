@@ -7,32 +7,32 @@
  "de": {
   "desktop": {
    "file": "de/info-popup-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 23542,
+   "bytes": 21230,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/info-popup-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 23542,
+   "bytes": 21230,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/info-popup.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 18674,
+   "bytes": 18908,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/info-popup-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 28342,
+   "bytes": 28362,
    "quality": 80,
    "how": "context"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/info-popup-desktop.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 23672,
+   "bytes": 21326,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/info-popup-desktop-800.webp",
-   "width": 621,
+   "width": 669,
    "height": 575,
-   "bytes": 23672,
+   "bytes": 21326,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/info-popup.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 18996,
+   "bytes": 17380,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/info-popup-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 29858,
+   "bytes": 24264,
    "quality": 80,
    "how": "context"
   }

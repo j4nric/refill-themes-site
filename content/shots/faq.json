@@ -7,32 +7,32 @@
  "de": {
   "desktop": {
    "file": "de/faq-desktop.webp",
-   "width": 741,
-   "height": 370,
-   "bytes": 9024,
+   "width": 701,
+   "height": 351,
+   "bytes": 13498,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/faq-desktop-800.webp",
-   "width": 741,
-   "height": 370,
-   "bytes": 9024,
+   "width": 701,
+   "height": 351,
+   "bytes": 13498,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/faq.webp",
    "width": 640,
    "height": 320,
-   "bytes": 7634,
+   "bytes": 12482,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/faq-mobile.webp",
-   "width": 748,
-   "height": 618,
-   "bytes": 14584,
+   "width": 732,
+   "height": 594,
+   "bytes": 15630,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/faq-desktop.webp",
-   "width": 741,
-   "height": 370,
-   "bytes": 8718,
+   "width": 701,
+   "height": 351,
+   "bytes": 12912,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/faq-desktop-800.webp",
-   "width": 741,
-   "height": 370,
-   "bytes": 8718,
+   "width": 701,
+   "height": 351,
+   "bytes": 12912,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/faq.webp",
    "width": 640,
    "height": 320,
-   "bytes": 7384,
+   "bytes": 12064,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/faq-mobile.webp",
-   "width": 748,
-   "height": 618,
-   "bytes": 14110,
+   "width": 732,
+   "height": 594,
+   "bytes": 15390,
    "quality": 80,
    "how": "block"
   }

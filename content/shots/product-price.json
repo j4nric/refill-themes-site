@@ -1,63 +1,63 @@
 {
  "block": "product-price",
  "shop": "nordform",
- "template": "product.json",
+ "template": "product.bundle.json",
  "section": "main",
  "id": "product-price",
  "de": {
   "desktop": {
    "file": "de/product-price-desktop.webp",
-   "width": 621,
-   "height": 577,
-   "bytes": 25376,
+   "width": 669,
+   "height": 575,
+   "bytes": 19868,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/product-price-desktop-800.webp",
-   "width": 621,
-   "height": 577,
-   "bytes": 25376,
+   "width": 669,
+   "height": 575,
+   "bytes": 19868,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-price.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 24104,
+   "bytes": 19116,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_tax_note",
-    "x": 4.9,
-    "y": 55.6,
+    "x": 4.6,
+    "y": 55.2,
     "box": [
-     1.7,
-     53.6,
-     96.7,
-     4
+     1.6,
+     52.8,
+     96.9,
+     4.7
     ],
     "n": 1
    },
    {
     "setting": "compare_color_source",
-    "x": 26.9,
-    "y": 45.9,
+    "x": 23.4,
+    "y": 49.7,
     "box": [
-     30.2,
-     43.8,
-     13.5,
-     4.2
+     26.4,
+     48.1,
+     9.4,
+     3.2
     ],
     "n": 2
    }
   ],
   "mobile": {
    "file": "de/product-price-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 31578,
+   "bytes": 27376,
    "quality": 80,
    "how": "context"
   }
@@ -65,57 +65,57 @@
  "en": {
   "desktop": {
    "file": "en/product-price-desktop.webp",
-   "width": 621,
-   "height": 577,
-   "bytes": 25980,
+   "width": 669,
+   "height": 575,
+   "bytes": 20636,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/product-price-desktop-800.webp",
-   "width": 621,
-   "height": 577,
-   "bytes": 25980,
+   "width": 669,
+   "height": 575,
+   "bytes": 20636,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-price.webp",
-   "width": 621,
+   "width": 640,
    "height": 480,
-   "bytes": 25068,
+   "bytes": 19858,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_tax_note",
-    "x": 4.9,
-    "y": 55.6,
+    "x": 4.6,
+    "y": 55.2,
     "box": [
-     1.7,
-     53.5,
-     96.7,
-     4
+     1.6,
+     52.8,
+     96.9,
+     4.7
     ],
     "n": 1
    },
    {
     "setting": "compare_color_source",
-    "x": 26.9,
-    "y": 45.8,
+    "x": 23.4,
+    "y": 49.7,
     "box": [
-     30.2,
-     43.7,
-     13.5,
-     4.2
+     26.4,
+     48.1,
+     9.4,
+     3.2
     ],
     "n": 2
    }
   ],
   "mobile": {
    "file": "en/product-price-mobile.webp",
-   "width": 748,
+   "width": 732,
    "height": 920,
-   "bytes": 33138,
+   "bytes": 28260,
    "quality": 80,
    "how": "context"
   }

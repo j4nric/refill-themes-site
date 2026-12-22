@@ -8,31 +8,31 @@
   "desktop": {
    "file": "de/sticky-buy-bar-desktop.webp",
    "width": 1600,
-   "height": 314,
-   "bytes": 22428,
+   "height": 353,
+   "bytes": 12766,
    "quality": 80,
    "how": "fixed"
   },
   "desktop_small": {
    "file": "de/sticky-buy-bar-desktop-800.webp",
    "width": 800,
-   "height": 157,
-   "bytes": 9194,
+   "height": 176,
+   "bytes": 5514,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/sticky-buy-bar.webp",
    "width": 640,
-   "height": 126,
-   "bytes": 6698,
+   "height": 141,
+   "bytes": 4160,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/sticky-buy-bar-mobile.webp",
    "width": 780,
-   "height": 548,
-   "bytes": 16060,
+   "height": 512,
+   "bytes": 21498,
    "quality": 80,
    "how": "fixed"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/sticky-buy-bar-desktop.webp",
    "width": 1600,
-   "height": 314,
-   "bytes": 15332,
+   "height": 353,
+   "bytes": 18478,
    "quality": 80,
    "how": "fixed"
   },
   "desktop_small": {
    "file": "en/sticky-buy-bar-desktop-800.webp",
    "width": 800,
-   "height": 157,
-   "bytes": 6414,
+   "height": 176,
+   "bytes": 8294,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/sticky-buy-bar.webp",
    "width": 640,
-   "height": 126,
-   "bytes": 4548,
+   "height": 141,
+   "bytes": 6196,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/sticky-buy-bar-mobile.webp",
    "width": 780,
-   "height": 490,
-   "bytes": 20006,
+   "height": 512,
+   "bytes": 24254,
    "quality": 80,
    "how": "fixed"
   }

@@ -1,38 +1,38 @@
 {
  "block": "events",
  "shop": "kessel-und-blatt",
- "template": "index.json",
- "section": "events",
- "id": "events-list",
+ "template": "page.termine.json",
+ "section": "main",
+ "id": "events",
  "de": {
   "desktop": {
    "file": "de/events-desktop.webp",
    "width": 1360,
-   "height": 596,
-   "bytes": 44878,
+   "height": 828,
+   "bytes": 57952,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/events-desktop-800.webp",
    "width": 800,
-   "height": 351,
-   "bytes": 22674,
+   "height": 487,
+   "bytes": 28448,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/events.webp",
    "width": 640,
-   "height": 280,
-   "bytes": 16174,
+   "height": 390,
+   "bytes": 20572,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/events-mobile.webp",
    "width": 732,
-   "height": 2058,
-   "bytes": 85284,
+   "height": 2704,
+   "bytes": 107960,
    "quality": 80,
    "how": "block"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/events-desktop.webp",
    "width": 1360,
-   "height": 596,
-   "bytes": 46040,
+   "height": 795,
+   "bytes": 57444,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/events-desktop-800.webp",
    "width": 800,
-   "height": 351,
-   "bytes": 22746,
+   "height": 468,
+   "bytes": 27924,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/events.webp",
    "width": 640,
-   "height": 280,
-   "bytes": 16380,
+   "height": 374,
+   "bytes": 20080,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/events-mobile.webp",
    "width": 732,
-   "height": 2138,
-   "bytes": 81184,
+   "height": 2784,
+   "bytes": 107114,
    "quality": 80,
    "how": "block"
   }
