@@ -4,7 +4,7 @@ Fragen zum Theme beantworten wir über ein Formular. Hier steht, wie Sie eine An
 
 ## Support-Anfrage stellen
 
-Stellen Sie Ihre Anfrage über das **[Support-Formular](https://refillthemes.freshdesk.com/support/tickets/new)**. Sie erhalten eine Eingangsbestätigung per E-Mail und alle Antworten an die Adresse, die Sie im Formular angeben.
+Stellen Sie Ihre Anfrage über das **[Support-Formular](https://refillthemes.atlassian.net/helpcenter/RTS/contact-us)**. Sie erhalten eine Eingangsbestätigung per E-Mail und alle Antworten an die Adresse, die Sie im Formular angeben.
 
 Bitte geben Sie an:
 

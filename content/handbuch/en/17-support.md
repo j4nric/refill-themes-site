@@ -4,7 +4,7 @@ We answer questions about the theme through a form. This page explains how to su
 
 ## Submit a support request
 
-Submit your request using the **[support form](https://refillthemes.freshdesk.com/support/tickets/new)**. You receive a confirmation by e-mail, and all replies go to the address you enter in the form.
+Submit your request using the **[support form](https://refillthemes.atlassian.net/helpcenter/RTS/contact-us)**. You receive a confirmation by e-mail, and all replies go to the address you enter in the form.
 
 Please include:
 

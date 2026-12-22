@@ -54,7 +54,7 @@ OUT = ROOT / "_site"
 DOMAIN = "refill-themes.com"
 BASE_URL = f"https://{DOMAIN}/"
 SUPPORT_MAIL = "support@refill-themes.com"
-SUPPORT_FORM = "https://refillthemes.freshdesk.com/support/tickets/new"  # Freshdesk, auch theme_support_url im Theme
+SUPPORT_FORM = "https://refillthemes.atlassian.net/helpcenter/RTS/contact-us"  # Atlassian, auch theme_support_url im Theme
 LANGS = ("en", "de")
 CHANGELOG_SLUG = "changelog"
 YEAR = date.today().year
@@ -1558,11 +1558,14 @@ def page_privacy(lang: str) -> str:
 <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in einer sicheren und zuverlässigen Bereitstellung der Website. Einzelheiten: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
 <h2 id="keine-cookies-kein-tracking">Keine Cookies, kein Tracking</h2>
 <p>Diese Website setzt keine Cookies, verwendet keine Analyse- oder Tracking-Dienste und lädt keine Inhalte von Drittanbietern (keine externen Schriften, Skripte oder eingebetteten Medien).</p>
+<h2 id="support-formular">Support-Formular</h2>
+<p>Für Support-Anfragen nutzen wir Jira Service Management, einen Dienst von Atlassian (Atlassian Pty Ltd, Australien, und Atlassian US, Inc., USA). Das Formular liegt auf Servern von Atlassian und öffnet sich erst, wenn Sie den Link anklicken. Atlassian setzt dort Cookies und schützt das Formular mit Google reCAPTCHA. Verarbeitet werden Ihre Angaben im Formular (Name, E-Mail-Adresse, Shop-Adresse, Beschreibung, Bilder) und technisch notwendige Daten wie Ihre IP-Adresse. Zu Ihrer E-Mail-Adresse wird ein Kundenkonto angelegt, damit Sie die Anfrage verfolgen können.</p>
+<p>Dabei können Daten in Länder außerhalb der EU übermittelt werden; Grundlage sind die EU-Standardvertragsklauseln. Rechtsgrundlage der Verarbeitung ist Art. 6 Abs. 1 lit. b bzw. f DSGVO. Einzelheiten: <a href="https://www.atlassian.com/legal/privacy-policy" rel="noopener">Datenschutzerklärung von Atlassian</a>.</p>
 <h2 id="kontakt-per-e-mail">Kontakt per E-Mail</h2>
 <p>Wenn Sie uns per E-Mail schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Wir löschen sie, wenn sie dafür nicht mehr nötig sind und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
 <h2 id="ihre-rechte">Ihre Rechte</h2>
 <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
-<p class="label">Stand: November 2026</p>"""
+<p class="label">Stand: Dezember 2026</p>"""
         return page_simple(lang, "privacy", "Datenschutz", "Datenschutzerklärung von refill-themes.com: GitHub Pages, keine Cookies, kein Tracking.", inner)
     inner = f"""<p class="lead">This website is deliberately simple: no cookies, no tracking, no analytics, no fonts or scripts from third-party servers.</p>
 <h2 id="controller">Controller</h2>
@@ -1572,11 +1575,14 @@ def page_privacy(lang: str) -> str:
 <p>The legal basis is Art. 6(1)(f) GDPR; our legitimate interest is providing the website securely and reliably. Details: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub's privacy statement</a>.</p>
 <h2 id="no-cookies-no-tracking">No cookies, no tracking</h2>
 <p>This website sets no cookies, uses no analytics or tracking services and loads no content from third parties (no external fonts, scripts or embedded media).</p>
+<h2 id="support-form">Support form</h2>
+<p>For support requests we use Jira Service Management, a service of Atlassian (Atlassian Pty Ltd, Australia, and Atlassian US, Inc., USA). The form is hosted by Atlassian and only opens when you click the link. Atlassian sets cookies there and protects the form with Google reCAPTCHA. We process what you enter in the form (name, e-mail address, store address, description, images) and technically necessary data such as your IP address. A customer account is created for your e-mail address so that you can follow your request.</p>
+<p>Data may be transferred to countries outside the EU on the basis of the EU standard contractual clauses. The legal basis for the processing is Art. 6(1)(b) or (f) GDPR. Details: <a href="https://www.atlassian.com/legal/privacy-policy" rel="noopener">Atlassian's privacy policy</a>.</p>
 <h2 id="contact-by-e-mail">Contact by e-mail</h2>
 <p>If you write to us by e-mail, we process your details to answer your request (Art. 6(1)(b) or (f) GDPR). We delete them once they are no longer needed for this and no statutory retention obligations apply.</p>
 <h2 id="your-rights">Your rights</h2>
 <p>You have the right of access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR), and the right to lodge a complaint with a data protection supervisory authority.</p>
-<p class="label">Last updated: November 2026</p>"""
+<p class="label">Last updated: December 2026</p>"""
     return page_simple(lang, "privacy", "Privacy", "Privacy policy of refill-themes.com: GitHub Pages, no cookies, no tracking.", inner)
 
 

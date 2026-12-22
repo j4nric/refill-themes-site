@@ -187,4 +187,4 @@ Texts you enter yourself in sections and blocks (headings, paragraphs, button la
 
 ## Help
 
-For questions about the theme, contact support using the [support form](https://refillthemes.freshdesk.com/support/tickets/new). Please include your store address (`…myshopify.com`), the theme version and the page concerned. What support covers and how quickly we reply is described in the [support policy](17-support.md#support-policy).
+For questions about the theme, contact support using the [support form](https://refillthemes.atlassian.net/helpcenter/RTS/contact-us). Please include your store address (`…myshopify.com`), the theme version and the page concerned. What support covers and how quickly we reply is described in the [support policy](17-support.md#support-policy).

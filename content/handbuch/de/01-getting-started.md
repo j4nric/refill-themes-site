@@ -185,4 +185,4 @@ Texte, die Sie selbst in Abschnitten und Blöcken eingeben (Überschriften, Abs�
 
 ## Hilfe
 
-Fragen zum Theme beantwortet der Support über das [Support-Formular](https://refillthemes.freshdesk.com/support/tickets/new). Bitte nennen Sie Shop-Adresse (`…myshopify.com`), Theme-Version und die betroffene Seite. Was der Support umfasst und wie schnell wir antworten, steht in der [Support-Richtlinie](17-support.md#support-richtlinie).
+Fragen zum Theme beantwortet der Support über das [Support-Formular](https://refillthemes.atlassian.net/helpcenter/RTS/contact-us). Bitte nennen Sie Shop-Adresse (`…myshopify.com`), Theme-Version und die betroffene Seite. Was der Support umfasst und wie schnell wir antworten, steht in der [Support-Richtlinie](17-support.md#support-richtlinie).
