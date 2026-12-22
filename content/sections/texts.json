@@ -356,7 +356,7 @@
    "lead": "Folien, die beim Scrollen ineinander übergehen: Die aktuelle Folie bleibt stehen, die nächste blendet darüber ein. Gut für Herkunft, Herstellung oder „So funktioniert das Abo“.",
    "tips": [
     "Höchstens sechs Folien und kurze Texte – eine Aussage pro Folie. Jede Folie füllt den Bildschirm; am Handy steht der Text unter dem Bild.",
-    "Steht die Scroll-Story ganz oben auf der Seite, schalten Sie bei der ersten Folie **„Bild sofort laden“** ein (erscheint, sobald ein Bild gewählt ist).",
+    "Steht die Scroll-Story ganz oben auf der Seite, schalten Sie bei der ersten Folie **„Sofort laden (Bild ganz oben auf der Seite)“** ein (erscheint, sobald ein Bild gewählt ist).",
     "Die Gruppe „Animation“ erscheint nur, wenn unter Theme-Einstellungen → „Animation“ „Animationen aktivieren“ an ist. Ist sie aus oder „Bewegung reduzieren“ eingestellt, stehen die Folien untereinander."
    ],
    "more": [
@@ -372,7 +372,7 @@
    "lead": "Slides that blend into each other as you scroll: the current slide stays in place while the next one fades in over it. Good for origin, production or “How the subscription works”.",
    "tips": [
     "Up to six slides and short texts – one statement per slide. Each slide fills the screen; on phones the text sits below the image.",
-    "If the scroll story is at the very top of the page, turn on **“Load image immediately”** for the first slide (shown once an image is chosen).",
+    "If the scroll story is at the very top of the page, turn on **“Load immediately (image at the top of the page)”** for the first slide (shown once an image is chosen).",
     "The “Animation” group only appears when “Enable animations” is on under Theme settings → “Animation”. If it's off or reduced motion is set, the slides are stacked."
    ],
    "more": [
