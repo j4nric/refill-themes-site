@@ -613,7 +613,7 @@
     "type": "video",
     "id": "video",
     "label": "Video",
-    "info": "Stumm in Schleife, startet erst im sichtbaren Bereich. Unten erscheint ein Knopf zum Anhalten.",
+    "info": "Stumm in Schleife, startet erst im sichtbaren Bereich. Unten erscheint ein Button zum Anhalten.",
     "visible_if": [
      {
       "setting": "background",
@@ -1018,7 +1018,7 @@
     "type": "text",
     "id": "anchor",
     "label": "Sprungmarke",
-    "info": "Name ohne # und Leerzeichen, z. B. versand. Ein Knopf oder Link mit #versand springt hierher."
+    "info": "Name ohne # und Leerzeichen, z. B. versand. Ein Button oder Link mit #versand springt hierher."
    }
   ]
  },

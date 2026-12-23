@@ -2,7 +2,7 @@
  "slug": "frequently-bought",
  "kind": "block",
  "source": "blocks/frequently-bought.liquid",
- "source_sha1": "6e0a917833b7",
+ "source_sha1": "cd8df1a6c1c0",
  "accepts_blocks": false,
  "en": {
   "name": "Often bought together",
@@ -144,7 +144,7 @@
     "type": "product_list",
     "id": "products",
     "label": "Feste Auswahl",
-    "info": "Bei der Quelle „Feste Auswahl“ die Ergänzungen; bei „Automatisch“ Rückfall, solange keine Empfehlungen geladen sind, und ohne JavaScript."
+    "info": "Bei der Quelle „Feste Auswahl“ die Ergänzungen; bei „Automatisch“ der Ersatz, solange keine Empfehlungen geladen sind, und ohne JavaScript."
    },
    {
     "type": "text",

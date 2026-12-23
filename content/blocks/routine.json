@@ -375,7 +375,7 @@
    {
     "type": "text",
     "id": "add_label",
-    "label": "Text auf dem Knopf",
+    "label": "Beschriftung des Buttons",
     "info": "Leer: Standardtext.",
     "visible_if": [
      {
@@ -388,7 +388,7 @@
    {
     "type": "checkbox",
     "id": "total_in_button",
-    "label": "Summe im Knopf zeigen",
+    "label": "Summe im Button zeigen",
     "default": false,
     "visible_if": [
      {
@@ -402,7 +402,7 @@
     "type": "checkbox",
     "id": "show_saver",
     "label": "Günstigste Packung je Anwendung zeigen",
-    "info": "Zeigt eine Zeile unter dem Knopf, wenn eine andere Variante eines Schritts je Anwendung weniger kostet. Berechnet aus Preisen und Anwendungen je Packung.",
+    "info": "Zeigt eine Zeile unter dem Button, wenn eine andere Variante eines Schritts je Anwendung weniger kostet. Berechnet aus Preisen und Anwendungen je Packung.",
     "default": false,
     "visible_if": [
      {

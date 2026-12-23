@@ -202,7 +202,7 @@
     "type": "select",
     "id": "controls_position",
     "label": "Position der Steuerung",
-    "info": "„Auf den Folien“ legt Pfeile und Zähler unten in die Ecke der Leiste (etwa 150 × 44 px) und passt zu Bildern. Bei Folien mit Text, Produktkarten oder Videos mit eigener Steuerung am unteren Rand „Unter den Folien“ wählen. „Auf den Folien, nur am Handy“ gilt, solange das Karussell schmaler als 750 px ist, also auch in schmalen Spalten am Desktop.",
+    "info": "„Auf den Folien“ legt Pfeile und Zähler unten in die Ecke des Karussells (etwa 150 × 44 px) und passt zu Bildern. Bei Folien mit Text, Produktkarten oder Videos mit eigener Steuerung am unteren Rand „Unter den Folien“ wählen. „Auf den Folien, nur am Handy“ gilt, solange das Karussell schmaler als 750 px ist, also auch in schmalen Spalten am Desktop.",
     "default": "below",
     "options": [
      {
@@ -248,7 +248,7 @@
     "type": "select",
     "id": "autoplay",
     "label": "Weiterblättern",
-    "info": "Nach Zeit: in Schleife, mit Knopf zum Anhalten; hält, solange Mauszeiger oder Fokus auf dem Karussell liegen. Beim Scrollen: Die Folien wechseln mit der Scrolltiefe, während das Karussell durch das Fenster läuft. Beides endet, sobald Besucher selbst blättern, und entfällt bei „Bewegung reduzieren“. [Mehr im Handbuch](https://refill-themes.com/de/docs/blocks/carousel/#autoplay)",
+    "info": "Nach Zeit: in Schleife, mit Button zum Anhalten; hält, solange Mauszeiger oder Fokus auf dem Karussell liegen. Beim Scrollen: Die Folien wechseln mit der Scrolltiefe, während das Karussell durch das Fenster läuft. Beides endet, sobald Besucher selbst blättern, und entfällt bei „Bewegung reduzieren“. [Mehr im Handbuch](https://refill-themes.com/de/docs/blocks/carousel/#autoplay)",
     "default": "off",
     "options": [
      {

@@ -93,7 +93,7 @@
     "type": "checkbox",
     "id": "autoplay",
     "label": "Stumm abspielen, solange sichtbar",
-    "info": "Nie bei „Bewegung reduzieren“ und im Datensparmodus. Jedes Video hat einen Knopf zum Anhalten; ein Klick öffnet es mit Ton im Vollbild.",
+    "info": "Nie bei „Bewegung reduzieren“ und im Datensparmodus. Jedes Video hat einen Button zum Anhalten; ein Klick öffnet es mit Ton im Vollbild.",
     "default": true
    },
    {

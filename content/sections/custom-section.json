@@ -549,7 +549,7 @@
     "type": "text",
     "id": "anchor",
     "label": "Sprungmarke",
-    "info": "Name ohne # und Leerzeichen, z. B. versand. Ein Knopf oder Link mit #versand springt hierher."
+    "info": "Name ohne # und Leerzeichen, z. B. versand. Ein Button oder Link mit #versand springt hierher."
    },
    {
     "type": "select",
@@ -855,7 +855,7 @@
    {
     "type": "image_picker",
     "id": "background_video_poster",
-    "label": "Vorschaubild",
+    "label": "Standbild",
     "info": "Steht vor dem Start und bei „Bewegung reduzieren“. Leer: Vorschaubild des Videos.",
     "visible_if": [
      {

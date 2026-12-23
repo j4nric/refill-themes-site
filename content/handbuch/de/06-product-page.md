@@ -163,7 +163,7 @@ Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ 
 | „Anordnung“ | „Untereinander“ (Standard, nummerierte Liste mit Karte rechts ab 600 px Breite) oder „Nebeneinander“ (Spalten ab 600 px, schmaler untereinander). |
 | „Anordnung“: „Kacheln mit großem Bild“ | Ab 600 px Breite je Schritt eine Kachel mit großem Bild, Name, Variante, Anwendungen je Packung, Preis, Preis je Anwendung und Grundpreis; schmaler eine Liste aus Zeilen (Bild links, Preis rechts). Anwendungen und Preis je Anwendung erscheinen nur, wenn die [Portionen je Packung](09-product-data.md) gepflegt sind. Mit „Kachel-Hintergrund“ bekommen die Kacheln eine Fläche. |
 | „Varianten wählbar“ | Aus: Jeder Schritt zeigt seine erste verfügbare Variante als Text; in den Warenkorb kommt diese Variante. |
-| „Text auf dem Knopf“, „Summe im Knopf zeigen“ | Eigener Text statt „Alle in den Warenkorb“; die Summe steht im Knopf („… · 32,80 €“) statt in einer eigenen Zeile. |
+| „Beschriftung des Buttons“, „Summe im Button zeigen“ | Eigener Text statt „Alle in den Warenkorb“; die Summe steht im Knopf („… · 32,80 €“) statt in einer eigenen Zeile. |
 | „Günstigste Packung je Anwendung zeigen“ | Eine Zeile unter dem Knopf, wenn eine andere Variante eines Schritts je Anwendung weniger kostet, z. B. der Nachfüllbeutel. Das Theme rechnet sie aus Preis und Anwendungen je Packung; ohne günstigere Variante erscheint nichts. |
 | Schritt → „Bild“ | Ersetzt das Produktbild im Schritt, z. B. ein freigestelltes Packungsbild (PNG mit transparentem Grund) für die Kacheln. |
 | „Schritte nummerieren“ | „01“, „02“ … groß in der Überschriften-Schrift, links neben dem Schritt (nebeneinander: darüber). |

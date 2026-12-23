@@ -188,7 +188,7 @@ Proben in keine andere Kollektion legen. Bequem: eine **automatische Kollektion*
 | „Kollektion mit Proben“ | Ohne Kollektion ist die Funktion aus. Es erscheinen bis zu 8 verfügbare Produkte. |
 | „Ab Bestellwert“ | Betrag in Shop-Währung **ohne** Proben, z. B. `40`. `0` = ohne Mindestwert (mindestens ein anderes Produkt muss im Warenkorb liegen). |
 | „Proben pro Bestellung“ | 1–3, Standard 1. |
-| „Auswahl im Warenkorb-Drawer zeigen“ | Standard an. Auf der Warenkorbseite steuert der Block **„Warenkorb: Übersicht“** → **„Gratisprobe zeigen“** die Anzeige (unter dem Fortschrittsbalken). |
+| „Auswahl in der Seitenleiste zeigen“ | Standard an. Auf der Warenkorbseite steuert der Block **„Warenkorb: Übersicht“** → **„Gratisprobe zeigen“** die Anzeige (unter dem Fortschrittsbalken). |
 | „Proben in Produktlisten ausblenden“ | Standard an. Siehe oben. |
 
 **So sieht es aus:**
@@ -243,7 +243,7 @@ Block **„Mengenstaffel“** auf der Produktseite, **„Art der Staffel“**:
 ### Packungsgrößen (Varianten)
 
 1. Legen Sie Packungsgrößen als Varianten an, z. B. Option „Packungsgröße“ mit „1 Dose“, „3 Dosen“, „6 Dosen“.
-2. Im Block **„Varianten-Option“** den Optionsnamen eintragen (leer: die letzte Option).
+2. Im Block **„Variantenoption“** den Optionsnamen eintragen (leer: die letzte Option).
 
 Der Block zeigt je Größe Preis, Grundpreis und die Ersparnis gegenüber der kleinsten Packung. Ein Klick wechselt die Variante.
 

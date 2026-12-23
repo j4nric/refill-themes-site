@@ -82,7 +82,7 @@ Für Tiernahrung gibt es keinen eigenen Stil. Stellen Sie einen der drei Stile s
 | Block „Datentafel“ → „Tafeltyp“ | „Futtermittel (analytische Bestandteile)“ oder „Fütterungstabelle (Gewicht · Menge)“ |
 | Block „Pflichtangaben“ → „Produktart“ | „Futtermittel“ |
 
-Im Block-Picker gibt es die Datentafel direkt in den passenden Varianten: „Datentafel: Supplemente“, „Datentafel: Nährwerte“, „Datentafel: Futtermittel“, „Datentafel: Fütterung“, „Datentafel: Zusammensetzung“ und „Datentafel: Zusammensetzung (INCI)“.
+Im Block-Picker gibt es die Datentafel direkt in den passenden Varianten: „Datentafel: Nahrungsergänzung“, „Datentafel: Nährwerte“, „Datentafel: Futtermittel“, „Datentafel: Fütterung“, „Datentafel: Zusammensetzung“ und „Datentafel: Zusammensetzung (INCI)“.
 
 Für alle übrigen Verbrauchsgüter wählen Sie „Portion“ bzw. „Anwendung“ und die Produktart „Sonstiges“.
 

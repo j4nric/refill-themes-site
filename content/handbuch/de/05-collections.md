@@ -185,7 +185,7 @@ Gut zu wissen:
 Block **„Unterkollektionen“** zeigt über der Produktliste eine Leiste mit Kollektionen als Chips. Die Quelle in dieser Reihenfolge:
 
 1. **Kollektions-Metafeld** der aktuellen Kollektion (empfohlen, je Kollektion eigene Unterkollektionen),
-2. sonst **„Kollektionen (Rückfall)“** – dieselbe Auswahl auf allen Kollektionsseiten ohne Metafeld,
+2. sonst **„Kollektionen (Ersatz)“** – dieselbe Auswahl auf allen Kollektionsseiten ohne Metafeld,
 3. sonst ein **„Menü“** (nur sichtbar, solange keine Rückfall-Kollektionen gewählt sind).
 
 **Metafeld einrichten:**

@@ -97,7 +97,7 @@
    {
     "type": "select",
     "id": "image_ground",
-    "label": "Bildgrund",
+    "label": "Bildhintergrund",
     "info": "„Freigestellt“ für Bilder ohne Hintergrund (PNG oder WebP mit Transparenz, Packung unten im Bild). „Mit Hintergrund“ setzt jedes Bild als Kachel auf das Brett.",
     "default": "cutout",
     "options": [

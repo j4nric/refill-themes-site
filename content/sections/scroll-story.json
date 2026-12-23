@@ -241,7 +241,7 @@
     "type": "checkbox",
     "id": "snap",
     "label": "An Folien einrasten",
-    "info": "Nach dem Scrollen hält die Seite auf der nächsten ganzen Folie.",
+    "info": "Nach dem Scrollen hält die Seite auf der nächstgelegenen ganzen Folie.",
     "default": false,
     "visible_if": [
      {

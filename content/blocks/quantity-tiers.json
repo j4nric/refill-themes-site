@@ -207,7 +207,7 @@
    {
     "type": "text",
     "id": "option_name",
-    "label": "Varianten-Option",
+    "label": "Variantenoption",
     "info": "z. B. Packungsgröße. Leer: die letzte Option.",
     "visible_if": [
      {

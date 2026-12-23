@@ -135,7 +135,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Tabelle aller Varianten mit Artikelnummer, Preis, Verfügbarkeit und je einem Mengenfeld. Ein Knopf legt alle Mengen in den Warenkorb."
+    "content": "Tabelle aller Varianten mit Artikelnummer, Preis, Verfügbarkeit und je einem Mengenfeld. Ein Button legt alle Mengen in den Warenkorb."
    },
    {
     "type": "text",

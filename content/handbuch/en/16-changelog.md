@@ -6,15 +6,26 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
-### December 23, 2026 – Faster collections in Safari, largest image loads first
+### December 23, 2026 – Less JavaScript, faster collections in Safari
 
 **Changed**
+- **Less JavaScript on load:** The product page loads about 40% less JavaScript at the start. Fullscreen, quick view,
+  options on product cards and the country and language selectors load only when someone reaches for them.
+- **Cart drawer:** It opens faster. The store loads its contents only when someone reaches for or opens the cart; until
+  then, gray areas show briefly.
+- **Quantity fields:** “+” now goes to the next valid quantity everywhere, even if the number typed in doesn’t match the
+  increment. In the quick order list, “+” is locked at the maximum quantity.
+- **Custom scripts:** If a script of your own reads the items in the cart drawer, it finds them only after the drawer opens.
+- **Theme editor:** Labels and hints reviewed and improved in eleven languages. Your settings keep their values.
 - **Safari:** Pages with product cards (collection, search, home page) load, filter, and sort much faster on iPhone, iPad, and
   Mac. The look stays the same.
 - **Collections in the heading with image:** On phones, the collection image now loads before the product images.
 - **Background video:** Load time measurements now reliably count the still image as the largest image, not the video that
   starts later.
 - **Search page:** Screen readers can tell the search field on the page from the one in the header.
+
+**Fixed**
+- **No double purchase after a connection error:** Another click on “Add to cart” could add the same item a second time.
 
 ### December 22, 2026 – Faster add to cart, faster pages
 

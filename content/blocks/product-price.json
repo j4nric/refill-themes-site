@@ -95,7 +95,7 @@
     "type": "checkbox",
     "id": "hide_with_plans",
     "label": "Bei Abo-Produkten nur Hinweise zeigen",
-    "info": "Bietet die gewählte Variante ein Abo an, steht der Preis in jeder Zeile der Kaufoptionen und im Kaufknopf. Der große Preis entfällt dann, der Hinweis zu Steuern und Versand bleibt. Ohne Abo erscheint der Preis wie gewohnt.",
+    "info": "Bietet die gewählte Variante ein Abo an, steht der Preis in jeder Zeile der Kaufoptionen und im Kauf-Button. Der große Preis entfällt dann, der Hinweis zu Steuern und Versand bleibt. Ohne Abo erscheint der Preis wie gewohnt.",
     "default": false
    },
    {

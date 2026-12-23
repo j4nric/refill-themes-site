@@ -103,7 +103,7 @@
     "type": "checkbox",
     "id": "show_plan",
     "label": "Passendes Abo-Intervall empfehlen",
-    "info": "Bei Produkten mit Abo-Plänen: Plan mit dem längsten Intervall, das der Vorrat noch abdeckt, und ein Knopf, der ihn im Block „Kaufoptionen“ auswählt.",
+    "info": "Bei Produkten mit Abo-Plänen: Plan mit dem längsten Intervall, das der Vorrat noch abdeckt, und ein Button, der ihn im Block „Kaufoptionen“ auswählt.",
     "default": true
    }
   ]

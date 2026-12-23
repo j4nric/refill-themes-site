@@ -268,7 +268,7 @@
     "type": "product",
     "id": "product",
     "label": "Produkt",
-    "info": "Alle Teile dieses Blocks zeigen das gewählte Produkt. App-Blocks erscheinen unter den Kauf-Buttons."
+    "info": "Alle Teile dieses Blocks zeigen das gewählte Produkt. App-Blöcke erscheinen unter den Kauf-Buttons."
    },
    {
     "type": "header",

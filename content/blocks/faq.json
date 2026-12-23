@@ -146,7 +146,7 @@
     "type": "text",
     "id": "anchor",
     "label": "Sprungmarke",
-    "info": "Name ohne # und Leerzeichen, z. B. versand. Ein Knopf oder Link mit #versand springt hierher."
+    "info": "Name ohne # und Leerzeichen, z. B. versand. Ein Button oder Link mit #versand springt hierher."
    }
   ]
  }

@@ -128,8 +128,8 @@ Die Auswahl erscheint, sobald Ihr Shop mehr als ein Land (**Einstellungen → M�
 
 | Darstellung | Wirkung |
 |---|---|
-| „Ein Knopf, zwei Spalten“ (Standard) | Ein Knopf mit Kürzeln; Land und Sprache nebeneinander in einer Liste. Bietet der Shop nur Länder oder nur Sprachen an, zeigt der Knopf nur diesen Teil. |
-| „Zwei Knöpfe“ | Wie in der Fußzeile: je ein Knopf für Land („DE · EUR €“) und Sprache („Deutsch“), jeder öffnet seine Liste nach unten. Braucht mehr Platz neben Suche, Konto und Warenkorb. |
+| „Ein Button, zwei Spalten“ (Standard) | Ein Knopf mit Kürzeln; Land und Sprache nebeneinander in einer Liste. Bietet der Shop nur Länder oder nur Sprachen an, zeigt der Knopf nur diesen Teil. |
+| „Zwei Buttons“ | Wie in der Fußzeile: je ein Knopf für Land („DE · EUR €“) und Sprache („Deutsch“), jeder öffnet seine Liste nach unten. Braucht mehr Platz neben Suche, Konto und Warenkorb. |
 | „In der Ankündigungsleiste“ | Die zwei Knöpfe stehen rechts in der dunklen Leiste über der Kopfzeile, die Kopfzeile bleibt frei. Voraussetzung: Die Section „Ankündigungsleiste“ ist in der Kopfzeile vorhanden und eingeblendet. Fehlt sie, erscheint automatisch die Standard-Darstellung in der Kopfzeile. Am Handy steht die Auswahl im mobilen Menü. |
 | „Panel unter der Kopfzeile (bisherige Darstellung)“ | Die frühere Darstellung: breites Panel unter der Kopfzeile wie das Mega-Menü, mit mehrspaltiger Länderliste. |
 
@@ -142,7 +142,7 @@ Block „Suche, Konto, Warenkorb“ → **„Land und Sprache“**:
 | Einstellung | Wirkung |
 |---|---|
 | „Auswahl Land/Region anzeigen“, „Sprachauswahl anzeigen“ | Teile der Auswahl ein- oder ausschalten. |
-| „Symbol“ | „Flagge des aktuellen Landes“ (Standard), „Globus“ oder „Kein Symbol“ (nicht bei „Zwei Knöpfe“; dort steuert „Flaggen in der Länderliste“ auch die Flagge im Knopf). |
+| „Symbol“ | „Flagge des aktuellen Landes“ (Standard), „Globus“ oder „Kein Symbol“ (nicht bei „Zwei Buttons“; dort steuert „Flaggen in der Länderliste“ auch die Flagge im Knopf). |
 | „Flaggen in der Länderliste“ | Flagge vor jedem Land. |
 | „Auch am Handy in der Kopfzeile zeigen“ | Symbol zusätzlich in der mobilen Kopfzeile (Standard: nur im mobilen Menü). |
 | „Länder in der Auswahl“ | „Alle Länder der Märkte“, „Nur diese Länder“ oder „Alle außer diesen Ländern“. |
@@ -174,12 +174,12 @@ Abschnitt **„Ankündigungsleiste“** über der Kopfzeile. Jeder Block **„An
 |---|---|
 | „Text“ | Hinweis, z. B. „Kostenloser Versand ab 49 €“. |
 | „Link“ | macht die Zeile zum Link, mit Pfeil. |
-| „Gutscheincode“ | zeigt den Code als Marke mit einem Kopieren-Symbol (Screenreader: „Gutscheincode … kopieren“). Nach dem Klick erscheint ein Haken; Kundinnen und Kunden fügen den Code an der Kasse ein. |
+| „Rabattcode“ | zeigt den Code als Marke mit einem Kopieren-Symbol (Screenreader: „Gutscheincode … kopieren“). Nach dem Klick erscheint ein Haken; Kundinnen und Kunden fügen den Code an der Kasse ein. |
 
 **Gutscheincode einrichten:**
 
 1. Admin → **Rabatte → Rabatt erstellen** → Rabattcode anlegen, z. B. `WILLKOMMEN10`.
-2. Theme-Editor → Ankündigungsleiste → Block „Ankündigung“ → **„Gutscheincode“**: genau denselben Code eintragen.
+2. Theme-Editor → Ankündigungsleiste → Block „Ankündigung“ → **„Rabattcode“**: genau denselben Code eintragen.
 3. Im **„Text“** die Bedingungen nennen, z. B. „10 % auf die erste Bestellung“.
 
 Das Theme zeigt den Code nur an und kopiert ihn; ob er gilt, entscheidet der Rabatt in Shopify. Ein Rabattfeld im Warenkorb gibt es bewusst nicht: Themes im Shopify Theme Store dürfen keines anbieten, Rabattcodes gibt die Kundschaft an der Kasse ein. Ohne JavaScript bleibt der Code markierbar, nur der Knopf fehlt.

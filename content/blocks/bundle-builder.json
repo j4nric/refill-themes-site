@@ -309,7 +309,7 @@
     "type": "select",
     "id": "list_style",
     "label": "Darstellung",
-    "info": "Zeilen: gleich hohe Zeilen, Varianten als Schalter (ab drei Optionen als Auswahlliste). Kacheln: Bild, Name, Preis und Varianten untereinander, Spalten nach Breite.",
+    "info": "Zeilen: gleich hohe Zeilen, Varianten als Buttons (ab drei Optionen als Auswahlliste). Kacheln: Bild, Name, Preis und Varianten untereinander, Spalten nach Breite.",
     "default": "rows",
     "options": [
      {
@@ -339,7 +339,7 @@
     "type": "range",
     "id": "min_products",
     "label": "Davon mindestens verschiedene Produkte",
-    "info": "Verhindert, dass die Mindestanzahl mit einem einzigen Produkt erreicht wird. Die Rabattregel in Shopify sollte dazu passen.",
+    "info": "Verhindert, dass die Mindestmenge mit einem einzigen Produkt erreicht wird. Die Rabattregel in Shopify sollte dazu passen.",
     "default": 1,
     "min": 1,
     "max": 6,

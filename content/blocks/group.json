@@ -471,7 +471,7 @@
     "type": "range",
     "id": "background_opacity",
     "label": "Deckkraft der Fläche",
-    "info": "Unter 100 % scheint das Hintergrundbild oder -video des Abschnitts in der Farbe der Gruppe durch. Prüfe, ob der Text lesbar bleibt.",
+    "info": "Unter 100 % scheint das Hintergrundbild oder -video des Abschnitts in der Farbe der Gruppe durch. Prüfen Sie, ob der Text lesbar bleibt.",
     "default": 100,
     "min": 0,
     "max": 100,

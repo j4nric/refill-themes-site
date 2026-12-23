@@ -2,7 +2,7 @@
  "slug": "cart-items",
  "kind": "block",
  "source": "blocks/cart-items.liquid",
- "source_sha1": "b25379195df9",
+ "source_sha1": "a5207d5cbc1c",
  "accepts_blocks": false,
  "en": {
   "name": "Cart: items",

@@ -194,7 +194,7 @@
     "options": [
      {
       "value": "label",
-      "label": "Etikett (Daten-Schrift, klein, Versalien)"
+      "label": "Etikett (Daten-Schrift, klein, Großbuchstaben)"
      },
      {
       "value": "heading",
@@ -449,7 +449,7 @@
    "slug": "_footer-bottom",
    "kind": "block",
    "source": "blocks/_footer-bottom.liquid",
-   "source_sha1": "1270942e8b4d",
+   "source_sha1": "bdfd68319ad1",
    "accepts_blocks": false,
    "en": {
     "name": "Bottom bar",
@@ -567,14 +567,14 @@
       "type": "checkbox",
       "id": "show_country",
       "label": "Auswahl Land/Region anzeigen",
-      "info": "Erscheint, wenn in Markets mehr als ein Land eingerichtet ist.",
+      "info": "Erscheint, wenn unter „Märkte“ mehr als ein Land eingerichtet ist.",
       "default": true
      },
      {
       "type": "checkbox",
       "id": "show_flags",
       "label": "Flaggen anzeigen",
-      "info": "Flagge des aktuellen Landes im Knopf und Flaggen in der Länderliste.",
+      "info": "Flagge des aktuellen Landes im Button und Flaggen in der Länderliste.",
       "default": true,
       "visible_if": [
        {

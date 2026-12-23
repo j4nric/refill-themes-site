@@ -121,7 +121,7 @@
     "type": "checkbox",
     "id": "autoplay",
     "label": "Automatisch wechseln",
-    "info": "Mit Knopf zum Anhalten; hält, solange Mauszeiger oder Fokus auf der Leiste liegen. Entfällt bei „Bewegung reduzieren“.",
+    "info": "Mit Button zum Anhalten; hält, solange Mauszeiger oder Fokus auf der Leiste liegen. Entfällt bei „Bewegung reduzieren“.",
     "default": true,
     "visible_if": [
      {
@@ -226,8 +226,8 @@
      {
       "type": "text",
       "id": "code",
-      "label": "Gutscheincode",
-      "info": "Erscheint mit Knopf „Kopieren“. Den Rabatt legen Sie unter Rabatte an; eingelöst wird er an der Kasse."
+      "label": "Rabattcode",
+      "info": "Erscheint mit Button „Kopieren“. Den Rabatt legen Sie unter Rabatte an; eingelöst wird er im Checkout."
      }
     ]
    },

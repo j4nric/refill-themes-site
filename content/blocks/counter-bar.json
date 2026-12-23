@@ -203,7 +203,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Kennzahlen ohne Produktbezug, z. B. Kundinnen, Versandzeit oder Jahre am Markt. Werte in den Einträgen darunter."
+    "content": "Kennzahlen ohne Produktbezug, z. B. Kunden, Versandzeit oder Jahre am Markt. Werte in den Einträgen darunter."
    },
    {
     "type": "select",
@@ -253,7 +253,7 @@
     "options": [
      {
       "value": "lg",
-      "label": "Klein (wie Kennzahlenleiste)"
+      "label": "Klein (wie Kennzahlen)"
      },
      {
       "value": "2xl",

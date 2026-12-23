@@ -89,7 +89,7 @@
     "type": "select",
     "id": "gap",
     "label": "Abstand zwischen Blöcken",
-    "info": "Für mehr Abstand an einer Stelle einen Block Leerraum zwischen zwei Teile setzen.",
+    "info": "Für mehr Abstand an einer Stelle einen Block „Leerraum“ zwischen zwei Teile setzen.",
     "default": "6",
     "options": [
      {

@@ -97,7 +97,7 @@ Tipp: Ändern Sie zuerst „Akzent“ und „Text auf Akzent“ – das sind die
 
 ### Schriften
 
-**Theme-Einstellungen → „Typografie“**: drei Schriften für **„Überschriften“**, **„Fließtext“** und **„Daten und Preise“**. Die Daten-Schrift erscheint bei Zahlen, Preisen, Einheiten und kurzen Labels; eine Schrift mit fester Zeichenbreite eignet sich am besten. Unter **„Schriftgrößen“** skaliert **„Größe der Überschriften“** alle Überschriften und Titel, **„Größe von Text und Labels“** Fließtext, Labels, Preise, Kennzahlen, Formulare und Buttons – jeweils in allen Abschnitten und Blöcken (Überschriften 80–120 %, Text 90–120 %). Eingabefelder bleiben mindestens 16 px groß. **„Schreibweise der Überschriften“**: „Versalien“ (Standard, große Überschriften in Großbuchstaben) oder „Wie eingegeben“; Fließtext, Knöpfe und Produktnamen bleiben immer, wie eingegeben. Sehr lange Wörter (etwa „Barrierefreiheitsstärkungsgesetz“) passen in großen Versalien-Überschriften am Handy nicht in eine Zeile: Sie brechen mitten im Wort um, in den größten Stufen mit Trennstrich; über den Rand läuft nichts. Wer das vermeiden will, wählt für solche Überschriften eine kleinere Größe oder ein kürzeres Wort und prüft die Seite in der Handy-Vorschau.
+**Theme-Einstellungen → „Typografie“**: drei Schriften für **„Überschriften“**, **„Fließtext“** und **„Daten und Preise“**. Die Daten-Schrift erscheint bei Zahlen, Preisen, Einheiten und kurzen Labels; eine Schrift mit fester Zeichenbreite eignet sich am besten. Unter **„Schriftgrößen“** skaliert **„Größe der Überschriften“** alle Überschriften und Titel, **„Größe von Text und Labels“** Fließtext, Labels, Preise, Kennzahlen, Formulare und Buttons – jeweils in allen Abschnitten und Blöcken (Überschriften 80–120 %, Text 90–120 %). Eingabefelder bleiben mindestens 16 px groß. **„Schreibweise der Überschriften“**: „Großbuchstaben“ (Standard, große Überschriften in Großbuchstaben) oder „Wie eingegeben“; Fließtext, Knöpfe und Produktnamen bleiben immer, wie eingegeben. Sehr lange Wörter (etwa „Barrierefreiheitsstärkungsgesetz“) passen in großen Versalien-Überschriften am Handy nicht in eine Zeile: Sie brechen mitten im Wort um, in den größten Stufen mit Trennstrich; über den Rand läuft nichts. Wer das vermeiden will, wählt für solche Überschriften eine kleinere Größe oder ein kürzeres Wort und prüft die Seite in der Handy-Vorschau.
 
 ### Ecken
 
@@ -144,7 +144,7 @@ Der Button weicht fixierten Leisten aus: Er steht über der fixierten Kaufleiste
 
 ### Ankündigungsleiste
 
-Abschnitt **„Ankündigungsleiste“** über der Kopfzeile: Jeder Block **„Ankündigung“** ist eine Zeile mit optionalem Link und optionalem **„Gutscheincode“** zum Kopieren (Einzelheiten in [Kopfzeile und Navigation](04-header.md#ankündigungsleiste)). Passen Sie Texte wie „Kostenloser Versand ab 49 €“ an Ihre tatsächlichen Bedingungen an oder löschen Sie sie.
+Abschnitt **„Ankündigungsleiste“** über der Kopfzeile: Jeder Block **„Ankündigung“** ist eine Zeile mit optionalem Link und optionalem **„Rabattcode“** zum Kopieren (Einzelheiten in [Kopfzeile und Navigation](04-header.md#ankündigungsleiste)). Passen Sie Texte wie „Kostenloser Versand ab 49 €“ an Ihre tatsächlichen Bedingungen an oder löschen Sie sie.
 
 ### Startseite
 
@@ -163,7 +163,7 @@ Abschnitt **„Fußzeile“** mit Blöcken **„Text“**, **„Menü“**, **�
 
 Ganz oben steht der Shopname groß in der Überschriften-Schrift über die ganze Breite (lange Namen brechen um); auf dunklem Farbschema in der Leitfarbe. Abschalten mit **„Shopname groß oben zeigen“** im Abschnitt **„Fußzeile“**. Neue Shops starten mit Schema 4 (dunkel).
 
-Im Abschnitt **„Fußzeile“** selbst stellen Sie unter **„Spaltenüberschriften“** ein, wie die Überschriften der Spalten aussehen: **„Farbe“** (Schema-Farbe, Markenfarbe oder eigene Farbe; zu schwache Kontraste ersetzt das Theme durch die Schema-Farbe) und **„Stil“**: „Etikett (Daten-Schrift, klein, Versalien)“ (Standard), „Überschrift (Überschriften-Schrift, groß)“ oder „Schlicht (Fließtext-Schrift, mittel)“.
+Im Abschnitt **„Fußzeile“** selbst stellen Sie unter **„Spaltenüberschriften“** ein, wie die Überschriften der Spalten aussehen: **„Farbe“** (Schema-Farbe, Markenfarbe oder eigene Farbe; zu schwache Kontraste ersetzt das Theme durch die Schema-Farbe) und **„Stil“**: „Etikett (Daten-Schrift, klein, Großbuchstaben)“ (Standard), „Überschrift (Überschriften-Schrift, groß)“ oder „Schlicht (Fließtext-Schrift, mittel)“.
 
 ### Social Media und „Follow on Shop“
 

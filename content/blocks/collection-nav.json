@@ -332,7 +332,7 @@
    {
     "type": "collection_list",
     "id": "collections",
-    "label": "Kollektionen (Rückfall)",
+    "label": "Kollektionen (Ersatz)",
     "info": "Erscheinen auf allen Kollektionsseiten ohne Unterkollektionen im Metafeld. Leer lassen, um das Menü zu verwenden."
    },
    {
@@ -343,7 +343,7 @@
     "visible_if": [
      {
       "setting": "collections",
-      "label": "Kollektionen (Rückfall)",
+      "label": "Kollektionen (Ersatz)",
       "op": "empty"
      }
     ]

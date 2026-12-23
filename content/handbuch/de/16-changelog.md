@@ -6,15 +6,29 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
-### 23. Dezember 2026 – Kollektionen in Safari schneller, größtes Bild lädt zuerst
+### 23. Dezember 2026 – Weniger JavaScript, Kollektionen in Safari schneller
 
 **Geändert**
+- **Weniger JavaScript beim Laden:** Die Produktseite lädt am Anfang rund 40 % weniger JavaScript. Vollbild,
+  Schnellansicht, Auswahl auf der Produktkarte und Auswahl von Land und Sprache laden erst, wenn jemand sie ansteuert.
+- **Warenkorb-Fenster:** Es öffnet schneller. Seinen Inhalt lädt der Shop erst beim Ansteuern oder Öffnen, bis dahin stehen
+  dort kurz graue Flächen.
+- **Mengenfelder:** „+“ springt überall auf die nächste gültige Menge, auch wenn die eingetippte Zahl nicht zur
+  Schrittweite passt. In der Schnellbestellung ist „+“ an der Höchstmenge gesperrt.
+- **Eigene Skripte:** Greift ein eigenes Skript auf die Artikel im Warenkorb-Fenster zu, findet es sie erst nach dem Öffnen.
+- **Theme-Editor:** Beschriftungen und Hinweise in elf Sprachen geprüft und verbessert. Im Deutschen heißen einige
+  Einstellungen jetzt anders, z. B. „Rabattcode“ statt „Gutscheincode“ und „Standbild“ statt „Vorschaubild“. Ihre Werte
+  bleiben unverändert.
 - **Safari:** Seiten mit Produktkarten (Kollektion, Suche, Startseite) laden, filtern und sortieren auf iPhone, iPad und
   Mac deutlich schneller. Das Aussehen bleibt gleich.
 - **Kollektionen in der Überschrift mit Bild:** Am Handy lädt das Kollektionsbild jetzt vor den Produktbildern.
 - **Hintergrundvideo:** Das Standbild zählt in der Messung der Ladezeit verlässlich als größtes Bild, nicht mehr das
   später startende Video.
 - **Suchseite:** Screenreader unterscheiden das Suchfeld der Seite von dem in der Kopfzeile.
+
+**Behoben**
+- **Kein doppelter Kauf nach einem Verbindungsfehler:** Ein weiterer Klick auf „In den Warenkorb“ konnte denselben Artikel
+  ein zweites Mal hineinlegen.
 
 ### 22. Dezember 2026 – Schnellerer Kaufweg, schnellere Seiten
 

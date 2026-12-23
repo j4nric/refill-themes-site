@@ -53,7 +53,7 @@
     "type": "select",
     "id": "speed",
     "label": "Geschwindigkeit",
-    "info": "Schalter zum Anhalten: Theme-Einstellungen › Animation › Laufband.",
+    "info": "Button zum Anhalten: Theme-Einstellungen › Animation › Laufband.",
     "default": "slow",
     "options": [
      {
