@@ -6,9 +6,11 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
-### December 23, 2026 – Largest image loads first
+### December 23, 2026 – Faster collections in Safari, largest image loads first
 
 **Changed**
+- **Safari:** Pages with product cards (collection, search, home page) load, filter, and sort much faster on iPhone, iPad, and
+  Mac. The look stays the same.
 - **Collections in the heading with image:** On phones, the collection image now loads before the product images.
 - **Background video:** Load time measurements now reliably count the still image as the largest image, not the video that
   starts later.

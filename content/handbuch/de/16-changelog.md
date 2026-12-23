@@ -6,9 +6,11 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
-### 23. Dezember 2026 – Größtes Bild lädt zuerst
+### 23. Dezember 2026 – Kollektionen in Safari schneller, größtes Bild lädt zuerst
 
 **Geändert**
+- **Safari:** Seiten mit Produktkarten (Kollektion, Suche, Startseite) laden, filtern und sortieren auf iPhone, iPad und
+  Mac deutlich schneller. Das Aussehen bleibt gleich.
 - **Kollektionen in der Überschrift mit Bild:** Am Handy lädt das Kollektionsbild jetzt vor den Produktbildern.
 - **Hintergrundvideo:** Das Standbild zählt in der Messung der Ladezeit verlässlich als größtes Bild, nicht mehr das
   später startende Video.
