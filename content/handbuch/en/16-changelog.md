@@ -25,6 +25,8 @@ First version for the Theme Store. From now on settings and block types are only
 - **Search page:** Screen readers can tell the search field on the page from the one in the header.
 
 **Fixed**
+- **Variant and quantity changes:** They now really load only the sections they need and are noticeably faster. Until now,
+  the whole page was loaded anyway.
 - **No double purchase after a connection error:** Another click on “Add to cart” could add the same item a second time.
 
 ### December 22, 2026 – Faster add to cart, faster pages

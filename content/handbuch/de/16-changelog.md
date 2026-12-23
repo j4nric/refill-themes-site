@@ -27,6 +27,8 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Suchseite:** Screenreader unterscheiden das Suchfeld der Seite von dem in der Kopfzeile.
 
 **Behoben**
+- **Variantenwechsel und Mengenänderungen:** Sie laden jetzt wirklich nur noch die nötigen Abschnitte und sind spürbar
+  schneller. Bisher kam trotzdem die ganze Seite.
 - **Kein doppelter Kauf nach einem Verbindungsfehler:** Ein weiterer Klick auf „In den Warenkorb“ konnte denselben Artikel
   ein zweites Mal hineinlegen.
 
