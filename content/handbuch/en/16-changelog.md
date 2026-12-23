@@ -6,6 +6,14 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 23, 2026 – Largest image loads first
+
+**Changed**
+- **Collections in the heading with image:** On phones, the collection image now loads before the product images.
+- **Background video:** Load time measurements now reliably count the still image as the largest image, not the video that
+  starts later.
+- **Search page:** Screen readers can tell the search field on the page from the one in the header.
+
 ### December 22, 2026 – Faster add to cart, faster pages
 
 **Changed**
