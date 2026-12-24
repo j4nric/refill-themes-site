@@ -23,6 +23,11 @@ First version for the Theme Store. From now on settings and block types are only
 - **Quantity tiers:** If the discount doesn’t apply to subscriptions, this is now stated.
 - **Quick order list on phones:** Pack size and SKU are shown in full; the rows are slightly taller.
 - **Facts table:** The line “Servings per pack” uses your own term, for example “Applications per pack”.
+- **First image:** “All collections”, the blog and your own pages show the first image sooner, even without **“Load immediately”**. If you turned
+  the setting on for an image, that image still comes first.
+- **Filters, sorting and “Load more”:** The store now reloads only the product list instead of the whole page.
+- **Collection page on phones:** The image behind the heading loads in a suitable size instead of full size. With a vertically changing
+  announcement bar or a centered header, the page appears sooner.
 
 **Fixed**
 - **Micrograms:** In capital letters, “µg” turned into “MG”. This affected, for example, dosages in small headings.

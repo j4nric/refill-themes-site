@@ -23,6 +23,11 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Mengenstaffel:** Gilt der Rabatt nicht im Abo, steht das jetzt dabei.
 - **Schnellbestellliste am Handy:** Packungsgröße und Artikelnummer stehen vollständig da, die Zeilen sind dafür etwas höher.
 - **Datentafel:** Die Zeile „Portionen pro Packung“ verwendet Ihre Bezeichnung, zum Beispiel „Anwendungen pro Packung“.
+- **Erstes Bild:** „Alle Kollektionen“, Blog und Ihre eigenen Seiten zeigen das erste Bild früher, auch ohne **„Sofort laden“**. Haben Sie die
+  Einstellung an einem Bild eingeschaltet, gilt weiterhin dieses.
+- **Filter, Sortierung und „Mehr laden“:** Der Shop lädt nur noch die Produktliste neu, nicht mehr die ganze Seite.
+- **Kollektionsseite am Handy:** Das Bild hinter der Überschrift lädt in passender statt voller Größe. Mit senkrecht wechselnder Ankündigungsleiste
+  oder mittiger Kopfzeile erscheint die Seite früher.
 
 **Behoben**
 - **Mikrogramm:** „µg“ wurde in Großbuchstaben zu „MG“. Das betraf zum Beispiel Dosierungen in kleinen Überschriften.
