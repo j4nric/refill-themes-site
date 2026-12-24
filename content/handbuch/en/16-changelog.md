@@ -32,6 +32,8 @@ First version for the Theme Store. From now on settings and block types are only
 - **Look:** full-width images without rounded corners, quotes in columns, cut-off letters in large titles.
 - **Quantities at checkout:** Customers who removed an item from the cart and went straight to checkout could get wrong quantities for the remaining items.
 - **Checkout on iPhone and Mac:** Right after a change in the cart, the button led back to the cart in Safari instead of to checkout.
+- **Links on iPhone and Mac:** Customers who changed a size, filter or quantity and tapped a link right away did not reach it in Safari.
+- **“Back” to the product page:** The selected size was not always the one that ended up in the cart.
 - **“Subscribe and save X” in the cart:** With a quantity discount, the stated saving was too high. It now compares with the price currently paid.
 - **Discounts with decimals:** Quantity tiers with “12.5%” are now calculated exactly; before, 12% applied.
 - **Two buy blocks on one page:** Each button uses the quantity next to it.

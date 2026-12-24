@@ -32,6 +32,8 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Aussehen:** randlose Bilder ohne runde Ecken, Zitate in Spalten, abgeschnittene Unterlängen in großen Titeln.
 - **Mengen an der Kasse:** Wer im Warenkorb einen Artikel entfernte und sofort zur Kasse ging, konnte falsche Mengen der übrigen Artikel bekommen.
 - **„Zur Kasse“ auf iPhone und Mac:** Direkt nach einer Änderung im Warenkorb führte der Knopf in Safari zurück in den Warenkorb statt zur Kasse.
+- **Links auf iPhone und Mac:** Wer eine Größe, einen Filter oder eine Menge änderte und gleich einen Link antippte, kam in Safari nicht ans Ziel.
+- **„Zurück“ zur Produktseite:** Die markierte Größe war danach nicht immer die, die im Warenkorb landete.
 - **„Im Abo X sparen“ im Warenkorb:** Mit Mengenrabatt stand dort eine zu hohe Ersparnis. Jetzt zählt der Preis, der gerade gezahlt wird.
 - **Rabatte mit Nachkommastelle:** Eine Mengenstaffel mit „12,5 %“ rechnet jetzt genau, bisher galten 12 %.
 - **Zwei Kauf-Blöcke auf einer Seite:** Jeder Knopf nimmt die Menge, die neben ihm steht.
