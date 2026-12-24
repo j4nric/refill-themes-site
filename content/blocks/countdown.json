@@ -2,7 +2,7 @@
  "slug": "countdown",
  "kind": "block",
  "source": "blocks/countdown.liquid",
- "source_sha1": "abdbd5842046",
+ "source_sha1": "d1e1486cf1bb",
  "accepts_blocks": false,
  "en": {
   "name": "Countdown",

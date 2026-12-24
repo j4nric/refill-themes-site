@@ -2,7 +2,7 @@
  "slug": "search-results",
  "kind": "block",
  "source": "blocks/search-results.liquid",
- "source_sha1": "bd95a6c7c937",
+ "source_sha1": "64a4e68b3aa1",
  "accepts_blocks": false,
  "en": {
   "name": "Search: results",
@@ -130,7 +130,7 @@
     "type": "link_list",
     "id": "suggestions_menu",
     "label": "Suggestions without results (menu)",
-    "info": "Shown as chips below the hint, up to eight. Empty: the store’s product types."
+    "info": "Shown as chips below the hint, up to eight. Empty: the collections in the main menu, otherwise the store’s collections."
    }
   ]
  },
@@ -260,7 +260,7 @@
     "type": "link_list",
     "id": "suggestions_menu",
     "label": "Vorschläge ohne Treffer (Menü)",
-    "info": "Erscheinen als Chips unter dem Hinweis, höchstens acht. Leer: die Produkttypen des Shops."
+    "info": "Erscheinen als Chips unter dem Hinweis, höchstens acht. Leer: die Kollektionen aus dem Hauptmenü, sonst die des Shops."
    }
   ]
  }

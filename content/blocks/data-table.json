@@ -2,7 +2,7 @@
  "slug": "data-table",
  "kind": "block",
  "source": "blocks/data-table.liquid",
- "source_sha1": "e022c536c80d",
+ "source_sha1": "e11dbe2b35a7",
  "accepts_blocks": false,
  "en": {
   "name": "Facts table",

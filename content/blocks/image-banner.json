@@ -2,7 +2,7 @@
  "slug": "image-banner",
  "kind": "block",
  "source": "blocks/image-banner.liquid",
- "source_sha1": "d7a900ed383c",
+ "source_sha1": "18f4e2fd8c4b",
  "accepts_blocks": true,
  "en": {
   "name": "Image with text",
@@ -371,6 +371,13 @@
      {
       "value": "off",
       "label": "Off"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "video",
+      "label": "Video instead of image",
+      "op": "empty"
      }
     ]
    },
@@ -764,6 +771,13 @@
      {
       "value": "off",
       "label": "Aus"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "video",
+      "label": "Video statt Bild",
+      "op": "empty"
      }
     ]
    },

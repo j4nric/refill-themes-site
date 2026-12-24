@@ -2,7 +2,7 @@
  "slug": "video",
  "kind": "block",
  "source": "blocks/video.liquid",
- "source_sha1": "84797fa94b68",
+ "source_sha1": "b6b20b7e8fd8",
  "accepts_blocks": false,
  "en": {
   "name": "Video",

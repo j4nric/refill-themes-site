@@ -6,9 +6,49 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
-### 23. Dezember 2026 – Weniger JavaScript, Kollektionen in Safari schneller
+### 24. Dezember 2026 – Karten zeigen auf Wunsch den Nachfüllbeutel
+
+**Neu**
+- **Gezeigte Variante auf der Karte:** In „Kollektion: Produktliste“ und „Produkte aus Kollektion“ legen Sie fest, welche Variante die Karten zeigen, zum
+  Beispiel „Nachfüllbeutel“. Bild, Preis und Kaufknopf gehören dann zu dieser Variante. Bleibt das Feld leer, ändert sich nichts.
 
 **Geändert**
+- **Kartentitel:** Lange Produktnamen dürfen auf der Karte jetzt drei Zeilen haben, bisher zwei.
+- **Suche ohne Treffer:** Ist unter **„Vorschläge ohne Treffer (Menü)“** nichts gewählt, erscheinen die Kollektionen aus dem Hauptmenü, nicht mehr
+  die Produkttypen.
+- **„Passt zur Packung“:** Der Hinweis steht an einem Abo nur noch, wenn die Packung wirklich bis zur nächsten Lieferung reicht und nicht viel
+  länger. Das vorausgewählte Abo bleibt dasselbe.
+- **Reichweitenrechner:** Reicht eine Packung viel länger als das längste Lieferintervall, rät er zum Einmalkauf.
+- **Ersparnisrechner:** Er erscheint erst, wenn eine Variante mit Abo gewählt ist, und sagt, wenn das Abo mehr liefert, als gebraucht wird.
+- **Mengenstaffel:** Gilt der Rabatt nicht im Abo, steht das jetzt dabei.
+- **Schnellbestellliste am Handy:** Packungsgröße und Artikelnummer stehen vollständig da, die Zeilen sind dafür etwas höher.
+- **Datentafel:** Die Zeile „Portionen pro Packung“ verwendet Ihre Bezeichnung, zum Beispiel „Anwendungen pro Packung“.
+
+**Behoben**
+- **Mikrogramm:** „µg“ wurde in Großbuchstaben zu „MG“. Das betraf zum Beispiel Dosierungen in kleinen Überschriften.
+- **Videos:** Standbilder waren unscharf.
+- **Lange Wörter am Handy:** Namen in der Routine und Titel wurden mitten im Wort oder ohne Not getrennt.
+- **Standorte:** Das Beispiel im Suchfeld passt zu Ihren Standorten. Links zur Route funktionieren zuverlässig.
+- **Aussehen:** randlose Bilder ohne runde Ecken, Zitate in Spalten, abgeschnittene Unterlängen in großen Titeln.
+- **Mengen an der Kasse:** Wer im Warenkorb einen Artikel entfernte und sofort zur Kasse ging, konnte falsche Mengen der übrigen Artikel bekommen.
+- **„Zur Kasse“ auf iPhone und Mac:** Direkt nach einer Änderung im Warenkorb führte der Knopf in Safari zurück in den Warenkorb statt zur Kasse.
+- **„Im Abo X sparen“ im Warenkorb:** Mit Mengenrabatt stand dort eine zu hohe Ersparnis. Jetzt zählt der Preis, der gerade gezahlt wird.
+- **Rabatte mit Nachkommastelle:** Eine Mengenstaffel mit „12,5 %“ rechnet jetzt genau, bisher galten 12 %.
+- **Zwei Kauf-Blöcke auf einer Seite:** Jeder Knopf nimmt die Menge, die neben ihm steht.
+- **Vorschaubilder:** Steht die Maus oder der Finger darauf, lässt sich die Seite wieder scrollen.
+- **Tastatur:** Der Kaufknopf der Karten zeigt, dass er ausgewählt ist. Im Handy-Menü in der Darstellung „Regal“ öffnet und schließt die Leertaste jeden Reiter.
+- **Aktionskachel:** Der Link ändert beim Überfahren seine Farbe nicht mehr. Die Füllung im Kaufknopf der Karten sitzt genau auf dem Knopf.
+
+### 23. Dezember 2026 – Fehlersuche im ganzen Theme, weniger JavaScript
+
+**Geändert**
+- **Konto am Handy:** Neben dem Warenkorb steht jetzt auch am Handy ein Konto-Symbol. Lange Shopnamen werden dafür kleiner,
+  auf sehr schmalen Handys zeigt der Warenkorb eine Tasche statt des Wortes.
+- **„Bild mit Text“:** In schmalen Spalten und im Karussell steht das Bild über dem Text statt daneben.
+- **Preis ohne Kaufoptionen:** Fehlt auf einer Seite der Block **„Kaufoptionen“**, zeigt sie den Preis des Einmalkaufs, auch wenn
+  ein Abo vorausgewählt ist. So steht dort derselbe Betrag wie im Warenkorb.
+- **Mengenstaffel:** **„Vorausgewählte Stufe“** wirkt jetzt auch, wenn das Mengenfeld eingeschaltet ist.
+- **Anzahl im Kollektionskopf:** Sie nennt immer die Größe der Kollektion, die Anzahl nach dem Filtern steht über dem Raster.
 - **Weniger JavaScript beim Laden:** Die Produktseite lädt am Anfang rund 40 % weniger JavaScript. Vollbild,
   Schnellansicht, Auswahl auf der Produktkarte und Auswahl von Land und Sprache laden erst, wenn jemand sie ansteuert.
 - **Warenkorb-Fenster:** Es öffnet schneller. Seinen Inhalt lädt der Shop erst beim Ansteuern oder Öffnen, bis dahin stehen
@@ -27,6 +67,19 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Suchseite:** Screenreader unterscheiden das Suchfeld der Seite von dem in der Kopfzeile.
 
 **Behoben**
+- **Handy-Menü:** Es ließ sich nach dem Scrollen in Chrome nicht mehr schließen.
+- **Warenkorb:** Schnelle Klicks auf „+“ und „−“, halb getippte Zahlen und die Notiz gehen nicht mehr verloren, wenn der Shop langsam
+  antwortet. „Zur Kasse“ wartet auch auf die Geschenkverpackung.
+- **Mengenrabatt:** Mengenstaffel und Kaufknopf runden auf den Cent genau wie der Warenkorb.
+- **Produkte mit Abo-Pflicht:** Sie lassen sich auch ohne den Block „Kaufoptionen“ kaufen.
+- **Kollektionen:** Beim Filtern reagiert die Seite sofort. Sortieren behält Filter und Marke, nachgeladene Produkte bleiben stehen.
+- **Karten:** Die Schnellansicht öffnet mit der gewählten Größe. **„Produktfotos auf weißem Grund freistellen“**
+  verträgt sich mit dem zweiten Bild.
+- **Schmale Handys:** Warenkorbseite und lange Produktnamen machen die Seite nicht mehr breiter als den Bildschirm.
+- **Abschnitte mit App-Block oder „Eigenes Liquid“:** Sie verschwinden im Shop nicht mehr.
+- **Reiter:** Ein Link auf eine Frage öffnet den passenden Reiter, ein Video mit Ton hält beim Wechsel an.
+- **Termine, Standorte, Reichweitenrechner, Countdown, Etikett-Tafel:** mehrere falsche Angaben in Randfällen.
+- **Suchmaschinen:** Beschreibungen zeigen Zeichen wie den Apostroph wieder richtig.
 - **Variantenwechsel und Mengenänderungen:** Sie laden jetzt wirklich nur noch die nötigen Abschnitte und sind spürbar
   schneller. Bisher kam trotzdem die ganze Seite.
 - **Kein doppelter Kauf nach einem Verbindungsfehler:** Ein weiterer Klick auf „In den Warenkorb“ konnte denselben Artikel

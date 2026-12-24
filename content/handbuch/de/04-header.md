@@ -94,7 +94,7 @@ Block „Menü“ → **„Darstellung (Desktop)“** (direkt unter „Menü“)
 
 Auf dem Handy öffnet das Menü-Symbol eine Liste. Der **Text** eines Menüpunkts führt zu seiner Seite, der **Pfeil** daneben öffnet das Untermenü als eigene Ebene. Oben in der Ebene stehen **„Zurück“** und der Titel des Übermenüs als Link; Escape geht ebenfalls eine Ebene zurück. Die dritte Ebene funktioniert genauso. Ohne JavaScript klappen die Untermenüs in der Liste auf.
 
-Unter 990 px Breite zeigt die Kopfzeile nur Logo, Menü-Symbol und Warenkorb (mit Wort und Anzahl). **Konto** und **Suche** stehen dann als Textzeile am Ende des mobilen Menüs, über Land und Sprache; das Konto nur, wenn Kundenkonten aktiv sind. „Suche“ öffnet die Schnellsuche mit Vorschlägen (ohne JavaScript die Suchseite).
+Unter 990 px Breite zeigt die Kopfzeile Menü-Symbol, Logo, **Suche** und **Konto** als Symbole und den Warenkorb mit Wort und Anzahl (unter 360 px mit Symbol und Anzahl). Beim mobilen Menü „Regal“ steht das Suchfeld im Menü, das Symbol entfällt. Das **Konto** steht zusätzlich als Zeile im mobilen Menü; beides erscheint nur, wenn Kundenkonten aktiv sind. Ohne Logobild wird der Shopname am Handy so weit kleiner, dass er neben die Symbole passt; sehr lange Namen brechen um. „Suche“ öffnet die Schnellsuche mit Vorschlägen (ohne JavaScript die Suchseite).
 
 ### Bilder im mobilen Menü
 
@@ -115,7 +115,7 @@ Block „Suche, Konto, Warenkorb“ → **„Suche anzeigen“**, darunter unter
 | Einstellung | Wirkung |
 |---|---|
 | „Darstellung“ | „Panel unter der Kopfzeile“ (Standard): Klick auf „Suche“ öffnet Feld und Vorschläge unter der Kopfzeile. „Feld klappt in der Kopfzeile aus“: das Feld legt sich über die Kopfzeile, Vorschläge erscheinen im Panel. „Live-Suche in der Kopfzeile“: das Feld steht ab 1200 px Fensterbreite dauerhaft in der Kopfzeile; darunter und immer dann, wenn das Feld das Menü in eine zweite Zeile drängen würde, verhält es sich wie „Feld klappt in der Kopfzeile aus“. |
-| „Schnelllinks“ | Menü mit Links, die bei leerem Suchfeld erscheinen, z. B. beliebte Kategorien. |
+| „Schnelllinks“ | Menü mit Links, die bei leerem Suchfeld erscheinen, z. B. beliebte Kategorien. Standard: das Hauptmenü. Ohne Menü entfallen sie. |
 | „Produktvorschläge“ | Kollektion, aus der bei leerem Suchfeld bis zu vier Produkte erscheinen. |
 
 Beim Tippen zeigt die Suche Suchbegriffe, Kollektionen, Seiten und Produkte mit Preis und Grundpreis; „Alle Ergebnisse für …“ führt zur Suchseite. Pfeiltasten wählen einen Vorschlag, Enter öffnet ihn, Escape hebt erst die Auswahl auf und schließt dann. Die Suchseite selbst beschreibt [Kollektionen und Produktkarten](05-collections.md).

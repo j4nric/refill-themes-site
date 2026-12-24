@@ -2,7 +2,7 @@
  "slug": "product-grid",
  "kind": "block",
  "source": "blocks/product-grid.liquid",
- "source_sha1": "696867e4d231",
+ "source_sha1": "4b81d6bbe85a",
  "accepts_blocks": true,
  "en": {
   "name": "Products from collection",
@@ -189,6 +189,12 @@
       "value": "Minimal (image, title and price only)"
      }
     ]
+   },
+   {
+    "type": "text",
+    "id": "card_variant",
+    "label": "Variant shown on the card",
+    "info": "Comma-separated parts of the variant title or SKU, e.g. Refill pouch; with several store languages, in each language. The card shows and sells the first matching available variant. Empty or no match: Shopify’s preselection."
    }
   ]
  },
@@ -377,6 +383,12 @@
       "value": "Minimal (nur Bild, Titel, Preis)"
      }
     ]
+   },
+   {
+    "type": "text",
+    "id": "card_variant",
+    "label": "Gezeigte Variante auf der Karte",
+    "info": "Teile des Variantentitels oder der Artikelnummer (SKU), durch Komma getrennt, z. B. Nachfüllbeutel; bei mehreren Shop-Sprachen in jeder Sprache. Die Karte zeigt und verkauft die erste passende verfügbare Variante. Leer oder ohne Treffer: Vorauswahl von Shopify."
    }
   ]
  }

@@ -6,9 +6,49 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
-### December 23, 2026 – Less JavaScript, faster collections in Safari
+### December 24, 2026 – Cards can show the refill pouch
+
+**New**
+- **Variant shown on the card:** In “Collection: product list” and “Products from collection” you choose which variant the cards show, for example “Refill
+  pouch”. Image, price and buy button then belong to that variant. If the field is empty, nothing changes.
 
 **Changed**
+- **Card titles:** Long product names can now take three lines on the card instead of two.
+- **Search without results:** If nothing is selected under **“Suggestions without results (menu)”**, the collections from the main menu appear
+  instead of the product types.
+- **“Matches your pack”:** The hint now appears on a subscription only if the pack really lasts until the next delivery and not much longer. The
+  preselected subscription stays the same.
+- **Supply calculator:** If a pack lasts much longer than the longest delivery interval, it recommends a one-time purchase.
+- **Savings calculator:** It appears once a variant with a subscription is selected, and says so if the subscription delivers more than is used.
+- **Quantity tiers:** If the discount doesn’t apply to subscriptions, this is now stated.
+- **Quick order list on phones:** Pack size and SKU are shown in full; the rows are slightly taller.
+- **Facts table:** The line “Servings per pack” uses your own term, for example “Applications per pack”.
+
+**Fixed**
+- **Micrograms:** In capital letters, “µg” turned into “MG”. This affected, for example, dosages in small headings.
+- **Videos:** Still images were blurry.
+- **Long words on phones:** Names in the routine and titles were split in the middle of a word or without need.
+- **Store locator:** The example in the search field matches your locations. Links to directions work reliably.
+- **Look:** full-width images without rounded corners, quotes in columns, cut-off letters in large titles.
+- **Quantities at checkout:** Customers who removed an item from the cart and went straight to checkout could get wrong quantities for the remaining items.
+- **Checkout on iPhone and Mac:** Right after a change in the cart, the button led back to the cart in Safari instead of to checkout.
+- **“Subscribe and save X” in the cart:** With a quantity discount, the stated saving was too high. It now compares with the price currently paid.
+- **Discounts with decimals:** Quantity tiers with “12.5%” are now calculated exactly; before, 12% applied.
+- **Two buy blocks on one page:** Each button uses the quantity next to it.
+- **Thumbnails:** The page scrolls again while the mouse or finger is on them.
+- **Keyboard:** The buy button on cards shows when it is focused. In the phone menu with the “Shelf” layout, the space bar opens and closes each tab.
+- **Promo tile:** The link no longer changes color on hover. The fill in the buy button on cards sits exactly on the button.
+
+### December 23, 2026 – Bug hunt across the theme, less JavaScript
+
+**Changed**
+- **Account on phones:** An account icon now sits next to the cart on phones, too. Long store names get smaller to make room;
+  on very narrow phones the cart shows a bag instead of the word.
+- **“Image with text”:** In narrow columns and in the carousel, the image now sits above the text instead of next to it.
+- **Price without purchase options:** If a page has no **“Purchase options”** block, it shows the one-time price, even if a
+  subscription is preselected. The amount now matches the cart.
+- **Quantity tiers:** **“Preselected tier”** now also works when the quantity field is on.
+- **Count in the collection header:** It always shows the size of the collection. The count after filtering is above the grid.
 - **Less JavaScript on load:** The product page loads about 40% less JavaScript at the start. Fullscreen, quick view,
   options on product cards and the country and language selectors load only when someone reaches for them.
 - **Cart drawer:** It opens faster. The store loads its contents only when someone reaches for or opens the cart; until
@@ -25,6 +65,19 @@ First version for the Theme Store. From now on settings and block types are only
 - **Search page:** Screen readers can tell the search field on the page from the one in the header.
 
 **Fixed**
+- **Phone menu:** After scrolling, it could no longer be closed in Chrome.
+- **Cart:** Quick clicks on “+” and “−”, half-typed numbers and the note no longer get lost when the store responds slowly.
+  “Check out” now also waits for the gift wrap.
+- **Volume discount:** Quantity tiers and the buy button round to the cent exactly like the cart.
+- **Subscription-only products:** They can now be bought without the “Purchase options” block, too.
+- **Collections:** The page responds right away while filtering. Sorting keeps filters and brand, and loaded products stay.
+- **Cards:** Quick view opens with the selected size. **“Blend product photos on white into the
+  background”** now works with the second image.
+- **Narrow phones:** The cart page and long product names no longer make the page wider than the screen.
+- **Sections with an app block or “Custom Liquid”:** They no longer disappear in the store.
+- **Tabs:** A link to a question opens the right tab, and a video with sound stops when you switch tabs.
+- **Events, store locator, supply calculator, countdown, facts label:** several wrong values in rare cases.
+- **Search engines:** Descriptions show characters such as the apostrophe correctly again.
 - **Variant and quantity changes:** They now really load only the sections they need and are noticeably faster. Until now,
   the whole page was loaded anyway.
 - **No double purchase after a connection error:** Another click on “Add to cart” could add the same item a second time.

@@ -92,13 +92,23 @@ Wo die Optionszeilen zu viel Platz brauchen – etwa in einer schmalen Reihe auf
 - Ohne JavaScript führt der Knopf auf die Produktseite.
 - Der Knopf erscheint nur mit „Schnellkauf auf Produktkarten“.
 
+### Bestimmte Variante zeigen
+
+Karten zeigen das Hauptbild des Produkts und den Preis nach [„Preis auf der Karte“](#preis-auf-der-karte). In einer Kollektion „Nachfüllen“ stehen so lauter Flaschen mit dem Preis der Flasche. Tragen Sie in „Kollektion: Produktliste“ oder „Produkte aus Kollektion“ unter **„Gezeigte Variante auf der Karte“** ein, welche Variante die Karten zeigen: Teile des Variantentitels oder der Artikelnummer (SKU), durch Komma getrennt, z. B. `Nachfüllbeutel` oder `-NB`. Groß- und Kleinschreibung ist egal.
+
+- Die Karte zeigt die erste passende Variante, die es zu kaufen gibt, in der Reihenfolge des Produkts. Bild, Preis (ohne „ab“), Grundpreis, Reichweite, Badge „Abo −10 %“, Link, Optionszeilen und Schnellansicht gehören dann zu ihr, und „In den Warenkorb“ legt genau sie in den Warenkorb.
+- Sind alle passenden Varianten ausverkauft, zeigt die Karte die erste davon mit dem Knopf „Ausverkauft“.
+- Produkte ohne passende Variante sehen aus wie bisher. Filtert jemand die Liste, zählen nur Varianten, die zum Filter passen.
+- Variantentitel werden übersetzt: In mehrsprachigen Shops tragen Sie die Wörter aller Sprachen ein (`Nachfüllbeutel, Refill pouch`) oder einen Teil der Artikelnummer. Sie ist in allen Sprachen gleich.
+- Das Bild kommt aus dem Variantenbild in Shopify. Ohne Variantenbild bleibt das Hauptbild des Produkts.
+
 ### Badges
 
 Karten zeigen automatisch „Ausverkauft“, „Angebot“ und „Abo −10 %“, dazu bis zu zwei eigene Badges aus dem Produkt-Tag `badge:…` oder einem Metafeld (siehe [Produktdaten](09-product-data.md#badges-auf-produktkarten)). Statt „Abo −10 %“ kann die Karte einen Text aus Metafeldern zeigen, etwa die Brühangabe „90 °C · 3 min“: **Theme-Einstellungen → „Produktdaten“ → „Etikett an der Karte“** → „Metafeld“. Haben die Abo-Pläne eines Produkts verschiedene Rabatte, nennt das Etikett den Rabatt des vorausgewählten Plans – desselben, den „In den Warenkorb“ nimmt; ist kein Abo vorausgewählt, heißt es „Abo bis −15 %“.
 
 ### Preis auf der Karte
 
-**Theme-Einstellungen → „Produktdaten“ → „Preis auf der Karte“:** „Günstigste Variante“ (Standard) zeigt „ab …“ mit dem niedrigsten Preis und Reichweite und Preis pro Einheit dieser Variante. „Vorausgewählte Variante“ zeigt Preis, Reichweite und Preis pro Einheit der Variante, die auf der Karte vorausgewählt ist und die „In den Warenkorb“ hinzufügt – bei Tee etwa den 100-g-Beutel statt der 25-g-Probe; „ab“ steht dann nur, wenn diese Variante die günstigste ist. Die vorausgewählte Variante ist die erste verfügbare in der Reihenfolge des Produkts. Die Stilvarianten Refill und Mortar nutzen „Vorausgewählte Variante“, damit Karte und Regal dieselbe Packung zeigen.
+**Theme-Einstellungen → „Produktdaten“ → „Preis auf der Karte“:** „Günstigste Variante“ (Standard) zeigt „ab …“ mit dem niedrigsten Preis und Reichweite und Preis pro Einheit dieser Variante. „Vorausgewählte Variante“ zeigt Preis, Reichweite und Preis pro Einheit der Variante, die auf der Karte vorausgewählt ist und die „In den Warenkorb“ hinzufügt – bei Tee etwa den 100-g-Beutel statt der 25-g-Probe; „ab“ steht dann nur, wenn diese Variante die günstigste ist. Die vorausgewählte Variante ist die erste verfügbare in der Reihenfolge des Produkts. Die Stilvarianten Refill und Mortar nutzen „Vorausgewählte Variante“, damit Karte und Regal dieselbe Packung zeigen. In Listen mit [„Gezeigte Variante auf der Karte“](#bestimmte-variante-zeigen) gilt der Preis dieser Variante.
 
 ### Schnellkauf in schmalen Karten
 
@@ -132,7 +142,7 @@ Block **„Kollektion: Produktliste“**:
 
 | Gruppe | Einstellungen |
 |---|---|
-| „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5, Standard 4), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (20 : 21 = 1 : 1,05 als Standard, 1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), „Karten-Detail“, „Preis pro Tag bzw. Portion anzeigen“, „Variantenwahl auf der Karte“ |
+| „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5, Standard 4), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (20 : 21 = 1 : 1,05 als Standard, 1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), „Karten-Detail“, „Preis pro Tag bzw. Portion anzeigen“, „Variantenwahl auf der Karte“, „Gezeigte Variante auf der Karte“ (siehe [Bestimmte Variante zeigen](#bestimmte-variante-zeigen)) |
 | „Filter & Sortierung“ | „Filter anzeigen“, „Sortierung anzeigen“, „Standard-Sortierung“ |
 | „Seitennavigation“ | „Produkte pro Seite“, „Seitennavigation“ |
 

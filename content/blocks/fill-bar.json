@@ -2,7 +2,7 @@
  "slug": "fill-bar",
  "kind": "block",
  "source": "blocks/fill-bar.liquid",
- "source_sha1": "9a4e00f32610",
+ "source_sha1": "516271b1e9a8",
  "accepts_blocks": false,
  "en": {
   "name": "Fill bar",

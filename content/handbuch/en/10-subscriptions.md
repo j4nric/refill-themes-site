@@ -44,7 +44,7 @@ Block settings: **“Show fill bar with delivery dates”** and **“Recommend i
 
 With **“Recommend interval matching the supply”** (on by default), the block compares how long the selected pack lasts with the plans' delivery intervals:
 
-- It recommends the plan with the longest interval the pack still covers (with about 10 % leeway). That plan is marked “Matches your pack · lasts 30 days”.
+- It recommends the plan with the longest interval the pack still covers (with about 10 % leeway). If the pack lasts until the next delivery, but not much longer (at most one and a half times the interval), that plan is marked “Matches your pack · lasts 30 days”.
 - If no plan is selected yet and “Preselect subscription” is on, this plan is preselected instead of the first one.
 - If the selected interval is longer than the pack lasts, a note appears (“This pack lasts about 30 days, but deliveries come every 60 days. A shorter interval avoids running out.”).
 
@@ -119,7 +119,7 @@ Two product page blocks help customers decide on a subscription. Both only use y
 Customers enter their usage (a number and “per day” or “per week”) and immediately see:
 
 - **Lasts about:** how long one pack of the selected variant lasts (servings per pack ÷ usage).
-- **Matching delivery interval:** the subscription plan with the longest delivery interval the supply still covers (like the recommendation in the purchase options, with about 10 % leeway; calculated in whole days like the supply shown, so the calculator and the purchase options recommend the same plan). If every interval is longer than the supply, the shortest one is shown with a note.
+- **Matching delivery interval:** the subscription plan with the longest delivery interval the supply still covers (like the recommendation in the purchase options, with about 10 % leeway; calculated in whole days like the supply shown, so the calculator and the purchase options recommend the same plan). If every interval is longer than the supply, the shortest one is shown with a note. If the pack lasts more than twice as long as the longest interval, the calculator says that a one-time purchase fits better instead of recommending an interval.
 - **“Choose this interval”** selects the plan in the “Purchase options” block; price, key figures and delivery timeline update as if chosen by hand.
 
 The starting value is “servings per day” from the product data. The input label follows the theme setting **“Serving label”**, e.g. “Number of daily doses”, “Number of cups” or “Number of applications”.
@@ -156,7 +156,7 @@ Settings: **Heading** (empty: “Subscribe or buy once?”), **Text**, **Let cus
 
 | Problem | Solution |
 |---|---|
-| Supply or savings calculator missing | Fill in “servings per pack” for the product or variant. The savings calculator also needs a subscription plan with a discount or a packaging figure. |
+| Supply or savings calculator missing | Fill in “servings per pack” for the product or variant. The savings calculator also needs a subscription plan with a discount or a packaging figure; if only another variant has a plan (e.g. the refill pouch), it appears once that variant is selected. |
 | No “Matching delivery interval” | Name the interval in the plan name or first option as a number plus day/week/month (section 1). |
 | “Choose this interval” missing | The “Purchase options” block must be on the same page (or in the same “Featured product”). |
 | Purchase options do not appear | Assign the plan to the product in the subscription app; check that the product template contains the “Purchase options” block. |

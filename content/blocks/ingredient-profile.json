@@ -2,7 +2,7 @@
  "slug": "ingredient-profile",
  "kind": "block",
  "source": "blocks/ingredient-profile.liquid",
- "source_sha1": "065cd109b110",
+ "source_sha1": "df7076cc3a7a",
  "accepts_blocks": false,
  "en": {
   "name": "Ingredient: profile",

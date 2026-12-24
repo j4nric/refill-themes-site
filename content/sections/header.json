@@ -517,7 +517,7 @@
    "slug": "_header-logo",
    "kind": "block",
    "source": "blocks/_header-logo.liquid",
-   "source_sha1": "2caa75e7c692",
+   "source_sha1": "bbc29392e760",
    "accepts_blocks": false,
    "en": {
     "name": "Logo",
@@ -635,7 +635,7 @@
    "slug": "_header-menu",
    "kind": "block",
    "source": "blocks/_header-menu.liquid",
-   "source_sha1": "d9cd80bf73ad",
+   "source_sha1": "f7a3c726a027",
    "accepts_blocks": true,
    "en": {
     "name": "Menu",
@@ -1192,7 +1192,7 @@
       "type": "select",
       "id": "mobile_style",
       "label": "Mobile menu",
-      "info": "List: items open one after another. Shelf: items with subitems become tabs, subitems become tiles with image, the menu item's feature appears below the tiles.",
+      "info": "List: items open one after another. Shelf: items with subitems become tabs, subitems become tiles with image, the menu item's feature appears above the tiles.",
       "default": "list",
       "options": [
        {
@@ -1930,7 +1930,7 @@
       "type": "select",
       "id": "mobile_style",
       "label": "Mobiles Menü",
-      "info": "Liste: Punkte öffnen sich nacheinander. Regal: Punkte mit Unterpunkten werden Reiter, Unterpunkte werden Kacheln mit Bild, die Hervorhebung des Menüpunkts steht unter den Kacheln.",
+      "info": "Liste: Punkte öffnen sich nacheinander. Regal: Punkte mit Unterpunkten werden Reiter, Unterpunkte werden Kacheln mit Bild, die Hervorhebung des Menüpunkts steht über den Kacheln.",
       "default": "list",
       "options": [
        {
@@ -2441,7 +2441,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "a5cdfce6ed9f",
+   "source_sha1": "5ec04e089536",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",
@@ -2616,6 +2616,7 @@
       "id": "search_menu",
       "label": "Quick links",
       "info": "Menu shown in the panel while the search field is empty. The menu title is used as the heading.",
+      "default": "main-menu",
       "visible_if": [
        {
         "setting": "show_search",
@@ -3019,6 +3020,7 @@
       "id": "search_menu",
       "label": "Schnelllinks",
       "info": "Menü, das bei leerem Suchfeld im Panel erscheint. Der Menütitel ist die Überschrift.",
+      "default": "main-menu",
       "visible_if": [
        {
         "setting": "show_search",

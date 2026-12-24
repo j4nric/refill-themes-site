@@ -2,7 +2,7 @@
  "slug": "product-compare",
  "kind": "block",
  "source": "blocks/product-compare.liquid",
- "source_sha1": "047a2478584c",
+ "source_sha1": "5e0702033ac8",
  "accepts_blocks": true,
  "en": {
   "name": "Product comparison",

@@ -2,7 +2,7 @@
  "slug": "subscription-steps",
  "kind": "block",
  "source": "blocks/subscription-steps.liquid",
- "source_sha1": "d0252422141c",
+ "source_sha1": "4e618e60d2ba",
  "accepts_blocks": true,
  "en": {
   "name": "Subscription in steps",

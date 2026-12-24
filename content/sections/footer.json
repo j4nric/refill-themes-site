@@ -2,7 +2,7 @@
  "slug": "footer",
  "kind": "section",
  "source": "sections/footer.liquid",
- "source_sha1": "9a953d0edef9",
+ "source_sha1": "59f83c1f3253",
  "accepts_blocks": true,
  "en": {
   "name": "Footer",

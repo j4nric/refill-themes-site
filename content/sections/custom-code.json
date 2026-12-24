@@ -164,9 +164,7 @@
  "theme_blocks": false,
  "where": {
   "group": null,
-  "templates": [
-   "page"
-  ],
+  "templates": [],
   "demo_disabled": false,
   "enabled_on": null,
   "has_preset": true

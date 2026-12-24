@@ -2,7 +2,7 @@
  "slug": "frequently-bought",
  "kind": "block",
  "source": "blocks/frequently-bought.liquid",
- "source_sha1": "cd8df1a6c1c0",
+ "source_sha1": "78f2ea3b50f3",
  "accepts_blocks": false,
  "en": {
   "name": "Often bought together",

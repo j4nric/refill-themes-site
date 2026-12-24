@@ -92,13 +92,23 @@ Where the option rows take up too much room – say, in a narrow row on the home
 - Without JavaScript, the button links to the product page.
 - The button only appears with “Quick add on product cards”.
 
+### Show a specific variant
+
+Cards show the product's main image and the price set under [“Price on the card”](#price-on-the-card). A “Refills” collection then shows nothing but bottles at the bottle price. In “Collection: product list” or “Products from collection”, use **“Variant shown on the card”** to choose which variant the cards show: enter parts of the variant title or SKU, separated by commas, e.g. `Refill pouch` or `-RP`. Upper and lower case don't matter.
+
+- The card shows the first matching variant that is available, in the product's order. Image, price (without “From”), unit price, supply bar, “Subscribe −10%” badge, link, option rows and quick view then belong to it, and “Add to cart” adds exactly that variant.
+- If all matching variants are sold out, the card shows the first of them with the “Sold out” button.
+- Products without a matching variant look as before. When someone filters the list, only variants that match the filter count.
+- Variant titles are translated: in multilingual stores, enter the words in every language (`Refill pouch, Nachfüllbeutel`) or part of the SKU, which is the same in every language.
+- The image is the variant image in Shopify. Without one, the card keeps the product's main image.
+
 ### Badges
 
 Cards show “Sold out”, “Sale” and “Subscribe −10%” automatically, plus up to two custom badges from a `badge:…` product tag or a metafield (see [Product data](09-product-data.md#badges-on-product-cards)). Instead of “Subscribe −10%”, the card can show text from metafields, such as brewing details “90 °C · 3 min”: **Theme settings → “Product data” → “Card tag”** → “Metafield”. If a product's subscription plans have different discounts, the tag names the discount of the preselected plan – the one “Add to cart” uses; without a preselected subscription it reads “Subscribe up to −15%”.
 
 ### Price on the card
 
-**Theme settings → “Product data” → “Price on the card”:** “Lowest-priced variant” (default) shows “From …” with the lowest price, and the supply and price per unit of that variant. “Preselected variant” shows the price, supply and price per unit of the variant that is preselected on the card and that “Add to cart” adds – for tea, for example, the 100 g bag instead of the 25 g sample; “From” then only appears if that variant is the lowest-priced one. The preselected variant is the first available one in the product's order. The Refill and Mortar presets use “Preselected variant”, so the card and the shelf show the same pack.
+**Theme settings → “Product data” → “Price on the card”:** “Lowest-priced variant” (default) shows “From …” with the lowest price, and the supply and price per unit of that variant. “Preselected variant” shows the price, supply and price per unit of the variant that is preselected on the card and that “Add to cart” adds – for tea, for example, the 100 g bag instead of the 25 g sample; “From” then only appears if that variant is the lowest-priced one. The preselected variant is the first available one in the product's order. The Refill and Mortar presets use “Preselected variant”, so the card and the shelf show the same pack. In lists that use [“Variant shown on the card”](#show-a-specific-variant), the price is that variant's price.
 
 ### Quick add on narrow cards
 
@@ -132,7 +142,7 @@ Block **“Collection: header”** (default as before: text left, image right):
 
 | Group | Settings |
 |---|---|
-| “Appearance” | “Columns on large screens” (2–5, default 4), “Columns on small screens” (1–2), “Image aspect ratio” (20 : 21 = 1 : 1.05 by default, 1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), “Card detail”, “Show price per day or serving”, “Variant selection on the card” |
+| “Appearance” | “Columns on large screens” (2–5, default 4), “Columns on small screens” (1–2), “Image aspect ratio” (20 : 21 = 1 : 1.05 by default, 1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), “Card detail”, “Show price per day or serving”, “Variant selection on the card”, “Variant shown on the card” (see [Show a specific variant](#show-a-specific-variant)) |
 | “Filtering and sorting” | “Show filters”, “Show sorting”, “Default sorting” |
 | “Pagination” | “Products per page”, “Pagination” |
 

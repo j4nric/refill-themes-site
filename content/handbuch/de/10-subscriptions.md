@@ -44,7 +44,7 @@ Einstellungen im Block: **„Füllbalken mit Lieferterminen anzeigen“** und **
 
 Mit **„Intervall passend zur Reichweite empfehlen“** (standardmäßig an) vergleicht der Block die Reichweite der gewählten Packung mit den Lieferintervallen der Pläne:
 
-- Empfohlen wird der Plan mit dem längsten Intervall, das die Packung noch abdeckt (mit etwa 10 % Spielraum). Er trägt den Hinweis „Passt zur Packung · reicht 30 Tage“.
+- Empfohlen wird der Plan mit dem längsten Intervall, das die Packung noch abdeckt (mit etwa 10 % Spielraum). Reicht die Packung bis zur nächsten Lieferung, aber nicht viel länger (höchstens das Anderthalbfache des Intervalls), trägt er den Hinweis „Passt zur Packung · reicht 30 Tage“.
 - Ist bei „Abo vorauswählen“ noch kein Plan gewählt, wird dieser Plan vorausgewählt statt des ersten.
 - Ist das gewählte Intervall länger, als die Packung reicht, erscheint ein Hinweis („Diese Packung reicht etwa 30 Tage, geliefert wird alle 60 Tage. Ein kürzeres Intervall verhindert eine Lücke.“).
 
@@ -119,7 +119,7 @@ Zwei Blöcke für die Produktseite helfen beim Entscheiden fürs Abo. Beide rech
 Kunden tragen ihren Verbrauch ein (Zahl und „pro Tag“ oder „pro Woche“) und sehen sofort:
 
 - **Reicht etwa:** wie lange eine Packung der gewählten Variante reicht (Portionen pro Packung ÷ Verbrauch).
-- **Passendes Abo-Intervall:** der Abo-Plan mit dem längsten Lieferintervall, das der Vorrat noch abdeckt (wie die Empfehlung in den Kaufoptionen, mit etwa 10 % Spielraum; gerechnet mit ganzen Tagen wie die angezeigte Reichweite, damit Rechner und Kaufoptionen denselben Plan empfehlen). Ist jedes Intervall länger als der Vorrat, erscheint das kürzeste mit einem Hinweis.
+- **Passendes Abo-Intervall:** der Abo-Plan mit dem längsten Lieferintervall, das der Vorrat noch abdeckt (wie die Empfehlung in den Kaufoptionen, mit etwa 10 % Spielraum; gerechnet mit ganzen Tagen wie die angezeigte Reichweite, damit Rechner und Kaufoptionen denselben Plan empfehlen). Ist jedes Intervall länger als der Vorrat, erscheint das kürzeste mit einem Hinweis. Reicht die Packung mehr als doppelt so lang wie das längste Intervall, steht statt einer Empfehlung, dass ein Einmalkauf besser passt.
 - **„Dieses Intervall wählen“** wählt den Plan im Block „Kaufoptionen“; Preis, Kennzahlen und Lieferzeitleiste ändern sich wie bei einer Auswahl von Hand.
 
 Der Startwert ist „Portionen pro Tag“ aus den Produktdaten. Das Eingabefeld heißt passend zur Theme-Einstellung **„Bezeichnung der Portion“**, z. B. „Anzahl Tagesdosen“, „Anzahl Tassen“ oder „Anzahl Anwendungen“.
@@ -156,7 +156,7 @@ Einstellungen: **Überschrift** (leer: „Abo oder Einzelkauf?“), **Text**, **
 
 | Problem | Lösung |
 |---|---|
-| Reichweiten- oder Ersparnisrechner fehlt | „Portionen pro Packung“ für das Produkt bzw. die Variante befüllen. Der Ersparnisrechner braucht außerdem einen Abo-Plan mit Rabatt oder eine Verpackungsangabe. |
+| Reichweiten- oder Ersparnisrechner fehlt | „Portionen pro Packung“ für das Produkt bzw. die Variante befüllen. Der Ersparnisrechner braucht außerdem einen Abo-Plan mit Rabatt oder eine Verpackungsangabe; hat nur eine andere Variante einen Abo-Plan (z. B. der Nachfüllbeutel), erscheint er erst, wenn sie gewählt ist. |
 | Kein „Passendes Abo-Intervall“ | Intervall im Plan-Namen bzw. der ersten Option als Zahl plus Tag/Woche/Monat benennen (Abschnitt 1). |
 | „Dieses Intervall wählen“ fehlt | Der Block „Kaufoptionen“ muss auf derselben Seite (bzw. im selben „Hervorgehobenen Produkt“) stehen. |
 | Kaufoptionen erscheinen nicht | Plan in der Abo-App dem Produkt zuordnen; Block „Kaufoptionen“ in der Produktvorlage prüfen. |

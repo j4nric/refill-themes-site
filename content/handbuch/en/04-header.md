@@ -96,7 +96,7 @@ Make individual items such as “Sale” or “New” stand out. “Menu” bloc
 
 On phones, the menu icon opens a list. The **text** of a menu item goes to its page; the **arrow** next to it opens the submenu as its own level. Each level starts with **“Back”** and the parent's title as a link; Escape also goes back one level. The third level works the same way. Without JavaScript, submenus expand inside the list.
 
-Below 990 px, the header shows only the logo, the menu icon and the cart (word and count). **Account** and **Search** then appear as a text row at the end of the mobile menu, above country and language; the account only when customer accounts are on. “Search” opens the quick search with suggestions (without JavaScript, the search page).
+Below 990 px, the header shows the menu icon, the logo, **Search** and **Account** as icons and the cart with word and count (below 360 px with icon and count). With the “Shelf” mobile menu, the search field sits in the menu and the icon is dropped. The **account** also appears as a row in the mobile menu; both show only when customer accounts are on. Without a logo image, the store name shrinks on phones until it fits next to the icons; very long names wrap. “Search” opens the quick search with suggestions (without JavaScript, the search page).
 
 ### Images in the mobile menu
 
@@ -117,7 +117,7 @@ These images only appear in the mobile menu, not in the desktop mega menu. An �
 | Setting | Effect |
 |---|---|
 | “Style” | “Panel below the header” (default): clicking “Search” opens the field and suggestions below the header. “Field expands in the header”: the field slides over the header bar and suggestions open in the panel. “Live search in the header”: the field stays in the header from a window width of 1200 px; below that, and whenever the field would push the menu onto a second line, it behaves like “Field expands in the header”. |
-| “Quick links” | A menu whose links show while the search field is empty, e.g. popular categories. |
+| “Quick links” | A menu whose links show while the search field is empty, e.g. popular categories. Default: the main menu. Without a menu they are left out. |
 | “Product suggestions” | A collection; up to four of its products show while the field is empty. |
 
 As shoppers type, search suggests search terms, collections, pages and products with price and unit price; “All results for …” opens the search page. Arrow keys move through suggestions, Enter opens one, and Escape first clears the selection, then closes. The search page itself is covered in [Collections and product cards](05-collections.md).
