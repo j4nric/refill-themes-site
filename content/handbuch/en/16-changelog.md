@@ -35,8 +35,6 @@ First version for the Theme Store. From now on settings and block types are only
 - **Long words on phones:** Names in the routine and titles were split in the middle of a word or without need.
 - **Store locator:** The example in the search field matches your locations. Links to directions work reliably.
 - **Look:** full-width images without rounded corners, quotes in columns, cut-off letters in large titles.
-- **Cart count:** Customers who added something to the cart and then opened a page that Chrome or Edge had already preloaded still saw the old
-  count there.
 - **Quantities at checkout:** Customers who removed an item from the cart and went straight to checkout could get wrong quantities for the remaining items.
 - **Checkout on iPhone and Mac:** Right after a change in the cart, the button led back to the cart in Safari instead of to checkout.
 - **Links on iPhone and Mac:** Customers who changed a size, filter or quantity and tapped a link right away did not reach it in Safari.

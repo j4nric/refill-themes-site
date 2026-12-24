@@ -35,8 +35,6 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Lange Wörter am Handy:** Namen in der Routine und Titel wurden mitten im Wort oder ohne Not getrennt.
 - **Standorte:** Das Beispiel im Suchfeld passt zu Ihren Standorten. Links zur Route funktionieren zuverlässig.
 - **Aussehen:** randlose Bilder ohne runde Ecken, Zitate in Spalten, abgeschnittene Unterlängen in großen Titeln.
-- **Warenkorbzähler:** Wer etwas in den Warenkorb legte und gleich eine Seite öffnete, die Chrome oder Edge schon vorab geladen hatte, sah dort noch
-  die alte Anzahl.
 - **Mengen an der Kasse:** Wer im Warenkorb einen Artikel entfernte und sofort zur Kasse ging, konnte falsche Mengen der übrigen Artikel bekommen.
 - **„Zur Kasse“ auf iPhone und Mac:** Direkt nach einer Änderung im Warenkorb führte der Knopf in Safari zurück in den Warenkorb statt zur Kasse.
 - **Links auf iPhone und Mac:** Wer eine Größe, einen Filter oder eine Menge änderte und gleich einen Link antippte, kam in Safari nicht ans Ziel.
