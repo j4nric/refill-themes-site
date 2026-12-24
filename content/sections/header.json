@@ -2,7 +2,7 @@
  "slug": "header",
  "kind": "section",
  "source": "sections/header.liquid",
- "source_sha1": "62ddaf34be01",
+ "source_sha1": "f0e59cd65e9c",
  "accepts_blocks": true,
  "en": {
   "name": "Header",
