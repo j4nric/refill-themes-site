@@ -105,7 +105,7 @@ Without reviews (or with 0 reviews) the block stays hidden; the editor shows a h
 
 Pack sizes appear as fields of equal width (two per row on phones), the selected one in ink; swatches are 36 px and square. Purchase options (one-time or subscription, with fill bar) are covered in [Subscriptions](10-subscriptions.md).
 
-**Buy button:** quantity on the left, button on the right with the price of the selected purchase option (“Add to cart · €17.91”, unit price); in narrow columns the price is below the text. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
+**Buy button:** quantity on the left, button on the right with the price of the selected purchase option (“Add to cart · €17.91”); from two items on it shows the total, including volume prices from your B2B catalog; in narrow columns the price is below the text. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
 
 ## Delivery date
 
@@ -130,7 +130,7 @@ The **“Sticky buy bar”** block appears on phones from the first scroll and s
 
 ## Often bought together
 
-The **“Often bought together”** block (category “Product: buying”) shows the product on the page with up to three add-ons. Each row has a square checkbox (filled when selected), image and title (both linked), below it the variants as buttons in one row (a dropdown from three options, the variant name when there is no choice) and below that price and unit price – all rows the same height as in [Build a set](07-cart-and-checkout.md#build-a-set). The total stands large in a cell in the lead color (on a product page with purchase options on card stock, see below) – next to the list when there is room, otherwise below it – together with **“Add all”** or **“Add selected”**. On the “Label” color scheme (scheme 5) the cell is white. One click adds everything in a single step and opens the cart.
+The **“Often bought together”** block (category “Product: buying”) shows the product on the page with up to three add-ons. Each row has a square checkbox (filled when selected), image and title (both linked), below it the variants as buttons in one row (a dropdown from three options, the variant name when there is no choice) and below that price and unit price – all rows the same height as in [Build a set](07-cart-and-checkout.md#build-a-set). The total stands large in a cell in the lead color (on a product page with purchase options on card stock, see below) – next to the list when there is room, otherwise below it – together with **“Add all”** or **“Add selected”**. On the “Label” color scheme (scheme 5) the cell is white. One click adds everything in a single step and opens the cart. Products sold only as a subscription state below the price which subscription goes into the cart.
 
 | Setting | Effect |
 |---|---|
@@ -161,7 +161,7 @@ Each **“Step”** has **“Time”** (a short label like “Morning” or “S
 |---|---|
 | “Heading”, “Introduction” | Top of the block; both optional. |
 | “Layout” | “Stacked” (default, numbered list with the card on the right from 600 px width) or “Side by side” (columns from 600 px, stacked when narrower). |
-| “Layout”: “Tiles with large image” | From 600 px width, one tile per step with a large image, name, variant, uses per pack, price, price per use and unit price; narrower, a list of rows (image left, price right). Uses and price per use only appear when [servings per pack](09-product-data.md) are maintained. “Tile background” gives the tiles a surface. |
+| “Layout”: “Tiles with large image” | From 600 px width, one tile per step with a large image, name, variant, uses per pack, price, price per use and unit price; narrower, a list of rows (image left, price right), with the variant when it can’t be chosen. Uses and price per use only appear when [servings per pack](09-product-data.md) are maintained. “Tile background” gives the tiles a surface. |
 | “Variants selectable” | Off: each step shows its first available variant as text; that variant goes into the cart. |
 | “Button label”, “Show total in the button” | Your own text instead of “Add all to cart”; the total sits in the button (“… · €32.80”) instead of on its own line. |
 | “Show cheapest pack per use” | One line under the button when another variant of a step costs less per use, e.g. the refill pouch. The theme calculates it from price and uses per pack; without a cheaper variant nothing appears. |
@@ -174,8 +174,8 @@ Each **“Step”** has **“Time”** (a short label like “Morning” or “S
 
 - Adds all **available** products of the steps to the cart in one go (selected variant, quantity 1); the cart then opens like any other add to cart.
 - **Sold-out** products show “Sold out” in their step and are skipped; below the button it says “One sold-out product is skipped.”
-- If Shopify rejects adding them together (e.g. because stock has run out in the meantime), the theme adds the products one by one and names what failed (“Not added: …”).
-- Products with a subscription option are added as a one-time purchase, subscription-only products with their first plan.
+- If one product can’t be added (e.g. because its stock has run out in the meantime), the others still go in and the message names what is missing (“Not added: …”).
+- Products with a subscription option are added as a one-time purchase, subscription-only products with their first plan; its name is shown below the price.
 - Without JavaScript the steps keep their links to the products; total price and button are hidden.
 
 The theme does not grant a routine discount. To offer one, create an automatic discount under **Discounts** (e.g. from three products of a collection) and mention it in the introduction. Write steps factually (amount, order, timing), without efficacy claims.

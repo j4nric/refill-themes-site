@@ -108,7 +108,7 @@ Karten zeigen automatisch „Ausverkauft“, „Angebot“ und „Abo −10 %“
 
 ### Preis auf der Karte
 
-**Theme-Einstellungen → „Produktdaten“ → „Preis auf der Karte“:** „Günstigste Variante“ (Standard) zeigt „ab …“ mit dem niedrigsten Preis und Reichweite und Preis pro Einheit dieser Variante. „Vorausgewählte Variante“ zeigt Preis, Reichweite und Preis pro Einheit der Variante, die auf der Karte vorausgewählt ist und die „In den Warenkorb“ hinzufügt – bei Tee etwa den 100-g-Beutel statt der 25-g-Probe; „ab“ steht dann nur, wenn diese Variante die günstigste ist. Die vorausgewählte Variante ist die erste verfügbare in der Reihenfolge des Produkts. Die Stilvarianten Refill und Mortar nutzen „Vorausgewählte Variante“, damit Karte und Regal dieselbe Packung zeigen. In Listen mit [„Gezeigte Variante auf der Karte“](#bestimmte-variante-zeigen) gilt der Preis dieser Variante.
+**Theme-Einstellungen → „Produktdaten“ → „Preis auf der Karte“:** „Günstigste Variante“ (Standard) zeigt „ab …“ mit dem niedrigsten Preis unter den lieferbaren Varianten und Reichweite und Preis pro Einheit dieser Variante. „Vorausgewählte Variante“ zeigt Preis, Reichweite und Preis pro Einheit der Variante, die auf der Karte vorausgewählt ist und die „In den Warenkorb“ hinzufügt – bei Tee etwa den 100-g-Beutel statt der 25-g-Probe; „ab“ steht dann nur, wenn diese Variante die günstigste ist. Die vorausgewählte Variante ist die erste verfügbare in der Reihenfolge des Produkts. Die Stilvarianten Refill und Mortar nutzen „Vorausgewählte Variante“, damit Karte und Regal dieselbe Packung zeigen. In Listen mit [„Gezeigte Variante auf der Karte“](#bestimmte-variante-zeigen) gilt der Preis dieser Variante.
 
 ### Schnellkauf in schmalen Karten
 

@@ -105,7 +105,7 @@ Block **„Variantenauswahl“**:
 
 Die Packungsgröße steht als gleich breite Felder (zwei je Zeile am Handy), die gewählte in Tinte; Farbfelder sind 36 px groß und eckig. Kaufoptionen (Einmalkauf oder Abo, mit Füllbalken) beschreibt [Abo](10-subscriptions.md).
 
-**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 17,91 €“, Stückpreis); in schmalen Spalten steht der Preis unter dem Text. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
+**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 17,91 €“); ab zwei Stück steht dort die Summe, auch mit Mengenpreisen aus Ihrem B2B-Katalog; in schmalen Spalten steht der Preis unter dem Text. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
 
 ## Lieferdatum
 
@@ -130,7 +130,7 @@ Der Block **„Fixierte Kaufleiste“** erscheint am Handy ab dem ersten Scrolle
 
 ## Häufig zusammen gekauft
 
-Der Block **„Häufig zusammen gekauft“** (Kategorie „Produkt: Kauf“) zeigt das Produkt der Seite mit bis zu drei Ergänzungen. Jede Zeile hat ein quadratisches Kästchen (gewählt: gefüllt), Bild und Titel (beide verlinkt), darunter die Varianten als Schalter in einer Zeile (ab drei Optionen eine Auswahlliste, ohne Wahl der Variantenname) und darunter Preis und Grundpreis – alle Zeilen gleich hoch wie im [Set](07-cart-and-checkout.md#set-zusammenstellen). Der Gesamtpreis steht groß in einer Zelle in der Leitfarbe (auf einer Produktseite mit Kaufoptionen auf Karton, siehe unten) – neben der Liste, wenn der Platz reicht, sonst darunter – zusammen mit **„Alle hinzufügen“** bzw. **„Auswahl hinzufügen“**. Auf dem Farbschema „Etikett“ (Schema 5) ist die Zelle weiß. Ein Klick legt alles mit einem Schritt in den Warenkorb, der sich danach öffnet.
+Der Block **„Häufig zusammen gekauft“** (Kategorie „Produkt: Kauf“) zeigt das Produkt der Seite mit bis zu drei Ergänzungen. Jede Zeile hat ein quadratisches Kästchen (gewählt: gefüllt), Bild und Titel (beide verlinkt), darunter die Varianten als Schalter in einer Zeile (ab drei Optionen eine Auswahlliste, ohne Wahl der Variantenname) und darunter Preis und Grundpreis – alle Zeilen gleich hoch wie im [Set](07-cart-and-checkout.md#set-zusammenstellen). Der Gesamtpreis steht groß in einer Zelle in der Leitfarbe (auf einer Produktseite mit Kaufoptionen auf Karton, siehe unten) – neben der Liste, wenn der Platz reicht, sonst darunter – zusammen mit **„Alle hinzufügen“** bzw. **„Auswahl hinzufügen“**. Auf dem Farbschema „Etikett“ (Schema 5) ist die Zelle weiß. Ein Klick legt alles mit einem Schritt in den Warenkorb, der sich danach öffnet. Produkte, die es nur im Abo gibt, nennen unter dem Preis das Abo, das mit hineingeht.
 
 | Einstellung | Wirkung |
 |---|---|
@@ -161,7 +161,7 @@ Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ 
 |---|---|
 | „Überschrift“, „Einleitung“ | Kopf des Blocks; beides optional. |
 | „Anordnung“ | „Untereinander“ (Standard, nummerierte Liste mit Karte rechts ab 600 px Breite) oder „Nebeneinander“ (Spalten ab 600 px, schmaler untereinander). |
-| „Anordnung“: „Kacheln mit großem Bild“ | Ab 600 px Breite je Schritt eine Kachel mit großem Bild, Name, Variante, Anwendungen je Packung, Preis, Preis je Anwendung und Grundpreis; schmaler eine Liste aus Zeilen (Bild links, Preis rechts). Anwendungen und Preis je Anwendung erscheinen nur, wenn die [Portionen je Packung](09-product-data.md) gepflegt sind. Mit „Kachel-Hintergrund“ bekommen die Kacheln eine Fläche. |
+| „Anordnung“: „Kacheln mit großem Bild“ | Ab 600 px Breite je Schritt eine Kachel mit großem Bild, Name, Variante, Anwendungen je Packung, Preis, Preis je Anwendung und Grundpreis; schmaler eine Liste aus Zeilen (Bild links, Preis rechts), mit der Variante, wenn sie nicht wählbar ist. Anwendungen und Preis je Anwendung erscheinen nur, wenn die [Portionen je Packung](09-product-data.md) gepflegt sind. Mit „Kachel-Hintergrund“ bekommen die Kacheln eine Fläche. |
 | „Varianten wählbar“ | Aus: Jeder Schritt zeigt seine erste verfügbare Variante als Text; in den Warenkorb kommt diese Variante. |
 | „Beschriftung des Buttons“, „Summe im Button zeigen“ | Eigener Text statt „Alle in den Warenkorb“; die Summe steht im Knopf („… · 32,80 €“) statt in einer eigenen Zeile. |
 | „Günstigste Packung je Anwendung zeigen“ | Eine Zeile unter dem Knopf, wenn eine andere Variante eines Schritts je Anwendung weniger kostet, z. B. der Nachfüllbeutel. Das Theme rechnet sie aus Preis und Anwendungen je Packung; ohne günstigere Variante erscheint nichts. |
@@ -174,8 +174,8 @@ Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ 
 
 - Legt alle **verfügbaren** Produkte der Schritte in einem Schritt in den Warenkorb (gewählte Variante, Menge 1); danach öffnet sich der Warenkorb wie bei jedem Hinzufügen.
 - **Ausverkaufte** Produkte stehen mit „Ausverkauft“ im Schritt und werden übersprungen; unter dem Button steht „1 ausverkauftes Produkt wird übersprungen.“
-- Lehnt Shopify das gemeinsame Hinzufügen ab (z. B. weil ein Bestand inzwischen fehlt), legt das Theme die Produkte einzeln hinein und nennt, was nicht ging („Nicht hinzugefügt: …“).
-- Produkte mit Abo-Option kommen als Einmalkauf in den Warenkorb, Produkte nur im Abo mit ihrem ersten Plan.
+- Geht ein Produkt nicht (z. B. weil sein Bestand inzwischen fehlt), kommen die übrigen trotzdem hinein, und die Meldung nennt, was fehlt („Nicht hinzugefügt: …“).
+- Produkte mit Abo-Option kommen als Einmalkauf in den Warenkorb, Produkte nur im Abo mit ihrem ersten Plan; sein Name steht unter dem Preis.
 - Ohne JavaScript bleiben die Schritte mit Links zu den Produkten; Gesamtpreis und Button entfallen.
 
 Das Theme gewährt keinen Routine-Rabatt. Möchten Sie einen anbieten, legen Sie unter **Rabatte** einen automatischen Rabatt an (z. B. ab drei Produkten aus einer Kollektion) und erwähnen ihn in der Einleitung. Schreiben Sie Schritte sachlich (Menge, Reihenfolge, Zeitpunkt), ohne Wirkversprechen.

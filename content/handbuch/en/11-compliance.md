@@ -79,7 +79,7 @@ For goods sold by weight or volume, a unit price is generally required in the EU
 1. Open the product → select a variant → turn on **Show unit price**.
 2. Enter the **total measurement** (e.g. 120 g) and the **base unit** (e.g. 100 g or 1 kg).
 
-Refill shows the unit price on product cards, on the product page, in quantity tiers and in structured data.
+Refill shows the unit price below the price: on product cards and the product page, in quantity tiers, product comparison and cart, on image markers and video reels, in the submenu feature, on the shelf and in structured data. Three places go without it: the “Button” block with a price after its label, and quick search and shelf when they show the price per day or serving instead of the pack price.
 
 ## 4. Policies
 

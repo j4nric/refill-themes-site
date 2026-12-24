@@ -108,7 +108,7 @@ Cards show “Sold out”, “Sale” and “Subscribe −10%” automatically, 
 
 ### Price on the card
 
-**Theme settings → “Product data” → “Price on the card”:** “Lowest-priced variant” (default) shows “From …” with the lowest price, and the supply and price per unit of that variant. “Preselected variant” shows the price, supply and price per unit of the variant that is preselected on the card and that “Add to cart” adds – for tea, for example, the 100 g bag instead of the 25 g sample; “From” then only appears if that variant is the lowest-priced one. The preselected variant is the first available one in the product's order. The Refill and Mortar presets use “Preselected variant”, so the card and the shelf show the same pack. In lists that use [“Variant shown on the card”](#show-a-specific-variant), the price is that variant's price.
+**Theme settings → “Product data” → “Price on the card”:** “Lowest-priced variant” (default) shows “From …” with the lowest price among the variants in stock, and the supply and price per unit of that variant. “Preselected variant” shows the price, supply and price per unit of the variant that is preselected on the card and that “Add to cart” adds – for tea, for example, the 100 g bag instead of the 25 g sample; “From” then only appears if that variant is the lowest-priced one. The preselected variant is the first available one in the product's order. The Refill and Mortar presets use “Preselected variant”, so the card and the shelf show the same pack. In lists that use [“Variant shown on the card”](#show-a-specific-variant), the price is that variant's price.
 
 ### Quick add on narrow cards
 

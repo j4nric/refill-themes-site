@@ -9,6 +9,8 @@ Refill hat einen Warenkorb als seitliches Fenster (Drawer) und eine Warenkorbsei
 - Unter „Zur Kasse“ steht eine Zeile in der Daten-Schrift: **„Liefertermin +“** und **„Geschenkoptionen +“** (wenn eingeschaltet, siehe [Wunschliefertermin](#wunschliefertermin) und [Geschenkoptionen](#geschenkoptionen)) und **„Zum Warenkorb“**. Ein Klick öffnet das Feld oben im Fuß, über der Zwischensumme; es ist immer nur eines offen. So bleibt „Zur Kasse“ am Handy bei einer Position ohne Scrollen sichtbar.
 - Bei vielen Positionen scrollt nur die Liste; Zwischensumme und „Zur Kasse“ bleiben unten stehen. Lange Produkttitel stehen in höchstens drei Zeilen.
 - Am Handy füllt der Drawer den Bildschirm, am Computer ist er 480 px breit.
+- Entfernt jemand einen Artikel, steht acht Sekunden lang **„Rückgängig“** da. Mit Maus oder Tastatur darauf bleibt es stehen.
+- Gehören Positionen aus einer App zusammen (Garantie, Gravur, Bundle), nennen sie ihr Produkt bzw. ihre Bestandteile. Sperrt die App Menge oder Entfernen, fehlen die Knöpfe dafür.
 - Schließt mit Escape, Klick daneben oder dem Schließen-Button; der Fokus kehrt zum Auslöser zurück.
 - Ohne JavaScript führt das Warenkorb-Symbol auf die Warenkorbseite.
 
@@ -193,7 +195,7 @@ Proben in keine andere Kollektion legen. Bequem: eine **automatische Kollektion*
 
 **So sieht es aus:**
 
-- **Unter der Schwelle** zeigt der [Fortschrittsbalken](#fortschrittsbalken-mit-stufen) die Stufe „Gratisprobe“ und „Noch 12,10 € bis zur Gratisprobe“ – ein eigener Hinweis entfällt, damit nichts doppelt steht.
+- **Unter der Schwelle** zeigt der [Fortschrittsbalken](#fortschrittsbalken-mit-stufen) die Stufe „Gratisprobe“ und „Noch 12,10 € bis zur Gratisprobe“ – ein eigener Hinweis entfällt, damit nichts doppelt steht. Stufe und Auswahl gibt es nur, solange mindestens eine Probe lieferbar ist.
 - **Ab der Schwelle** erscheint auf Karton das Etikett „GRATISPROBE“ mit „Wähle deine Gratisprobe.“ und den Proben als kleine Kacheln (Bild, Titel, „Gratis“, Button „Wählen“). Eine gewählte Probe ist mit „✓ Gewählt“ und „Entfernen“ markiert. Bei einer erlaubten Probe lässt sie sich mit „Tauschen“ gegen eine andere wechseln.
 - **Fällt der Warenkorb unter die Schwelle** (Menge verringert, Artikel entfernt), entfernt das Theme die Probe und zeigt „Gratisprobe entfernt: Der Bestellwert ohne Proben liegt unter 40,00 €.“ Liegen mehr Proben im Warenkorb als erlaubt oder eine Probe mehrfach, korrigiert es das ohne Hinweis.
 - **Andere Währungen (Märkte):** Die Schwelle wird wie beim Fortschrittsbalken umgerechnet; ohne Kurs bleibt die Auswahl verborgen.
@@ -245,7 +247,7 @@ Block **„Mengenstaffel“** auf der Produktseite, **„Art der Staffel“**:
 1. Legen Sie Packungsgrößen als Varianten an, z. B. Option „Packungsgröße“ mit „1 Dose“, „3 Dosen“, „6 Dosen“.
 2. Im Block **„Variantenoption“** den Optionsnamen eintragen (leer: die letzte Option).
 
-Der Block zeigt je Größe Preis, Grundpreis und die Ersparnis gegenüber der kleinsten Packung. Ein Klick wechselt die Variante.
+Der Block zeigt je Größe Preis, Grundpreis und die Ersparnis gegenüber der kleinsten Packung (nur, wenn beide Grundpreise dieselbe Einheit haben, z. B. je 100 g). Ein Klick wechselt die Variante.
 
 ### Mengenrabatt
 
@@ -280,7 +282,7 @@ Der Block liest die Varianten-Metafelder **„Metafeld: Produkte im Bundle“** 
 
 ## Erneut bestellen
 
-Der Block **„Erneut bestellen“** zeigt angemeldeten Kunden ihre letzte Bestellung (**„Anzahl Positionen“**) und legt alle verfügbaren Positionen mit einem Klick erneut in den Warenkorb. Für Gäste und Kunden ohne Bestellung blendet er sich aus. Voraussetzung: Kundenkonten sind aktiviert. Die Positionen stehen im selben Zeilenformat wie im Set: Bild, Name, darunter die Variante, darunter Menge und Hinweise wie „Ausverkauft“.
+Der Block **„Erneut bestellen“** zeigt angemeldeten Kunden ihre letzte Bestellung (**„Anzahl Positionen“**) und legt alle verfügbaren Positionen mit einem Klick erneut in den Warenkorb. Ist weniger da als damals bestellt oder gilt inzwischen eine Mindestmenge, steht die Menge, die heute geht, mit Grund in der Zeile. Für Gäste und Kunden ohne Bestellung blendet er sich aus. Voraussetzung: Kundenkonten sind aktiviert. Die Positionen stehen im selben Zeilenformat wie im Set: Bild, Name, darunter die Variante, darunter Menge und Hinweise wie „Ausverkauft“.
 
 ## Dynamische Checkout-Buttons
 

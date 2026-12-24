@@ -11,6 +11,8 @@ Refill works with any subscription app that uses Shopify **selling plans**, for 
 
 **Naming delivery intervals:** the delivery timeline reads the interval from the plan's first option or its name. It recognizes a number plus day, week or month, e.g. “30 days”, “Every 2 weeks”, “1 month”, “Alle 2 Wochen”. A month counts as 30 days. Without a recognizable interval, the timeline is hidden; the subscription still works.
 
+**Pre-order and try before you buy:** plans without recurring deliveries (“Pre-order”, “Try now, pay later”) are not treated as subscriptions: they aren’t preselected and are never called a subscription. If less than the price is due at checkout, “Due today” with the amount appears next to the purchase options and in the cart.
+
 ### Plan names in your store's language
 
 Plan names come from the subscription app. “Shopify Subscriptions” creates them in your admin language, e.g. “Deliver every 3 weeks, 15% off”, and translates them into your store's languages itself – but only if the language was already active when the plan was saved. If your German pages show English plan names, there are two ways:

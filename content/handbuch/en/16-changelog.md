@@ -6,6 +6,35 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 24, 2026 – Buying and prices
+
+**Changed**
+- **“From” prices:** Cards, search, menu, comparison and shelf show the lowest price among the variants in stock. Shelf, empty cart and events
+  add “From” when the sizes have different prices.
+- **Unit price:** It now also appears on image markers, video reels, in the submenu feature, on the shelf and in the empty cart.
+- **Reorder:** If less of an item is in stock than was ordered then, the list shows today’s quantity and the reason. Before, the click only led to an
+  error message.
+- **Subscriptions by name:** Routine and “Often bought together” name the subscription when a product is only sold as one.
+- **Pre-order and try before you buy from apps:** The theme no longer treats them as subscriptions. If less than the price is due at checkout, “Due
+  today” is shown.
+- **“Undo” in the cart:** It stays as long as the mouse or keyboard is on it.
+- **Gift card for a recipient:** A wrong email address is reported at the field right away, not only by the cart.
+- **Free sample and “Build a set”:** Both only appear when something is in stock. **“Number of products”** counts only products that can be ordered.
+- **Quick view:** now with the note on taxes and shipping. “plus shipping” only appears on products that are shipped.
+- **Routine as tiles:** The narrow row layout names the variant that goes into the cart when **“Variants selectable”** is off.
+- **Items from apps:** In the cart, warranties and engravings name their product, bundles their components. What the app locks no longer has buttons.
+
+**Fixed**
+- **Items in the cart twice:** This happened with “Add all to cart” and in the quick order list when there was too little of one item, and after a lost
+  connection during a purchase.
+- **Volume discount:** Changing two items in the cart in quick succession lost the second change.
+- **Buy button:** The total is right with volume prices from your B2B catalog, and right after switching between one-time purchase and subscription.
+- **Delivery date:** It is also right when someone returns to an open tab hours or days later.
+- **Messages:** If “Undo”, gift wrap, order note or swapping a sample fails, the cart now says so.
+- **Discounts with decimals:** “12.5%” now follows the notation of each language everywhere.
+- **Quantity tiers:** The saving per pack only compares unit prices with the same unit.
+- **After the order:** “Back” no longer shows the old cart.
+
 ### December 24, 2026 – Cards can show the refill pouch
 
 **New**

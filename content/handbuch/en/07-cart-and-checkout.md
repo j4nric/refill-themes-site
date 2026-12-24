@@ -9,6 +9,8 @@ Refill has a slide-out cart (drawer) and a cart page. Both show the same content
 - Below “Checkout” there is one line in the data font: **“Delivery date +”** and **“Gift options +”** (when turned on, see [Preferred delivery date](#preferred-delivery-date) and [Gift options](#gift-options)) and **“View cart”**. A click opens the field at the top of the footer, above the subtotal; only one is open at a time. This keeps “Checkout” visible on phones without scrolling with one item.
 - With many items only the list scrolls; subtotal and “Checkout” stay at the bottom. Long product titles take up at most three lines.
 - On phones the drawer fills the screen; on computers it is 480 px wide.
+- When someone removes an item, **“Undo”** stays there for eight seconds. With the mouse or keyboard on it, it stays.
+- Items from an app that belong together (warranty, engraving, bundle) name their product or their components. If the app locks quantity or removal, the buttons for it are left out.
 - Closes with Escape, a click outside or the close button; focus returns to where it came from.
 - Without JavaScript, the cart icon leads to the cart page.
 
@@ -194,7 +196,7 @@ Don’t add samples to other collections. Convenient: an **automated collection*
 
 **What customers see:**
 
-- **Below the threshold** the [progress bar](#progress-bar-with-tiers) shows the tier “Free sample” and “€12.10 away from a free sample” – there is no separate notice, so nothing appears twice.
+- **Below the threshold** the [progress bar](#progress-bar-with-tiers) shows the tier “Free sample” and “€12.10 away from a free sample” – there is no separate notice, so nothing appears twice. Tier and selection only appear while at least one sample is in stock.
 - **From the threshold** the label “FREE SAMPLE” appears on card with “Choose your free sample.” and the samples as small tiles (image, title, “Free”, button “Choose”). A chosen sample is marked “✓ Selected” with “Remove”. With one sample allowed, “Swap” exchanges it for another.
 - **If the cart drops below the threshold** (quantity reduced, item removed), the theme removes the sample and shows “Free sample removed: the order value without samples is below €40.00.” If there are more samples than allowed or a sample twice, it corrects this without a notice.
 - **Other currencies (markets):** the threshold is converted like the progress bar; without an exchange rate the selection stays hidden.
@@ -246,7 +248,7 @@ Below the list is a cell in the lead color: at the top “2 / 3 selected” with
 1. Create pack sizes as variants, e.g. an option “Pack size” with “1 tin”, “3 tins”, “6 tins”.
 2. In the block, enter the option name under **“Variant option”** (empty: the last option).
 
-The block shows price, unit price and the saving compared to the smallest pack for each size. A click switches the variant.
+The block shows price, unit price and the saving compared to the smallest pack for each size (only if both unit prices use the same unit, e.g. per 100 g). A click switches the variant.
 
 ### Quantity discount
 
@@ -281,7 +283,7 @@ The block reads the variant metafields **“Metafield: products in the bundle”
 
 ## Reorder
 
-The **“Reorder”** block shows signed-in customers their last order (**“Number of items”**) and adds all available items back to the cart with one click. It is hidden for guests and customers without orders. Requirement: customer accounts are turned on. Items use the same row format as in a set: image, name, below it the variant, below that quantity and notes such as “Sold out”.
+The **“Reorder”** block shows signed-in customers their last order (**“Number of items”**) and adds all available items back to the cart with one click. If less is in stock than was ordered then, or a minimum quantity applies by now, the row shows the quantity available today and the reason. It is hidden for guests and customers without orders. Requirement: customer accounts are turned on. Items use the same row format as in a set: image, name, below it the variant, below that quantity and notes such as “Sold out”.
 
 ## Dynamic checkout buttons
 

@@ -6,6 +6,35 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 24. Dezember 2026 – Kaufweg und Preise
+
+**Geändert**
+- **Preis „ab“:** Karten, Suche, Menü, Vergleich und Regal nennen den niedrigsten Preis unter den lieferbaren Varianten. Regal, leerer Warenkorb
+  und Termine schreiben „ab“ dazu, wenn die Größen verschieden viel kosten.
+- **Grundpreis:** Er steht jetzt auch an Bildmarkierungen, Video-Reels, in der Hervorhebung im Untermenü, im Regal und im leeren Warenkorb.
+- **Erneut bestellen:** Ist von einem Artikel weniger da als damals, steht die heutige Menge mit Grund in der Liste. Vorher kam nach dem Klick nur
+  eine Fehlermeldung.
+- **Abo beim Namen:** Routine und „Häufig zusammen gekauft“ nennen das Abo, wenn es ein Produkt nur im Abo gibt.
+- **Vorbestellung und Testkauf aus Apps:** Das Theme behandelt sie nicht mehr als Abo. Ist an der Kasse weniger fällig als der Preis, steht
+  „Heute fällig“ dabei.
+- **„Rückgängig“ im Warenkorb:** Es bleibt stehen, solange Maus oder Tastatur darauf sind.
+- **Gutschein an Empfänger:** Eine falsche E-Mail-Adresse meldet das Feld sofort, nicht erst der Warenkorb.
+- **Gratisprobe und „Set zusammenstellen“:** Beides erscheint nur, wenn etwas lieferbar ist. **„Anzahl Produkte“** zählt nur bestellbare.
+- **Schnellansicht:** mit Hinweis zu Steuer und Versand. „zzgl. Versand“ steht nur an Produkten, die verschickt werden.
+- **Routine als Kacheln:** Die schmale Zeilenform nennt die Variante, die in den Warenkorb kommt, wenn **„Varianten wählbar“** aus ist.
+- **Positionen aus Apps:** Garantien und Gravuren nennen im Warenkorb ihr Produkt, Bundles ihre Bestandteile. Was die App sperrt, hat keine Knöpfe mehr.
+
+**Behoben**
+- **Artikel doppelt im Warenkorb:** Das passierte bei „Alle in den Warenkorb“ und in der Schnellbestellung, wenn von einem Artikel zu wenig da war,
+  und nach einem Verbindungsabbruch beim Kauf.
+- **Mengenrabatt:** Wer im Warenkorb schnell zwei Artikel änderte, verlor die zweite Änderung.
+- **Kaufknopf:** Die Summe stimmt mit Mengenpreisen aus Ihrem B2B-Katalog und sofort nach dem Wechsel zwischen Einmalkauf und Abo.
+- **Lieferdatum:** Es stimmt auch, wenn jemand Stunden oder Tage später in den offenen Tab zurückkommt.
+- **Meldungen:** Klappt es mit „Rückgängig“, Geschenkverpackung, Bestellnotiz oder Probentausch nicht, steht das jetzt da.
+- **Rabatte mit Nachkommastelle:** „12,5 %“ steht überall in der Schreibweise der Sprache.
+- **Mengenstaffel:** Die Ersparnis je Packung vergleicht nur noch Grundpreise mit derselben Einheit.
+- **Nach der Bestellung:** „Zurück“ zeigt nicht mehr den alten Warenkorb.
+
 ### 24. Dezember 2026 – Karten zeigen auf Wunsch den Nachfüllbeutel
 
 **Neu**

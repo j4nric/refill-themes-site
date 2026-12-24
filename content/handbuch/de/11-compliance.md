@@ -79,7 +79,7 @@ Für Ware nach Gewicht oder Volumen ist in der EU in der Regel ein Grundpreis an
 1. Produkt öffnen → Variante wählen → **Grundpreis anzeigen** aktivieren.
 2. **Gesamtmenge** (z. B. 120 g) und **Grundeinheit** (z. B. 100 g bzw. 1 kg) eintragen.
 
-Refill zeigt den Grundpreis auf Produktkarten, auf der Produktseite, in der Mengenstaffel und in den strukturierten Daten.
+Refill zeigt den Grundpreis unter dem Preis: auf Produktkarten und Produktseite, in Mengenstaffel, Produktvergleich und Warenkorb, an Markierungen und Video-Reels, in der Hervorhebung im Untermenü, im Regal und in den strukturierten Daten. Ohne Grundpreis bleiben drei Stellen: der Block „Button“ mit „Preis hinter der Beschriftung“ sowie Schnellsuche und Regal, wenn sie statt des Packungspreises den Preis pro Tag oder Portion nennen.
 
 ## 4. Rechtstexte
 
