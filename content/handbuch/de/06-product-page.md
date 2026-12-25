@@ -105,7 +105,7 @@ Block **„Variantenauswahl“**:
 
 Die Packungsgröße steht als gleich breite Felder (zwei je Zeile am Handy), die gewählte in Tinte; Farbfelder sind 36 px groß und eckig. Kaufoptionen (Einmalkauf oder Abo, mit Füllbalken) beschreibt [Abo](10-subscriptions.md).
 
-**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 17,91 €“); ab zwei Stück steht dort die Summe, auch mit Mengenpreisen aus Ihrem B2B-Katalog; in schmalen Spalten steht der Preis unter dem Text. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
+**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 17,91 €“); ab zwei Stück steht dort die Summe, auch mit Mengenpreisen aus Ihrem B2B-Katalog; in schmalen Spalten steht der Preis unter dem Text. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Liegt der Bestand unter der Mindestmenge (B2B), heißt der gesperrte Knopf „Nicht verfügbar“, darunter steht der Grund. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
 
 ## Lieferdatum
 
@@ -130,7 +130,7 @@ Der Block **„Fixierte Kaufleiste“** erscheint am Handy ab dem ersten Scrolle
 
 ## Häufig zusammen gekauft
 
-Der Block **„Häufig zusammen gekauft“** (Kategorie „Produkt: Kauf“) zeigt das Produkt der Seite mit bis zu drei Ergänzungen. Jede Zeile hat ein quadratisches Kästchen (gewählt: gefüllt), Bild und Titel (beide verlinkt), darunter die Varianten als Schalter in einer Zeile (ab drei Optionen eine Auswahlliste, ohne Wahl der Variantenname) und darunter Preis und Grundpreis – alle Zeilen gleich hoch wie im [Set](07-cart-and-checkout.md#set-zusammenstellen). Der Gesamtpreis steht groß in einer Zelle in der Leitfarbe (auf einer Produktseite mit Kaufoptionen auf Karton, siehe unten) – neben der Liste, wenn der Platz reicht, sonst darunter – zusammen mit **„Alle hinzufügen“** bzw. **„Auswahl hinzufügen“**. Auf dem Farbschema „Etikett“ (Schema 5) ist die Zelle weiß. Ein Klick legt alles mit einem Schritt in den Warenkorb, der sich danach öffnet. Produkte, die es nur im Abo gibt, nennen unter dem Preis das Abo, das mit hineingeht.
+Der Block **„Häufig zusammen gekauft“** (Kategorie „Produkt: Kauf“) zeigt das Produkt der Seite mit bis zu drei Ergänzungen. Jede Zeile hat ein quadratisches Kästchen (gewählt: gefüllt), Bild und Titel (beide verlinkt), darunter die Varianten als Schalter in einer Zeile (ab drei Optionen eine Auswahlliste, ohne Wahl der Variantenname) und darunter Preis und Grundpreis – alle Zeilen gleich hoch wie im [Set](07-cart-and-checkout.md#set-zusammenstellen). Der Gesamtpreis steht groß in einer Zelle in der Leitfarbe (auf einer Produktseite mit Kaufoptionen auf Karton, siehe unten) – neben der Liste, wenn der Platz reicht, sonst darunter – zusammen mit **„Alle hinzufügen“** bzw. **„Auswahl hinzufügen“**. Auf dem Farbschema „Etikett“ (Schema 5) ist die Zelle weiß. Ein Klick legt alles mit einem Schritt in den Warenkorb, der sich danach öffnet. Produkte, die es nur im Abo gibt, nennen unter dem Preis das Abo, das mit hineingeht. Dort stehen auch Mindestmenge (B2B) und Vorbestellung; mit einer Mindestmenge legt der Knopf sie hinein, und der Gesamtpreis rechnet mit ihr.
 
 | Einstellung | Wirkung |
 |---|---|
@@ -172,7 +172,7 @@ Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ 
 
 **So verhält sich „Alle in den Warenkorb“:**
 
-- Legt alle **verfügbaren** Produkte der Schritte in einem Schritt in den Warenkorb (gewählte Variante, Menge 1); danach öffnet sich der Warenkorb wie bei jedem Hinzufügen.
+- Legt alle **verfügbaren** Produkte der Schritte in einem Schritt in den Warenkorb (gewählte Variante, ein Stück bzw. die Mindestmenge aus dem B2B-Katalog); danach öffnet sich der Warenkorb wie bei jedem Hinzufügen.
 - **Ausverkaufte** Produkte stehen mit „Ausverkauft“ im Schritt und werden übersprungen; unter dem Button steht „1 ausverkauftes Produkt wird übersprungen.“
 - Geht ein Produkt nicht (z. B. weil sein Bestand inzwischen fehlt), kommen die übrigen trotzdem hinein, und die Meldung nennt, was fehlt („Nicht hinzugefügt: …“).
 - Produkte mit Abo-Option kommen als Einmalkauf in den Warenkorb, Produkte nur im Abo mit ihrem ersten Plan; sein Name steht unter dem Preis.

@@ -23,7 +23,7 @@ The card shows the price per day for products with several pack sizes too: it ap
 | “Title color on hover” | “Accent”, “Text” (no color change) or “Secondary text” from the card's color scheme, or a brand color. | Accent |
 | **Buying from product cards** | | |
 | “Choose variants on the card” | Pick flavor, color or pack size right on the card. Off: compact cards, “Add to cart” opens a selection dialog (see [Compact cards](#compact-cards-without-variant-selection)). | on |
-| “Quick add on product cards” | “Add to cart” or “Choose options” button on the card; sold-out products show a grey, disabled “Sold out” button in the same place. | on |
+| “Quick add on product cards” | “Add to cart” or “Choose options” button on the card; sold-out products show a grey, disabled “Sold out” button in the same place. If the variant can only be pre-ordered, it says “Pre-order”. | on |
 | “Preferred option for cards”, “Pack size options” | Order and display of the option rows, see below. | – |
 
 Custom badges and badge colors (see [Badges](#badges)) follow below.

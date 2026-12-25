@@ -105,7 +105,7 @@ Without reviews (or with 0 reviews) the block stays hidden; the editor shows a h
 
 Pack sizes appear as fields of equal width (two per row on phones), the selected one in ink; swatches are 36 px and square. Purchase options (one-time or subscription, with fill bar) are covered in [Subscriptions](10-subscriptions.md).
 
-**Buy button:** quantity on the left, button on the right with the price of the selected purchase option (“Add to cart · €17.91”); from two items on it shows the total, including volume prices from your B2B catalog; in narrow columns the price is below the text. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
+**Buy button:** quantity on the left, button on the right with the price of the selected purchase option (“Add to cart · €17.91”); from two items on it shows the total, including volume prices from your B2B catalog; in narrow columns the price is below the text. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. If stock is below the minimum quantity (B2B), the disabled button says “Unavailable” and the reason is shown below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
 
 ## Delivery date
 
@@ -130,7 +130,7 @@ The **“Sticky buy bar”** block appears on phones from the first scroll and s
 
 ## Often bought together
 
-The **“Often bought together”** block (category “Product: buying”) shows the product on the page with up to three add-ons. Each row has a square checkbox (filled when selected), image and title (both linked), below it the variants as buttons in one row (a dropdown from three options, the variant name when there is no choice) and below that price and unit price – all rows the same height as in [Build a set](07-cart-and-checkout.md#build-a-set). The total stands large in a cell in the lead color (on a product page with purchase options on card stock, see below) – next to the list when there is room, otherwise below it – together with **“Add all”** or **“Add selected”**. On the “Label” color scheme (scheme 5) the cell is white. One click adds everything in a single step and opens the cart. Products sold only as a subscription state below the price which subscription goes into the cart.
+The **“Often bought together”** block (category “Product: buying”) shows the product on the page with up to three add-ons. Each row has a square checkbox (filled when selected), image and title (both linked), below it the variants as buttons in one row (a dropdown from three options, the variant name when there is no choice) and below that price and unit price – all rows the same height as in [Build a set](07-cart-and-checkout.md#build-a-set). The total stands large in a cell in the lead color (on a product page with purchase options on card stock, see below) – next to the list when there is room, otherwise below it – together with **“Add all”** or **“Add selected”**. On the “Label” color scheme (scheme 5) the cell is white. One click adds everything in a single step and opens the cart. Products sold only as a subscription state below the price which subscription goes into the cart. A minimum quantity (B2B) and a pre-order are shown there too; with a minimum, the button adds that quantity and the total includes it.
 
 | Setting | Effect |
 |---|---|
@@ -172,7 +172,7 @@ Each **“Step”** has **“Time”** (a short label like “Morning” or “S
 
 **How “Add all to cart” behaves:**
 
-- Adds all **available** products of the steps to the cart in one go (selected variant, quantity 1); the cart then opens like any other add to cart.
+- Adds all **available** products of the steps to the cart in one go (selected variant, one item or the minimum from the B2B catalog); the cart then opens like any other add to cart.
 - **Sold-out** products show “Sold out” in their step and are skipped; below the button it says “One sold-out product is skipped.”
 - If one product can’t be added (e.g. because its stock has run out in the meantime), the others still go in and the message names what is missing (“Not added: …”).
 - Products with a subscription option are added as a one-time purchase, subscription-only products with their first plan; its name is shown below the price.

@@ -6,6 +6,22 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 25. Dezember 2026 – Vorbestellung, Mindestmengen, Set
+
+**Geändert**
+- **Vorbestellung:** Auch Karten, Bildmarkierungen, Video-Reels und Produktvergleich sagen jetzt „Vorbestellen“. Routine, „Häufig zusammen gekauft“, Set
+  und „Erneut bestellen“ nennen sie mit Termin in der Zeile. Jede dieser Bestellungen trägt die Eigenschaft „Vorbestellung“, vorher nur Käufe von der
+  Produktseite und aus der Schnellansicht. Ohne Termin steht dort „Versand, sobald auf Lager“.
+- **Set zusammenstellen:** Es erscheint nur, wenn genug Produkte für die Mindestmenge bestellbar sind. Mehr als der Bestand lässt sich nicht wählen.
+- **Abo bei reduzierten Produkten:** Neben dem Abo-Preis ist überall der Preis des Einmalkaufs durchgestrichen. Karten, Bildmarkierungen, Video-Reels
+  und Produktvergleich zeigten dort den alten, höheren Preis.
+- **Seiten vorab laden:** Die Voreinstellung „Refill“ steht wie „Mortar“ und „Pumice“ auf „Vollständig vorbereiten“. Bestehende Shops behalten ihre Einstellung.
+
+**Behoben**
+- **Mindestmengen (B2B):** Set, Routine, „Häufig zusammen gekauft“ und Geschenkverpackung legen die Mindestmenge hinein, und die Summe rechnet damit.
+  Vorher lehnte Shopify den Kauf ab.
+- **Bestand unter der Mindestmenge:** Der Kaufknopf der Produktseite heißt „Nicht verfügbar“ und nennt darunter den Grund.
+
 ### 24. Dezember 2026 – Kaufweg und Preise
 
 **Geändert**

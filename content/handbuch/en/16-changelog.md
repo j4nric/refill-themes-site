@@ -6,6 +6,22 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 25, 2026 – Pre-order, minimum quantities, set
+
+**Changed**
+- **Pre-order:** Cards, image markers, video reels and the product comparison now say “Pre-order” too. Routine, “Often bought together”, set and
+  “Reorder” name it with its date in the row. Each of these orders carries the “Pre-order” property; before, only purchases from the product page
+  and the quick view did. Without a date it says “Ships when available”.
+- **Build a set:** It only appears when enough products can be ordered to reach the minimum. Customers cannot choose more than is in stock.
+- **Subscriptions on reduced products:** The one-time price is struck through next to the subscription price everywhere. Cards, image markers, video
+  reels and the product comparison showed the old, higher price there.
+- **Load pages ahead:** The “Refill” preset is set to “Fully prepare”, like “Mortar” and “Pumice”. Existing stores keep their setting.
+
+**Fixed**
+- **Minimum quantities (B2B):** Set, routine, “Often bought together” and gift wrap add the minimum quantity, and the total includes it. Before,
+  Shopify rejected the purchase.
+- **Stock below the minimum:** The buy button on the product page says “Unavailable” and gives the reason below.
+
 ### December 24, 2026 – Buying and prices
 
 **Changed**

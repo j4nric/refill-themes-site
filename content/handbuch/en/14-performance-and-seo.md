@@ -9,10 +9,10 @@ Refill is built for fast loading: little CSS and JavaScript, images in suitable 
 | Option | Effect |
 |---|---|
 | “Off” | Pages load only on click. |
-| “Fetch on hover (recommended)” | When someone points at a link (or taps it), the browser loads the page in advance. The click feels instant. |
+| “Fetch on hover” | When someone points at a link (or taps it), the browser loads the page in advance. The click feels instant. |
 | “Fully prepare (fastest)” | Product and collection pages are rendered completely in the background. In rare cases third-party analytics may count such pages as a visit. |
 
-Cart, checkout and account pages are never loaded ahead. The feature is off in the theme editor.
+All three presets are set to “Fully prepare”. Cart, checkout and account pages are never loaded ahead. The feature is off in the theme editor.
 
 **Page transitions:** In browsers that support it, the image of a clicked product card moves smoothly into the gallery while the header stays in place. This is off with reduced motion and in the editor. To change or turn it off: Theme settings → “Animation” → “Page transition”, see [Animation](08-animation.md).
 

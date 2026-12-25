@@ -14,7 +14,7 @@ Go through these points in order:
 | “Purchase options” | the product has subscription plans |
 | “Pickup availability” | local pickup is turned on under Settings → Shipping and delivery |
 | “Reorder” | a customer is signed in and has at least one order |
-| “Build a set” | at least one product in the collection can be ordered (in stock and available without a subscription) |
+| “Build a set” | enough products in the collection can be ordered to reach the minimum (in stock and available without a subscription) |
 | “Recently viewed” | the visitor has already viewed products |
 | “Countdown” | the end is in the future, or a “Text after the end” is set |
 | “Sticky buy bar” | the “Buy buttons” block is on the page and scrolls out of view; on large screens only with “Also on large screens” |

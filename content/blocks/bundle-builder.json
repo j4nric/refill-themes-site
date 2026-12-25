@@ -2,7 +2,7 @@
  "slug": "bundle-builder",
  "kind": "block",
  "source": "blocks/bundle-builder.liquid",
- "source_sha1": "f44aa0e9e4dc",
+ "source_sha1": "34b5f6d56578",
  "accepts_blocks": false,
  "en": {
   "name": "Build a set",

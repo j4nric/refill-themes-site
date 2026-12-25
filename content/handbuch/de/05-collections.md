@@ -23,7 +23,7 @@ Den Preis pro Tag zeigt die Karte auch bei mehreren Packungsgrößen: Er gilt f�
 | „Titelfarbe beim Überfahren“ | „Akzent“, „Text“ (keine Farbänderung) oder „Sekundärtext“ aus dem Farbschema der Karte, oder eine Markenfarbe. | Akzent |
 | **Kaufen auf Produktkarten** | | |
 | „Varianten auf der Karte wählen“ | Geschmack, Farbe oder Packungsgröße direkt auf der Karte wählen. Aus: kompakte Karten, „In den Warenkorb“ öffnet eine Auswahl im Dialog (siehe [Kompakte Karten](#kompakte-karten-ohne-variantenwahl)). | an |
-| „Schnellkauf auf Produktkarten“ | Knopf „In den Warenkorb“ bzw. „Optionen wählen“ auf der Karte; ausverkaufte Produkte zeigen an derselben Stelle einen grauen, gesperrten Knopf „Ausverkauft“. | an |
+| „Schnellkauf auf Produktkarten“ | Knopf „In den Warenkorb“ bzw. „Optionen wählen“ auf der Karte; ausverkaufte Produkte zeigen an derselben Stelle einen grauen, gesperrten Knopf „Ausverkauft“. Ist die Variante nur noch vorbestellbar, heißt er „Vorbestellen“. | an |
 | „Bevorzugte Option für Karten“, „Optionen für Packungsgrößen“ | Reihenfolge und Darstellung der Optionszeilen, siehe unten. | – |
 
 Darunter folgen eigene Badges und Badge-Farben (siehe [Badges](#badges)).

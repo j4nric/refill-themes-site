@@ -9,10 +9,10 @@ Refill ist auf kurze Ladezeiten gebaut: wenig CSS und JavaScript, Bilder in pass
 | Option | Wirkung |
 |---|---|
 | „Aus“ | Seiten laden erst beim Klick. |
-| „Laden beim Zeigen (empfohlen)“ | Zeigt jemand auf einen Link (oder tippt ihn an), lädt der Browser die Seite schon vorher. Der Klick fühlt sich sofort an. |
+| „Laden beim Zeigen“ | Zeigt jemand auf einen Link (oder tippt ihn an), lädt der Browser die Seite schon vorher. Der Klick fühlt sich sofort an. |
 | „Vollständig vorbereiten (am schnellsten)“ | Produkt- und Kollektionsseiten werden komplett im Hintergrund aufgebaut. Analyse-Tools von Drittanbietern können solche Seiten in seltenen Fällen als Aufruf zählen. |
 
-Warenkorb, Kasse und Konto werden nie vorab geladen. Im Theme-Editor ist die Funktion aus.
+Alle drei Voreinstellungen stehen auf „Vollständig vorbereiten“. Warenkorb, Kasse und Konto werden nie vorab geladen. Im Theme-Editor ist die Funktion aus.
 
 **Seitenübergänge:** In Browsern, die es unterstützen, wandert beim Klick auf eine Produktkarte das Bild sanft in die Galerie, die Kopfzeile bleibt stehen. Bei „Bewegung reduzieren“ und im Editor ist das aus. Art und Abschalten: Theme-Einstellungen → „Animation“ → „Seitenübergang“, siehe [Animation](08-animation.md).
 
