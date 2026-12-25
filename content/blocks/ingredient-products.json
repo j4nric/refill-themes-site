@@ -2,7 +2,7 @@
  "slug": "ingredient-products",
  "kind": "block",
  "source": "blocks/ingredient-products.liquid",
- "source_sha1": "2de82fe37ff0",
+ "source_sha1": "076303f11e83",
  "accepts_blocks": false,
  "en": {
   "name": "Ingredient: products",

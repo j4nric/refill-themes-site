@@ -126,3 +126,24 @@ Die Abfrage öffnet beim ersten Besuch und lässt sich nicht mit Escape schließ
 ## 7. Texte ohne Wirkversprechen
 
 Formulieren Sie Produkttexte sachlich: Mengen, Inhaltsstoffe, Herkunft, Prüfungen. Gesundheitsbezogene Angaben bei Lebensmitteln und Nahrungsergänzung sind in der EU nur eingeschränkt zulässig (Health-Claims-Verordnung). Die Beispieltexte des Themes enthalten bewusst keine Wirkversprechen. Blöcke wie „Zeitleiste“, „Produktfinder“ und „Vergleichstabelle“ enthalten nur Platzhalter – ihr Inhalt liegt in Ihrer Verantwortung.
+
+## 8. Was das Theme im Browser speichert
+
+Das Theme setzt selbst keine Cookies; die Cookies Ihres Shops stammen von Shopify und Ihren Apps. Einige Funktionen legen aber einen Eintrag im Speicher des Browsers ab. Diese Einträge gehen nicht an Dritte. Die Liste hilft Ihnen bei der Datenschutzerklärung:
+
+| Funktion | Eintrag | Inhalt | Dauer |
+|---|---|---|---|
+| „Zuletzt angesehen“ (Block und Quelle im Warenkorb) | `refill:recently-viewed` | bis zu 12 zuletzt angesehene Produkte mit Zeitpunkt | höchstens 30 Tage, nur mit Einwilligung |
+| Popup | `refill-popup-…` | wann es geschlossen wurde bzw. dass eine Newsletter-Anmeldung erfolgt ist | bis der Browserspeicher geleert wird |
+| Altersabfrage | `refill-age-…` | Zeitpunkt der Bestätigung | gilt so lange, wie unter „Antwort merken (Tage)“ eingestellt |
+| Bedienhilfen-Panel | `refill-a11y` | die gewählten Anpassungen der Darstellung | bis zum Zurücksetzen im Panel |
+| Brotkrumen | `refill:last-collection` | die zuletzt besuchte Kollektion | bis der Tab geschlossen wird |
+| Produktvergleich | `refill:compare` | bis zu vier Produkte | bis der Tab geschlossen wird |
+| „In meiner Nähe“ | `refill:geo-origin` | die freigegebene Position, auf rund 100 Meter gerundet | bis der Tab geschlossen wird |
+| Schnellbestellliste | `refill:quick-order:…` | die eingetragenen Mengen | bis der Tab geschlossen wird |
+| Warenkorb | `refill:cart-last-added`, `refill:cart-drawer` | das zuletzt hinzugefügte Produkt, der letzte Stand des Warenkorb-Fensters | bis der Tab geschlossen wird |
+| Animation | `refill:hero-greeted` | dass die Begrüßung im Aufmacher schon lief | bis der Tab geschlossen wird |
+
+**Einwilligung für „Zuletzt angesehen“:** Das Theme fragt vorher Shopify, ob sich der Shop Vorlieben merken darf. Verlangt Ihr Shop in einem Land eine Einwilligung (Shopify-Admin → **Einstellungen → Kundendatenschutz**), beginnt der Verlauf dort erst nach der Zustimmung im Cookie-Banner. Lehnt jemand ab, löscht das Theme einen vorhandenen Verlauf. Nutzen Sie statt des Banners von Shopify eine App, muss sie die Antwort an Shopify weitergeben (Customer Privacy API); sonst bleibt „Zuletzt angesehen“ in diesen Ländern leer.
+
+Welche Einträge ohne Einwilligung zulässig sind, klären Sie mit Ihrer Rechtsberatung.

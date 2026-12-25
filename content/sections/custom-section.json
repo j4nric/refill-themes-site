@@ -2,7 +2,7 @@
  "slug": "custom-section",
  "kind": "section",
  "source": "sections/custom-section.liquid",
- "source_sha1": "9698957a942f",
+ "source_sha1": "b71842119350",
  "accepts_blocks": true,
  "en": {
   "name": "Section",

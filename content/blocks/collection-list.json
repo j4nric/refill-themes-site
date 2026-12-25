@@ -2,7 +2,7 @@
  "slug": "collection-list",
  "kind": "block",
  "source": "blocks/collection-list.liquid",
- "source_sha1": "140aa1ac6577",
+ "source_sha1": "cf630ad26af3",
  "accepts_blocks": false,
  "en": {
   "name": "Collection list",
@@ -93,6 +93,10 @@
      {
       "value": "3 / 2",
       "label": "3 : 2"
+     },
+     {
+      "value": "16 / 9",
+      "label": "16 : 9"
      }
     ]
    },
@@ -221,6 +225,10 @@
      {
       "value": "3 / 2",
       "label": "3 : 2"
+     },
+     {
+      "value": "16 / 9",
+      "label": "16 : 9"
      }
     ]
    },

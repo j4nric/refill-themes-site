@@ -2,7 +2,7 @@
  "slug": "announcement-bar",
  "kind": "section",
  "source": "sections/announcement-bar.liquid",
- "source_sha1": "6d5c42628374",
+ "source_sha1": "034c2d5c9a27",
  "accepts_blocks": true,
  "en": {
   "name": "Announcement bar",
@@ -181,7 +181,7 @@
    "slug": "_announcement",
    "kind": "block",
    "source": "blocks/_announcement.liquid",
-   "source_sha1": "4572030f8bc9",
+   "source_sha1": "15cf79399806",
    "accepts_blocks": false,
    "en": {
     "name": "Announcement",

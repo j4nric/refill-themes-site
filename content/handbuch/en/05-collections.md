@@ -6,7 +6,7 @@ Product cards appear wherever products sit in a grid: collections, search, “Pr
 
 **Theme settings → “Product data” → “Product cards”** – applies to every grid in your store:
 
-**Card layout (“Etikett” style):** The card has a 1 px ink border. At the top the image sits on the media surface of the color scheme (aspect ratio 20 : 21, i.e. 1 : 1.05; cut-out packs stand at the bottom), with at most one badge in the lead color in the top-left corner. Below come the name (always two lines tall, so every card in a row is built the same way), the “Compare” checkbox, the supply bar and a line with the rating stars on the left and the price per day on the right. At the very bottom is the **foot**: the price large in the heading font (a compare-at price small above it, the unit price below) and “Add to cart +” on the right. The whole foot is the button – clicking the price also adds to the cart or opens the selection; on hover it fills with the lead color. With the keyboard it is a single tab stop. If price and label don't fit side by side (two columns on a phone, long labels), the label moves below, aligned right. The style switch **“Cards” → “Tile”** (Theme settings → “Style”) removes the border and rounds only the image.
+**Card layout (“Etikett” style):** The card has a 1 px ink border. At the top the image sits on the media surface of the color scheme (aspect ratio 20 : 21, i.e. 1 : 1.05; cut-out packs stand at the bottom), with at most one badge in the lead color in the top-left corner. Below come the name (always in full; the cards in a row stay aligned even if one name is longer), the “Compare” checkbox, the supply bar and a line with the rating stars on the left and the price per day on the right. At the very bottom is the **foot**: the price large in the heading font (a compare-at price small above it, the unit price below) and “Add to cart +” on the right. The whole foot is the button – clicking the price also adds to the cart or opens the selection; on hover it fills with the lead color. With the keyboard it is a single tab stop. If price and label don't fit side by side (two columns on a phone, long labels), the label moves below, aligned right. The style switch **“Cards” → “Tile”** (Theme settings → “Style”) removes the border and rounds only the image.
 
 The card shows the price per day for products with several pack sizes too: it applies to the cheapest variant (its price shows as “From …” in the foot), using that variant's servings; if the servings are only stored on the product, only when the cheapest variant is the first one (that's how the import stores product-level servings).
 
@@ -44,7 +44,7 @@ The unit price (e.g. “€16.86/100 g”) stays visible at every level: in the 
 
 **Swipe row on phones:** “Products from collection”, “Recently viewed” and “Product recommendations” have **“Layout on phones”**: “Grid” (default) or “Swipe row”. Below a window width of 750 px the cards then sit in one row you swipe sideways, with the next card peeking in; from 750 px up the grid stays. This saves height on home pages with several product rows. Cards in the swipe row are wider than in the two-column grid; “Columns on small screens” is hidden with “Swipe row”.
 
-Long product titles take up at most two lines on cards. Headings and titles only hyphenate a word when it doesn't fit on a line by itself.
+Product titles always show in full on cards, even long ones. Prices and buttons in a row stay aligned. In the cart drawer and in cart recommendations, very long titles end in “…”. Headings and titles only hyphenate a word when it doesn't fit on a line by itself.
 
 ### Image motion on hover
 
@@ -120,7 +120,7 @@ To give specific badges their own colors: **Theme settings → “Product data�
 
 The `collection` template contains breadcrumbs, **“Collection: header”** (title, description and collection image – **“Image”** is set to “No image” in the included template; the block default is “Collection image (otherwise custom image)”), **“Subcollections”** and **“Collection: product list”**. On the “Collection” section itself, **“Width”** switches the grid from “Page width” (default) to “Full width”: on large screens it then uses the whole window width, and the page margin stays.
 
-In the “Etikett” style the title is large in the heading font (at most two lines on desktop; longer names end in “…”, screen readers read the full name), the count (“58 products”) sits next to it as a small label in the lead color, and the description is a little larger below. The included template shows the count and no image; with an image, it sits to the right of the text. Without an image in the header, the first row of cards loads immediately (**“First row images”** → “Immediately” in the product list).
+In the “Etikett” style the title is large in the heading font (on desktop, long names get smaller so they fit on about two lines; nothing is cut off), the count (“58 products”) sits next to it as a small label in the lead color, and the description is a little larger below. The included template shows the count and no image; with an image, it sits to the right of the text. Without an image in the header, the first row of cards loads immediately (**“First row images”** → “Immediately” in the product list).
 
 ### Designing the header
 

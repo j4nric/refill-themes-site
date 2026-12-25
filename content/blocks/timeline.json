@@ -2,7 +2,7 @@
  "slug": "timeline",
  "kind": "block",
  "source": "blocks/timeline.liquid",
- "source_sha1": "22a96f65e894",
+ "source_sha1": "6875e9629835",
  "accepts_blocks": true,
  "en": {
   "name": "Timeline",

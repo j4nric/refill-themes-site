@@ -2,7 +2,7 @@
  "slug": "store-locator",
  "kind": "block",
  "source": "blocks/store-locator.liquid",
- "source_sha1": "d2dfb9e25094",
+ "source_sha1": "e0f1623af2b8",
  "accepts_blocks": true,
  "en": {
   "name": "Store locator",

@@ -36,6 +36,18 @@ Arbeiten Sie zuerst in der unveröffentlichten Kopie. Veröffentlichen Sie das T
 
 > Der Stil legt Farben, Schriften, Startseite, Produktvorlage, Kopf- und Fußzeile fest. Möchten Sie später einen anderen Stil, fügen Sie das Theme mit diesem Stil erneut aus dem Theme Store hinzu und übertragen Ihre Inhalte.
 
+**Vorsicht beim Stilwechsel im Theme-Editor:** In den Theme-Einstellungen lässt sich auch ein anderer Theme-Stil auswählen. Shopify ersetzt dann alle Schalter, Zahlen, Regler, Auswahlfelder, Farben und Schriften der Theme-Einstellungen durch die Werte des Stils – auch Regeln Ihres Shops. Texte, Links, Bilder und ausgewählte Produkte, Kollektionen und Seiten bleiben. Duplizieren Sie das Theme vorher und prüfen Sie danach diese Felder:
+
+| Theme-Einstellungen | Nach einem Stilwechsel prüfen |
+|---|---|
+| „Warenkorb“ | „Schwelle für kostenlosen Versand“ und die Schwellen der höheren Stufen (danach 0 = aus), bei der Gratisprobe „Ab Bestellwert“ und „Proben pro Bestellung“, „Wunschliefertermin anzeigen“ und „Geschenkoptionen anzeigen“ (danach aus), „Quelle“ der empfohlenen Produkte |
+| „Produktdaten“ | „Bezeichnung der Portion“, „Preis pro“, „Reichweite zählen in“, „Abo vorauswählen“, „Preis auf der Karte“ |
+| „Suche“ | Felder, in denen die Schnellsuche auch sucht |
+| „Strukturierte Daten“ | „Rückgabefrist (Tage)“ (danach 0), „Rücksendekosten“, Bearbeitungs- und Laufzeiten, „Geschäftsadresse übermitteln“ (danach aus) |
+| „Bedienhilfen“ | „Bedienhilfen-Panel anzeigen“ (danach aus) |
+| „Sprache und Texte“ | „Anrede der Kundschaft“ (danach „Persönlich (du)“) |
+| „Farben“, „Markenfarben“, „Typografie“ | eigene Farben und Schriften |
+
 **Beispieltexte:** Überschriften, Texte und Buttons in den Vorlagen sind englische Beispieltexte. Ersetzen Sie sie durch eigene Texte in der Sprache Ihres Shops.
 
 ## 2. Die ersten 10 Minuten

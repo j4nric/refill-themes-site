@@ -2,7 +2,7 @@
  "slug": "text",
  "kind": "block",
  "source": "blocks/text.liquid",
- "source_sha1": "f519cf7ca8e4",
+ "source_sha1": "e3869d2950f1",
  "accepts_blocks": false,
  "en": {
   "name": "Text",

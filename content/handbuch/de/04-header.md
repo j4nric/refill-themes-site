@@ -72,7 +72,7 @@ Die Auswahlfelder für Produkt und Kollektion bleiben immer sichtbar (Shopify ka
 
 **Eigene Hervorhebung je Menüpunkt:** Legen Sie je Menüpunkt einen Block an; bis zu acht Menüpunkte können eine Hervorhebung haben. Je Menüpunkt gilt der erste passende Block. Ein Block ohne „Menüpunkt“ füllt alle übrigen Untermenüs; gibt es mehrere solche Blöcke, gilt der erste, und der Editor zeigt einen Hinweis.
 
-**Position:** Im Block „Menü“ steht unter **„Hervorhebung im Untermenü“** nur noch **„Position“**: „Rechts (am Ende)“ oder „Links (am Anfang)“. Sie gilt für alle Hervorhebungen und erscheint nur, wenn „Darstellung der Untermenüs“ nicht auf „Liste wie Auswahlfelder“ steht – die Liste zeigt keine Hervorhebung.
+**Position:** Im Block „Menü“ steht unter **„Hervorhebung im Untermenü“** nur noch **„Position“**: „Rechts (am Ende)“ oder „Links (am Anfang)“. Sie gilt für alle Hervorhebungen und erscheint nur, wenn „Darstellung der Untermenüs“ nicht auf „Liste wie Auswahlfelder“ steht – die Liste zeigt keine Hervorhebung. Am Handy erscheint die Hervorhebung nur im mobilen Menü „Regal“, dort über den Kacheln des Menüpunkts.
 
 ### Hervorgehobene Menüpunkte
 
@@ -102,7 +102,7 @@ Bildkacheln mit Titel, Text und Link, z. B. für Kategorien oder eine Aktion:
 
 1. Block „Menü“ aufklappen → **„Block hinzufügen“** → **„Bild“**.
 2. **„Bild“**, **„Überschrift“**, **„Text“** und **„Link“** eintragen. Mehrere Bilder sind möglich.
-3. Im Block „Menü“ unter **„Mobiles Menü“**: **„Position der Bilder“** („Vor dem Menü“, „Zwischen den Menüpunkten“, „Nach dem Menü“), bei „Zwischen“ zusätzlich **„Nach Menüpunkt“**, dazu **„Spalten der Bilder“** (1–3) und **„Bildformat“**.
+3. Im Block „Menü“ unter **„Mobiles Menü“**: **„Position der Bilder“** („Vor dem Menü“, „Zwischen den Menüpunkten“, „Nach dem Menü“), bei „Zwischen“ zusätzlich **„Nach Menüpunkt“**, dazu **„Spalten der Bilder“** (1–3) und **„Bildformat“**. Im mobilen Menü „Regal“ stehen die Bilder bei „Zwischen den Menüpunkten“ nach dem Menü.
 
 Die Bilder erscheinen nur im mobilen Menü, nicht im Mega-Menü am Desktop. Ein „Bild“ ohne Bilddatei erscheint als Textkachel mit Titel und Text.
 
@@ -115,10 +115,10 @@ Block „Suche, Konto, Warenkorb“ → **„Suche anzeigen“**, darunter unter
 | Einstellung | Wirkung |
 |---|---|
 | „Darstellung“ | „Panel unter der Kopfzeile“ (Standard): Klick auf „Suche“ öffnet Feld und Vorschläge unter der Kopfzeile. „Feld klappt in der Kopfzeile aus“: das Feld legt sich über die Kopfzeile, Vorschläge erscheinen im Panel. „Live-Suche in der Kopfzeile“: das Feld steht ab 1200 px Fensterbreite dauerhaft in der Kopfzeile; darunter und immer dann, wenn das Feld das Menü in eine zweite Zeile drängen würde, verhält es sich wie „Feld klappt in der Kopfzeile aus“. |
-| „Schnelllinks“ | Menü mit Links, die bei leerem Suchfeld erscheinen, z. B. beliebte Kategorien. Standard: das Hauptmenü. Ohne Menü entfallen sie. |
+| „Schnelllinks“ | Menü mit Links, die bei leerem Suchfeld erscheinen, z. B. beliebte Kategorien. Standard: Ihr Hauptmenü. Leer: keine Links. |
 | „Produktvorschläge“ | Kollektion, aus der bei leerem Suchfeld bis zu vier Produkte erscheinen. |
 
-Beim Tippen zeigt die Suche Suchbegriffe, Kollektionen, Seiten und Produkte mit Preis und Grundpreis; „Alle Ergebnisse für …“ führt zur Suchseite. Pfeiltasten wählen einen Vorschlag, Enter öffnet ihn, Escape hebt erst die Auswahl auf und schließt dann. Die Suchseite selbst beschreibt [Kollektionen und Produktkarten](05-collections.md).
+Beim Tippen zeigt die Suche Suchbegriffe, Kollektionen, Seiten und Produkte mit Preis; „Alle Ergebnisse für …“ führt zur Suchseite. Pfeiltasten wählen einen Vorschlag, Enter öffnet ihn, Escape hebt erst die Auswahl auf und schließt dann. Die Suchseite selbst beschreibt [Kollektionen und Produktkarten](05-collections.md).
 
 ## Land und Sprache
 

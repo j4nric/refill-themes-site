@@ -93,7 +93,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 67
+  "demo_uses": 69
  },
  {
   "slug": "buy-buttons",
@@ -381,7 +381,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 136
+  "demo_uses": 137
  },
  {
   "slug": "heading",
@@ -393,7 +393,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 109
+  "demo_uses": 110
  },
  {
   "slug": "icon-with-text",

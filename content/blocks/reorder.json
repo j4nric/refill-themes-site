@@ -2,7 +2,7 @@
  "slug": "reorder",
  "kind": "block",
  "source": "blocks/reorder.liquid",
- "source_sha1": "f2400894e85b",
+ "source_sha1": "c5132e8d7cd0",
  "accepts_blocks": false,
  "en": {
   "name": "Reorder",

@@ -2,7 +2,7 @@
  "slug": "bundle-builder",
  "kind": "block",
  "source": "blocks/bundle-builder.liquid",
- "source_sha1": "34b5f6d56578",
+ "source_sha1": "fec4672caa0c",
  "accepts_blocks": false,
  "en": {
   "name": "Build a set",
@@ -88,7 +88,6 @@
     "id": "variant_option_value",
     "label": "Option value",
     "info": "E.g. 100 g. Products without this value use the first available variant; if the value is sold out, the product is left out.",
-    "placeholder": "100 g",
     "visible_if": [
      {
       "setting": "variant_mode",
@@ -268,7 +267,6 @@
     "id": "variant_option_value",
     "label": "Optionswert",
     "info": "Z. B. 100 g. Produkte ohne diesen Wert nehmen die erste verfügbare Variante; ist der Wert ausverkauft, entfällt das Produkt.",
-    "placeholder": "100 g",
     "visible_if": [
      {
       "setting": "variant_mode",

@@ -2,7 +2,7 @@
  "slug": "product-recommendations",
  "kind": "section",
  "source": "sections/product-recommendations.liquid",
- "source_sha1": "6529ef704dea",
+ "source_sha1": "16dc4ff7141f",
  "accepts_blocks": false,
  "en": {
   "name": "Product recommendations",

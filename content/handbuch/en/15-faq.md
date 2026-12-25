@@ -14,8 +14,8 @@ Go through these points in order:
 | “Purchase options” | the product has subscription plans |
 | “Pickup availability” | local pickup is turned on under Settings → Shipping and delivery |
 | “Reorder” | a customer is signed in and has at least one order |
-| “Build a set” | enough products in the collection can be ordered to reach the minimum (in stock and available without a subscription) |
-| “Recently viewed” | the visitor has already viewed products |
+| “Build a set” | the set can be filled from the collection: enough products are in stock and available without a subscription |
+| “Recently viewed” | the visitor has viewed products in the last 30 days and, where required, agreed in the cookie banner |
 | “Countdown” | the end is in the future, or a “Text after the end” is set |
 | “Sticky buy bar” | the “Buy buttons” block is on the page and scrolls out of view; on large screens only with “Also on large screens” |
 | “Set contents (bundle)” | the variant has bundle metafields |

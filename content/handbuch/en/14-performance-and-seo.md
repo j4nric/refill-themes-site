@@ -23,7 +23,7 @@ All three presets are set to “Fully prepare”. Cart, checkout and account pag
 - **Cut-out product photos**: in the **“Image”** block, **“Fit” → “Show whole image”** suits images on the “Image background” color.
 - **First large image**: the theme prioritizes the first image at the top of the page automatically. If there is a lot of text above it, or another image matters more, turn on **“Load immediately (image at the top of the page)”** for the **“Image”** or **“Image with text”** block – on only one image per page. All other images load when they come close to the viewport.
 - **Second image on hover** (Theme settings → “Product data”) loads additional images on devices with a mouse; leave it off if loading speed comes first.
-- **Videos** from YouTube or Vimeo load only after a click (YouTube in privacy-enhanced mode). A **“Cover image (YouTube/Vimeo)”** improves the display.
+- **Videos** from YouTube or Vimeo load only after a click, in the “Video” block and in the product media (YouTube in privacy-enhanced mode). In the block, a **“Cover image (YouTube/Vimeo)”** improves the display.
 - **Background videos** (Section → “Background”, “Image with text” → “Video instead of image”) only load once they become visible; until then the still image is shown. At the very top of the page turn on “Load still image immediately” or “Load immediately”; the video is never preloaded.
 - **Visible on one device only**: sections and groups you hide on phones or on desktop with **“Visibility”** still load. Two versions of the same section therefore double the images. Turn on “Load immediately” only on the version that is visible on that device, and keep the hidden version lean.
 
@@ -48,8 +48,9 @@ Refill describes products for search engines and AI shopping assistants (e.g. Ch
 
 | Page | Data |
 |---|---|
-| Product | Product group with up to 25 variants (in admin order), one offer per variant at the one-time price (the first plan for subscription-only products), availability, GTIN from the variant barcode (valid lengths only), size/color from option names, unit price, facts table rows as product properties, ratings from the standard metafields `reviews.rating` and `reviews.rating_count` (filled by review apps), country of origin, material and audience from optional metafields Also as product properties: reach in days (“Lasts”), price per unit (number with currency) and the subscription (plan names, highest discount) – the subscription deliberately as a property, not as a second offer, so search engines keep showing the one-time price. Product videos (up to three) as video data with a preview image. |
-| Home page | Organization (name, legal name, logo, description, contact, optional address and VAT ID, social media profiles) and website with search |
+| Product | Product group with up to 25 variants (in admin order), one offer per variant at the one-time price (the first plan for subscription-only products), availability, GTIN from the variant barcode (valid lengths only), size/color from option names, quantity sold and reference quantity of the unit price, compare-at price for the one-time purchase, shipping and returns from the settings below, facts table rows as product properties, ratings from the standard metafields `reviews.rating` and `reviews.rating_count` (filled by review apps), country of origin, material and audience from optional metafields. Also as product properties: reach in days (“Lasts”), price per unit (number with currency) and the subscription (plan names, highest discount) – the subscription deliberately as a property, not as a second offer, so search engines keep showing the one-time price. Product videos (up to three) as video data with a preview image. |
+| Home page | Online store (name, legal name, logo, description, contact, return policy, optional address and VAT ID, social media profiles) and website with search |
+| Pages with the “Events” and “Store locator” blocks | Upcoming events that have a location or the type “Online”; locations with address and coordinates |
 | Collection | Collection page with the list of products shown, in the order shown (name and address), matching filters, sorting and page |
 | Collection, product, article | Breadcrumb path |
 | Article | Blog post (headline, description, featured image, author, published and modified dates, publisher with logo, tags) |
@@ -61,16 +62,16 @@ Refill describes products for search engines and AI shopping assistants (e.g. Ch
 
 | Setting | Meaning |
 |---|---|
-| “Shipping rate (standard)” | Amount without currency, e.g. `3.90`. Empty: no shipping details. From the “Free shipping threshold” (cart), 0 is reported. |
+| “Shipping rate (standard)” | Amount without currency, e.g. `3.90`. Empty: no shipping details. From the “Free shipping threshold” (cart), 0 is reported. The amount applies to the store’s country: visitors shopping in another country or currency get no shipping details. |
 | “Handling time (days)” | Days until dispatch. |
 | “Transit time minimum (days)” / “Transit time maximum (days)” | Delivery time. |
-| “Return window (days)” | 0: no return details. |
+| “Return window (days)” | 0: no return details. The policy appears on the home page and on every product except gift cards. |
 | “Return shipping costs” | “Free” or “Paid by the customer”. |
 | “Metafield: facts table” | For any kind of facts table. Product metafield of type “list of metaobjects”, each entry with `amount` (text) and `label` (text) or `ingredient` (reference with a `name` field); rows are reported as product properties. Preset to `custom.data_table` in the Refill style. |
 | **Organization** | |
 | “Logo” | Empty: logo from **Settings → Brand**. |
 | “Legal company name”, “VAT ID” | As in your legal notice. |
-| “Customer service email”, “Phone” | Empty: details from **Settings → Store details**. |
+| “Customer service email”, “Phone” | Email empty: no address in the data. Phone empty: number from **Settings → Store details**. |
 | “Include business address” | Off by default. Only turn on if the address may be public. |
 | **Products** | |
 | “Brand” | “Product vendor” or “Store name (own brand)”. Without a vendor, the store name is always used. |

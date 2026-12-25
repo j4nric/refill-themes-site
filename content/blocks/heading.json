@@ -2,7 +2,7 @@
  "slug": "heading",
  "kind": "block",
  "source": "blocks/heading.liquid",
- "source_sha1": "0def8a97e876",
+ "source_sha1": "8c764cc0fc9a",
  "accepts_blocks": false,
  "en": {
   "name": "Heading",

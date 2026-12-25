@@ -2,7 +2,7 @@
  "slug": "logo-list",
  "kind": "block",
  "source": "blocks/logo-list.liquid",
- "source_sha1": "a4f04bbd659d",
+ "source_sha1": "af54da286383",
  "accepts_blocks": true,
  "en": {
   "name": "Logo list",

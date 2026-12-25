@@ -293,7 +293,7 @@
    "slug": "_story-slide",
    "kind": "block",
    "source": "blocks/_story-slide.liquid",
-   "source_sha1": "a42e7eba1d23",
+   "source_sha1": "c8acc43a74b3",
    "accepts_blocks": false,
    "en": {
     "name": "Slide",

@@ -11,8 +11,6 @@ Refill works with any subscription app that uses Shopify **selling plans**, for 
 
 **Naming delivery intervals:** the delivery timeline reads the interval from the plan's first option or its name. It recognizes a number plus day, week or month, e.g. “30 days”, “Every 2 weeks”, “1 month”, “Alle 2 Wochen”. A month counts as 30 days. Without a recognizable interval, the timeline is hidden; the subscription still works.
 
-**Pre-order and try before you buy:** plans without recurring deliveries (“Pre-order”, “Try now, pay later”) are not treated as subscriptions: they aren’t preselected and are never called a subscription. If less than the price is due at checkout, “Due today” with the amount appears next to the purchase options and in the cart.
-
 ### Plan names in your store's language
 
 Plan names come from the subscription app. “Shopify Subscriptions” creates them in your admin language, e.g. “Deliver every 3 weeks, 15% off”, and translates them into your store's languages itself – but only if the language was already active when the plan was saved. If your German pages show English plan names, there are two ways:
@@ -51,6 +49,14 @@ With **“Recommend interval matching the supply”** (on by default), the block
 - If the selected interval is longer than the pack lasts, a note appears (“This pack lasts about 30 days, but deliveries come every 60 days. A shorter interval avoids running out.”).
 
 This needs servings data on the product (servings per pack, optionally servings per day), see [Product data](09-product-data.md). Without it, the block behaves as if the setting were off.
+
+### Pre-order and “try before you buy” from an app
+
+Apps for pre-orders or “try before you buy” also create selling plans, but without recurring deliveries. The theme does not treat them as subscriptions:
+
+- They appear as a row in the purchase options but are not preselected. Exception: you only offer the product with such a plan.
+- If the plan only charges part of the price at checkout, the purchase options, the quick view and the cart show “Due today: …”.
+- The “Subscribe −x%” badge, the subscription savings, the fill bar with delivery dates and the calculators leave them out.
 
 ### “Product (subscription)” template
 

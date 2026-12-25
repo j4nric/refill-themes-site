@@ -299,6 +299,7 @@ Theme-Editor → Abschnitt hinzufügen → **„Termine“**. Am Block wählen S
 
 - **Keine Buchung:** Der Block zeigt Termine an. Anmeldungen laufen über Ihren Link oder über ein Ticket-Produkt im Warenkorb; freie Plätze tragen Sie selbst nach.
 - **Höchstens 250 Einträge, vergangene zählen mit:** Löschen Sie vergangene Termine regelmäßig, sonst können neue fehlen. Ab 250 Einträgen weist der Editor darauf hin.
+- **Suchmaschinen:** „Strukturierte Daten (Event)“ beschreibt jeden kommenden Termin für Suchmaschinen. Google verlangt dafür einen Ort: Füllen Sie `location` oder `store_location`, oder wählen Sie die Art `online`. Termine ohne Ort bleiben außen vor.
 
 ## Herkunftskarte
 
@@ -331,5 +332,7 @@ Admin → **Inhalt → Metaobjekte → Herkunft** → Einträge anlegen, bis zu 
 
 ## Vorbestellung und Swatches
 
-- **Vorbestellung:** Aktivieren Sie bei der Variante „Weiterverkaufen, wenn nicht auf Lager“. Bei Bestand 0 heißt der Knopf „Vorbestellen“, auf der Produktseite genauso wie auf Karten, Bildmarkierungen, Video-Reels und im Produktvergleich. In Routine, „Häufig zusammen gekauft“, Set und „Erneut bestellen“ steht „Vorbestellung“ in der Zeile; „Passt dazu“ im Warenkorb führt zur Produktseite. Die Bestellung trägt immer die Eigenschaft „Vorbestellung“. Die Schnellbestellliste nennt stattdessen „Bestellbar, Lieferung später“ in der Spalte Verfügbarkeit, ohne Eigenschaft. Einen Text wie „Mitte Dezember“ tragen Sie im Varianten- oder Produkt-Metafeld `custom.preorder_date` ein; er erscheint als „Voraussichtlicher Versand: …“ und steht im Warenkorb und an der Bestellung; ohne Text heißt es dort „Versand, sobald auf Lager“. Welches Metafeld gelesen wird, legen Sie unter **Theme-Einstellungen → „Produktdaten“ → „Metafeld: voraussichtlicher Versand (Vorbestellung)“** fest; es gilt überall.
+- **Vorbestellung:** Aktivieren Sie bei der Variante „Weiterverkaufen, wenn nicht auf Lager“. Bei Bestand 0 heißt der Knopf „Vorbestellen“. Einen Text wie „Mitte Dezember“ tragen Sie im Varianten- oder Produkt-Metafeld `custom.preorder_date` ein; er erscheint als „Voraussichtlicher Versand: …“. Welches Metafeld gelesen wird, legen Sie unter **Theme-Einstellungen → „Produktdaten“ → „Metafeld: voraussichtlicher Versand (Vorbestellung)“** fest.
+  - **Wo es steht:** Auf Produktseite, Schnellansicht, Produktkarte, Reel, Bildmarkierung und im Produktvergleich heißt der Knopf „Vorbestellen“. In „Routine mit Produkten“, „Set zusammenstellen“, „Häufig zusammen gekauft“, „Shop the look“, „Erneut bestellen“ und den Empfehlungen im Warenkorb steht „Vorbestellung: Mitte Dezember“ in der Zeile. Die Schnellbestellliste zeigt „Bestellbar, Lieferung später“ in der Spalte Verfügbarkeit und trägt keine Eigenschaft ein.
+  - **An der Bestellung:** Die Position trägt die Eigenschaft „Vorbestellung“ mit Ihrem Text, ohne Text steht dort „Versand, sobald auf Lager“. So erkennen Sie Vorbestellungen im Admin.
 - **Farbfelder:** Legen Sie in Shopify für Optionswerte (z. B. Geschmack) Swatches an (Farbe oder Bild). Refill zeigt sie in der Variantenauswahl, auf Karten und in Filtern.

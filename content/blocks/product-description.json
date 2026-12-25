@@ -2,7 +2,7 @@
  "slug": "product-description",
  "kind": "block",
  "source": "blocks/product-description.liquid",
- "source_sha1": "6d9e1164d5b9",
+ "source_sha1": "0d3803f1671b",
  "accepts_blocks": false,
  "en": {
   "name": "Product description",

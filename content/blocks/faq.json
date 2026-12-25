@@ -2,7 +2,7 @@
  "slug": "faq",
  "kind": "block",
  "source": "blocks/faq.liquid",
- "source_sha1": "db5d4181968c",
+ "source_sha1": "b51c0a08bb30",
  "accepts_blocks": true,
  "en": {
   "name": "FAQ",
@@ -22,12 +22,28 @@
     "default": "2xl",
     "options": [
      {
+      "value": "xl",
+      "label": "Small"
+     },
+     {
       "value": "2xl",
       "label": "Medium"
      },
      {
+      "value": "3xl",
+      "label": "Large"
+     },
+     {
       "value": "4xl",
       "label": "Extra large"
+     },
+     {
+      "value": "5xl",
+      "label": "Huge"
+     },
+     {
+      "value": "6xl",
+      "label": "Display"
      }
     ],
     "visible_if": [
@@ -95,12 +111,28 @@
     "default": "2xl",
     "options": [
      {
+      "value": "xl",
+      "label": "Klein"
+     },
+     {
       "value": "2xl",
       "label": "Mittel"
      },
      {
+      "value": "3xl",
+      "label": "Groß"
+     },
+     {
       "value": "4xl",
       "label": "Sehr groß"
+     },
+     {
+      "value": "5xl",
+      "label": "Riesig"
+     },
+     {
+      "value": "6xl",
+      "label": "Aufmacher"
      }
     ],
     "visible_if": [

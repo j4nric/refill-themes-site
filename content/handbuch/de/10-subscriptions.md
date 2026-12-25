@@ -11,8 +11,6 @@ Refill arbeitet mit jeder Abo-App, die Shopify **Selling Plans** nutzt, zum Beis
 
 **Benennung der Lieferintervalle:** Die Lieferzeitleiste liest das Intervall aus der ersten Option bzw. dem Namen des Plans. Erkannt werden eine Zahl plus Tag, Woche oder Monat, z. B. „30 Tage“, „Alle 2 Wochen“, „1 Monat“, „Every 2 weeks“. Monate zählen 30 Tage. Ohne erkennbares Intervall entfällt die Zeitleiste; das Abo funktioniert trotzdem.
 
-**Vorbestellung und Testkauf:** Pläne ohne wiederkehrende Lieferung („Vorbestellen“, „Erst testen, später zahlen“) behandelt das Theme nicht als Abo: Sie sind nicht vorausgewählt und heißen nirgends „Im Abo“. Ist an der Kasse weniger als der Preis fällig, steht „Heute fällig“ mit dem Betrag bei den Kaufoptionen und im Warenkorb.
-
 ### Plannamen in der Sprache des Shops
 
 Die Namen der Pläne kommen aus der Abo-App. „Shopify Subscriptions“ legt sie in der Sprache des Admins an, z. B. „Deliver every 3 weeks, 15% off“, und übersetzt sie selbst in die Sprachen Ihres Shops – aber nur, wenn die Sprache beim Speichern des Plans schon im Shop aktiv war. Stehen auf Ihrer deutschen Seite englische Plannamen, haben Sie zwei Wege:
@@ -51,6 +49,14 @@ Mit **„Intervall passend zur Reichweite empfehlen“** (standardmäßig an) ve
 - Ist das gewählte Intervall länger, als die Packung reicht, erscheint ein Hinweis („Diese Packung reicht etwa 30 Tage, geliefert wird alle 60 Tage. Ein kürzeres Intervall verhindert eine Lücke.“).
 
 Dafür braucht das Produkt Portionen-Angaben (Portionen pro Packung, optional Portionen pro Tag), siehe [Produktdaten](09-product-data.md). Ohne diese Angaben verhält sich der Block wie ohne die Einstellung.
+
+### Vorbestellung und „Erst testen“ aus einer App
+
+Apps für Vorbestellungen oder „Erst testen, dann bezahlen“ legen ebenfalls Verkaufspläne an, aber ohne wiederkehrende Lieferung. Das Theme behandelt sie nicht als Abo:
+
+- Sie stehen als Zeile in den Kaufoptionen, sind aber nicht vorausgewählt. Ausnahme: Sie bieten das Produkt nur mit einem solchen Plan an.
+- Berechnet der Plan beim Kauf nur einen Teil, steht in den Kaufoptionen, in der Schnellansicht und im Warenkorb „Heute fällig: …“.
+- Etikett „Abo −x %“, Abo-Ersparnis, Füllbalken mit Lieferterminen und Rechner berücksichtigen sie nicht.
 
 ### Vorlage „Produkt (Abo)“
 

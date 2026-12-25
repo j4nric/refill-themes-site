@@ -2,7 +2,7 @@
  "slug": "usage-guide",
  "kind": "block",
  "source": "blocks/usage-guide.liquid",
- "source_sha1": "d4a1940e2c9d",
+ "source_sha1": "562b71bcfdc1",
  "accepts_blocks": false,
  "en": {
   "name": "Usage",
@@ -14,6 +14,37 @@
     "label": "Heading",
     "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
     "default": "How to use"
+   },
+   {
+    "type": "select",
+    "id": "heading_tag",
+    "label": "Heading level (SEO)",
+    "default": "h2",
+    "options": [
+     {
+      "value": "h2",
+      "label": "H2 – Section"
+     },
+     {
+      "value": "h3",
+      "label": "H3 – Subsection"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Minor subsection"
+     },
+     {
+      "value": "p",
+      "label": "Normal text"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "textarea",
@@ -67,6 +98,37 @@
     "label": "Überschrift",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Anwendung"
+   },
+   {
+    "type": "select",
+    "id": "heading_tag",
+    "label": "Gliederungsebene (SEO)",
+    "default": "h2",
+    "options": [
+     {
+      "value": "h2",
+      "label": "H2 – Abschnitt"
+     },
+     {
+      "value": "h3",
+      "label": "H3 – Unterpunkt"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Unter-Unterpunkt"
+     },
+     {
+      "value": "p",
+      "label": "Normaler Text"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "textarea",

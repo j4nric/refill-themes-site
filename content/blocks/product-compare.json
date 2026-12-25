@@ -2,7 +2,7 @@
  "slug": "product-compare",
  "kind": "block",
  "source": "blocks/product-compare.liquid",
- "source_sha1": "5e0702033ac8",
+ "source_sha1": "c1f60e663f29",
  "accepts_blocks": true,
  "en": {
   "name": "Product comparison",
@@ -35,6 +35,14 @@
      {
       "value": "h3",
       "label": "H3 – Subsection"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Minor subsection"
+     },
+     {
+      "value": "p",
+      "label": "Normal text"
      }
     ]
    },
@@ -165,6 +173,14 @@
      {
       "value": "h3",
       "label": "H3 – Unterpunkt"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Unter-Unterpunkt"
+     },
+     {
+      "value": "p",
+      "label": "Normaler Text"
      }
     ]
    },

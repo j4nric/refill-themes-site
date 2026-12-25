@@ -126,3 +126,24 @@ The prompt opens on the first visit and cannot be closed with Escape. It is a pr
 ## 7. Copy without health claims
 
 Write product texts factually: amounts, ingredients, origin, testing. Health claims for food and food supplements are strictly limited in the EU (Nutrition and Health Claims Regulation). The theme's sample texts deliberately contain no efficacy claims. Blocks such as “Timeline”, “Product finder” and “Comparison table” contain placeholders only – their content is your responsibility.
+
+## 8. What the theme stores in the browser
+
+The theme itself sets no cookies; your store's cookies come from Shopify and your apps. Some features do save an entry in the browser's storage, though. These entries are not passed on to third parties. This list helps you with your privacy policy:
+
+| Feature | Entry | Content | Duration |
+|---|---|---|---|
+| “Recently viewed” (block and source in the cart) | `refill:recently-viewed` | up to 12 recently viewed products with the time | up to 30 days, only with consent |
+| Popup | `refill-popup-…` | when it was closed, or that someone signed up for the newsletter | until the browser storage is cleared |
+| Age verification | `refill-age-…` | time of the confirmation | valid for as long as set under “Remember answer (days)” |
+| Accessibility panel | `refill-a11y` | the chosen display adjustments | until reset in the panel |
+| Breadcrumbs | `refill:last-collection` | the collection visited last | until the tab is closed |
+| Product comparison | `refill:compare` | up to four products | until the tab is closed |
+| “Near me” | `refill:geo-origin` | the shared position, rounded to about 100 meters | until the tab is closed |
+| Quick order list | `refill:quick-order:…` | the quantities entered | until the tab is closed |
+| Cart | `refill:cart-last-added`, `refill:cart-drawer` | the product added last, the last state of the cart drawer | until the tab is closed |
+| Animation | `refill:hero-greeted` | that the greeting in the hero has already run | until the tab is closed |
+
+**Consent for “Recently viewed”:** the theme first asks Shopify whether the store may remember preferences. If your store requires consent in a country (Shopify admin → **Settings → Customer privacy**), the history there only starts once the visitor agrees in the cookie banner. If someone declines, the theme deletes an existing history. If you use an app instead of Shopify's banner, it has to pass the answer on to Shopify (Customer Privacy API); otherwise “Recently viewed” stays empty in those countries.
+
+Clarify with your legal counsel which entries are allowed without consent.

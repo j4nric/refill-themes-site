@@ -6,6 +6,60 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 25, 2026 – Review of the whole theme
+
+**Please check**
+- **“Recently viewed”:** If your store requires consent, the theme only remembers viewed products after visitors accept in the cookie banner. Entries
+  expire after 30 days. The details for your privacy policy are in [Compliance](11-compliance.md#8-what-the-theme-stores-in-the-browser).
+- **“Heading level (SEO)”** now only changes the structure, never the look. If yours is not set to the default, the title now looks like the default again.
+- **“Quick links” in search:** Without a choice of your own, an empty search field shows your main menu. To go without links, remove the menu from the field.
+- **Empty blocks:** Collapsible content, tabs, carousels and entries without content no longer appear in the store. In the editor, a note says what is
+  missing.
+
+**New**
+- **Custom Liquid and apps:** The “Custom Liquid” block is also available in the header, the footer and “Featured product”, app blocks also in tabs and
+  the carousel.
+- **More choices:** “Usage” now has a **“Heading level (SEO)”**; “Product comparison” and “Quick order list” offer more levels there. The “FAQ” heading
+  comes in six sizes, and blog posts, collection list and team share the same four image formats.
+- **Facts table “Food”:** **“Column header 2”** now applies there too, for example “Per 100 ml” for drinks.
+- **Badge on menu items:** also on third-level items and in the “Shelf” mobile menu.
+- **Shoppable image:** Products on sale show the old price.
+
+**Changed**
+- **Card titles:** Product and article cards no longer shorten titles. Prices and buttons in a row stay level. The routine shows full product names too.
+- **Videos from YouTube and Vimeo:** In the product media too, the player only loads after a click.
+- **Less data:** iPad, Safari and Firefox load smaller image files, and ingredient images on phones are sharper. Pages with many variants are smaller.
+  Collection and search start with less JavaScript.
+- **Product page while loading:** The purchase area no longer jumps.
+- **Load pages ahead:** This now also works in language folders such as `/de`. Policies, sign-in and files such as PDFs are no longer loaded ahead.
+- **Easier to tap on phones:** links in the vertically changing announcement bar and collection names in the heading.
+- **Buttons on phones** no longer keep their hover color after a tap.
+- **Events and store locations:** The calendar no longer goes back past the current month. Visitors from the US and the UK see distances in miles.
+- **Search engines:** Unit price and old price follow the form Google expects. Shipping details only apply to your store’s country, events need a
+  location, and the home page names your return policy.
+- **Freshly installed:** Home page sections that only show something with your content are switched off. “Refill” (on phones) and “Pumice” have a button to all products in the hero.
+
+**Fixed**
+- **Cart:** A delivery interval that was chosen but not yet applied is no longer lost, and “Undo” always appears.
+- **Pre-order:** “You save … per delivery” only appears on subscriptions.
+- **Narrow phones:** Long words, button texts, large amounts, customer voices in a row and carousels no longer make the page wider than the screen.
+- **Popup:** Anyone who closed it or signed up in another tab does not see it again.
+- **Quick paging:** In carousels, product media and full screen, every click counts. The counter no longer jumps back and forth.
+- **Product media in full screen:** The zoomed area no longer jumps at the edge. Closing returns to the right image.
+- **Menu on click:** It opens exactly below its menu item.
+- **Search:** After typing on from an arrow-key selection, Enter searches for the text, not for the old suggestion.
+- **Numbers and units:** “Lasts 1 day” instead of “1 days”, with the right form in every language. Amounts read “0.5 l”, “60 pc.” and “2 m²”.
+- **Your own serving name:** The facts label shows your word, and the supply calculator no longer cuts off long names.
+- **Product comparison:** A row with a metafield but no label now has a readable name.
+- **Key figures:** The date below the supply no longer touches the value.
+- **Accessibility:** The focus is visible everywhere, also in Windows contrast mode, and is no longer lost after the quick view or after copying a code. The
+  “Shelf” mobile menu works entirely with the keyboard. Comment and notification forms report the result like the contact form. Screen readers no longer
+  read hidden content. The chapter [Accessibility](13-accessibility.md) has been rewritten.
+- **Older browsers** (Safari 16, Firefox up to 124): Country and language open in front of the menu, not behind it. The notice after adding to the cart can
+  be closed on phones, and markers on the origin map lead to their details.
+- **Printing:** Sticky buy bar and header no longer sit in the middle of the page.
+- **Theme editor:** When you set **“Sticky header”** to “Scrolls with the page”, sticky columns sit in the right place at once, not only after reloading.
+
 ### December 25, 2026 – Pre-order, minimum quantities, set
 
 **Changed**
@@ -58,7 +112,6 @@ First version for the Theme Store. From now on settings and block types are only
   pouch”. Image, price and buy button then belong to that variant. If the field is empty, nothing changes.
 
 **Changed**
-- **Card titles:** Long product names can now take three lines on the card instead of two.
 - **Search without results:** If nothing is selected under **“Suggestions without results (menu)”**, the collections from the main menu appear
   instead of the product types.
 - **“Matches your pack”:** The hint now appears on a subscription only if the pack really lasts until the next delivery and not much longer. The

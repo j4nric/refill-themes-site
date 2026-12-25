@@ -6,24 +6,24 @@ Refill ist auf die Anforderungen der WCAG 2.2, Stufe AA, ausgelegt. Das Theme sc
 
 | Bereich | Umsetzung |
 |---|---|
-| Tastatur | Alle Funktionen ohne Maus: Mega-Menü, mobiles Menü, Schnellsuche, Filter, Variantenwahl, Mengenfelder, Warenkorb, Schnellansicht, Vollbild-Galerie (Pfeiltasten, Escape), Land/Sprache, Info-Popup, „Häufig zusammen gekauft“, Karussell, Laufband. Sprunglink „Zum Inhalt“. |
+| Tastatur | Alle Funktionen ohne Maus: Mega-Menü, mobiles Menü, Schnellsuche, Filter, Variantenwahl, Mengenfelder, Warenkorb, Schnellansicht, Vollbild-Galerie (Pfeiltasten, Escape), Land/Sprache, Info-Popup, „Häufig zusammen gekauft“, Karussell, Laufband. Sprunglink „Zum Inhalt springen“. |
 | Fokus | Sichtbarer Fokusring an allen Bedienelementen; der Fokus bleibt bei Filter- und Variantenwechsel erhalten; Dialoge halten den Fokus und geben ihn beim Schließen zurück. Der Fokus liegt nie unter der klebenden Kopfzeile oder der fixierten Kaufleiste. Nach „+“, „−“ oder „Entfernen“ im Warenkorb und nach dem Entfernen eines Filters bleibt er an einer sinnvollen Stelle. Der Filter-Bereich am Handy verhält sich wie ein Dialog; im Galerie-Slider liegt nur das aktuelle Bild in der Tab-Reihenfolge. |
 | Screenreader | Landmarken, saubere Überschriftenhierarchie, beschriftete Formularfelder, Ansagen bei Änderungen im Warenkorb („Warenkorb aktualisiert. Zwischensumme …“), in der Suche und im Länderfilter („2 Länder gefunden“), Tabellen mit Kopfzellen. Menü-Links nennen die Produktanzahl („Vitamine (7 Produkte)“). |
-| Formulare | Ungültige Felder werden nach dem Absenden farbig umrandet; Fehlermeldungen sind mit dem Feld verbunden (Kontakt, Passwort, Newsletter). |
+| Formulare | Nach dem Absenden steht der Fokus auf der Bestätigung. Ungültige Felder werden farbig umrandet, die Fehlermeldung ist mit dem Feld verbunden, die Eingabe bleibt stehen (Kontakt, Kommentar, Newsletter, Benachrichtigung bei Verfügbarkeit, Passwort). |
 | Kontrast | Alle Farbschemata der drei Stile mit mindestens 4,5 : 1 für Text und 3 : 1 für Bedienelemente. Statusfarben (Erfolg, Hinweis, Fehler) passen sich je Farbschema an und erreichen auch auf dunklen Schemata mindestens 4,5 : 1. |
 | Vergrößerung | Layout bis 320 px Breite ohne waagerechtes Scrollen, Text bis 200 % vergrößerbar, Formularfelder am Handy mindestens 16 px. |
-| Bewegung | Die Systemeinstellung „Bewegung reduzieren“ (oder dieselbe Option im Bedienhilfen-Panel) schaltet alle Effekte aus [Animation](08-animation.md), Übergänge, Laufband und Seitenübergänge ab; die Scroll-Story steht dann als normale Abschnitte untereinander. Das Laufband hat einen Pause-Button; Karussells wechseln nie automatisch. |
-| Zeit | Der Countdown ist rein informativ. Das Popup erscheint frühestens nach der eingestellten Verzögerung und schließt mit Escape oder Klick daneben. |
-| Zielgröße | Bedienelemente mindestens 44 × 44 px. |
+| Bewegung | Die Systemeinstellung „Bewegung reduzieren“ (oder dieselbe Option im Bedienhilfen-Panel) schaltet alle Effekte aus [Animation](08-animation.md), Übergänge, Laufband und Seitenübergänge ab; die Scroll-Story steht dann als normale Abschnitte untereinander. Was sich von selbst bewegt, hat einen Button zum Anhalten: Laufband, Logo-Leiste, Hintergrundvideo, Video-Reels, Ankündigungsleiste mit **„Automatisch wechseln“** und Karussell, wenn Sie bei **„Weiterblättern“** „Nach Zeit“ wählen. |
+| Zeit | „Rückgängig“ nach dem Entfernen im Warenkorb steht 8 Sekunden; die Zeit hält an, solange Mauszeiger oder Fokus darauf liegen. Der Countdown ist rein informativ. Das Popup erscheint frühestens nach der eingestellten Verzögerung und schließt mit Escape oder Klick daneben. |
+| Zielgröße | Mindestens 24 × 24 px oder entsprechend Abstand zum nächsten Ziel; Buttons, Auswahlfelder und Menüpunkte ab 36 px Höhe. |
 | Sprache | Seitensprache aus der Shop-Sprache; alle Bedientexte in 12 Sprachen (Deutsch, Englisch, Französisch, Italienisch, Spanisch, Niederländisch, Dänisch, Schwedisch, Finnisch, Polnisch, Tschechisch, Portugiesisch). |
 
-Geprüft wird automatisch mit axe-core und Lighthouse auf Start-, Kollektions-, Produkt-, Warenkorb- und Suchseite sowie mit Tastatur-Tests nach jeder Änderung.
+Vor jeder neuen Fassung laufen automatische Prüfungen mit axe-core auf Start-, Kollektions-, Produkt-, Warenkorb-, Such- und Inhaltsseiten (Handy und Desktop) und Tastatur-Tests. Sie finden nicht alles, und Ihre Inhalte und Apps kennen sie nicht: Prüfen Sie Ihren fertigen Shop selbst.
 
 ## Was Sie beitragen
 
 1. **Alt-Texte**: Jedes Produktbild braucht eine kurze Beschreibung (Produkt → Medien → Bild → Alt-Text). Für Bilder in Blöcken gibt es die Einstellung **„Alternativtext“**; leer übernimmt das Theme den Alt-Text aus Shopify.
 2. **Kontraste eigener Farben**: Achten Sie in **Theme-Einstellungen → „Farben“** auf die Hinweise bei „Sekundärtext“ und „Text auf Akzent“.
-3. **Überschriften**: Pro Seite eine H1. Im Block **„Überschrift“** wählen Sie die **„Gliederungsebene (SEO)“**.
+3. **Überschriften**: Pro Seite eine H1. Im Block **„Überschrift“** wählen Sie die **„Gliederungsebene (SEO)“**. In einem Tab steht jede Überschrift eine Ebene unter dem Titel des Tabs; die Einstellung haben auch Blöcke mit eigener Überschrift wie „Anwendung“ oder „FAQ“.
 4. **Videos** mit Untertiteln, **PDFs** barrierefrei, **keine Texte in Bildern**.
 5. **Apps** (Bewertungen, Chat, Cookie-Banner) beim Anbieter auf Barrierefreiheit prüfen.
 

@@ -2,7 +2,7 @@
  "slug": "events",
  "kind": "block",
  "source": "blocks/events.liquid",
- "source_sha1": "4b1b2777717e",
+ "source_sha1": "839411bb8daa",
  "accepts_blocks": false,
  "en": {
   "name": "Events",
@@ -144,7 +144,7 @@
     "type": "checkbox",
     "id": "structured_data",
     "label": "Structured data (Event)",
-    "info": "Helps search engines recognize the date, location and tickets of each event.",
+    "info": "Helps search engines recognize the date, location and tickets of each event. Events without a location are left out.",
     "default": true
    },
    {
@@ -313,7 +313,7 @@
     "type": "checkbox",
     "id": "structured_data",
     "label": "Strukturierte Daten (Event)",
-    "info": "Hilft Suchmaschinen, Datum, Ort und Tickets jedes Termins zu erkennen.",
+    "info": "Hilft Suchmaschinen, Datum, Ort und Tickets jedes Termins zu erkennen. Termine ohne Ort bleiben außen vor.",
     "default": true
    },
    {

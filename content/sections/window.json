@@ -1027,7 +1027,7 @@
    "slug": "_window-item",
    "kind": "block",
    "source": "blocks/_window-item.liquid",
-   "source_sha1": "e476c6c3c905",
+   "source_sha1": "30f0a8728803",
    "accepts_blocks": true,
    "en": {
     "name": "Placed content",

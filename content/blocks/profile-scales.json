@@ -2,7 +2,7 @@
  "slug": "profile-scales",
  "kind": "block",
  "source": "blocks/profile-scales.liquid",
- "source_sha1": "506e005d7884",
+ "source_sha1": "a420e48752ea",
  "accepts_blocks": true,
  "en": {
   "name": "Profile scales",

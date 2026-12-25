@@ -2,7 +2,7 @@
  "slug": "product-compare-toggle",
  "kind": "block",
  "source": "blocks/product-compare-toggle.liquid",
- "source_sha1": "1f9a4fdf8abb",
+ "source_sha1": "d440ce1a3166",
  "accepts_blocks": false,
  "en": {
   "name": "Compare checkbox",

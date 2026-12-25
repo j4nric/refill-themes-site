@@ -14,8 +14,8 @@ Gehen Sie diese Punkte der Reihe nach durch:
 | „Kaufoptionen“ | das Produkt Abo-Pläne hat |
 | „Abholung im Geschäft“ | Abholung unter Einstellungen → Versand und Zustellung aktiv ist |
 | „Erneut bestellen“ | ein Kunde angemeldet ist und mindestens eine Bestellung hat |
-| „Set zusammenstellen“ | genug Produkte der Kollektion für die Mindestmenge bestellbar sind (lieferbar und auch ohne Abo erhältlich) |
-| „Zuletzt angesehen“ | der Besucher schon Produkte angesehen hat |
+| „Set zusammenstellen“ | sich das Set aus der Kollektion füllen lässt: Genug Produkte sind lieferbar und auch ohne Abo erhältlich |
+| „Zuletzt angesehen“ | der Besucher in den letzten 30 Tagen Produkte angesehen hat und, wo nötig, im Cookie-Banner zugestimmt hat |
 | „Countdown“ | das Ende in der Zukunft liegt oder ein „Text nach Ablauf“ eingetragen ist |
 | „Fixierte Kaufleiste“ | der Block „Kauf-Buttons“ auf der Seite steht und beim Scrollen verschwindet; auf großen Bildschirmen nur mit „Auch auf großen Bildschirmen“ |
 | „Set-Inhalt (Bundle)“ | die Variante Bundle-Metafelder hat |

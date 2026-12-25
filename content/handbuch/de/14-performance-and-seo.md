@@ -23,7 +23,7 @@ Alle drei Voreinstellungen stehen auf „Vollständig vorbereiten“. Warenkorb,
 - **Freigestellte Produktfotos**: Im Block **„Bild“** passt **„Einpassen“ → „Ganzes Bild anzeigen“** zu Bildern auf der Farbe „Bildhintergrund“.
 - **Erstes großes Bild**: Das erste Bild oben auf der Seite lädt das Theme von selbst bevorzugt. Steht viel Text darüber oder ist ein anderes Bild wichtiger, schalten Sie bei **„Bild“** bzw. **„Bild mit Text“** **„Sofort laden (Bild ganz oben auf der Seite)“** ein – je Seite nur an einem Bild. Alle anderen Bilder laden erst, wenn sie in die Nähe des Sichtbereichs kommen.
 - **Zweites Bild beim Überfahren** (Theme-Einstellungen → „Produktdaten“) lädt auf Geräten mit Maus zusätzliche Bilder; lassen Sie es aus, wenn Ladezeit Vorrang hat.
-- **Videos** von YouTube oder Vimeo laden erst nach einem Klick (YouTube im datenschutzfreundlichen Modus). Ein **„Vorschaubild (YouTube/Vimeo)“** verbessert die Darstellung.
+- **Videos** von YouTube oder Vimeo laden erst nach einem Klick, im Block „Video“ und in den Produktbildern (YouTube im datenschutzfreundlichen Modus). Im Block verbessert ein **„Vorschaubild (YouTube/Vimeo)“** die Darstellung.
 - **Hintergrundvideos** (Abschnitt → „Hintergrund“, „Bild mit Text“ → „Video statt Bild“) laden erst, wenn sie sichtbar werden; vorher steht das Standbild. Ganz oben auf der Seite „Standbild sofort laden“ bzw. „Sofort laden“ einschalten; das Video lädt nie vorab.
 - **Nur auf einem Gerät sichtbar**: Abschnitte und Gruppen, die Sie mit **„Sichtbarkeit“** am Handy oder am Desktop ausblenden, laden trotzdem mit. Zwei Fassungen desselben Abschnitts verdoppeln also die Bilder. Schalten Sie „Sofort laden“ nur an der Fassung ein, die auf dem jeweiligen Gerät zu sehen ist, und halten Sie die ausgeblendete Fassung schlank.
 
@@ -48,8 +48,9 @@ Refill beschreibt Produkte für Suchmaschinen und KI-Einkaufsassistenten (z. B. 
 
 | Seite | Daten |
 |---|---|
-| Produkt | Produktgruppe mit bis zu 25 Varianten (in der Reihenfolge der Verwaltung), je Variante ein Angebot zum Einmalpreis (bei reinen Abo-Produkten der erste Plan), Verfügbarkeit, GTIN aus dem Barcode der Variante (nur gültige Längen), Größe/Farbe aus Optionsnamen, Grundpreis, Zeilen der Datentafel als Produkteigenschaften, Bewertungen aus den Standard-Metafeldern `reviews.rating` und `reviews.rating_count` (von Bewertungs-Apps befüllt), Herkunftsland, Material und Zielgruppe aus optionalen Metafeldern Dazu als Produkteigenschaften: Reichweite in Tagen („Reicht“), Preis pro Einheit (Zahl mit Währung) und das Abo (Namen der Pläne, höchster Rabatt) – das Abo ausdrücklich als Eigenschaft, nicht als zweites Angebot, damit Suchmaschinen weiter den Einmalpreis zeigen. Produktvideos (höchstens drei) als Video-Angabe mit Vorschaubild. |
-| Startseite | Organisation (Name, Firmenname, Logo, Beschreibung, Kontakt, optional Adresse und USt-IdNr., Social-Media-Profile) und Website mit Suchfunktion |
+| Produkt | Produktgruppe mit bis zu 25 Varianten (in der Reihenfolge der Verwaltung), je Variante ein Angebot zum Einmalpreis (bei reinen Abo-Produkten der erste Plan), Verfügbarkeit, GTIN aus dem Barcode der Variante (nur gültige Längen), Größe/Farbe aus Optionsnamen, verkaufte Menge und Bezugsmenge des Grundpreises, Streichpreis beim Einmalkauf, Versand und Rückgabe aus den Einstellungen unten, Zeilen der Datentafel als Produkteigenschaften, Bewertungen aus den Standard-Metafeldern `reviews.rating` und `reviews.rating_count` (von Bewertungs-Apps befüllt), Herkunftsland, Material und Zielgruppe aus optionalen Metafeldern. Dazu als Produkteigenschaften: Reichweite in Tagen („Reicht“), Preis pro Einheit (Zahl mit Währung) und das Abo (Namen der Pläne, höchster Rabatt) – das Abo ausdrücklich als Eigenschaft, nicht als zweites Angebot, damit Suchmaschinen weiter den Einmalpreis zeigen. Produktvideos (höchstens drei) als Video-Angabe mit Vorschaubild. |
+| Startseite | Onlineshop (Name, Firmenname, Logo, Beschreibung, Kontakt, Rückgaberegel, optional Adresse und USt-IdNr., Social-Media-Profile) und Website mit Suchfunktion |
+| Seiten mit den Blöcken „Termine“ und „Standorte“ | Kommende Termine mit Ort oder der Art „Online“; Standorte mit Anschrift und Koordinaten |
 | Kollektion | Kollektionsseite mit der Liste der gezeigten Produkte in der gezeigten Reihenfolge (Name und Adresse), passend zu Filter, Sortierung und Seite |
 | Kollektion, Produkt, Beitrag | Brotkrumen-Pfad |
 | Beitrag | Blogbeitrag (Überschrift, Beschreibung, Beitragsbild, Autor, Veröffentlichungs- und Änderungsdatum, Herausgeber mit Logo, Schlagwörter) |
@@ -61,16 +62,16 @@ Refill beschreibt Produkte für Suchmaschinen und KI-Einkaufsassistenten (z. B. 
 
 | Einstellung | Bedeutung |
 |---|---|
-| „Versandkosten (Standard)“ | Betrag ohne Währung, z. B. `3.90`. Leer: keine Versandangaben. Ab der „Schwelle für kostenlosen Versand“ (Warenkorb) wird 0 gemeldet. |
+| „Versandkosten (Standard)“ | Betrag ohne Währung, z. B. `3.90`. Leer: keine Versandangaben. Ab der „Schwelle für kostenlosen Versand“ (Warenkorb) wird 0 gemeldet. Der Betrag gilt für das Land des Shops: Wer in einem anderen Land oder einer anderen Währung einkauft, bekommt keine Versandangaben. |
 | „Bearbeitungszeit bis Versand (Tage)“ | Tage bis zum Versand. |
 | „Laufzeit mindestens (Tage)“ / „Laufzeit höchstens (Tage)“ | Zustelldauer. |
-| „Rückgabefrist (Tage)“ | 0: keine Angaben zur Rückgabe. |
+| „Rückgabefrist (Tage)“ | 0: keine Angaben zur Rückgabe. Die Regel steht auf der Startseite und an jedem Produkt außer Geschenkgutscheinen. |
 | „Rücksendekosten“ | „Kostenlos“ oder „Trägt die Kundschaft“. |
 | „Metafeld: Datentafel“ | Für jede Art von Datentafel. Produkt-Metafeld vom Typ „Liste von Metaobjekten“, je Eintrag `amount` (Text) und `label` (Text) oder `ingredient` (Verweis mit Feld `name`); die Zeilen werden als Produkteigenschaften gemeldet. Im Stil Refill vorbelegt mit `custom.data_table`. |
 | **Organisation** | |
 | „Logo“ | Leer: Logo aus **Einstellungen → Marke**. |
 | „Firmenname (rechtlich)“, „USt-IdNr.“ | Wie im Impressum. |
-| „E-Mail für Kundenanfragen“, „Telefon“ | Leer: Angaben aus **Einstellungen → Shop-Details**. |
+| „E-Mail für Kundenanfragen“, „Telefon“ | E-Mail leer: keine Adresse in den Daten. Telefon leer: Nummer aus **Einstellungen → Shop-Details**. |
 | „Geschäftsadresse übermitteln“ | Standard aus. Nur einschalten, wenn die Adresse öffentlich sein darf. |
 | **Produkte** | |
 | „Marke“ | „Hersteller des Produkts“ oder „Shopname (Eigenmarke)“. Ohne Hersteller gilt immer der Shopname. |

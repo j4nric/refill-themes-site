@@ -36,6 +36,18 @@ Work in the unpublished copy first. Publish the theme once you have completed th
 
 > The style sets colors, fonts, home page, product template, header and footer. To switch to a different style later, add the theme again from the Theme Store with that style and move your content over.
 
+**Careful when you switch styles in the theme editor:** The theme settings also let you pick a different theme style. Shopify then replaces every checkbox, number, slider, dropdown, color and font in the theme settings with the values of that style – including rules of your store. Texts, links, images and selected products, collections and pages stay. Duplicate the theme first and check these fields afterwards:
+
+| Theme settings | Check after switching styles |
+|---|---|
+| “Cart” | “Free shipping threshold” and the higher tier thresholds (0 = off afterwards), “Minimum order value” and “Samples per order” of the free sample, “Show preferred delivery date” and “Show gift options” (off afterwards), “Source” of the recommended products |
+| “Product data” | “Serving label”, “Price per”, “Count reach in”, “Preselect subscription”, “Price on the card” |
+| “Search” | Fields that predictive search also searches |
+| “Structured data” | “Return window (days)” (0 afterwards), “Return shipping costs”, handling and transit times, “Include business address” (off afterwards) |
+| “Accessibility options” | “Show accessibility panel” (off afterwards) |
+| “Language and text” | “Customer address form” (“Informal” afterwards) |
+| “Colors”, “Brand colors”, “Typography” | Your own colors and fonts |
+
 **Sample content:** The headings, texts and buttons in the templates are English sample texts. Replace them with your own text in your store’s language.
 
 ## 2. Your first 10 minutes

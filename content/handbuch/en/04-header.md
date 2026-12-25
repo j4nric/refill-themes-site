@@ -74,7 +74,7 @@ The product and collection pickers always stay visible (Shopify can't hide resou
 
 **A different feature per menu item:** add one block per menu item; up to eight menu items can have a feature. The first matching block is used for each menu item. A block without a “Menu item” fills all remaining submenus; if there are several such blocks, the first one is used and the editor shows a note.
 
-**Position:** in the “Menu” block, **“Feature in submenu”** now only holds **“Position”**: “Right (end)” or “Left (start)”. It applies to all features and only appears when “Submenu style” is not “List like dropdowns” – the list shows no feature.
+**Position:** in the “Menu” block, **“Feature in submenu”** now only holds **“Position”**: “Right (end)” or “Left (start)”. It applies to all features and only appears when “Submenu style” is not “List like dropdowns” – the list shows no feature. On phones the feature only appears in the “Shelf” mobile menu, above the tiles of its menu item.
 
 ### Highlighted menu items
 
@@ -104,7 +104,7 @@ Image tiles with a heading, text and link – for categories or a promotion:
 
 1. Expand the “Menu” block → **“Add block”** → **“Image”**.
 2. Fill in **“Image”**, **“Heading”**, **“Text”** and **“Link”**. Add as many as you like.
-3. In the “Menu” block under **“Mobile menu”**: **“Image position”** (“Before the menu”, “Between menu items”, “After the menu”), plus **“After menu item”** when you choose “Between”, then **“Image columns”** (1–3) and **“Image ratio”**.
+3. In the “Menu” block under **“Mobile menu”**: **“Image position”** (“Before the menu”, “Between menu items”, “After the menu”), plus **“After menu item”** when you choose “Between”, then **“Image columns”** (1–3) and **“Image ratio”**. In the “Shelf” mobile menu, “Between menu items” places the images after the menu.
 
 These images only appear in the mobile menu, not in the desktop mega menu. An “Image” without an image file appears as a text tile with heading and text.
 
@@ -117,10 +117,10 @@ These images only appear in the mobile menu, not in the desktop mega menu. An �
 | Setting | Effect |
 |---|---|
 | “Style” | “Panel below the header” (default): clicking “Search” opens the field and suggestions below the header. “Field expands in the header”: the field slides over the header bar and suggestions open in the panel. “Live search in the header”: the field stays in the header from a window width of 1200 px; below that, and whenever the field would push the menu onto a second line, it behaves like “Field expands in the header”. |
-| “Quick links” | A menu whose links show while the search field is empty, e.g. popular categories. Default: the main menu. Without a menu they are left out. |
+| “Quick links” | A menu whose links show while the search field is empty, e.g. popular categories. Default: your main menu. Empty: no links. |
 | “Product suggestions” | A collection; up to four of its products show while the field is empty. |
 
-As shoppers type, search suggests search terms, collections, pages and products with price and unit price; “All results for …” opens the search page. Arrow keys move through suggestions, Enter opens one, and Escape first clears the selection, then closes. The search page itself is covered in [Collections and product cards](05-collections.md).
+As shoppers type, search suggests search terms, collections, pages and products with price; “All results for …” opens the search page. Arrow keys move through suggestions, Enter opens one, and Escape first clears the selection, then closes. The search page itself is covered in [Collections and product cards](05-collections.md).
 
 ## Country and language
 

@@ -2,7 +2,7 @@
  "slug": "quick-order",
  "kind": "block",
  "source": "blocks/quick-order.liquid",
- "source_sha1": "e9b97ff8518c",
+ "source_sha1": "21778bc75b6e",
  "accepts_blocks": false,
  "en": {
   "name": "Quick order list",
@@ -35,6 +35,14 @@
      {
       "value": "h3",
       "label": "H3 – Subsection"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Minor subsection"
+     },
+     {
+      "value": "p",
+      "label": "Normal text"
      }
     ]
    },
@@ -160,6 +168,14 @@
      {
       "value": "h3",
       "label": "H3 – Unterpunkt"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Unter-Unterpunkt"
+     },
+     {
+      "value": "p",
+      "label": "Normaler Text"
      }
     ]
    },

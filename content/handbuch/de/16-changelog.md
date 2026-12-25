@@ -6,6 +6,66 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 25. Dezember 2026 – Durchsicht des ganzen Themes
+
+**Bitte prüfen**
+- **„Zuletzt angesehen“:** Verlangt Ihr Shop eine Einwilligung, merkt sich das Theme angesehene Produkte erst nach der Zustimmung im Cookie-Banner.
+  Einträge verfallen nach 30 Tagen. Die Angaben für Ihre Datenschutzerklärung stehen unter
+  [Pflichtangaben](11-compliance.md#8-was-das-theme-im-browser-speichert).
+- **„Gliederungsebene (SEO)“** ändert nur noch die Gliederung, nie das Aussehen. Steht sie bei Ihnen nicht auf dem Standard, sieht der Titel jetzt wieder aus
+  wie im Standard.
+- **„Schnelllinks“ der Suche:** Ohne eigene Auswahl erscheint bei leerem Suchfeld Ihr Hauptmenü. Ohne Links geht es weiter: Menü aus dem Feld entfernen.
+- **Leere Blöcke:** Akkordeons, Tabs, Karussells und Einträge ohne Inhalt erscheinen im Shop nicht mehr. Im Editor steht an ihrer Stelle, was fehlt.
+
+**Neu**
+- **Eigenes Liquid und Apps:** Den Block „Eigenes Liquid“ gibt es auch in Kopfzeile, Fußzeile und „Hervorgehobenes Produkt“, App-Blöcke auch in Tabs und
+  Karussell.
+- **Mehr Auswahl:** „Anwendung“ hat jetzt eine **„Gliederungsebene (SEO)“**, „Produktvergleich“ und „Schnellbestellliste“ bieten dort mehr Ebenen. Die
+  Überschrift von „FAQ“ gibt es in sechs Größen, Blogbeiträge, Kollektionsliste und Team haben dieselben vier Bildformate.
+- **Datentafel „Lebensmittel“:** **„Spaltenkopf 2“** gilt jetzt auch dort, zum Beispiel „Pro 100 ml“ für Getränke.
+- **Etikett am Menüpunkt:** auch an Punkten der dritten Ebene und im Handy-Menü „Regal“.
+- **Bild mit Markierungen:** Reduzierte Produkte zeigen den alten Preis.
+
+**Geändert**
+- **Titel auf Karten:** Produkt- und Beitragskarten kürzen Titel nicht mehr. Preise und Knöpfe einer Reihe bleiben auf einer Höhe. Auch in der Routine
+  stehen Produktnamen ganz da.
+- **Videos von YouTube und Vimeo:** Auch in den Produktbildern lädt der Player erst nach einem Klick.
+- **Weniger Daten:** iPad, Safari und Firefox laden kleinere Bilddateien, die Inhaltsstoffe am Handy sind schärfer. Seiten mit vielen Varianten sind kleiner.
+  Kollektion und Suche starten mit weniger JavaScript.
+- **Produktseite beim Laden:** Der Kaufbereich springt nicht mehr.
+- **Seiten vorab laden:** Das klappt jetzt auch in Sprachordnern wie `/de`. Richtlinien, Anmeldung und Dateien wie PDF lädt der Shop nicht mehr vorab.
+- **Am Handy leichter zu treffen:** Links der senkrecht wechselnden Ankündigungsleiste und Kollektionsnamen in der Überschrift.
+- **Knöpfe am Handy** behalten nach dem Antippen nicht mehr die Farbe vom Überfahren.
+- **Termine und Standorte:** Der Kalender blättert nicht mehr hinter den laufenden Monat zurück. Besucher aus den USA und Großbritannien lesen Entfernungen
+  in Meilen.
+- **Suchmaschinen:** Grundpreis und alter Preis stehen in der Form, die Google erwartet. Versandangaben gelten nur für das Land Ihres Shops, Termine
+  brauchen einen Ort, die Startseite nennt Ihre Rückgaberegel.
+- **Frisch installiert:** Abschnitte der Startseite, die erst mit Ihren Inhalten etwas zeigen, sind ausgeschaltet. „Refill“ (am Handy)
+  und „Pumice“ haben im Aufmacher einen Knopf zu allen Produkten.
+
+**Behoben**
+- **Warenkorb:** Ein gewähltes, noch nicht übernommenes Lieferintervall geht nicht mehr verloren, und „Rückgängig“ erscheint immer.
+- **Vorbestellung:** „Du sparst … pro Lieferung“ steht nur noch am Abo.
+- **Schmale Handys:** Lange Wörter, Knopftexte, große Beträge, Kundenstimmen in einer Reihe und Karussells machen die Seite nicht mehr breiter als den
+  Bildschirm.
+- **Popup:** Wer es in einem anderen Tab geschlossen oder sich dort angemeldet hat, sieht es nicht noch einmal.
+- **Schnelles Blättern:** In Karussells, Produktbildern und Vollbild zählt jeder Klick. Der Zähler springt nicht mehr hin und her.
+- **Produktbilder im Vollbild:** Der vergrößerte Ausschnitt springt am Rand nicht mehr. Beim Schließen geht es zum richtigen Bild zurück.
+- **Menü per Klick:** Es öffnet genau unter seinem Menüpunkt.
+- **Suche:** Wer nach der Pfeiltaste weitertippt, sucht mit Enter nach dem Text, nicht nach dem alten Vorschlag.
+- **Zahlen und Einheiten:** „Reicht 1 Tag“ statt „1 Tage“, in allen Sprachen in der richtigen Form. Mengen stehen als „0,5 l“, „60 Stk.“ und „2 m²“ da.
+- **Eigene Bezeichnung der Portion:** Die Etikett-Tafel zeigt Ihr Wort, der Reichweitenrechner schneidet lange Bezeichnungen nicht mehr ab.
+- **Produktvergleich:** Eine Zeile mit Metafeld, aber ohne Bezeichnung, hat jetzt einen lesbaren Namen.
+- **Kennzahlen:** Das Datum unter der Reichweite berührt den Wert nicht mehr.
+- **Barrierefreiheit:** Der Fokus ist überall zu sehen, auch im Kontrastmodus von Windows, und geht nach Schnellansicht und Kopieren nicht mehr verloren.
+  Das Handy-Menü „Regal“ geht ganz mit der Tastatur. Kommentar und Benachrichtigung melden wie das Kontaktformular, ob es geklappt hat. Screenreader lesen
+  Verborgenes nicht mehr vor. Das Kapitel [Barrierefreiheit](13-accessibility.md) ist neu geschrieben.
+- **Ältere Browser** (Safari 16, Firefox bis 124): Länder- und Sprachwahl öffnet vor dem Menü, nicht dahinter. Der Hinweis nach dem Hinzufügen lässt sich
+  am Handy schließen, und Punkte der Herkunftskarte führen zu ihrer Angabe.
+- **Drucken:** Kaufleiste und Kopfzeile stehen nicht mehr mitten auf der Seite.
+- **Theme-Editor:** Wer **„Kopfzeile beim Scrollen“** auf „Scrollt mit“ stellt, sieht mitlaufende Spalten sofort an der richtigen Stelle, nicht erst nach
+  dem Neuladen.
+
 ### 25. Dezember 2026 – Vorbestellung, Mindestmengen, Set
 
 **Geändert**
@@ -58,7 +118,6 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
   Beispiel „Nachfüllbeutel“. Bild, Preis und Kaufknopf gehören dann zu dieser Variante. Bleibt das Feld leer, ändert sich nichts.
 
 **Geändert**
-- **Kartentitel:** Lange Produktnamen dürfen auf der Karte jetzt drei Zeilen haben, bisher zwei.
 - **Suche ohne Treffer:** Ist unter **„Vorschläge ohne Treffer (Menü)“** nichts gewählt, erscheinen die Kollektionen aus dem Hauptmenü, nicht mehr
   die Produkttypen.
 - **„Passt zur Packung“:** Der Hinweis steht an einem Abo nur noch, wenn die Packung wirklich bis zur nächsten Lieferung reicht und nicht viel

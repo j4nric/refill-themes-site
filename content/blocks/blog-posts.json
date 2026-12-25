@@ -2,7 +2,7 @@
  "slug": "blog-posts",
  "kind": "block",
  "source": "blocks/blog-posts.liquid",
- "source_sha1": "38a160165281",
+ "source_sha1": "707b0dad6911",
  "accepts_blocks": false,
  "en": {
   "name": "Blog posts",
@@ -277,16 +277,16 @@
     "default": "3 / 2",
     "options": [
      {
-      "value": "3 / 2",
-      "label": "3 : 2"
-     },
-     {
       "value": "1 / 1",
       "label": "1 : 1"
      },
      {
       "value": "4 / 5",
       "label": "4 : 5"
+     },
+     {
+      "value": "3 / 2",
+      "label": "3 : 2"
      },
      {
       "value": "16 / 9",
@@ -582,16 +582,16 @@
     "default": "3 / 2",
     "options": [
      {
-      "value": "3 / 2",
-      "label": "3 : 2"
-     },
-     {
       "value": "1 / 1",
       "label": "1 : 1"
      },
      {
       "value": "4 / 5",
       "label": "4 : 5"
+     },
+     {
+      "value": "3 / 2",
+      "label": "3 : 2"
      },
      {
       "value": "16 / 9",

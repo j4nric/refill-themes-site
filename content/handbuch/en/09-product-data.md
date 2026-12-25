@@ -299,6 +299,7 @@ Theme editor → Add section → **“Events”**. In the block you choose the *
 
 - **No booking:** the block displays events. Registrations run through your link or a ticket product in the cart; you update free places yourself.
 - **At most 250 entries, including past ones:** delete past events regularly, otherwise new ones may be missing. From 250 entries on, the editor shows a note.
+- **Search engines:** “Structured data (Event)” describes every upcoming event for search engines. Google requires a location: fill in `location` or `store_location`, or use the type `online`. Events without a location are left out.
 
 ## Origin map
 
@@ -331,5 +332,7 @@ Admin → **Content → Metaobjects → Origin** → add entries, up to 250. The
 
 ## Pre-order and swatches
 
-- **Pre-order:** turn on “Continue selling when out of stock” for the variant. At zero stock, the button reads “Pre-order”, on the product page as well as on cards, image markers, video reels and in the product comparison. Routine, “Often bought together”, set and “Reorder” show “Pre-order” in the row; “Goes well with” in the cart leads to the product page. The order always carries the “Pre-order” property. The quick order list says “Available to order, ships later” in the availability column instead, without the property. Enter a text such as “mid-December” in the variant or product metafield `custom.preorder_date`; it appears as “Expected to ship: …” and is shown in the cart and on the order; without a text it says “Ships when available” there. Which metafield is read is set under **Theme settings → “Product data” → “Metafield: expected ship date (pre-order)”**; it applies everywhere.
+- **Pre-order:** turn on “Continue selling when out of stock” for the variant. At zero stock, the button reads “Pre-order”. Enter a text such as “mid-December” in the variant or product metafield `custom.preorder_date`; it appears as “Expected to ship: …”. Which metafield is read is set under **Theme settings → “Product data” → “Metafield: expected ship date (pre-order)”**.
+  - **Where it shows:** on the product page, in the quick view, on product cards, reels, image hotspots and in the product comparison, the button reads “Pre-order”. In “Routine with products”, “Build a set”, “Often bought together”, “Shop the look”, “Reorder” and the cart recommendations, the row reads “Pre-order: mid-December”. The quick order list shows “Available to order, ships later” in the availability column and adds no property.
+  - **On the order:** the line item carries the property “Pre-order” with your text; without a text it reads “Ships when available”. This is how you spot pre-orders in the admin.
 - **Swatches:** set up swatches (color or image) for option values (e.g. flavor) in Shopify. Refill shows them in the variant picker, on cards and in filters.

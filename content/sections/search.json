@@ -2,7 +2,7 @@
  "slug": "search",
  "kind": "section",
  "source": "sections/search.liquid",
- "source_sha1": "f62ab28c3d1e",
+ "source_sha1": "6837e3cf9093",
  "accepts_blocks": true,
  "en": {
   "name": "Search",

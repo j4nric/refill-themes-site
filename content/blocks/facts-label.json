@@ -2,7 +2,7 @@
  "slug": "facts-label",
  "kind": "block",
  "source": "blocks/facts-label.liquid",
- "source_sha1": "7927d2b598cc",
+ "source_sha1": "e92c74cbe64c",
  "accepts_blocks": true,
  "en": {
   "name": "Facts label",

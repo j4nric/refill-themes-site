@@ -2,7 +2,7 @@
  "slug": "product-metrics",
  "kind": "block",
  "source": "blocks/product-metrics.liquid",
- "source_sha1": "dee803760c43",
+ "source_sha1": "b5ce0d0b75c7",
  "accepts_blocks": false,
  "en": {
   "name": "Key figures",

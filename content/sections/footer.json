@@ -2,7 +2,7 @@
  "slug": "footer",
  "kind": "section",
  "source": "sections/footer.liquid",
- "source_sha1": "59f83c1f3253",
+ "source_sha1": "85afb9c660c9",
  "accepts_blocks": true,
  "en": {
   "name": "Footer",
@@ -213,7 +213,7 @@
    "slug": "_footer-text",
    "kind": "block",
    "source": "blocks/_footer-text.liquid",
-   "source_sha1": "c1e25f5aed0a",
+   "source_sha1": "653381c6e214",
    "accepts_blocks": false,
    "en": {
     "name": "Text",
@@ -449,7 +449,7 @@
    "slug": "_footer-bottom",
    "kind": "block",
    "source": "blocks/_footer-bottom.liquid",
-   "source_sha1": "bdfd68319ad1",
+   "source_sha1": "e032cb8f7f37",
    "accepts_blocks": false,
    "en": {
     "name": "Bottom bar",
@@ -508,7 +508,6 @@
       "id": "country_codes",
       "label": "Country codes",
       "info": "ISO codes separated by commas, e.g. DE, AT, CH. With “Only these countries” this order is kept; the current country always appears. Applies to the footer only; the header has its own setting.",
-      "placeholder": "US, CA, GB",
       "visible_if": [
        {
         "setting": "show_country",
@@ -616,7 +615,6 @@
       "id": "country_codes",
       "label": "Ländercodes",
       "info": "ISO-Codes mit Komma, z. B. DE, AT, CH. Bei „Nur diese Länder“ gilt diese Reihenfolge; das aktuelle Land erscheint immer. Gilt nur für die Fußzeile, die Kopfzeile hat eine eigene Einstellung.",
-      "placeholder": "DE, AT, CH",
       "visible_if": [
        {
         "setting": "show_country",

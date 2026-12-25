@@ -2,7 +2,7 @@
  "slug": "quote",
  "kind": "block",
  "source": "blocks/quote.liquid",
- "source_sha1": "4b8280bdda36",
+ "source_sha1": "332a2875ebc1",
  "accepts_blocks": false,
  "en": {
   "name": "Quote",
@@ -19,8 +19,7 @@
     "type": "text",
     "id": "author",
     "label": "Person’s name",
-    "info": "Text in double square brackets is highlighted, e.g. [[refill]].",
-    "placeholder": "Customer name"
+    "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
    },
    {
     "type": "text",
@@ -113,8 +112,7 @@
     "type": "text",
     "id": "author",
     "label": "Name der Person",
-    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
-    "placeholder": "Kundenname"
+    "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
    },
    {
     "type": "text",

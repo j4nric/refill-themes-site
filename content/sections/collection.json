@@ -2,7 +2,7 @@
  "slug": "collection",
  "kind": "section",
  "source": "sections/collection.liquid",
- "source_sha1": "881f81ca98b7",
+ "source_sha1": "8cf78aaec436",
  "accepts_blocks": true,
  "en": {
   "name": "Collection",

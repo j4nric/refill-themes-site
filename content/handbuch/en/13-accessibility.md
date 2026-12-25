@@ -9,21 +9,21 @@ Refill is designed to meet WCAG 2.2, level AA. The theme provides the technical 
 | Keyboard | Everything works without a mouse: mega menu, mobile menu, quick search, filters, variant picker, quantity fields, cart, quick view, full-screen gallery (arrow keys, Escape), country/language, info pop-up, “Often bought together”, carousel, scrolling text. “Skip to content” link. |
 | Focus | Visible focus ring on all controls; focus is kept when filters or variants change; dialogs keep focus inside and return it when closed. Focus is never hidden under the sticky header or the sticky buy bar. After “+”, “−” or “Remove” in the cart and after removing a filter, it stays in a sensible place. The filter area on phones behaves like a dialog; in the gallery slider only the current image is in the tab order. |
 | Screen readers | Landmarks, a clean heading hierarchy, labelled form fields, announcements for cart changes (“Cart updated. Subtotal …”), search and the country filter (“2 countries found”), tables with header cells. Menu links include the product count (“Vitamins (7 products)”). |
-| Forms | Invalid fields get a colored border after submitting; error messages are connected to their field (contact, password, newsletter). |
+| Forms | After submitting, focus moves to the confirmation. Invalid fields get a colored border, the error message is connected to its field, and what was typed stays (contact, comment, newsletter, back-in-stock notification, password). |
 | Contrast | All color schemes of the three styles with at least 4.5 : 1 for text and 3 : 1 for controls. Status colors (success, notice, error) adapt to each color scheme and reach at least 4.5 : 1 on dark schemes too. |
 | Zoom | Layout down to 320 px width without horizontal scrolling, text scalable to 200 %, form fields at least 16 px on mobile. |
-| Motion | The reduced motion system setting (or the same option in the accessibility panel) turns off every effect from [Animation](08-animation.md), transitions, scrolling text and page transitions; the scroll story then shows as normal stacked sections. Scrolling text has a pause button; carousels never rotate automatically. |
-| Timing | The countdown is informational only. The popup appears no earlier than the configured delay and closes with Escape or a click outside. |
-| Target size | Controls at least 44 × 44 px. |
+| Motion | The reduced motion system setting (or the same option in the accessibility panel) turns off every effect from [Animation](08-animation.md), transitions, scrolling text and page transitions; the scroll story then shows as normal stacked sections. Everything that moves by itself has a pause button: scrolling text, logo bar, background video, video reels, the announcement bar with **“Change automatically”**, and the carousel if you set **“Advance automatically”** to “By time”. |
+| Timing | “Undo” after removing an item from the cart stays for 8 seconds; the clock stops while the pointer or focus is on it. The countdown is informational only. The popup appears no earlier than the configured delay and closes with Escape or a click outside. |
+| Target size | At least 24 × 24 px or enough distance to the next target; buttons, select fields and menu items are at least 36 px high. |
 | Language | Page language from the store language; all interface texts in 12 languages (English, German, French, Italian, Spanish, Dutch, Danish, Swedish, Finnish, Polish, Czech, Portuguese). |
 
-Testing is automated with axe-core and Lighthouse on home, collection, product, cart and search pages, plus keyboard tests after every change.
+Before every new version, automated checks with axe-core run on home, collection, product, cart, search and content pages (phone and desktop), along with keyboard tests. They do not find everything, and they do not know your content and apps: test your finished store yourself.
 
 ## What you contribute
 
 1. **Alt texts**: every product image needs a short description (Product → media → image → alt text). Images in blocks have an **“Alternative text”** setting; if empty, the theme uses the alt text from Shopify.
 2. **Contrast of your own colors**: watch the notes on “Secondary text” and “Text on accent” in **Theme settings → “Colors”**.
-3. **Headings**: one H1 per page. Choose the **“Heading level (SEO)”** in the **“Heading”** block.
+3. **Headings**: one H1 per page. Choose the **“Heading level (SEO)”** in the **“Heading”** block. Inside a tab, every heading sits one level below the tab’s title; blocks with their own heading, such as “Usage” or “FAQ”, have the setting too.
 4. **Videos** with captions, accessible **PDFs**, **no text in images**.
 5. **Apps** (reviews, chat, cookie banners): check accessibility with the provider.
 

@@ -10,7 +10,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Shows the products a visitor viewed last (stored in their browser only)."
+    "content": "Shows the products a visitor viewed last (stored in their browser only, for up to 30 days). Where consent is required, only after the visitor agrees in the cookie banner."
    },
    {
     "type": "text",
@@ -102,7 +102,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Zeigt die Produkte, die ein Besucher zuletzt angesehen hat (nur in seinem Browser gespeichert)."
+    "content": "Zeigt die Produkte, die ein Besucher zuletzt angesehen hat (nur in seinem Browser gespeichert, höchstens 30 Tage). Wo eine Einwilligung nötig ist, erst nach Zustimmung im Cookie-Banner."
    },
    {
     "type": "text",

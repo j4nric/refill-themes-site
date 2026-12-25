@@ -2,7 +2,7 @@
  "slug": "team",
  "kind": "block",
  "source": "blocks/team.liquid",
- "source_sha1": "2c7daf2dca07",
+ "source_sha1": "f576054e1b3f",
  "accepts_blocks": true,
  "en": {
   "name": "Team and experts",
@@ -68,11 +68,19 @@
     "options": [
      {
       "value": "1 / 1",
-      "label": "Square (1:1)"
+      "label": "1 : 1"
      },
      {
       "value": "4 / 5",
-      "label": "Portrait (4:5)"
+      "label": "4 : 5"
+     },
+     {
+      "value": "3 / 2",
+      "label": "3 : 2"
+     },
+     {
+      "value": "16 / 9",
+      "label": "16 : 9"
      }
     ]
    }
@@ -142,11 +150,19 @@
     "options": [
      {
       "value": "1 / 1",
-      "label": "Quadrat (1:1)"
+      "label": "1 : 1"
      },
      {
       "value": "4 / 5",
-      "label": "Hochformat (4:5)"
+      "label": "4 : 5"
+     },
+     {
+      "value": "3 / 2",
+      "label": "3 : 2"
+     },
+     {
+      "value": "16 / 9",
+      "label": "16 : 9"
      }
     ]
    }

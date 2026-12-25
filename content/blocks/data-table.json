@@ -2,7 +2,7 @@
  "slug": "data-table",
  "kind": "block",
  "source": "blocks/data-table.liquid",
- "source_sha1": "e11dbe2b35a7",
+ "source_sha1": "a2dc6853caaf",
  "accepts_blocks": false,
  "en": {
   "name": "Facts table",
@@ -72,6 +72,7 @@
     "type": "text",
     "id": "column_2",
     "label": "Column header 2",
+    "info": "Food: empty = “Per 100 g”. For drinks, enter “Per 100 ml”.",
     "visible_if": [
      {
       "setting": "table_type",
@@ -85,6 +86,13 @@
       "label": "Table type",
       "op": "is",
       "value": "Composition (ingredient · share or function)"
+     },
+     "or",
+     {
+      "setting": "table_type",
+      "label": "Table type",
+      "op": "is",
+      "value": "Food (per 100 g · per serving)"
      }
     ]
    },
@@ -309,6 +317,7 @@
     "type": "text",
     "id": "column_2",
     "label": "Spaltenkopf 2",
+    "info": "Lebensmittel: leer = „Pro 100 g“. Bei Getränken „Pro 100 ml“ eintragen.",
     "visible_if": [
      {
       "setting": "table_type",
@@ -322,6 +331,13 @@
       "label": "Tafeltyp",
       "op": "is",
       "value": "Zusammensetzung (Bestandteil · Anteil oder Funktion)"
+     },
+     "or",
+     {
+      "setting": "table_type",
+      "label": "Tafeltyp",
+      "op": "is",
+      "value": "Lebensmittel (pro 100 g · pro Portion)"
      }
     ]
    },

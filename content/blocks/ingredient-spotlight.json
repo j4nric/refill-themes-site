@@ -2,7 +2,7 @@
  "slug": "ingredient-spotlight",
  "kind": "block",
  "source": "blocks/ingredient-spotlight.liquid",
- "source_sha1": "8007a5e540ef",
+ "source_sha1": "1d6866a2089f",
  "accepts_blocks": true,
  "en": {
   "name": "Ingredients: spotlight",
