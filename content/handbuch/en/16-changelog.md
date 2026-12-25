@@ -46,6 +46,8 @@ First version for the Theme Store. From now on settings and block types are only
 - **Popup:** Anyone who closed it or signed up in another tab does not see it again.
 - **Quick paging:** In carousels, product media and full screen, every click counts. The counter no longer jumps back and forth.
 - **Product media in full screen:** The zoomed area no longer jumps at the edge. Closing returns to the right image.
+- **Header on scroll:** Just below the top of the page it no longer keeps switching between large and small.
+- **Forms:** Screen readers announce the confirmation after sending.
 - **Menu on click:** It opens exactly below its menu item.
 - **Search:** After typing on from an arrow-key selection, Enter searches for the text, not for the old suggestion.
 - **Numbers and units:** “Lasts 1 day” instead of “1 days”, with the right form in every language. Amounts read “0.5 l”, “60 pc.” and “2 m²”.

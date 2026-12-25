@@ -51,6 +51,8 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Popup:** Wer es in einem anderen Tab geschlossen oder sich dort angemeldet hat, sieht es nicht noch einmal.
 - **Schnelles Blättern:** In Karussells, Produktbildern und Vollbild zählt jeder Klick. Der Zähler springt nicht mehr hin und her.
 - **Produktbilder im Vollbild:** Der vergrößerte Ausschnitt springt am Rand nicht mehr. Beim Schließen geht es zum richtigen Bild zurück.
+- **Kopfzeile beim Scrollen:** Kurz unter dem Seitenanfang wechselt sie nicht mehr ständig zwischen groß und klein.
+- **Formulare:** Screenreader lesen die Bestätigung nach dem Absenden vor.
 - **Menü per Klick:** Es öffnet genau unter seinem Menüpunkt.
 - **Suche:** Wer nach der Pfeiltaste weitertippt, sucht mit Enter nach dem Text, nicht nach dem alten Vorschlag.
 - **Zahlen und Einheiten:** „Reicht 1 Tag“ statt „1 Tage“, in allen Sprachen in der richtigen Form. Mengen stehen als „0,5 l“, „60 Stk.“ und „2 m²“ da.

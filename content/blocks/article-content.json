@@ -2,7 +2,7 @@
  "slug": "article-content",
  "kind": "block",
  "source": "blocks/article-content.liquid",
- "source_sha1": "147c29f54c37",
+ "source_sha1": "5df2e0a0f5a5",
  "accepts_blocks": false,
  "en": {
   "name": "Blog post: content",
