@@ -9,7 +9,7 @@
    "file": "de/collection-list-desktop.webp",
    "width": 1360,
    "height": 851,
-   "bytes": 81370,
+   "bytes": 81336,
    "quality": 80,
    "how": "block"
   },
@@ -17,21 +17,21 @@
    "file": "de/collection-list-desktop-800.webp",
    "width": 800,
    "height": 501,
-   "bytes": 36954,
+   "bytes": 36806,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/collection-list.webp",
    "width": 640,
    "height": 400,
-   "bytes": 26494,
+   "bytes": 26546,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 2.3,
-    "y": 3.3,
+    "y": 3.4,
     "box": [
      0.8,
      1.3,
@@ -57,7 +57,7 @@
    "file": "de/collection-list-mobile.webp",
    "width": 732,
    "height": 1230,
-   "bytes": 58596,
+   "bytes": 58374,
    "quality": 80,
    "how": "block"
   }
@@ -67,7 +67,7 @@
    "file": "en/collection-list-desktop.webp",
    "width": 1360,
    "height": 851,
-   "bytes": 79992,
+   "bytes": 79930,
    "quality": 80,
    "how": "block"
   },
@@ -75,14 +75,14 @@
    "file": "en/collection-list-desktop-800.webp",
    "width": 800,
    "height": 501,
-   "bytes": 35916,
+   "bytes": 36114,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/collection-list.webp",
    "width": 640,
    "height": 400,
-   "bytes": 25972,
+   "bytes": 25884,
    "quality": 80
   },
   "markers": [
@@ -115,7 +115,7 @@
    "file": "en/collection-list-mobile.webp",
    "width": 732,
    "height": 1230,
-   "bytes": 56680,
+   "bytes": 56768,
    "quality": 80,
    "how": "block"
   }

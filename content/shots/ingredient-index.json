@@ -9,7 +9,7 @@
    "file": "de/ingredient-index-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 42164,
+   "bytes": 44434,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/ingredient-index-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 22008,
+   "bytes": 22846,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/ingredient-index.webp",
    "width": 640,
    "height": 480,
-   "bytes": 16854,
+   "bytes": 17500,
    "quality": 80
   },
   "markers": [
@@ -45,7 +45,7 @@
    "file": "de/ingredient-index-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 55750,
+   "bytes": 58030,
    "quality": 80,
    "how": "block"
   }
@@ -55,7 +55,7 @@
    "file": "en/ingredient-index-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 43876,
+   "bytes": 46120,
    "quality": 80,
    "how": "block"
   },
@@ -63,14 +63,14 @@
    "file": "en/ingredient-index-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 23434,
+   "bytes": 24810,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/ingredient-index.webp",
    "width": 640,
    "height": 480,
-   "bytes": 14878,
+   "bytes": 15588,
    "quality": 80
   },
   "markers": [
@@ -91,7 +91,7 @@
    "file": "en/ingredient-index-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 57262,
+   "bytes": 60800,
    "quality": 80,
    "how": "block"
   }

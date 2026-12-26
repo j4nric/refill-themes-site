@@ -8,7 +8,7 @@
    "file": "de/sections/cart-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 62024,
+   "bytes": 59890,
    "quality": 80,
    "how": "section"
   },
@@ -16,14 +16,14 @@
    "file": "de/sections/cart-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 26478,
+   "bytes": 25828,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/cart.webp",
    "width": 640,
    "height": 480,
-   "bytes": 19370,
+   "bytes": 18626,
    "quality": 80
   },
   "markers": [
@@ -47,7 +47,7 @@
      66,
      3.3,
      28.9,
-     94.6
+     98.1
     ],
     "n": 2
    }
@@ -56,7 +56,7 @@
    "file": "de/sections/cart-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 73688,
+   "bytes": 70954,
    "quality": 80,
    "how": "section"
   }
@@ -66,7 +66,7 @@
    "file": "en/sections/cart-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 57750,
+   "bytes": 54878,
    "quality": 80,
    "how": "section"
   },
@@ -74,14 +74,14 @@
    "file": "en/sections/cart-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 24158,
+   "bytes": 23134,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/cart.webp",
    "width": 640,
    "height": 480,
-   "bytes": 17734,
+   "bytes": 16690,
    "quality": 80
   },
   "markers": [
@@ -105,7 +105,7 @@
      66,
      3.3,
      28.9,
-     96.7
+     100.3
     ],
     "n": 2
    }
@@ -114,7 +114,7 @@
    "file": "en/sections/cart-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 68050,
+   "bytes": 64856,
    "quality": 80,
    "how": "section"
   }

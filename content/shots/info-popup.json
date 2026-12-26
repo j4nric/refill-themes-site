@@ -9,7 +9,7 @@
    "file": "de/info-popup-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 21230,
+   "bytes": 21888,
    "quality": 80,
    "how": "context"
   },
@@ -17,14 +17,14 @@
    "file": "de/info-popup-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 21230,
+   "bytes": 21888,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/info-popup.webp",
    "width": 640,
    "height": 480,
-   "bytes": 18908,
+   "bytes": 19656,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/info-popup-mobile.webp",
    "width": 732,
    "height": 920,
-   "bytes": 28362,
+   "bytes": 28926,
    "quality": 80,
    "how": "context"
   }
@@ -42,7 +42,7 @@
    "file": "en/info-popup-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 21326,
+   "bytes": 22086,
    "quality": 80,
    "how": "context"
   },
@@ -50,14 +50,14 @@
    "file": "en/info-popup-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 21326,
+   "bytes": 22086,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/info-popup.webp",
    "width": 640,
    "height": 480,
-   "bytes": 17380,
+   "bytes": 17934,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/info-popup-mobile.webp",
    "width": 732,
    "height": 920,
-   "bytes": 24264,
+   "bytes": 24664,
    "quality": 80,
    "how": "context"
   }

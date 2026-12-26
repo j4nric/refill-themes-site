@@ -8,31 +8,31 @@
   "desktop": {
    "file": "de/quantity-tiers-desktop.webp",
    "width": 669,
-   "height": 290,
-   "bytes": 7814,
+   "height": 324,
+   "bytes": 9374,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/quantity-tiers-desktop-800.webp",
    "width": 669,
-   "height": 290,
-   "bytes": 7814,
+   "height": 324,
+   "bytes": 9374,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/quantity-tiers.webp",
    "width": 640,
-   "height": 277,
-   "bytes": 7708,
+   "height": 310,
+   "bytes": 9250,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/quantity-tiers-mobile.webp",
    "width": 732,
-   "height": 464,
-   "bytes": 12746,
+   "height": 518,
+   "bytes": 15260,
    "quality": 80,
    "how": "block"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/quantity-tiers-desktop.webp",
    "width": 669,
-   "height": 290,
-   "bytes": 6990,
+   "height": 324,
+   "bytes": 8966,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/quantity-tiers-desktop-800.webp",
    "width": 669,
-   "height": 290,
-   "bytes": 6990,
+   "height": 324,
+   "bytes": 8966,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/quantity-tiers.webp",
    "width": 640,
-   "height": 277,
-   "bytes": 6912,
+   "height": 310,
+   "bytes": 8940,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/quantity-tiers-mobile.webp",
    "width": 732,
-   "height": 464,
-   "bytes": 11312,
+   "height": 518,
+   "bytes": 14600,
    "quality": 80,
    "how": "block"
   }

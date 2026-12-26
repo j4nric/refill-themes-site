@@ -9,7 +9,7 @@
    "file": "de/featured-product-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 64832,
+   "bytes": 65154,
    "quality": 80,
    "how": "block"
   },
@@ -17,24 +17,24 @@
    "file": "de/featured-product-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 28252,
+   "bytes": 29794,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/featured-product.webp",
    "width": 640,
    "height": 480,
-   "bytes": 19510,
+   "bytes": 22334,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_media",
     "x": 2.1,
-    "y": 33.2,
+    "y": 3,
     "box": [
      0.7,
-     31.8,
+     0.9,
      47.2,
      63.3
     ],
@@ -84,7 +84,7 @@
      52.1,
      38.2,
      47.2,
-     46.3
+     50.5
     ],
     "n": 5
    }
@@ -93,7 +93,7 @@
    "file": "de/featured-product-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 82562,
+   "bytes": 83062,
    "quality": 80,
    "how": "block"
   }
@@ -103,7 +103,7 @@
    "file": "en/featured-product-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 65386,
+   "bytes": 65252,
    "quality": 80,
    "how": "block"
   },
@@ -111,24 +111,24 @@
    "file": "en/featured-product-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 28236,
+   "bytes": 30024,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/featured-product.webp",
    "width": 640,
    "height": 480,
-   "bytes": 20190,
+   "bytes": 22308,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_media",
     "x": 2.1,
-    "y": 33.1,
+    "y": 3,
     "box": [
      0.7,
-     31.7,
+     0.8,
      47.2,
      63.3
     ],
@@ -178,7 +178,7 @@
      52.1,
      38.2,
      47.2,
-     46.3
+     50.5
     ],
     "n": 5
    }
@@ -187,7 +187,7 @@
    "file": "en/featured-product-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 88266,
+   "bytes": 87604,
    "quality": 80,
    "how": "block"
   }

@@ -8,7 +8,7 @@
    "file": "de/sections/collection-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 36268,
+   "bytes": 51532,
    "quality": 80,
    "how": "section"
   },
@@ -16,14 +16,14 @@
    "file": "de/sections/collection-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 17812,
+   "bytes": 23712,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/collection.webp",
    "width": 640,
    "height": 480,
-   "bytes": 13950,
+   "bytes": 16734,
    "quality": 80
   },
   "markers": [
@@ -42,10 +42,10 @@
    {
     "block": "collection-header",
     "x": 3.8,
-    "y": 82.2,
+    "y": 52.8,
     "box": [
      5.1,
-     80.8,
+     51.4,
      89.9,
      3.1
     ],
@@ -59,19 +59,19 @@
      5.1,
      9.1,
      89.9,
-     68.5
+     39
     ],
     "n": 3
    },
    {
     "block": "collection-products",
     "x": 25.3,
-    "y": 96,
+    "y": 70.1,
     "box": [
      26.6,
-     98.2,
+     68.7,
      68.4,
-     346.9
+     379
     ],
     "n": 4
    }
@@ -80,7 +80,7 @@
    "file": "de/sections/collection-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 109438,
+   "bytes": 97278,
    "quality": 80,
    "how": "section"
   }
@@ -90,7 +90,7 @@
    "file": "en/sections/collection-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 40608,
+   "bytes": 38420,
    "quality": 80,
    "how": "section"
   },
@@ -98,14 +98,14 @@
    "file": "en/sections/collection-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 19098,
+   "bytes": 18272,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/collection.webp",
    "width": 640,
    "height": 480,
-   "bytes": 13552,
+   "bytes": 13178,
    "quality": 80
   },
   "markers": [
@@ -153,7 +153,7 @@
      26.6,
      83.5,
      68.4,
-     346.9
+     374.4
     ],
     "n": 4
    }
@@ -162,7 +162,7 @@
    "file": "en/sections/collection-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 101686,
+   "bytes": 98778,
    "quality": 80,
    "how": "section"
   }

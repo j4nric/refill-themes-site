@@ -382,6 +382,11 @@ async function settle(page, el) {
         e.style.setProperty('visibility', 'hidden', 'important');
         e.setAttribute('data-shot-hidden', '');
       }
+      // Klebendes im Block (Galerie neben der Kaufspalte) an seinen Platz oben: Im hohen Bild stand sonst Leere darüber
+      if (pos === 'sticky' && e !== node && node.contains(e)) {
+        e.style.setProperty('position', 'relative', 'important');
+        e.style.setProperty('inset', 'auto', 'important');
+      }
     }
     document.querySelectorAll('dialog[open]').forEach((d) => d.close());
   }, el);

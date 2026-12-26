@@ -8,31 +8,31 @@
   "desktop": {
    "file": "de/tabs-desktop.webp",
    "width": 1360,
-   "height": 680,
-   "bytes": 35738,
+   "height": 719,
+   "bytes": 33596,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/tabs-desktop-800.webp",
    "width": 800,
-   "height": 400,
-   "bytes": 19090,
+   "height": 423,
+   "bytes": 18170,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/tabs.webp",
    "width": 640,
-   "height": 320,
-   "bytes": 13404,
+   "height": 338,
+   "bytes": 13864,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/tabs-mobile.webp",
    "width": 732,
-   "height": 1832,
-   "bytes": 48702,
+   "height": 1886,
+   "bytes": 46382,
    "quality": 80,
    "how": "block"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/tabs-desktop.webp",
    "width": 1360,
-   "height": 648,
-   "bytes": 35316,
+   "height": 686,
+   "bytes": 31618,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/tabs-desktop-800.webp",
    "width": 800,
-   "height": 381,
-   "bytes": 18452,
+   "height": 404,
+   "bytes": 17612,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/tabs.webp",
    "width": 640,
-   "height": 305,
-   "bytes": 13362,
+   "height": 323,
+   "bytes": 13364,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/tabs-mobile.webp",
    "width": 732,
-   "height": 1780,
-   "bytes": 46442,
+   "height": 1886,
+   "bytes": 43630,
    "quality": 80,
    "how": "block"
   }

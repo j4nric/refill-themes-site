@@ -9,7 +9,7 @@
    "file": "de/product-media-desktop.webp",
    "width": 734,
    "height": 1250,
-   "bytes": 24316,
+   "bytes": 25310,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/product-media-desktop-800.webp",
    "width": 734,
    "height": 625,
-   "bytes": 12296,
+   "bytes": 12956,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-media.webp",
    "width": 640,
    "height": 480,
-   "bytes": 7658,
+   "bytes": 7988,
    "quality": 80
   },
   "markers": [
@@ -34,7 +34,7 @@
     "y": 3,
     "box": [
      1.4,
-     0.8,
+     0.9,
      97.2,
      57
     ],
@@ -45,7 +45,7 @@
    "file": "de/product-media-mobile.webp",
    "width": 732,
    "height": 732,
-   "bytes": 11814,
+   "bytes": 12846,
    "quality": 80,
    "how": "block"
   }
@@ -55,7 +55,7 @@
    "file": "en/product-media-desktop.webp",
    "width": 734,
    "height": 1250,
-   "bytes": 24180,
+   "bytes": 24922,
    "quality": 80,
    "how": "block"
   },
@@ -63,14 +63,14 @@
    "file": "en/product-media-desktop-800.webp",
    "width": 734,
    "height": 625,
-   "bytes": 12340,
+   "bytes": 12820,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-media.webp",
    "width": 640,
    "height": 480,
-   "bytes": 7672,
+   "bytes": 7710,
    "quality": 80
   },
   "markers": [
@@ -80,7 +80,7 @@
     "y": 3,
     "box": [
      1.4,
-     0.8,
+     0.9,
      97.2,
      57
     ],
@@ -91,7 +91,7 @@
    "file": "en/product-media-mobile.webp",
    "width": 732,
    "height": 732,
-   "bytes": 11814,
+   "bytes": 12484,
    "quality": 80,
    "how": "block"
   }

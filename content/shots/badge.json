@@ -1,42 +1,42 @@
 {
  "block": "badge",
- "shop": "nordform",
+ "shop": "kessel-und-blatt",
  "template": "index.json",
- "section": "bundle",
- "id": "bundle-badge",
+ "section": "tee-des-monats",
+ "id": "monat-badge",
  "de": {
   "desktop": {
    "file": "de/badge-desktop.webp",
-   "width": 701,
+   "width": 670,
    "height": 575,
-   "bytes": 22666,
+   "bytes": 16718,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/badge-desktop-800.webp",
-   "width": 701,
+   "width": 670,
    "height": 575,
-   "bytes": 22666,
+   "bytes": 16718,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/badge.webp",
    "width": 640,
    "height": 480,
-   "bytes": 19158,
+   "bytes": 14426,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 4.3,
-    "y": 95.2,
+    "x": 4.6,
+    "y": 5,
     "box": [
-     1.4,
-     92.2,
-     31.5,
-     6.2
+     1.6,
+     1.9,
+     29.1,
+     7
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/badge-mobile.webp",
    "width": 732,
-   "height": 908,
-   "bytes": 32562,
+   "height": 772,
+   "bytes": 32346,
    "quality": 80,
    "how": "context"
   }
@@ -53,36 +53,36 @@
  "en": {
   "desktop": {
    "file": "en/badge-desktop.webp",
-   "width": 701,
-   "height": 574,
-   "bytes": 24002,
+   "width": 670,
+   "height": 519,
+   "bytes": 21194,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/badge-desktop-800.webp",
-   "width": 701,
-   "height": 574,
-   "bytes": 24002,
+   "width": 670,
+   "height": 519,
+   "bytes": 21194,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/badge.webp",
    "width": 640,
    "height": 480,
-   "bytes": 20090,
+   "bytes": 20256,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 4.3,
-    "y": 95,
+    "x": 4.6,
+    "y": 5.4,
     "box": [
-     1.4,
-     91.9,
-     31.5,
-     6.2
+     1.6,
+     2,
+     31.2,
+     7.7
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/badge-mobile.webp",
    "width": 732,
-   "height": 796,
-   "bytes": 32620,
+   "height": 638,
+   "bytes": 28244,
    "quality": 80,
    "how": "context"
   }

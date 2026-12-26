@@ -9,7 +9,7 @@
    "file": "de/timeline-desktop.webp",
    "width": 1441,
    "height": 480,
-   "bytes": 34372,
+   "bytes": 33924,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/timeline-desktop-800.webp",
    "width": 800,
    "height": 266,
-   "bytes": 17718,
+   "bytes": 17920,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/timeline.webp",
    "width": 640,
    "height": 213,
-   "bytes": 13662,
+   "bytes": 13386,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/timeline-mobile.webp",
    "width": 732,
    "height": 1442,
-   "bytes": 48274,
+   "bytes": 47914,
    "quality": 80,
    "how": "block"
   }
@@ -42,7 +42,7 @@
    "file": "en/timeline-desktop.webp",
    "width": 1441,
    "height": 480,
-   "bytes": 31652,
+   "bytes": 31018,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/timeline-desktop-800.webp",
    "width": 800,
    "height": 266,
-   "bytes": 16950,
+   "bytes": 16540,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/timeline.webp",
    "width": 640,
    "height": 213,
-   "bytes": 12674,
+   "bytes": 12700,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/timeline-mobile.webp",
    "width": 732,
    "height": 1292,
-   "bytes": 43242,
+   "bytes": 43026,
    "quality": 80,
    "how": "block"
   }

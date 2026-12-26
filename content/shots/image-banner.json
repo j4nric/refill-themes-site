@@ -9,7 +9,7 @@
    "file": "de/image-banner-desktop.webp",
    "width": 1600,
    "height": 648,
-   "bytes": 64368,
+   "bytes": 63610,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/image-banner-desktop-800.webp",
    "width": 800,
    "height": 324,
-   "bytes": 27770,
+   "bytes": 27344,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/image-banner.webp",
    "width": 640,
    "height": 259,
-   "bytes": 20548,
+   "bytes": 20380,
    "quality": 80
   },
   "markers": [
@@ -47,29 +47,17 @@
     "box": [
      51.9,
      7.9,
-     44.4,
+     39.4,
      51.3
     ],
     "n": 2
-   },
-   {
-    "block": "text",
-    "x": 50.7,
-    "y": 65,
-    "box": [
-     51.9,
-     62.3,
-     44.4,
-     30
-    ],
-    "n": 3
    }
   ],
   "mobile": {
    "file": "de/image-banner-mobile.webp",
    "width": 780,
    "height": 1480,
-   "bytes": 70508,
+   "bytes": 68968,
    "quality": 80,
    "how": "block"
   }
@@ -79,7 +67,7 @@
    "file": "en/image-banner-desktop.webp",
    "width": 1600,
    "height": 648,
-   "bytes": 62700,
+   "bytes": 62424,
    "quality": 80,
    "how": "block"
   },
@@ -87,14 +75,14 @@
    "file": "en/image-banner-desktop-800.webp",
    "width": 800,
    "height": 324,
-   "bytes": 27408,
+   "bytes": 27210,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/image-banner.webp",
    "width": 640,
    "height": 259,
-   "bytes": 20238,
+   "bytes": 20270,
    "quality": 80
   },
   "markers": [
@@ -117,29 +105,17 @@
     "box": [
      51.9,
      7.8,
-     44.4,
+     39.4,
      51.3
     ],
     "n": 2
-   },
-   {
-    "block": "text",
-    "x": 50.7,
-    "y": 64.9,
-    "box": [
-     51.9,
-     62.2,
-     44.4,
-     30
-    ],
-    "n": 3
    }
   ],
   "mobile": {
    "file": "en/image-banner-mobile.webp",
    "width": 780,
-   "height": 1428,
-   "bytes": 71532,
+   "height": 1480,
+   "bytes": 69716,
    "quality": 80,
    "how": "block"
   }

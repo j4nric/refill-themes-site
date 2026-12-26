@@ -7,47 +7,47 @@
   "desktop": {
    "file": "de/sections/product-recommendations-desktop.webp",
    "width": 1581,
-   "height": 890,
-   "bytes": 47994,
+   "height": 943,
+   "bytes": 47896,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "de/sections/product-recommendations-desktop-800.webp",
    "width": 800,
-   "height": 450,
-   "bytes": 21730,
+   "height": 477,
+   "bytes": 22416,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/product-recommendations.webp",
    "width": 640,
-   "height": 360,
-   "bytes": 16664,
+   "height": 382,
+   "bytes": 16910,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 3.8,
-    "y": 6.5,
+    "y": 6.1,
     "box": [
      5.1,
-     4.5,
+     4.3,
      89.9,
-     12.2
+     11.5
     ],
     "n": 1
    },
    {
     "setting": "columns",
     "x": 3.8,
-    "y": 23.2,
+    "y": 21.9,
     "box": [
      5.1,
-     21.2,
+     20,
      89.9,
-     77.6
+     78.9
     ],
     "n": 2
    }
@@ -55,8 +55,8 @@
   "mobile": {
    "file": "de/sections/product-recommendations-mobile.webp",
    "width": 780,
-   "height": 2012,
-   "bytes": 59282,
+   "height": 2132,
+   "bytes": 59494,
    "quality": 80,
    "how": "section"
   }
@@ -65,47 +65,47 @@
   "desktop": {
    "file": "en/sections/product-recommendations-desktop.webp",
    "width": 1581,
-   "height": 890,
-   "bytes": 45818,
+   "height": 943,
+   "bytes": 45700,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "en/sections/product-recommendations-desktop-800.webp",
    "width": 800,
-   "height": 450,
-   "bytes": 21160,
+   "height": 477,
+   "bytes": 21450,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/product-recommendations.webp",
    "width": 640,
-   "height": 360,
-   "bytes": 15940,
+   "height": 382,
+   "bytes": 16326,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 3.8,
-    "y": 6.5,
+    "y": 6.2,
     "box": [
      5.1,
-     4.5,
+     4.3,
      89.9,
-     12.2
+     11.5
     ],
     "n": 1
    },
    {
     "setting": "columns",
     "x": 3.8,
-    "y": 23.2,
+    "y": 21.9,
     "box": [
      5.1,
-     21.2,
+     20.1,
      89.9,
-     77.6
+     78.9
     ],
     "n": 2
    }
@@ -113,8 +113,8 @@
   "mobile": {
    "file": "en/sections/product-recommendations-mobile.webp",
    "width": 780,
-   "height": 2012,
-   "bytes": 56262,
+   "height": 2132,
+   "bytes": 57572,
    "quality": 80,
    "how": "section"
   }

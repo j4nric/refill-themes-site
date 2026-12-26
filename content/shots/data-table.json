@@ -9,7 +9,7 @@
    "file": "de/data-table-desktop.webp",
    "width": 701,
    "height": 326,
-   "bytes": 14770,
+   "bytes": 14936,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/data-table-desktop-800.webp",
    "width": 701,
    "height": 326,
-   "bytes": 14770,
+   "bytes": 14936,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/data-table.webp",
    "width": 640,
    "height": 298,
-   "bytes": 14012,
+   "bytes": 14160,
    "quality": 80
   },
   "markers": [
@@ -45,7 +45,7 @@
    "file": "de/data-table-mobile.webp",
    "width": 732,
    "height": 534,
-   "bytes": 24248,
+   "bytes": 24476,
    "quality": 80,
    "how": "block"
   }
@@ -55,7 +55,7 @@
    "file": "en/data-table-desktop.webp",
    "width": 701,
    "height": 326,
-   "bytes": 16552,
+   "bytes": 17214,
    "quality": 80,
    "how": "block"
   },
@@ -63,24 +63,24 @@
    "file": "en/data-table-desktop-800.webp",
    "width": 701,
    "height": 326,
-   "bytes": 16552,
+   "bytes": 17214,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/data-table.webp",
    "width": 640,
    "height": 298,
-   "bytes": 14924,
+   "bytes": 14652,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 7.1,
-    "y": 14.8,
+    "y": 14.9,
     "box": [
      4.3,
-     9.4,
+     9.5,
      91.4,
      24.4
     ],
@@ -91,7 +91,7 @@
    "file": "en/data-table-mobile.webp",
    "width": 732,
    "height": 534,
-   "bytes": 24206,
+   "bytes": 24244,
    "quality": 80,
    "how": "block"
   }

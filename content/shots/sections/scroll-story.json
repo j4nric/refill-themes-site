@@ -8,7 +8,7 @@
    "file": "de/sections/scroll-story-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 72056,
+   "bytes": 67800,
    "quality": 80,
    "how": "section"
   },
@@ -16,14 +16,14 @@
    "file": "de/sections/scroll-story-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 31386,
+   "bytes": 30690,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/scroll-story.webp",
    "width": 640,
    "height": 480,
-   "bytes": 23002,
+   "bytes": 22450,
    "quality": 80
   },
   "markers": [
@@ -31,10 +31,10 @@
     "block": "_story-slide",
     "setting": "label",
     "x": 4.8,
-    "y": 10.2,
+    "y": 7.2,
     "box": [
      6.1,
-     9.5,
+     6.5,
      5,
      1.4
     ],
@@ -44,95 +44,10 @@
     "block": "_story-slide",
     "setting": "heading",
     "x": 8.8,
-    "y": 13.9,
-    "box": [
-     6.1,
-     12.5,
-     37.9,
-     28.1
-    ],
-    "n": 2
-   },
-   {
-    "block": "_story-slide",
-    "setting": "image",
-    "x": 48.7,
-    "y": 3,
-    "box": [
-     50,
-     0,
-     50,
-     47.4
-    ],
-    "n": 3
-   },
-   {
-    "setting": "show_index",
-    "x": 8.8,
-    "y": 7.2,
-    "box": [
-     6.1,
-     6.4,
-     6,
-     1.4
-    ],
-    "n": 4
-   }
-  ],
-  "mobile": {
-   "file": "de/sections/scroll-story-mobile.webp",
-   "width": 780,
-   "height": 2800,
-   "bytes": 85388,
-   "quality": 80,
-   "how": "section"
-  }
- },
- "en": {
-  "desktop": {
-   "file": "en/sections/scroll-story-desktop.webp",
-   "width": 1581,
-   "height": 1250,
-   "bytes": 74496,
-   "quality": 80,
-   "how": "section"
-  },
-  "desktop_small": {
-   "file": "en/sections/scroll-story-desktop-800.webp",
-   "width": 800,
-   "height": 625,
-   "bytes": 32286,
-   "quality": 80
-  },
-  "thumb": {
-   "file": "en/sections/thumbs/scroll-story.webp",
-   "width": 640,
-   "height": 480,
-   "bytes": 22444,
-   "quality": 80
-  },
-  "markers": [
-   {
-    "block": "_story-slide",
-    "setting": "label",
-    "x": 4.8,
-    "y": 10.2,
+    "y": 10.9,
     "box": [
      6.1,
      9.5,
-     7.5,
-     1.4
-    ],
-    "n": 1
-   },
-   {
-    "block": "_story-slide",
-    "setting": "heading",
-    "x": 8.8,
-    "y": 13.9,
-    "box": [
-     6.1,
-     12.5,
      37.9,
      28.1
     ],
@@ -147,28 +62,89 @@
      50,
      0.1,
      50,
-     47.4
+     50.5
     ],
     "n": 3
-   },
+   }
+  ],
+  "mobile": {
+   "file": "de/sections/scroll-story-mobile.webp",
+   "width": 780,
+   "height": 2800,
+   "bytes": 87946,
+   "quality": 80,
+   "how": "section"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/sections/scroll-story-desktop.webp",
+   "width": 1581,
+   "height": 1250,
+   "bytes": 74914,
+   "quality": 80,
+   "how": "section"
+  },
+  "desktop_small": {
+   "file": "en/sections/scroll-story-desktop-800.webp",
+   "width": 800,
+   "height": 625,
+   "bytes": 33390,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/sections/thumbs/scroll-story.webp",
+   "width": 640,
+   "height": 480,
+   "bytes": 24456,
+   "quality": 80
+  },
+  "markers": [
    {
-    "setting": "show_index",
-    "x": 8.8,
+    "block": "_story-slide",
+    "setting": "label",
+    "x": 4.8,
     "y": 7.2,
     "box": [
      6.1,
-     6.5,
-     6,
+     6.4,
+     7.5,
      1.4
     ],
-    "n": 4
+    "n": 1
+   },
+   {
+    "block": "_story-slide",
+    "setting": "heading",
+    "x": 8.8,
+    "y": 10.9,
+    "box": [
+     6.1,
+     9.5,
+     37.9,
+     28.1
+    ],
+    "n": 2
+   },
+   {
+    "block": "_story-slide",
+    "setting": "image",
+    "x": 48.7,
+    "y": 3,
+    "box": [
+     50,
+     0,
+     50,
+     50.5
+    ],
+    "n": 3
    }
   ],
   "mobile": {
    "file": "en/sections/scroll-story-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 84912,
+   "bytes": 90350,
    "quality": 80,
    "how": "section"
   }

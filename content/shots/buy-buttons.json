@@ -9,7 +9,7 @@
    "file": "de/buy-buttons-desktop.webp",
    "width": 669,
    "height": 581,
-   "bytes": 23202,
+   "bytes": 23846,
    "quality": 80,
    "how": "context"
   },
@@ -17,24 +17,24 @@
    "file": "de/buy-buttons-desktop-800.webp",
    "width": 669,
    "height": 581,
-   "bytes": 23202,
+   "bytes": 23846,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/buy-buttons.webp",
    "width": 640,
    "height": 480,
-   "bytes": 22014,
+   "bytes": 20446,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_quantity",
     "x": 4.6,
-    "y": 44,
+    "y": 44.1,
     "box": [
      1.6,
-     41,
+     41.1,
      27.3,
      11.6
     ],
@@ -43,10 +43,10 @@
    {
     "setting": "show_inventory",
     "x": 4.6,
-    "y": 57.2,
+    "y": 57.3,
     "box": [
      1.6,
-     55.2,
+     55.3,
      96.9,
      4
     ],
@@ -56,10 +56,10 @@
   "mobile": {
    "file": "de/buy-buttons-mobile.webp",
    "width": 732,
-   "height": 929,
-   "bytes": 31420,
+   "height": 224,
+   "bytes": 4832,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  },
  "en": {
@@ -67,7 +67,7 @@
    "file": "en/buy-buttons-desktop.webp",
    "width": 669,
    "height": 581,
-   "bytes": 22376,
+   "bytes": 22352,
    "quality": 80,
    "how": "context"
   },
@@ -75,14 +75,14 @@
    "file": "en/buy-buttons-desktop-800.webp",
    "width": 669,
    "height": 581,
-   "bytes": 22376,
+   "bytes": 22352,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/buy-buttons.webp",
    "width": 640,
    "height": 480,
-   "bytes": 21314,
+   "bytes": 21516,
    "quality": 80
   },
   "markers": [
@@ -114,10 +114,10 @@
   "mobile": {
    "file": "en/buy-buttons-mobile.webp",
    "width": 732,
-   "height": 929,
-   "bytes": 29126,
+   "height": 224,
+   "bytes": 4958,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  }
 }

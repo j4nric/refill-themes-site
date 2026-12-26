@@ -8,35 +8,35 @@
   "desktop": {
    "file": "de/savings-calculator-desktop.webp",
    "width": 669,
-   "height": 394,
-   "bytes": 18266,
+   "height": 488,
+   "bytes": 23668,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/savings-calculator-desktop-800.webp",
    "width": 669,
-   "height": 394,
-   "bytes": 18266,
+   "height": 488,
+   "bytes": 23668,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/savings-calculator.webp",
    "width": 640,
-   "height": 377,
-   "bytes": 17080,
+   "height": 467,
+   "bytes": 21594,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 4.6,
-    "y": 6.5,
+    "y": 5.4,
     "box": [
      1.6,
-     2.6,
+     2.3,
      96.9,
-     7.8
+     6.3
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/savings-calculator-mobile.webp",
    "width": 732,
-   "height": 758,
-   "bytes": 26638,
+   "height": 950,
+   "bytes": 36390,
    "quality": 80,
    "how": "block"
   }
@@ -54,35 +54,35 @@
   "desktop": {
    "file": "en/savings-calculator-desktop.webp",
    "width": 669,
-   "height": 394,
-   "bytes": 17830,
+   "height": 488,
+   "bytes": 22956,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/savings-calculator-desktop-800.webp",
    "width": 669,
-   "height": 394,
-   "bytes": 17830,
+   "height": 488,
+   "bytes": 22956,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/savings-calculator.webp",
    "width": 640,
-   "height": 377,
-   "bytes": 17614,
+   "height": 467,
+   "bytes": 21130,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 4.6,
-    "y": 6.6,
+    "y": 5.4,
     "box": [
      1.6,
-     2.7,
+     2.2,
      96.9,
-     7.8
+     6.3
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/savings-calculator-mobile.webp",
    "width": 732,
-   "height": 758,
-   "bytes": 27558,
+   "height": 908,
+   "bytes": 35652,
    "quality": 80,
    "how": "block"
   }
