@@ -2,7 +2,7 @@
  "slug": "video-reels",
  "kind": "block",
  "source": "blocks/video-reels.liquid",
- "source_sha1": "34b90663a705",
+ "source_sha1": "269504b7a487",
  "accepts_blocks": true,
  "en": {
   "name": "Video reels",

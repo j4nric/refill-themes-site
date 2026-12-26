@@ -2,7 +2,7 @@
  "slug": "info-popup",
  "kind": "block",
  "source": "blocks/info-popup.liquid",
- "source_sha1": "9d6f8314b9fd",
+ "source_sha1": "85f3dc753879",
  "accepts_blocks": false,
  "en": {
   "name": "Info pop-up",

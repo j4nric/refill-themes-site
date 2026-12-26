@@ -129,7 +129,7 @@ Wherever a block offers a color, choose between **“Scheme color”**, a **bran
 | **“Shelf”** | Board, double line or hairline |
 | **“Spacing”** | Normal or airy (more space between sections and cards) |
 | **“Price tag”** | Plate or hang tag |
-| **“Photo badges”** | “Sale”, “Sold out” and custom badges on product cards: in a cutout (the photo makes room), as a paper tag or flush in the corner |
+| **“Photo badges”** | “Sale”, “Sold out” and custom badges on product cards and on the product image: in a cutout (the photo makes room), as a paper tag or flush in the corner. Popups, menu, scroll story and video reels follow the same shape |
 | **“Disclosure icon”** | Plus / minus (default) or chevron – accordion, FAQ, collapsible blocks on the product page, filters and the extra fields in the cart (note, delivery date, gift) |
 
 ### Buttons

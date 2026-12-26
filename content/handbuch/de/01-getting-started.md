@@ -129,7 +129,7 @@ Tipp: Ändern Sie zuerst „Akzent“ und „Text auf Akzent“ – das sind die
 | **„Regalbrett“** | Brett, Doppellinie oder Haarlinie |
 | **„Luft“** | Normal oder luftig (mehr Abstand zwischen Abschnitten und Karten) |
 | **„Preisschild“** | Schild oder Anhänger |
-| **„Badges am Foto“** | „Angebot“, „Ausverkauft“ und eigene Badges auf Produktkarten: in einer Aussparung (das Foto macht Platz), als Papieranhänger oder bündig in der Ecke |
+| **„Badges am Foto“** | „Angebot“, „Ausverkauft“ und eigene Badges auf Produktkarten und am Produktbild: in einer Aussparung (das Foto macht Platz), als Papieranhänger oder bündig in der Ecke. Popups, Menü, Scroll-Story und Video-Reels folgen derselben Form |
 | **„Aufklapper-Symbol“** | Plus / Minus (Standard) oder Pfeil – Akkordeon, FAQ, Aufklapper der Produktseite, Filter und die Zusatzfelder im Warenkorb (Notiz, Wunschtermin, Geschenk) |
 
 ### Buttons

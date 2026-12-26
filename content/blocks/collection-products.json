@@ -2,7 +2,7 @@
  "slug": "collection-products",
  "kind": "block",
  "source": "blocks/collection-products.liquid",
- "source_sha1": "cd018de70b17",
+ "source_sha1": "ee2fe853056b",
  "accepts_blocks": true,
  "en": {
   "name": "Collection: product list",

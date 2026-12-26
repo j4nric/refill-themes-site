@@ -230,6 +230,7 @@ Kunden wählen aus einer Kollektion mehrere Produkte und legen sie gemeinsam in 
    - **„Davon mindestens verschiedene Produkte“** – verhindert, dass die Mindestmenge mit einem einzigen Produkt erreicht wird
    - **„Höchstmenge pro Produkt (Stück)“**
    - **„Angebotstext“** – beschreibt den Rabatt
+   - **„Rabatt als Zahl“** – steht rechts daneben in der Leitfarbe, z. B. „−10 %“. Im Angebotstext reicht dann die Bedingung, z. B. „Ab 3 Produkten“. Leer steht der Angebotstext allein.
    - **„Set im Abo anbieten“** – siehe [Set im Abo](#set-im-abo)
 4. Legen Sie unter **Rabatte** einen passenden **automatischen Rabatt** an, z. B. 10 % auf Produkte dieser Kollektion ab 3 Artikeln. Das Theme gewährt selbst keinen Rabatt – der Angebotstext muss zur Rabattregel passen.
 

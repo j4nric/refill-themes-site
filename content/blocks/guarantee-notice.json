@@ -2,7 +2,7 @@
  "slug": "guarantee-notice",
  "kind": "block",
  "source": "blocks/guarantee-notice.liquid",
- "source_sha1": "2d8cfa562dce",
+ "source_sha1": "26120ee7cbd4",
  "accepts_blocks": false,
  "en": {
   "name": "Legal guarantee (EU)",
@@ -10,7 +10,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Shows the official EU notice on the legal guarantee, unchanged and in the language of the page. Online stores that sell goods to consumers in the EU have had to display it prominently since September 27, 2026. [Learn more](https://refill-themes.com/docs/compliance/)"
+    "content": "Shows the official EU notice on the legal guarantee, unchanged and in the language of the page. Online stores that sell goods to consumers in the EU have had to display it prominently since September 27, 2026. [Learn more](https://refill-themes.com/docs/compliance/#11-legal-guarantee-the-eu-notice)"
    },
    {
     "type": "select",
@@ -190,7 +190,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Zeigt die amtliche EU-Mitteilung zur gesetzlichen Gewährleistung, unverändert und in der Sprache der Seite. Onlineshops, die Waren an Verbraucher in der EU verkaufen, müssen sie seit dem 27. September 2026 gut sichtbar zeigen. [Mehr im Handbuch](https://refill-themes.com/de/docs/compliance/)"
+    "content": "Zeigt die amtliche EU-Mitteilung zur gesetzlichen Gewährleistung, unverändert und in der Sprache der Seite. Onlineshops, die Waren an Verbraucher in der EU verkaufen, müssen sie seit dem 27. September 2026 gut sichtbar zeigen. [Mehr im Handbuch](https://refill-themes.com/de/docs/compliance/#11-gesetzliche-gewaehrleistung-die-eu-mitteilung)"
    },
    {
     "type": "select",

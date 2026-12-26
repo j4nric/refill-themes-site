@@ -2,7 +2,7 @@
  "slug": "badge",
  "kind": "block",
  "source": "blocks/badge.liquid",
- "source_sha1": "cc8825754bb8",
+ "source_sha1": "8d82be590423",
  "accepts_blocks": false,
  "en": {
   "name": "Badge",

@@ -231,6 +231,7 @@ Customers choose several products from a collection and add them to the cart tog
    - **“Minimum number of different products”** – prevents reaching the minimum with a single product
    - **“Maximum quantity per product (pieces)”**
    - **“Offer text”** – describes the discount
+   - **“Discount as a number”** – appears next to it in the lead color, e.g. “−10%”. The offer text then only needs the condition, e.g. “3 or more products”. If empty, the offer text stands alone.
    - **“Offer set on subscription”** – see [Set on subscription](#set-on-subscription)
 4. Under **Discounts**, create a matching **automatic discount**, e.g. 10 % on products in this collection from 3 items. The theme does not apply any discount itself – the offer text must match the discount rule.
 

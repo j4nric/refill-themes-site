@@ -128,6 +128,8 @@ Auf breiten Karten sind zwei Badges zu sehen, auf schmalen (zwei Spalten am Hand
 | **„Papieranhänger“** | Schild mit gestutzten Ecken und Öse in der Schrift der Überschriften, ebenfalls in einer Aussparung (Standard im Stil „Mortar“) |
 | **„Bündig in der Ecke“** | Schild auf dem Foto, bündig in der linken oberen Ecke. Richtig, wenn hinter Ihren Karten ein Farbverlauf liegt: Eine Aussparung ist immer einfarbig. |
 
+Die Form gilt auch für das Produktbild, die Hervorhebung im Menü, Popup, Schnellansicht und Info-Fenster (dort hat das Kreuz seine eigene Ecke), die Brecher-Kachel, den Block „Badge“, die Scroll-Story und Video-Reels.
+
 **Inhalt und Ort:** **Theme-Einstellungen → „Produktdaten“**
 
 | Einstellung | Wirkung |
@@ -137,6 +139,7 @@ Auf breiten Karten sind zwei Badges zu sehen, auf schmalen (zwei Spalten am Hand
 | **„Abo-Rabatt zusätzlich über dem Preis“** | Nur bei „Metafeld“: zeigt neben der Angabe aus dem Metafeld auch die Abo-Zeile. Die Karten werden dadurch höher. |
 | **„Rabatt in Prozent am Badge „Angebot““** | „Angebot −12 %“ statt „Angebot“. Die Zahl ist abgerundet, damit sie nie mehr verspricht, als der Preis hält. Mit der Variantenwahl auf der Karte ändert sie sich mit. Zeigt die Karte den Abo-Preis, steht dort nur „Angebot“, denn durchgestrichen ist dann der Einmalpreis. |
 | **„Stil eigener Badges“** | „Neutral“, „Akzentfarbe“ oder „Leitfarbe“ |
+| **„Badges auch am Produktbild“** | Dieselben Badges am ersten Bild der Produktseite, in „Hervorgehobenes Produkt“ und in der Schnellansicht (Standard an). Sie folgen der gewählten Variante; mit gewähltem Abo steht nur „Angebot“ ohne Zahl. |
 
 Haben die Abo-Pläne eines Produkts verschiedene Rabatte, nennt die Karte den Rabatt des vorausgewählten Plans – desselben, den „In den Warenkorb“ nimmt; ist kein Abo vorausgewählt, heißt es „bis zu −15 %“. In Listen mit dem Karten-Detail „Minimal“ entfallen Abo-Zeile und Metafeld-Angabe.
 

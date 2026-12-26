@@ -2441,7 +2441,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "1d9bf83ade31",
+   "source_sha1": "56c5b80d72ea",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",

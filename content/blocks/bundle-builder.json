@@ -2,7 +2,7 @@
  "slug": "bundle-builder",
  "kind": "block",
  "source": "blocks/bundle-builder.liquid",
- "source_sha1": "e7dd671097b5",
+ "source_sha1": "1975584279e5",
  "accepts_blocks": false,
  "en": {
   "name": "Build a set",
@@ -119,6 +119,19 @@
     "label": "Offer text",
     "info": "Describe the discount you set up as an automatic discount in Shopify. Text in double square brackets is highlighted, e.g. [[refill]].",
     "default": "Choose your products, then add the set to your cart."
+   },
+   {
+    "type": "text",
+    "id": "offer_value",
+    "label": "Discount as a number",
+    "info": "Shown on the right in the lead color, e.g. “−10%”. The offer text then only needs the condition, e.g. “3 or more products”. Empty: the offer text stands alone.",
+    "visible_if": [
+     {
+      "setting": "offer",
+      "label": "Offer text",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -333,6 +346,19 @@
     "label": "Angebotstext",
     "info": "Beschreiben Sie den Rabatt, den Sie als automatischen Rabatt in Shopify angelegt haben. Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Wähle deine Produkte und lege das Set in den Warenkorb."
+   },
+   {
+    "type": "text",
+    "id": "offer_value",
+    "label": "Rabatt als Zahl",
+    "info": "Steht rechts in der Leitfarbe, z. B. „−10 %“. Links reicht dann die Bedingung, z. B. „Ab 3 Produkten“. Leer: Der Angebotstext steht allein.",
+    "visible_if": [
+     {
+      "setting": "offer",
+      "label": "Angebotstext",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "checkbox",

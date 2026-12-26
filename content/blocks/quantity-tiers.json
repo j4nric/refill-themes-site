@@ -2,7 +2,7 @@
  "slug": "quantity-tiers",
  "kind": "block",
  "source": "blocks/quantity-tiers.liquid",
- "source_sha1": "ef9893067ef4",
+ "source_sha1": "a6d8a387e478",
  "accepts_blocks": false,
  "en": {
   "name": "Quantity tiers",

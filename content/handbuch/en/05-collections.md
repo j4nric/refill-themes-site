@@ -128,6 +128,8 @@ Wide cards show two badges, narrow ones (two columns on phones) the most importa
 | **“Paper tag”** | A tag with clipped corners and an eyelet in the heading font, also in a cutout (default in the “Mortar” preset) |
 | **“Flush in the corner”** | A label on top of the photo, flush with the top-left corner. The right choice if there is a color gradient behind your cards: a cutout is always a single color. |
 
+The shape also applies to the product image, the menu highlight, popup, quick view and info window (where the close button gets its own corner), the promo tile, the “Badge” block, the scroll story and video reels.
+
 **Content and position:** **Theme settings → “Product data”**
 
 | Setting | Effect |
@@ -137,6 +139,7 @@ Wide cards show two badges, narrow ones (two columns on phones) the most importa
 | **“Also show the subscription discount above the price”** | Only with “Metafield”: shows the subscription row in addition to the metafield details. Cards become taller. |
 | **“Show discount in percent on the “Sale” badge”** | “Sale −12%” instead of “Sale”. The number is rounded down, so it never promises more than the price delivers. It follows the variant chosen on the card. If the card shows the subscription price, it only says “Sale”, because the crossed-out price is then the one-time price. |
 | **“Custom badge style”** | “Neutral”, “Accent color” or “Lead color” |
+| **“Badges on the product image too”** | The same badges on the first image of the product page, in “Featured product” and in the quick view (on by default). They follow the selected variant; with a subscription selected, only “Sale” appears, without a number. |
 
 If a product's subscription plans have different discounts, the card names the discount of the preselected plan – the one “Add to cart” uses; without a preselected subscription it reads “up to −15%”. In lists with the card detail “Minimal”, the subscription row and the metafield details are left out.
 

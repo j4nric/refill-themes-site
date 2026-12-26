@@ -6,6 +6,33 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 26, 2026 – One style for every corner
+
+**Please check**
+- **Badges on the product image:** “Sale”, “Sold out” and custom badges now also appear on the first image of the product page, in “Featured product” and in the quick view. To switch this off: Theme settings →
+  “Product data” → **“Badges on the product image too”**.
+- **“Photo badges”** (under “Style”) now also shapes the popup, quick view, info window, menu highlight, promo tile, “Badge” block, scroll story and video reels. With “Flush in the corner”, everything there stays
+  as it was. See [Badges](05-collections.md#badges).
+
+**New**
+- **Cart:** subscription and discount share one row per item; clicking it opens “Change subscription”.
+- **“Build a set”:** The **“Discount as a number”** field shows the benefit on the right in the lead color, e.g. “−10%”. See [Build a set](07-cart-and-checkout.md#build-a-set).
+
+**Changed**
+- **Tabs:** The active tab merges into its panel. **Comparison table:** your column visibly lies on top. **Volume pricing:** the saving sits in a field at the edge.
+- **Long product names** in “Goes well with” (cart page) and in the quick order list are shown in full.
+
+**Fixed**
+- **“Buy it now”** with the “Outline” style was filled.
+- **Wide submenus** covered parts of the search and account links.
+- **Search:** The “All” tab shows products, pages and articles.
+- **Ingredient glossary:** “Vitamin B2” comes before “Vitamin B12”.
+- **“Image with text”** across the full width: The text starts at the same edge as the rest of the page.
+- **Collection list** with the “Frame” card style: no more gap below the photo, tiles in a row are the same height.
+- **Pickup** with a single location is shown once, and ingredient lists no longer show servings.
+- **Popup, info window and quick view** jumped to the top left corner when closing.
+- **Phone:** Tapping next to the filters, sorting or size picker only closes the panel and no longer opens the product underneath.
+
 ### December 25, 2026 – Badges, subscriptions, linked products, EU requirements
 
 **Please check**

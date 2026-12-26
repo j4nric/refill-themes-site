@@ -10,7 +10,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Varieties that are separate products, e.g. scents or flavors. They come from the “Linked products” metafield in Theme settings › Product data. Without an entry, the block stays hidden."
+    "content": "Varieties that are separate products, e.g. scents or flavors. They come from the “Linked products” metafield in Theme settings › Product data. Without an entry, the block stays hidden. [Learn more](https://refill-themes.com/docs/product-data/#setting-up-linked-products)"
    },
    {
     "type": "text",
@@ -73,7 +73,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Sorten, die eigene Produkte sind, z. B. Düfte oder Geschmacksrichtungen. Sie kommen aus dem Metafeld „Verwandte Produkte“ unter Theme-Einstellungen › Produktdaten. Ohne Eintrag bleibt der Block ausgeblendet."
+    "content": "Sorten, die eigene Produkte sind, z. B. Düfte oder Geschmacksrichtungen. Sie kommen aus dem Metafeld „Verwandte Produkte“ unter Theme-Einstellungen › Produktdaten. Ohne Eintrag bleibt der Block ausgeblendet. [Mehr im Handbuch](https://refill-themes.com/de/docs/product-data/#verwandte-produkte-einrichten)"
    },
    {
     "type": "text",

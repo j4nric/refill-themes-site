@@ -6,6 +6,33 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 26. Dezember 2026 – Ein Stil für alle Ecken
+
+**Bitte prüfen**
+- **Badges am Produktbild:** „Angebot“, „Ausverkauft“ und eigene Badges stehen jetzt auch am ersten Bild der Produktseite, in „Hervorgehobenes Produkt“ und in der Schnellansicht. Abschalten: Theme-Einstellungen →
+  „Produktdaten“ → **„Badges auch am Produktbild“**.
+- **„Badges am Foto“** (unter „Stil“) formt jetzt auch Popup, Schnellansicht, Info-Fenster, die Hervorhebung im Menü, Brecher-Kachel, Block „Badge“, Scroll-Story und Video-Reels. Mit „Bündig in der Ecke“ bleibt dort alles
+  wie bisher. Siehe [Badges](05-collections.md#badges).
+
+**Neu**
+- **Warenkorb:** Abo und Rabatt stehen je Position in einer Zeile; ein Klick darauf öffnet „Abo ändern“.
+- **„Set zusammenstellen“:** Das Feld **„Rabatt als Zahl“** zeigt den Vorteil rechts in der Leitfarbe, z. B. „−10 %“. Siehe [Set zusammenstellen](07-cart-and-checkout.md#set-zusammenstellen).
+
+**Geändert**
+- **Registerkarten:** Der aktive Reiter geht in seine Fläche über. **Vergleichstabelle:** Ihre Spalte liegt sichtbar oben auf. **Mengenstaffel:** Die Ersparnis steht als Feld am Rand.
+- **Lange Produktnamen** in „Passt dazu“ (Warenkorbseite) und in der Schnellbestellliste stehen ganz da.
+
+**Behoben**
+- **„Jetzt kaufen“** mit dem Stil „Umriss“ war gefüllt.
+- **Breite Untermenüs** verdeckten Teile von Suche und Konto.
+- **Suche:** Der Reiter „Alle“ zeigt Produkte, Seiten und Beiträge.
+- **Inhaltsstoff-Lexikon:** „Vitamin B2“ steht vor „Vitamin B12“.
+- **„Bild mit Text“** über die volle Breite: Der Text beginnt an derselben Kante wie die übrige Seite.
+- **Kollektionsliste** im Kartenstil „Rahmen“: kein Streifen mehr unter dem Foto, Kacheln einer Reihe gleich hoch.
+- **Abholung** mit nur einem Standort steht einmal da, über Zutatenlisten stehen keine Portionen mehr.
+- **Popup, Info-Fenster und Schnellansicht** sprangen beim Schließen in die linke obere Ecke.
+- **Handy:** Ein Tipp neben Filter, Sortierung oder Größenwahl schließt nur noch das Fenster und öffnet nicht mehr das Produkt darunter.
+
 ### 25. Dezember 2026 – Badges, Abo, verwandte Produkte, EU-Pflichten
 
 **Bitte prüfen**
