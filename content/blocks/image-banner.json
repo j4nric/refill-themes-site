@@ -2,7 +2,7 @@
  "slug": "image-banner",
  "kind": "block",
  "source": "blocks/image-banner.liquid",
- "source_sha1": "18f4e2fd8c4b",
+ "source_sha1": "0cf456ae3040",
  "accepts_blocks": true,
  "en": {
   "name": "Image with text",
@@ -250,6 +250,23 @@
    },
    {
     "type": "select",
+    "id": "image_shape",
+    "label": "Photo shape",
+    "info": "“Label”: the photo takes the shape of your style – a paper tag with a hole and string (theme setting “Price tag”: “Hang tag”), otherwise one side fully round, or a bar on top if corners are square. The hole and string never cover text. Use it once per page at most, and keep the subject away from the hole.",
+    "default": "straight",
+    "options": [
+     {
+      "value": "straight",
+      "label": "Straight"
+     },
+     {
+      "value": "label",
+      "label": "Label"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "image_position",
     "label": "Image position",
     "info": "Which part stays visible when the image is cropped. A focal point set in Shopify (Content › Files › image) takes priority.",
@@ -378,6 +395,13 @@
       "setting": "video",
       "label": "Video instead of image",
       "op": "empty"
+     },
+     "and",
+     {
+      "setting": "image_shape",
+      "label": "Photo shape",
+      "op": "is_not",
+      "value": "Label"
      }
     ]
    },
@@ -650,6 +674,23 @@
    },
    {
     "type": "select",
+    "id": "image_shape",
+    "label": "Form des Fotos",
+    "info": "„Schild“: Das Foto bekommt die Form Ihres Stils – Papieranhänger mit Loch und Faden (Theme-Einstellung „Preisschild“: „Anhänger“), sonst eine Seite ganz rund oder, ohne runde Ecken, ein Balken darüber. Loch und Faden liegen nie auf Text. Höchstens einmal je Seite verwenden und wichtige Motive nicht an die Lochseite legen.",
+    "default": "straight",
+    "options": [
+     {
+      "value": "straight",
+      "label": "Gerade"
+     },
+     {
+      "value": "label",
+      "label": "Schild"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "image_position",
     "label": "Bildausrichtung",
     "info": "Welcher Teil sichtbar bleibt, wenn das Bild beschnitten wird. Ein Fokuspunkt aus Shopify (Inhalte › Dateien › Bild) hat Vorrang.",
@@ -778,6 +819,13 @@
       "setting": "video",
       "label": "Video statt Bild",
       "op": "empty"
+     },
+     "and",
+     {
+      "setting": "image_shape",
+      "label": "Form des Fotos",
+      "op": "is_not",
+      "value": "Schild"
      }
     ]
    },

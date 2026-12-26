@@ -62,7 +62,9 @@ The **“Key figures”** block on the product page and the product cards show:
 | Serving, e.g. “Daily dose 2 capsules” | Label from “Serving label” + `custom.serving_size` |
 | Servings | `custom.servings_per_container` |
 | Price per day / serving | Price of the selected variant (or subscription price) ÷ servings per pack; with “Price per” = “Day”, also × servings per day |
-| “Lasts 30 days – until …” | Servings per pack ÷ servings per day; the visitor's browser calculates the date |
+| Supply duration: “30 days”, with “Lasts until Jan 25” below | Servings per pack ÷ servings per day; the visitor's browser calculates the date |
+
+In the block, the number is large, its unit follows in small type, and the label sits below: “**30** days · Lasts until Jan 25”. All numbers in the row have the same size; if one value is long (“1 level scoop”), they all get smaller.
 
 To set it up:
 
@@ -92,8 +94,8 @@ For products that are not used up by the day – tea, coffee, spices – supply 
 |---|---|---|
 | Supply bar on product cards and the mega menu feature | “Lasts · 30 days”, bar full from 100 days | “Makes · 50 cups”, bar full from 100 servings |
 | Facts label | “One pack lasts · 30 days” | “One pack makes · 50 cups” |
-| Fill bar (source “Product”) | Maximum = interval, fill = supply: full “Refill on day 21”; if the pack runs out sooner “15 days’ supply” with a gap up to “Day 21: next delivery” | Maximum = servings per interval (interval × servings per day), fill = servings per pack: full “8 cups left”, with a gap “12 cups per pack”; without servings per day full, “50 cups per pack” |
-| Key figures | “Lasts · 30 days – until …” | “Makes · 50 cups” (no date) |
+| Fill bar (source “Product”) | The bar is the pack: dark “21 days until the next pack”, light for the reserve “+8 days”; if the pack runs out sooner “15 days’ supply” with a gap up to “Day 21: next delivery” | the same scale in servings (until the delivery: interval × servings per day): “42 cups until the next pack”, reserve “8 cups left”, with a gap “12 cups per pack”; without servings per day full, “50 cups per pack” |
+| Key figures | “30 days · Lasts until Jan 25” | “50 cups · Makes” (no date) |
 | Purchase options (fill bar with a subscription) | Maximum = interval, fill = supply | Maximum = servings per interval (interval × servings per day), fill = servings of the pack, “50 cups per pack” |
 | Cart (subscription line) | “Lasts 60 days” | “Makes 100 cups” (servings × quantity) |
 | “Reorder” with remaining supply | “Lasts about 8 more days” | “About 16 cups left”, only with servings per day |
@@ -197,7 +199,7 @@ Badges work as long as they are rare: use them for new arrivals, seasonal goods 
 
 ## Profile scales
 
-The **“Profile scales”** block (category “Product: facts”) shows properties as a scale – such as the taste profile of a tea (brisk, floral, smoky), the texture of a cream (light ↔ rich) or how well a powder dissolves. Each property shows its label and value (“3/5”) in the data font, below it boxes, dots or a bar and the labels of both ends. Screen readers hear “Acidity: 2 of 5, scale from mild to bold”.
+The **“Profile scales”** block (category “Product: facts”) shows properties as a scale – such as the taste profile of a tea (brisk, floral, smoky), the texture of a cream (light ↔ rich) or how well a powder dissolves. Each property is one row: the label on the left, boxes, dots or a bar between the labels of both ends on the right, and the value (“3/5”) behind it if you like. In very narrow columns the parts stack, in wide sections two properties stand side by side. Screen readers hear “Acidity: 2 of 5, scale from mild to bold”.
 
 **Data per product:** create a product metafield `custom.profile` (the key can be changed under theme settings → “Product data” → “Metafield: profile scales” or in the block). Two formats:
 
@@ -210,7 +212,7 @@ Values are numbers with a comma or point (half steps fill half a box) or fractio
 
 **Without a metafield:** add entries under **“Property”** in the block – **“Label”**, **“Value”** (0–10, half steps), **“Steps”**, **“Left label (low)”** and **“Right label (high)”**. These entries apply to all products using the template that have no metafield values. A filled metafield takes priority; the editor points this out.
 
-**Settings:** “Heading”, **“Style”** (boxes, dots – round or square depending on “Corners” –, bar), **“Scale width”** (“Automatic”: dots narrow, boxes and bar full width; “Narrow”: scale and end labels at most about 190 px wide; “Full width”), **“Show value as number (3/5)”**, “Note” (e.g. “Rated by our tasting team”) and **“Product”** – empty means the product of the page; with a selected product the block works on any page, e.g. next to “Featured product”. Dots spread across the whole scale: the first and last dot always sit above the end labels (“Mild” – “Brisk”). In narrow columns (e.g. two columns in the buy column) “Narrow” keeps the scale compact and readable.
+**Settings:** “Heading”, **“Style”** (boxes, dots – round or square depending on “Corners” –, bar), **“Scale width”** (“Automatic” and “Narrow”: the scale stays short and all scales line up; “Full width”: it takes the free space in the row), **“Show value as number (3/5)”**, “Note” (e.g. “Rated by our tasting team”) and **“Product”** – empty means the product of the page; with a selected product the block works on any page, e.g. next to “Featured product”. The first and last dot always sit at the ends of the scale.
 
 **On product cards:** theme settings → “Product data” → “Product cards” → **“Show profile scales on product cards”**: up to three properties from the same metafield as one-line scales below the key figures (collections, search, product lists).
 
@@ -226,7 +228,7 @@ Scales describe properties, not effects. Do not put health or efficacy claims in
 
 ## Usage
 
-**“Usage”** block: steps from `custom.usage` (multi-line text, one line = one step) or from **“Steps (if the metafield is empty)”**. Under **“Key values”** are **“Temperature”**, **“Time”** and **“Amount”**, e.g. “85 °C · 3 min · 2 g / 250 ml”. Empty fields are hidden; you can connect them to metafields with dynamic sources. The key values appear as columns with thin lines, large in the heading font (long values get smaller or wrap); the steps also appear as columns with a large number and the text below, stacked on mobile.
+**“Usage”** block: steps from `custom.usage` (multi-line text, one line = one step) or from **“Steps (if the metafield is empty)”**. Under **“Key values”** are **“Temperature”**, **“Time”** and **“Amount”**, e.g. “85 °C · 3 min · 2 g / 250 ml”. Empty fields are hidden; you can connect them to metafields with dynamic sources. With key values, values and steps stand on one card: the values large and all the same size side by side, the steps as a list to their right (below on mobile; from five steps always below, in two columns). The shape of the card follows your style: a hang tag with “Price tag: Hang tag”, otherwise a panel with a border or a card with the corner radius of the theme. Without key values the steps appear in columns with a large number.
 
 ## More content from metafields
 
@@ -267,7 +269,7 @@ Open one of the product pages in the theme editor. If something is missing, a no
 
 ## Locations
 
-You maintain shops, refill stations and stockists as metaobjects, not in the theme editor. The **“Store locator”** block shows them as a list with search, features, “Near me”, directions links and an optional map.
+You maintain shops, refill stations and stockists as metaobjects, not in the theme editor. The **“Store locator”** block shows them by city, with search, features, “Near me” and an optional map.
 
 ### Step 1: Metaobject definition “Location”
 
@@ -303,12 +305,15 @@ Admin → **Content → Metaobjects → Location** → add entries, up to 250. M
 
 Theme editor → Add section → **“Store locator”**. The block contains the parts “Search”, “Features”, “Map” and “List”; you can reorder or hide them. Without locations, the block doesn’t appear in the store.
 
+- **Structure:** the city stands large at the start, next to it name, address, opening hours, phone and features. Several shops in one city name it only once. An addition in parentheses, e.g. “Halle (Saale)”, only appears in the address. **“More”** opens description, email and website.
+- **Rows or cards:** in the “List” part, **“Columns”** decides whether each location is a row (one column) or a card (two or three columns). On mobile, each location has **“Route”** and, with a phone number, **“Call”** below it.
+- **Route:** the button opens Google Maps, on Apple devices Apple Maps – with the coordinates as destination, otherwise the address. Nothing is sent before the click.
 - **Privacy:** “Near me” asks for the position only after a click and calculates in the browser only. The map (OpenStreetMap) loads only after a click on “Load map”, with a note on data transfer before it. Enter the **“Privacy policy link”** in the “Map” part and mention OpenStreetMap there.
 - **Pickup on the product page:** in the “Pickup availability” block, turn on **“Link store locator locations”** and choose your page under **“Locations page”**. Locations are matched by the `shopify_location` field or, if it is empty, by the same name as the Shopify location.
 
 ## Events
 
-Tastings, workshops or online events are metaobjects as well. The **“Events”** block shows upcoming ones as a list or month calendar; past events disappear on their own.
+Tastings, workshops or online events are metaobjects as well. The **“Events”** block shows upcoming ones as a list or month calendar; past events disappear on their own. The next event stands large with photo, text and button, all others as short rows that open.
 
 ### Step 1: Metaobject definition “Event”
 
@@ -327,6 +332,7 @@ As for the locations, with the type exactly `event` and these fields:
 | `link` | URL | Link for registration |
 | `product` | Product | Optional, e.g. a ticket; appears with its price |
 | `seats` | Single line text | Places, e.g. “4 places left” or “fully booked” |
+| `few_seats` | True or false | Optional, “Few left”: when it is set, the places appear on a tag. The theme doesn't guess from the text; if `seats` is empty, the tag says “Few places left” |
 
 ### Step 2: Add events
 
@@ -334,7 +340,7 @@ Admin → **Content → Metaobjects → Event** → add entries. Date and time u
 
 ### Step 3: Add them to a page
 
-Theme editor → Add section → **“Events”**. In the block you choose the **“Initial view”**, how many **“Events in the list”** are shown and whether only one type appears.
+Theme editor → Add section → **“Events”**. In the block you choose the **“Initial view”**, how many **“Events in the list”** are shown and whether only one type appears. When a visitor picks a type or browses the calendar, the first matching event is the large one.
 
 - **No booking:** the block displays events. Registrations run through your link or a ticket product in the cart; you update free places yourself.
 - **At most 250 entries, including past ones:** delete past events regularly, otherwise new ones may be missing. From 250 entries on, the editor shows a note.
@@ -342,7 +348,7 @@ Theme editor → Add section → **“Events”**. In the block you choose the *
 
 ## Origin map
 
-The **“Origin map”** block shows growing regions or sources of raw materials as points on a map and as a list. The map is part of the theme: it loads nothing from map services and needs no privacy note.
+The **“Origin map”** block shows growing regions or sources of raw materials as points on a map. One place is always open, with image, altitude, text and product links; all places are listed below by country. The map is part of the theme: it loads nothing from map services and needs no privacy note.
 
 ### Step 1: Metaobject definition “Origin”
 
@@ -357,7 +363,7 @@ As for the locations, with the type exactly `origin` and these fields:
 | `latitude` | Decimal | Latitude, e.g. `27.04` |
 | `longitude` | Decimal | Longitude, e.g. `88.26` |
 | `altitude` | Single line text | Altitude, e.g. “600–2000 m” |
-| `description` | Multi-line text or rich text | Text of the detail card |
+| `description` | Multi-line text or rich text | Text about the place, ideally two sentences |
 | `image` | File (image) | Optional, ideally 3:2 |
 | `products` | List of products | Products from this origin |
 | `ingredient` | Metaobject reference to “Ingredient” | Optional: link to the entry in the [glossary](12-ingredient-glossary.md) |
@@ -367,6 +373,8 @@ As for the locations, with the type exactly `origin` and these fields:
 Admin → **Content → Metaobjects → Origin** → add entries, up to 250. The center of the growing region is enough as a coordinate; without coordinates the place is only in the list. Then in the theme editor → Add section → **“Origin map”**.
 
 - **“Map area”** “Automatic (around all points)” crops the map to your places. With “World” or “Europe”, places outside appear in the list only.
+- **“Layout”** “Place in the free corner of the map” puts the open place in a corner without points, bottom right first. If none is free or the map is too flat, it appears below the map. “Map and place side by side” puts it to the right.
+- **“Place shown first”**: name or handle of an entry. If empty, the first place with an image is open.
 - If places are very close together, the map moves the points slightly apart so that each one can still be tapped.
 
 ## Pre-order and swatches

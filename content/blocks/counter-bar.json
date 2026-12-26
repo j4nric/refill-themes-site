@@ -2,7 +2,7 @@
  "slug": "counter-bar",
  "kind": "block",
  "source": "blocks/counter-bar.liquid",
- "source_sha1": "7cc0d09dc30b",
+ "source_sha1": "e97585acb4b3",
  "accepts_blocks": true,
  "en": {
   "name": "Counter bar",
@@ -16,6 +16,7 @@
     "type": "select",
     "id": "style",
     "label": "Style",
+    "info": "“Shelf” stands the values very large on a line across the full width, with the labels underneath.",
     "default": "rule",
     "options": [
      {
@@ -25,6 +26,10 @@
      {
       "value": "cells",
       "label": "Framed cells"
+     },
+     {
+      "value": "shelf",
+      "label": "Shelf"
      }
     ]
    },
@@ -74,6 +79,14 @@
       "value": "4xl",
       "label": "Extra large"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Shelf"
+     }
     ]
    },
    {
@@ -89,6 +102,14 @@
      {
       "value": "below",
       "label": "Below the value"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Shelf"
      }
     ]
    },
@@ -114,6 +135,14 @@
      {
       "value": "end",
       "label": "End"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Shelf"
      }
     ]
    },
@@ -141,7 +170,15 @@
     "type": "checkbox",
     "id": "show_rule",
     "label": "Line on top",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Shelf"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -169,6 +206,14 @@
       "value": "custom",
       "label": "Custom color"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Shelf"
+     }
     ]
    },
    {
@@ -183,6 +228,13 @@
       "label": "Tile background",
       "op": "is",
       "value": "Custom color"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Shelf"
      }
     ],
     "hidden_by_default": true,
@@ -209,6 +261,7 @@
     "type": "select",
     "id": "style",
     "label": "Darstellung",
+    "info": "„Regal“ stellt die Werte sehr groß auf eine Linie über die ganze Breite, die Beschriftung steht darunter.",
     "default": "rule",
     "options": [
      {
@@ -218,6 +271,10 @@
      {
       "value": "cells",
       "label": "Zellen mit Rahmen"
+     },
+     {
+      "value": "shelf",
+      "label": "Regal"
      }
     ]
    },
@@ -267,6 +324,14 @@
       "value": "4xl",
       "label": "Sehr groß"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
+     }
     ]
    },
    {
@@ -282,6 +347,14 @@
      {
       "value": "below",
       "label": "Unter dem Wert"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
      }
     ]
    },
@@ -307,6 +380,14 @@
      {
       "value": "end",
       "label": "Am Ende"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
      }
     ]
    },
@@ -334,7 +415,15 @@
     "type": "checkbox",
     "id": "show_rule",
     "label": "Linie oben",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -362,6 +451,14 @@
       "value": "custom",
       "label": "Eigene Farbe"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
+     }
     ]
    },
    {
@@ -376,6 +473,13 @@
       "label": "Kachel-Hintergrund",
       "op": "is",
       "value": "Eigene Farbe"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
      }
     ],
     "hidden_by_default": true,

@@ -6,6 +6,123 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 26. Dezember 2026 – Neunzig Verbesserungen an Blöcken und Abschnitten
+
+**Bitte prüfen**
+- **Abstand zwischen Abschnitten:** Haben zwei Abschnitte denselben Hintergrund, zählt zwischen ihnen nur noch der größere Abstand, Seiten werden etwas kürzer. Zurück: Theme-Einstellungen → „Layout“ →
+  **„Einfacher Abstand zwischen Abschnitten mit gleichem Hintergrund“** ausschalten.
+- **Neue Darstellungen** gelten nur für neu eingefügte Blöcke und die Vorlagen des Themes. Ihre vorhandenen Blöcke bleiben, wie sie sind, bis Sie die „Darstellung“ umstellen.
+- **Produktbilder:** Fotos im Querformat füllen jetzt ihre Kachel, statt zwischen zwei leeren Streifen zu stehen. Packungen bleiben ganz. Welcher Teil zu sehen ist, bestimmt der Fokuspunkt in Shopify (Inhalte → Dateien). Siehe [Produktbilder](06-product-page.md#produktbilder).
+- **Zitate** stehen größer in der Überschriften-Schrift, in Shops mit kursiver Hervorhebung kursiv. Zu groß oder zu fett? Im Block „Zitat“ bzw. „Karussell“ gelten **„Schriftgröße“** und **„Schriftdicke“** wie bisher.
+- **Block „Video“:** Auch Videos aus Shopify zeigen zuerst ihr Vorschaubild mit einem großen Startknopf. Der **„Text neben dem Startknopf“** (vorher „Beschriftung des Buttons“) steht jetzt sichtbar daneben.
+
+**Produktseite und Abo**
+- **Abo oder Einmalkauf als Reiter:** Der Block „Kaufoptionen“ und „Hervorgehobenes Produkt“ haben die neue Darstellung „Reiter“. Beide Kaufarten stehen mit Preis und Grundpreis nebeneinander, darunter wählt Ihre Kundschaft den Lieferabstand. In den Vorlagen ist sie an; in bestehenden Shops bleiben die Zeilen, bis Sie umstellen.
+- **Kennzahlen:** Die Zahl steht groß, die Einheit klein daneben, die Bezeichnung darunter.
+- **Variantenauswahl:** In der Darstellung „Zeilen“ steht je Packungsgröße, wie lange sie reicht und was ein Tag kostet. Bildkacheln zeigen auf Wunsch Preis, Grundpreis und Zahl der Portionen („Preise zeigen“).
+- **Menge:** Unter der Zahl steht, wie lange die gewählte Menge reicht.
+- **Verwandte Produkte:** neue Darstellung „Farbkarten“ mit großen Farbflächen.
+- **Fixierte Kaufleiste:** auf großen Bildschirmen mit Bild, Namen und Grundpreis.
+- **Hervorgehobenes Produkt:** neue Darstellung „Karte“, die Packung, Kennzahlen, Größe, Kaufart und Knopf auf einen Bildschirm bringt.
+- **Füllbalken mit Reserve:** Der Balken unter den Kaufoptionen, im Warenkorb, in der Etikett-Tafel und im Block „Füllbalken“ zeigt jetzt die ganze Packung: dunkel bis zur nächsten Lieferung, hell, was dann noch übrig ist. Sie müssen nichts einstellen; bei eigenen Werten gibt es das Feld „Text der Reserve“.
+- **Rechner, die man liest:** „Bei 2 Tassen pro Tag reicht eine Packung 25 Tage.“ Ihre Kunden ändern die Zahl im Satz. Der Ersparnisrechner zeigt eine große Zahl und darunter zwei Balken. Mit „Packung im Satz“ schreiben Sie „eine Dose“ oder „ein Beutel“.
+- **Anwendung, Profil-Skalen, Abo in Schritten und Nachhaltigkeits-Bilanz** sind neu gestaltet: eine Karte statt zwei Tafeln, eine Zeile je Eigenschaft, der Kalender als Hauptsache, die Ersparnis als Lücke im Balken. Ihre Inhalte bleiben, wie sie sind.
+- **Countdown:** Wählen Sie „Zeile“ für eine Restzeit in einer Zeile. Tragen Sie bei „Zahlenfelder“ den Beginn Ihrer Aktion ein, zeigt ein Balken, wie viel Zeit noch bleibt.
+- **Datenblatt unter dem Kaufknopf:** In den Vorlagen folgen auf den Kaufknopf nur noch Zeilen: Lieferung, Siegel, dann alles zum Aufklappen. Reichweiten- und Ersparnisrechner sowie Profil-Skalen haben dafür die Einstellung „Aufklappbar“; das Ergebnis der Rechner steht auch zugeklappt da.
+- **Lieferung als Liste:** Bestand und Lieferdatum stehen in einer Zeile („Bestand anzeigen“ im Block „Lieferdatum“), darunter Versandkosten, Abholung und „Vergleichen“. Abholung an mehreren Standorten klappt auf.
+- **Versandkosten-Fortschritt:** Auf Produktseiten zählt die gewählte Packung schon mit, mit Größe, Abo und Menge; was im Warenkorb liegt, steht davor.
+- **Kurzantwort:** Einträge in „Aufklappbare Inhalte“ und „FAQ“ können rechts eine kurze Antwort zeigen, auch zugeklappt.
+- **Info-Popup und Gewährleistung:** neue Darstellung „Zeile“; das Info-Popup mit Kurzantwort und auf Wunsch zum Aufklappen statt mit Fenster.
+- **Metafeld-Inhalt:** Kurze Werte bis 24 Zeichen stehen groß in der Zeile, ohne Aufklappen.
+- **Siegel & Zertifikate** sind kleine Schilder in der Form Ihrer Badges.
+- **In bestehenden Shops:** Die Vorlagen bleiben, wie Sie sie eingerichtet haben. Für den neuen Aufbau schalten Sie „Aufklappbar“ ein und ordnen die Blöcke wie im Handbuch unter „Datenblatt unter dem Kaufknopf“.
+- **Karussell:** **„Position der Steuerung“** › „In der Ecke“ setzt die Pfeile in eine freie Ecke der letzten sichtbaren Folie und zeigt Zitate auf Karten mit Namensschild.
+- **Kundenstimmen:** **„Anordnung“** › „Eine groß“ stellt Ihre erste Stimme groß auf die Leitfarbe, die übrigen stehen als Zeilen daneben.
+- **Produktbilder:** Die Pfeile im Slider sind immer zu sehen, nicht erst beim Überfahren. Videos und 3D-Modelle zeigen ihr Bild ganz und starten mit einem Klick irgendwo darauf.
+- **Video-Reels:** Am Handy schaut das nächste Video am Rand hervor.
+
+**Kollektionen, Karten und Suche**
+- **Produktkarten:** Größe, Preis pro Tag und Abo-Ersparnis stehen als gleiche Zeilen direkt über dem Preis. Produkte mit nur einer Ausführung zeigen ihre Größe jetzt auch.
+- **Kollektionsseite:** Der Kopfbereich hat die Darstellung „Flach“: Name in einer Zeile, Bild klein daneben, die ersten Produkte sind ohne Scrollen zu sehen. **Unterkollektionen** lassen sich als Karteireiter zeigen („Darstellung“ → „Reiter“).
+- **Filter am Computer:** In „Kollektion: Produktliste“ und „Suche: Ergebnisse“ wählen Sie zwischen der Spalte neben den Produkten und einer Leiste darüber.
+- **Suchseite:** Das Suchwort steht groß als Überschrift und ist zugleich das Suchfeld. Zeigt die Suche nur Produkte, erscheint dazwischen der beste Blogbeitrag zum Suchwort (mit Bild).
+- **Inhaltsstoff-Seiten:** „Inhaltsstoff: Produkte“ zeigt Produkte auf Wunsch als Zeilen zum Vergleichen, mit Menge, Reichweite, Preis pro Tag und Preis auf einer Linie („Darstellung“ → „Zeilen“). In bestehenden Shops bleibt es bei Karten, bis Sie umstellen.
+- **Häufig zusammen gekauft:** Mit „Darstellung“ → „Regal“ stehen die Packungen nebeneinander auf einem Brett, mit Kästchen und Plus dazwischen.
+- **Set zusammenstellen:** Unten im Fenster sehen Kunden, wie sich das Set füllt: je Stück ein Platz, „2 von 3“, was noch fehlt, die Summe und der Knopf.
+- **Erneut bestellen:** Die Packungen sind so weit gefüllt, wie der Vorrat noch reicht, daneben stehen groß die Tage. Bei Fotos mit Hintergrund bleibt der schmale Balken.
+- **Kollektionsliste:** Mit „Darstellung“ → „Regal“ bekommt jede Kollektion ein Regalbrett mit Namen, Packungen und Anzahl.
+- **Regal:** neu „Volle Breite nutzen“, „Namen auf den Schildern zeigen“ und bis zu sechs Produkte aus einer Kollektion. Freigestellte Packungen stehen jetzt immer auf dem Brett, auch wenn das Bild durchsichtigen Rand hat.
+- **Zähler-Leiste:** Mit „Darstellung“ → „Regal“ stehen die Zahlen sehr groß auf einer Linie über die ganze Seite.
+- **Zuletzt angesehen:** Mit „Darstellung“ → „Streifen“ stehen Bild, Name und Preis klein in einer Zeile. Neue Blöcke beginnen so, Ihre vorhandenen bleiben bei Karten.
+- **Produktempfehlungen und „Zuletzt angesehen“:** Gibt es nur zwei oder drei Karten, steht die Überschrift ab 990 px links daneben.
+
+**Warenkorb, Schnellbestellung und Vergleich**
+- **Warenkorbseite:** Jeder Artikel steht in einer Zeile mit Bild, Menge, Preis und Kreuz zum Entfernen. Am Handy teilen sich Abo und Menge eine Zeile.
+- **Gratisproben** stehen auf der Warenkorbseite als Leiste über den Artikeln, ein Klick legt die Probe in den Warenkorb; „Zur Kasse“ ist am Computer ohne Scrollen zu sehen. In bestehenden Shops: Block „Warenkorb: Positionen“ → „Gratisprobe zeigen“ einschalten, im Block „Warenkorb: Übersicht“
+  ausschalten.
+- **Schnellbestellliste:** Das Produkt steht einmal da, darunter alle Größen. Eine Leiste am unteren Rand zählt Artikel und Summe und legt alles zusammen in den Warenkorb.
+- **Produktvergleich am Handy:** Bis zu drei Produkte passen ohne Wischen nebeneinander, die Bezeichnung steht über den Werten, der beste Wert ist hinterlegt. Ein Kreuz im Bild nimmt ein Produkt heraus.
+- **Vergleichsseite:** Vier Plätze für die eigene Auswahl und Ihre vorgeschlagenen Vergleiche als Kacheln mit den Produktbildern. Das Plus führt zu allen Produkten, dort zeigt jede Karte das Häkchen „Vergleichen“.
+
+**Inhalte und Magazin**
+- **Überschrift:** Die Dachzeile kann als Reiter auf der oberen Kante des Abschnitts sitzen („Darstellung der Dachzeile“). **Gruppe:** Beginnt eine Karte mit einem Badge, steht es in einer freien Ecke, der Inhalt beginnt auf gleicher Höhe wie daneben. **Spalten:** „Kurze Spalte läuft mit“ hält eine kurze Einleitung neben einer langen Liste im Blick.
+- **Button** mit Produkt zeigt den Preis groß in einem eigenen Feld. **Nummerierte Listen** in Texten erscheinen als Schritte mit großen Ziffern.
+- **Neuer Block „Themenliste“:** sammelt die Überschriften Ihrer FAQ-Blöcke in einer Liste, die beim Scrollen stehen bleibt und das aktuelle Thema zeigt.
+- **Team** hat die Darstellung „Ausweis“. **Blogbeiträge:** Die „Liste“ sieht aus wie ein Inhaltsverzeichnis, neu ist „Erster Beitrag groß, Liste daneben“. **Blogbeitrag:** Titel, Einleitung und Titelbild können nebeneinander stehen. **Seiten:** „Zwischentitel neben dem Text“ macht lange Seiten übersichtlicher.
+- **Kollektionen:** Der Name steht jetzt in der freien Ecke des Fotos statt in einer Zeile darunter. Lange Namen werden kleiner oder rutschen unter das Bild.
+- **Produktfinder:** Mit „Bilder zeigen“ sehen Ihre Kundinnen und Kunden die Antworten als Bildkacheln. Bilder kommen aus der Kollektion oder aus dem neuen Feld an der Antwort.
+- **Bild:** neues Feld „Bildunterschrift“.
+- **Bild mit Text:** neue Einstellung „Form des Fotos“. „Schild“ gibt dem Foto die Form Ihres Stils, zum Beispiel einen Papieranhänger mit Faden.
+- **Icon mit Text:** neue Anordnung „Schild“: Die Kachel wird zum Papieranhänger, zur Etikettzeile oder zur weichen Karte.
+- **Zeitleiste:** Kurze Zeitpunkte wie „Tag 30“ oder „1“ stehen groß auf der Linie. Ab 15 Zeichen bleibt es bei Punkten.
+- **Routine „Nebeneinander“:** große Produktbilder mit der Schrittnummer in der Ecke. Das Bild führt zum Produkt.
+- **Inhaltsstoffe im Fokus:** Mit Bild steht der Name in der Ecke des Fotos.
+
+**Formulare, Termine, Standorte und Herkunft**
+- **Formulare:** Kontakt, Widerruf, Kündigung und Kommentare stehen als ein Blatt: Die Bezeichnung steht im Feld, optionale Felder sind benannt, Fehler stehen beim Feld.
+- **Lexikon:** Lange Listen laufen in Spalten wie ein Register. Auf der Seite eines Inhaltsstoffs steht der Name groß, darunter blättern Sie zum vorigen und nächsten Eintrag.
+- **Termine:** Der nächste Termin steht groß mit Foto und Knopf, die weiteren als Zeilen zum Aufklappen. Neues Feld „Wenige frei“ am Termin zeigt die Plätze auf einem Schild.
+- **Standorte:** Der Ort steht groß vorn, ein Knopf „Route“ öffnet Google Maps oder auf Apple-Geräten Apple Karten, am Handy steht daneben „Anrufen“. Mit einer Spalte ist jeder Standort eine Zeile.
+- **Bild mit Markierungen:** „Alle Produkte in den Warenkorb“ macht aus Legende und Einkauf eine Liste mit den Nummern der Punkte. Neue Anordnung „Linien: Beschriftung links und rechts“.
+- **Herkunftskarte:** Ein Ort ist immer offen, mit Bild, Höhenlage und Produkten in der freien Ecke der Karte; ein Faden führt zu seinem Punkt, Pfeile blättern. Neu: „Zuerst gezeigter Ort“ und die Landfarbe „Schema: Grundfarbe“.
+
+**Kopf- und Fußzeile**
+- **Menü am Computer:** Der geöffnete Menüpunkt wird zum Karteireiter und geht ohne Linie in das Untermenü über.
+- **Packungen im Menü:** Mit **„Packungen zeigen“** im Block „Menü“ stehen in kurzen Menüs mit kleinen Bildern bis zu fünf Produkte der Kollektion in der Zeile. Die Bilder laden erst beim Öffnen.
+- **Bildkacheln im Menü:** Reicht das Menü nur über den Inhalt, stehen ab sieben Punkten vier Kacheln nebeneinander; eine Hervorhebung ohne Produkt füllt die freie Stelle.
+- **Ankündigungsleiste:** Mehrere Meldungen stehen in einer Zeile. Passen sie nicht, wechseln sie einander ab.
+- **Brotkrumen:** Am Handy steht nur noch ein Schritt zurück zur Ebene darüber.
+- **Fußzeile:** Neue Einstellung **„Position des Shopnamens“**: Unten füllt der Name als Letztes auf der Seite die ganze Breite. Lange Linklisten stehen in zwei Spalten, die untere Leiste hat drei klare Zeilen, die Zahlungssymbole keine Kästen mehr.
+- **Newsletter-Anmeldung:** Neue Darstellung **„Linie“**: Die Adresse steht groß in der Überschriften-Schrift auf einer Linie.
+- **Altersabfrage:** Das Mindestalter steht riesig neben der Frage.
+
+**Bewegungen**
+- **Abdunklung:** Hinter Warenkorb, Filter, Sortierung, Fenstern und der Größenwahl am Handy wird die Seite jetzt weich dunkler und wieder heller, im selben Takt wie die Bewegung davor.
+- **Info-Fenster und Schnellansicht** stehen mit jeder Handschrift nach rund 0,3 Sekunden statt nach bis zu einer Sekunde. Beim Schließen klappen Fenster in ihr Kreuz zusammen.
+- **Größenwahl auf der Produktkarte** rollt am Computer aus ihrer Zeile auf. Am Handy gleitet sie auch wieder hinaus, ebenso die Vergleichsleiste.
+- **Seitenübergang:** Das Produktbild wandert auch auf dem Rückweg in seine Karte. Mit „Ruhig“ und „Weich“ geht erst die alte Seite, dann kommt die neue, die Kopfzeile bleibt stehen.
+- **Vergleichstabelle:** Die eigene Spalte läuft in einem Zug von oben nach unten durch, auch in dunklen Farben.
+- **„Portionsband“** läuft in rund 1,5 statt gut 3 Sekunden durch.
+- **Handschrift „Weich“:** Flächen mit Fotos und Texten erscheinen als Ganzes. Marker in Überschriften streichen in jeder Handschrift erst über die Wörter, wenn sie stehen.
+- **„Scroll-Story“:** Die Nummer der Folie rollt weiter wie bei einem Zählwerk.
+- **Reiter:** Ist der neue Inhalt kürzer oder länger, gleitet die Kante darunter an ihren Platz, statt dass die Seite springt.
+- **Papieranhänger** am Foto schwingen beim Überfahren einmal kurz. Abschalten: Theme-Einstellungen → „Animation“ → **„Hover und Buttons“**.
+- **Warenkorb-Seitenleiste:** Sie öffnet nicht mehr leer. Der Artikel steht mit dem Klick darin, mit Foto, Name und Größe; Preise und Summe folgen, sobald der Shop geantwortet hat.
+- **Warenkorb:** Zeilen klappen beim Entfernen zu und beim Hinzufügen auf, statt zu verschwinden und zu erscheinen. Der Fortschrittsbalken läuft auf seinen neuen Stand, eine erreichte Stufe färbt sich, wenn er bei ihr ankommt.
+- **„Zur Kasse“** füllt sich nach dem Klick in der Leitfarbe, bis die Kasse lädt.
+- **Produktkarten:** Das Foto antwortet sofort auf den Klick, bis die Produktseite da ist.
+- **Filtern und Sortieren:** Karten, die bleiben, gleiten an ihren neuen Platz, neue blenden ein.
+- **Knöpfe:** Beim Überfahren wechselt die Schrift an derselben Kante wie die Fläche. Abschalten: Theme-Einstellungen → „Animation“ → **„Hover und Buttons“**.
+- **Kaufart:** Die gewählte Fläche wandert zwischen „Abo“ und „Einmalkauf“ und von Intervall zu Intervall.
+- **Galerie:** Ein Vorschaubild führt direkt zu seinem Bild, die Bilder dazwischen rollen nicht mehr vorbei.
+- **Handy-Menü:** Es rollt herunter, Ankündigungsleiste und Kopfzeile gleiten mit, statt zu springen. Im Menü „Regal“ fallen die Kacheln eines Bereichs nacheinander hinein.
+- **Land und Sprache:** Die Liste klappt an ihrem Knopf auf, in 0,2 Sekunden.
+- **Stil „Nordform“:** Menü und Suche rollen herunter statt überzublenden (Abschnitt „Kopfzeile“ → **„Animation“** steht auf „Aufklappen“). In bestehenden Shops bleibt Ihre Einstellung.
+
+**Behoben**
+- **Seitenübergang:** Stand dasselbe Produkt auch im Menü, wanderte sein Bild nicht mit.
+- **Produktfinder am Handy:** Die Liste verschwand beim Schließen mit einem Schnitt.
+
 ### 26. Dezember 2026 – Ein Stil für alle Ecken
 
 **Bitte prüfen**

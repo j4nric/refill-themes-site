@@ -2,7 +2,7 @@
  "slug": "frequently-bought",
  "kind": "block",
  "source": "blocks/frequently-bought.liquid",
- "source_sha1": "78f2ea3b50f3",
+ "source_sha1": "ee026dead454",
  "accepts_blocks": false,
  "en": {
   "name": "Often bought together",
@@ -20,6 +20,23 @@
     "id": "offer",
     "label": "Offer text",
     "info": "Optional, e.g. “5% off when bought together”. Create the discount yourself as an automatic discount in Shopify – the block doesn’t change prices. Text in double square brackets is highlighted, e.g. [[refill]]."
+   },
+   {
+    "type": "select",
+    "id": "list_style",
+    "label": "Display",
+    "info": "“Shelf” places the packs side by side on a board, with name, size and price below. “Rows” stacks the products, with variants as buttons.",
+    "default": "rows",
+    "options": [
+     {
+      "value": "rows",
+      "label": "Rows"
+     },
+     {
+      "value": "shelf",
+      "label": "Shelf"
+     }
+    ]
    },
    {
     "type": "header",
@@ -114,6 +131,23 @@
     "id": "offer",
     "label": "Angebotstext",
     "info": "Optional, z. B. „5 % Rabatt beim Kauf zusammen“. Den Rabatt legen Sie selbst als automatischen Rabatt in Shopify an – der Block ändert keine Preise. Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
+   },
+   {
+    "type": "select",
+    "id": "list_style",
+    "label": "Darstellung",
+    "info": "„Regal“ stellt die Packungen nebeneinander auf ein Brett, darunter Name, Größe und Preis. „Zeilen“ zeigt die Produkte untereinander, Varianten als Buttons.",
+    "default": "rows",
+    "options": [
+     {
+      "value": "rows",
+      "label": "Zeilen"
+     },
+     {
+      "value": "shelf",
+      "label": "Regal"
+     }
+    ]
    },
    {
     "type": "header",

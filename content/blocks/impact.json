@@ -2,7 +2,7 @@
  "slug": "impact",
  "kind": "block",
  "source": "blocks/impact.liquid",
- "source_sha1": "ac8f812ebf48",
+ "source_sha1": "a1e2b93e4678",
  "accepts_blocks": true,
  "en": {
   "name": "Sustainability balance",

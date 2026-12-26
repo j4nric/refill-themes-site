@@ -2,7 +2,7 @@
  "slug": "guarantee-notice",
  "kind": "block",
  "source": "blocks/guarantee-notice.liquid",
- "source_sha1": "26120ee7cbd4",
+ "source_sha1": "03a0bc588d71",
  "accepts_blocks": false,
  "en": {
   "name": "Legal guarantee (EU)",
@@ -55,6 +55,10 @@
      {
       "value": "button",
       "label": "Button"
+     },
+     {
+      "value": "row",
+      "label": "Row"
      }
     ],
     "visible_if": [
@@ -235,6 +239,10 @@
      {
       "value": "button",
       "label": "Button"
+     },
+     {
+      "value": "row",
+      "label": "Zeile"
      }
     ],
     "visible_if": [

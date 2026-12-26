@@ -2,7 +2,7 @@
  "slug": "variant-picker",
  "kind": "block",
  "source": "blocks/variant-picker.liquid",
- "source_sha1": "b181c427bc99",
+ "source_sha1": "4c03df1335ec",
  "accepts_blocks": false,
  "en": {
   "name": "Variant picker",
@@ -26,6 +26,30 @@
      {
       "value": "images",
       "label": "Images (variant images)"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_prices",
+    "label": "Show prices",
+    "info": "Large images side by side, each with price, unit price, and number of servings. The lowest unit price is highlighted. Only for products with one option whose variants have their own images.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Images (variant images)"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Images (variant images)"
      }
     ]
    },
@@ -101,6 +125,30 @@
      {
       "value": "images",
       "label": "Bilder (Variantenbilder)"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_prices",
+    "label": "Preise zeigen",
+    "info": "Große Bilder nebeneinander, je mit Preis, Grundpreis und Zahl der Portionen; der niedrigste Grundpreis ist markiert. Nur bei Produkten mit einer Option, deren Varianten eigene Bilder haben.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Bilder (Variantenbilder)"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Bilder (Variantenbilder)"
      }
     ]
    },

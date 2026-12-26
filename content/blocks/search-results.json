@@ -2,7 +2,7 @@
  "slug": "search-results",
  "kind": "block",
  "source": "blocks/search-results.liquid",
- "source_sha1": "50939c727d68",
+ "source_sha1": "97f89259e6b9",
  "accepts_blocks": false,
  "en": {
   "name": "Search: results",
@@ -76,6 +76,27 @@
       "label": "Card detail",
       "op": "is_not",
       "value": "Minimal (image, title and price only)"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Filtering and sorting"
+   },
+   {
+    "type": "select",
+    "id": "filter_layout",
+    "label": "Filters on desktop",
+    "info": "Bar: each filter is a button that opens its own panel, and products use the full width. Filters that don’t fit are behind “All filters”. Nothing changes on phones.",
+    "default": "column",
+    "options": [
+     {
+      "value": "column",
+      "label": "Column beside products"
+     },
+     {
+      "value": "bar",
+      "label": "Bar above products"
      }
     ]
    },
@@ -206,6 +227,27 @@
       "label": "Karten-Detail",
       "op": "is_not",
       "value": "Minimal (nur Bild, Titel, Preis)"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Filter & Sortierung"
+   },
+   {
+    "type": "select",
+    "id": "filter_layout",
+    "label": "Filter am Computer",
+    "info": "Leiste: Jeder Filter ist ein Knopf und klappt sein Feld auf, die Produkte nutzen die ganze Breite. Was nicht in die Zeile passt, steht hinter „Alle Filter“. Am Handy ändert sich nichts.",
+    "default": "column",
+    "options": [
+     {
+      "value": "column",
+      "label": "Spalte neben den Produkten"
+     },
+     {
+      "value": "bar",
+      "label": "Leiste über den Produkten"
      }
     ]
    },

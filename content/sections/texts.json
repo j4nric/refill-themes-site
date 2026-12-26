@@ -46,7 +46,7 @@
    "lead": "Die Leiste über der Kopfzeile für kurze Hinweise. Jeder Block „Ankündigung“ ist eine Zeile – mit optionalem Link und optionalem Gutscheincode zum Kopieren.",
    "tips": [
     "Gutscheincode: erst unter **Rabatte → Rabatt erstellen** anlegen, dann genau denselben Code im Block eintragen. Das Theme zeigt und kopiert den Code nur; ob er gilt, entscheidet der Rabatt in Shopify.",
-    "Mehrere Ankündigungen stehen am Handy in einer wischbaren Leiste; am Desktop brechen sie in eine zweite Zeile um, wenn sie nicht nebeneinander passen.",
+    "Mehrere Ankündigungen stehen am Handy in einer wischbaren Leiste; am Desktop stehen sie in einer Zeile nebeneinander und wechseln sich ab, wenn der Platz nicht reicht.",
     "Passen Sie Texte wie „Kostenloser Versand ab 49 €“ an Ihre tatsächlichen Bedingungen an oder löschen Sie den Block."
    ],
    "more": [
@@ -62,7 +62,7 @@
    "lead": "The bar above the header for short notices. Each “Announcement” block is one line – with an optional link and an optional discount code to copy.",
    "tips": [
     "Discount code: first create it under **Discounts → Create discount**, then enter exactly the same code in the block. The theme only displays and copies the code; whether it applies is up to the discount in Shopify.",
-    "Several announcements form a swipeable bar on phones; on desktop they wrap onto a second line when they don't fit side by side.",
+    "Several announcements form a swipeable bar on phones; on desktop they stand side by side in one line and take turns when there isn't enough room.",
     "Adjust texts such as “Free shipping over €49” to your actual terms, or delete the block."
    ],
    "more": [

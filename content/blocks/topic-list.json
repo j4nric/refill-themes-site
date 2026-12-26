@@ -1,0 +1,27 @@
+{
+ "slug": "topic-list",
+ "kind": "block",
+ "source": "blocks/topic-list.liquid",
+ "source_sha1": "9104b26dd666",
+ "accepts_blocks": true,
+ "en": {
+  "name": "Topic list",
+  "category": "Collapsibles and tabs",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Add “FAQ” or “Collapsible content” blocks with a heading. Their headings form the list on the left; it stays in place while scrolling and shows the current topic."
+   }
+  ]
+ },
+ "de": {
+  "name": "Themenliste",
+  "category": "Aufklappen & Tabs",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Blöcke „FAQ“ oder „Aufklappbare Inhalte“ mit Überschrift einfügen. Ihre Überschriften bilden links die Liste; sie bleibt beim Scrollen stehen und zeigt das aktuelle Thema."
+   }
+  ]
+ }
+}

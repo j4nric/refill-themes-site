@@ -328,7 +328,8 @@
    "lead": "Kollektionen als Kacheln mit Bild, z. B. auf der Startseite.",
    "tips": [
     "Lassen Sie „Kollektionen“ leer, erscheinen alle Kollektionen mit Produkten.",
-    "Bei Fotos mit eigenem Hintergrund passt „Feld füllen“ besser als „Ganzes Bild zeigen“."
+    "Bei Fotos mit eigenem Hintergrund passt „Feld füllen“ besser als „Ganzes Bild zeigen“.",
+    "„Darstellung“ › „Regal“ zeigt je Kollektion ein Brett mit Packungen statt einer Kachel."
    ],
    "more": [
     "collections",
@@ -340,7 +341,8 @@
    "lead": "Collections as tiles with an image, e.g. on the home page.",
    "tips": [
     "Leave “Collections” empty to show all collections with products.",
-    "For photos with their own background, “Fill frame (crop)” fits better than “Show whole image”."
+    "For photos with their own background, “Fill frame (crop)” fits better than “Show whole image”.",
+    "“Display” › “Shelf” shows a shelf with packs for each collection instead of a tile."
    ],
    "more": [
     "collections",
@@ -354,7 +356,8 @@
    "lead": "Eine Leiste mit Unterkollektionen, z. B. „Vitamine“ und „Mineralstoffe“ unter „Nahrungsergänzung“.",
    "tips": [
     "Die Leiste nimmt zuerst das Kollektions-Metafeld, dann die feste Auswahl, zuletzt das Menü.",
-    "Am einfachsten: das Menü der Kopfzeile wählen. Die Leiste zeigt dann die Ebene der aktuellen Kollektion."
+    "Am einfachsten: das Menü der Kopfzeile wählen. Die Leiste zeigt dann die Ebene der aktuellen Kollektion.",
+    "„Darstellung“ legt fest, ob die Unterkollektionen als Chips, in der Überschrift oder als Reiter erscheinen."
    ],
    "more": [
     "collections",
@@ -366,7 +369,8 @@
    "lead": "A bar of subcollections, e.g. “Vitamins” and “Minerals” under “Supplements”.",
    "tips": [
     "The bar uses the collection metafield first, then the fixed selection, and finally the menu.",
-    "Easiest: choose the header menu. The bar then shows the level of the current collection."
+    "Easiest: choose the header menu. The bar then shows the level of the current collection.",
+    "“Style” sets whether the subcollections appear as chips, in the heading or as tabs."
    ],
    "more": [
     "collections",
@@ -380,7 +384,8 @@
    "lead": "Die Produkte einer Kollektion mit Filtern, Sortierung und Seitenzahlen.",
    "tips": [
     "Filter richten Sie in der App Search & Discovery ein.",
-    "„Grundpreis zeigen“ ist in der EU für Waren nach Gewicht oder Volumen meist Pflicht. Lassen Sie es an."
+    "„Grundpreis zeigen“ ist in der EU für Waren nach Gewicht oder Volumen meist Pflicht. Lassen Sie es an.",
+    "„Filter am Computer“ stellt die Filter als Spalte neben oder als Leiste über die Produkte."
    ],
    "more": [
     "collections",
@@ -392,7 +397,8 @@
    "lead": "The products of a collection with filters, sorting and page numbers.",
    "tips": [
     "You set up filters in the Search & Discovery app.",
-    "“Show unit price” is usually required in the EU for goods sold by weight or volume. Leave it on."
+    "“Show unit price” is usually required in the EU for goods sold by weight or volume. Leave it on.",
+    "“Filters on desktop” places the filters as a column beside or as a bar above the products."
    ],
    "more": [
     "collections",
@@ -702,7 +708,8 @@
    "lead": "Fragen und Antworten zum Aufklappen. Suchmaschinen erkennen sie als FAQ.",
    "tips": [
     "Je Frage fügen Sie einen Unterblock „Frage“ hinzu.",
-    "Mit einer „Sprungmarke“ (z. B. versand) führt ein Link mit #versand direkt hierher."
+    "Mit einer „Sprungmarke“ (z. B. versand) führt ein Link mit #versand direkt hierher.",
+    "Mit „Kurzantwort“ steht das Wichtigste schon in der geschlossenen Zeile."
    ],
    "more": [
     "sections-and-blocks",
@@ -714,7 +721,8 @@
    "lead": "Questions and answers that open with a click. Search engines recognise them as an FAQ.",
    "tips": [
     "Add one “Question” sub-block per question.",
-    "With an “Anchor” (e.g. shipping), a link to #shipping jumps straight here."
+    "With an “Anchor” (e.g. shipping), a link to #shipping jumps straight here.",
+    "With “Short answer”, the key point is already visible in the closed row."
    ],
    "more": [
     "sections-and-blocks",
@@ -780,7 +788,8 @@
    "lead": "Das Produkt der Seite plus bis zu drei passende Produkte, mit „Alle hinzufügen“.",
    "tips": [
     "Der Block ändert keine Preise. Einen Rabatt legen Sie selbst als automatischen Rabatt an.",
-    "Quelle „Automatisch“ nutzt die ergänzenden Produkte aus der App Search & Discovery."
+    "Quelle „Automatisch“ nutzt die ergänzenden Produkte aus der App Search & Discovery.",
+    "„Darstellung“ › „Regal“ stellt die Packungen nebeneinander auf ein Brett."
    ],
    "more": [
     "product-page",
@@ -792,7 +801,8 @@
    "lead": "The product on the page plus up to three matching products, with “Add all”.",
    "tips": [
     "The block doesn’t change prices. Create any discount yourself as an automatic discount.",
-    "Source “Automatic” uses the complementary products from the Search & Discovery app."
+    "Source “Automatic” uses the complementary products from the Search & Discovery app.",
+    "“Display” › “Shelf” places the packs side by side on a shelf."
    ],
    "more": [
     "product-page",
@@ -1011,10 +1021,11 @@
  },
  "info-popup": {
   "de": {
-   "lead": "Ein Link oder Button öffnet ein Fenster, z. B. mit einer Größen- oder Dosiertabelle.",
+   "lead": "Ein Link, ein Button oder eine Zeile öffnet ein Fenster, z. B. mit einer Größen- oder Dosiertabelle.",
    "tips": [
     "Der Inhalt kommt aus Text, einer Seite oder einem Produkt-Metafeld.",
-    "Tabellen aus einer Seite erscheinen im Fenster als Datentabelle."
+    "Tabellen aus einer Seite erscheinen im Fenster als Datentabelle.",
+    "Mit „Aufklappbar“ öffnet die Zeile ihren Inhalt direkt auf der Seite statt in einem Fenster."
    ],
    "more": [
     "product-page",
@@ -1023,10 +1034,11 @@
    ]
   },
   "en": {
-   "lead": "A link or button opens a window, e.g. with a size chart or dosage table.",
+   "lead": "A link, a button or a row opens a window, e.g. with a size chart or dosage table.",
    "tips": [
     "The content comes from text, a page or a product metafield.",
-    "Tables from a page appear as a data table in the window."
+    "Tables from a page appear as a data table in the window.",
+    "With “Collapsible”, the row opens its content right on the page instead of in a window."
    ],
    "more": [
     "product-page",
@@ -1511,7 +1523,7 @@
   "de": {
    "lead": "Die Bilder und Videos des Produkts als Galerie.",
    "tips": [
-    "Am Handy sind die Bilder immer eine Wischleiste mit Zähler.",
+    "Am Handy sind die Bilder immer eine Wischleiste, mit Zähler oder Vorschaubildern.",
     "„Vollbild beim Klick auf ein Bild“: Die Galerie füllt dann den Bildschirm."
    ],
    "more": [
@@ -1523,7 +1535,7 @@
   "en": {
    "lead": "The product’s images and videos as a gallery.",
    "tips": [
-    "On phones the images are always a swipe row with a counter.",
+    "On phones the images are always a swipe row, with a counter or thumbnails.",
     "“Full screen on image click”: the gallery then fills the screen."
    ],
    "more": [
@@ -1716,6 +1728,7 @@
    "lead": "Einmalkauf oder Abo, mit Ersparnis und Lieferzeitleiste.",
    "tips": [
     "Das Abo erscheint erst, wenn das Produkt einen Abo-Plan hat.",
+    "„Darstellung“ › „Reiter“ stellt Abo und Einmalkauf als zwei Felder nebeneinander.",
     "„Intervall passend zur Reichweite empfehlen“ braucht die Metafelder für Portionen."
    ],
    "more": [
@@ -1728,6 +1741,7 @@
    "lead": "One-time purchase or subscription, with savings and delivery timeline.",
    "tips": [
     "The subscription only appears once the product has a subscription plan.",
+    "“Style” › “Tabs” places subscription and one-time purchase side by side as two fields.",
     "“Recommend interval matching the supply” needs the servings metafields."
    ],
    "more": [
@@ -1807,7 +1821,8 @@
   "de": {
    "lead": "Die zuletzt angesehenen Produkte. Gespeichert nur im Browser der Kundschaft.",
    "tips": [
-    "Der Block erscheint erst, wenn jemand schon andere Produkte angesehen hat."
+    "Der Block erscheint erst, wenn jemand schon andere Produkte angesehen hat.",
+    "„Darstellung“ › „Streifen“ zeigt sie klein in einer Zeile und lädt schneller als ganze Karten."
    ],
    "more": [
     "sections-and-blocks",
@@ -1818,7 +1833,8 @@
   "en": {
    "lead": "The products a customer viewed recently. Stored only in the customer’s browser.",
    "tips": [
-    "The block only appears once someone has viewed other products."
+    "The block only appears once someone has viewed other products.",
+    "“Display” › “Strip” shows them small in one row and loads faster than full cards."
    ],
    "more": [
     "sections-and-blocks",
@@ -1929,7 +1945,8 @@
   "de": {
    "lead": "Die Treffer einer Suche: Produkte, Seiten und Beiträge, mit Filtern.",
    "tips": [
-    "„Vorschläge, wenn leer“ zeigt bis zu vier Produkte, wenn nichts gefunden wurde."
+    "„Vorschläge, wenn leer“ zeigt bis zu vier Produkte, wenn nichts gefunden wurde.",
+    "„Filter am Computer“ stellt die Filter als Spalte neben oder als Leiste über die Treffer."
    ],
    "more": [
     "collections",
@@ -1940,7 +1957,8 @@
   "en": {
    "lead": "The search results: products, pages and posts, with filters.",
    "tips": [
-    "“Suggestions when empty” shows up to four products when nothing was found."
+    "“Suggestions when empty” shows up to four products when nothing was found.",
+    "“Filters on desktop” places the filters as a column beside or as a bar above the results."
    ],
    "more": [
     "collections",
@@ -1955,7 +1973,7 @@
    "tips": [
     "Lassen Sie den Wert eines Preisschilds leer, rechnet das Theme den Preis pro Einheit aus den Produktdaten, im Geldformat Ihres Shops. So passen die Schilder zu den Preisen auf den Karten.",
     "Eine „Lücke“ zeigt an ihrer Stelle ein Beispiel mit hervorgehobenem Schild. Den Hinweis über dem Regal sehen Kunden nur, wenn eine Lücke im Regal steht.",
-    "Ohne eigene Packungen stehen die ersten drei Produkte der gewählten Kollektion auf dem Brett, etwa auf der 404-Seite."
+    "Ohne eigene Packungen stehen die ersten Produkte der gewählten Kollektion auf dem Brett, drei bis sechs, etwa auf der 404-Seite."
    ],
    "more": [
     "product-data",
@@ -1968,7 +1986,7 @@
    "tips": [
     "Leave the value of a price tag empty and the theme works out the price per unit from the product data, in your store’s money format. That way the tags match the prices on the cards.",
     "A “Gap” shows an example in its place with a highlighted tag. Customers only see the note above the shelf when there is a gap on the shelf.",
-    "Without packs of its own, the shelf shows the first three products of the chosen collection, for example on the 404 page."
+    "Without packs of its own, the shelf shows the first products of the chosen collection, three to six, for example on the 404 page."
    ],
    "more": [
     "product-data",
@@ -2153,7 +2171,7 @@
  },
  "trust-badges": {
   "de": {
-   "lead": "Siegel und Zertifikate als Liste, auf Wunsch mit Prüfbericht zum Herunterladen.",
+   "lead": "Siegel und Zertifikate als kleine Schilder, auf Wunsch mit Prüfbericht zum Herunterladen.",
    "tips": [
     "Ohne Metafeld tragen Sie die Siegel direkt ein: ein Siegel pro Zeile."
    ],
@@ -2164,7 +2182,7 @@
    ]
   },
   "en": {
-   "lead": "Seals and certificates as a list, optionally with a lab report to download.",
+   "lead": "Seals and certificates as small labels, optionally with a lab report to download.",
    "tips": [
     "Without a metafield, enter the seals directly: one seal per line."
    ],
@@ -2412,7 +2430,7 @@
    "lead": "Erklärt das Abo in nummerierten Schritten, auf Wunsch mit einem Beispielkalender der nächsten Lieferungen.",
    "tips": [
     "Je Schritt fügen Sie einen Unterblock „Schritt“ hinzu.",
-    "Der Beispielkalender rechnet in Wochen ab dem Tag des Seitenaufrufs. Er ist ein Beispiel, keine Lieferzusage."
+    "Der Beispielkalender zählt ab dem Tag des Seitenaufrufs, in Wochen oder Tagen. Er ist ein Beispiel, keine Lieferzusage."
    ],
    "more": [
     "sections-and-blocks",
@@ -2424,7 +2442,7 @@
    "lead": "Explains the subscription in numbered steps, optionally with an example schedule of the next deliveries.",
    "tips": [
     "Add one “Step” sub-block per step.",
-    "The example schedule counts in weeks from the day the page is shown. It is an example, not a delivery promise."
+    "The example schedule counts from the day the page is shown, in weeks or days. It is an example, not a delivery promise."
    ],
    "more": [
     "sections-and-blocks",
@@ -2438,7 +2456,8 @@
    "lead": "Personen mit Porträt, Rolle, Qualifikation und kurzem Text, z. B. auf der Seite „Über uns“.",
    "tips": [
     "Je Person fügen Sie einen Unterblock „Person“ hinzu.",
-    "Ohne Porträt steht der Anfangsbuchstabe auf der Bildfläche."
+    "Ohne Porträt steht der Anfangsbuchstabe auf der Bildfläche.",
+    "„Darstellung“ › „Ausweis“ macht aus jeder Person eine Karte mit Foto links und Rolle und Qualifikation als Zeilen."
    ],
    "more": [
     "sections-and-blocks",
@@ -2450,7 +2469,8 @@
    "lead": "People with portrait, role, qualification and short text, e.g. on the “About us” page.",
    "tips": [
     "Add one “Person” sub-block per person.",
-    "Without a portrait, the initial appears on the image area."
+    "Without a portrait, the initial appears on the image area.",
+    "“Style” › “ID card” turns each person into a card with the photo on the left and role and qualification as rows."
    ],
    "more": [
     "sections-and-blocks",
@@ -2461,7 +2481,7 @@
  },
  "testimonials": {
   "de": {
-   "lead": "Mehrere Kundenstimmen als Wand aus Karten oder als Reihe zum Wischen.",
+   "lead": "Mehrere Kundenstimmen: als Wand aus Karten, als Reihe zum Wischen oder mit einer großen Stimme.",
    "tips": [
     "Je Stimme fügen Sie einen Unterblock „Kundenstimme“ hinzu.",
     "„Als verifizierten Kauf kennzeichnen“ nur ankreuzen, wenn Sie den Kauf belegen können."
@@ -2473,7 +2493,7 @@
    ]
   },
   "en": {
-   "lead": "Several customer voices as a wall of cards or as a row to swipe through.",
+   "lead": "Several customer voices: as a wall of cards, as a row to swipe through or with one large voice.",
    "tips": [
     "Add one “Customer voice” sub-block per voice.",
     "Only tick “Mark as verified purchase” if you can prove the purchase."
@@ -2482,6 +2502,32 @@
     "sections-and-blocks",
     "benefits-and-comparison",
     "Blocks for benefits and comparison"
+   ]
+  }
+ },
+ "topic-list": {
+  "de": {
+   "lead": "Ordnet mehrere Fragengruppen nach Themen: links die Liste der Themen, rechts die Fragen.",
+   "tips": [
+    "Fügen Sie Blöcke „FAQ“ oder „Aufklappbare Inhalte“ mit Überschrift ein. Aus den Überschriften entsteht die Liste von selbst.",
+    "Die Liste erscheint ab zwei Themen. Am Computer bleibt sie beim Scrollen stehen, am Handy steht sie über den Fragen."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "aufklappen-tabs",
+    "Alle Blöcke zum Aufklappen"
+   ]
+  },
+  "en": {
+   "lead": "Groups several sets of questions by topic: the topics on the left, the questions on the right.",
+   "tips": [
+    "Add “FAQ” or “Collapsible content” blocks with a heading. The list builds itself from the headings.",
+    "The list appears from two topics on. On desktop it stays in place while scrolling, on phones it sits above the questions."
+   ],
+   "more": [
+    "sections-and-blocks",
+    "collapsibles-and-tabs",
+    "All collapsible blocks"
    ]
   }
  }

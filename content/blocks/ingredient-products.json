@@ -2,7 +2,7 @@
  "slug": "ingredient-products",
  "kind": "block",
  "source": "blocks/ingredient-products.liquid",
- "source_sha1": "2e8d08718d78",
+ "source_sha1": "e1a39f0276e5",
  "accepts_blocks": false,
  "en": {
   "name": "Ingredient: products",
@@ -38,6 +38,23 @@
    },
    {
     "type": "select",
+    "id": "list_style",
+    "label": "Display",
+    "info": "Rows: one line per product for comparison, with the amount of this ingredient from the data table, how long it lasts, the price per day or serving, and the price. Values no product has are left out.",
+    "default": "cards",
+    "options": [
+     {
+      "value": "cards",
+      "label": "Cards"
+     },
+     {
+      "value": "rows",
+      "label": "Rows"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "card_detail",
     "label": "Card detail",
     "info": "“As in theme settings” shows what is turned on under theme settings › Product data. “Minimal” also hides the supply bar, price per day and variant selection. The unit price stays visible at every level (legally required).",
@@ -54,6 +71,14 @@
      {
       "value": "minimal",
       "label": "Minimal (image, title and price only)"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is_not",
+      "value": "Rows"
      }
     ]
    },
@@ -75,6 +100,13 @@
       "label": "Card detail",
       "op": "is_not",
       "value": "Minimal (image, title and price only)"
+     },
+     "and",
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is_not",
+      "value": "Rows"
      }
     ]
    },
@@ -162,6 +194,23 @@
    },
    {
     "type": "select",
+    "id": "list_style",
+    "label": "Darstellung",
+    "info": "Zeilen: ein Produkt je Zeile zum Vergleichen, mit der Menge dieses Inhaltsstoffs aus der Datentafel, Reichweite, Preis pro Tag bzw. Portion und Preis. Was kein Produkt angibt, entfällt.",
+    "default": "cards",
+    "options": [
+     {
+      "value": "cards",
+      "label": "Karten"
+     },
+     {
+      "value": "rows",
+      "label": "Zeilen"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "card_detail",
     "label": "Karten-Detail",
     "info": "„Wie Theme-Einstellungen“ zeigt, was unter Theme-Einstellungen › Produktdaten an ist. „Minimal“ blendet auch Reichweiten-Strich, Preis pro Tag und Variantenwahl aus. Der Grundpreis bleibt in jeder Stufe sichtbar (Pflichtangabe).",
@@ -178,6 +227,14 @@
      {
       "value": "minimal",
       "label": "Minimal (nur Bild, Titel, Preis)"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Zeilen"
      }
     ]
    },
@@ -199,6 +256,13 @@
       "label": "Karten-Detail",
       "op": "is_not",
       "value": "Minimal (nur Bild, Titel, Preis)"
+     },
+     "and",
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Zeilen"
      }
     ]
    },

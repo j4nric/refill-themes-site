@@ -15,11 +15,9 @@ This is the `product` template in the Refill style (top to bottom in the buy col
 | Key figures | Serving, supply duration, price per day | [Product data](09-product-data.md) |
 | Linked products | other varieties as separate products; invisible as long as the metafield is empty | [below](#linked-products-varieties-as-separate-products) |
 | Variant picker, Purchase options with fill bar, Price (notes only), Buy buttons | Choosing and buying | [below](#variant-picker), [Subscriptions](10-subscriptions.md) |
-| Delivery date, Pickup availability | Delivery | [below](#delivery-date) |
-| Info pop-up, Profile scales, calculators | Usage | see Info pop-up below |
-| Badges and certificates, Benefit list (USPs) | Trust | [below](#benefit-list-usps) |
-| Product description, Metafield content, Mandatory information, Product safety | Collapsible details | [below](#metafield-content), [Mandatory information](11-compliance.md) |
-| Legal guarantee (EU) | Link to the official EU notice | [Mandatory information](11-compliance.md#11-legal-guarantee-the-eu-notice) |
+| Delivery date with stock status, Free shipping progress, Pickup availability, Compare | Delivery, as one list | [below](#delivery-date) |
+| Badges and certificates | Trust | [Product data](09-product-data.md#trust-badges-and-lab-report) |
+| Product description (open), Profile scales, supply and savings calculator, info pop-up “Suggested use”, Metafield content, Mandatory information, Product safety, Legal guarantee (EU) | Data sheet: rows that open | [below](#data-sheet-below-the-buy-button) |
 | Often bought together | Add-ons (“Goes well with”) | [below](#often-bought-together) |
 | Sticky buy bar | On phones from the first scroll | [below](#sticky-buy-bar) |
 
@@ -27,7 +25,24 @@ The order follows the “Label” style: on phones the title, key figures, pack 
 
 Below follow the “Facts table and ingredients” and “Routine with products” sections, product recommendations and “Recently viewed”. Like every section, “Product recommendations” has “Color scheme” (default “Card stock”, scheme 2: a calm surface that sets the recommendations apart from the buy area), “Spacing above and below”, “Width” and “Line above section”. “Product recommendations” and “Recently viewed” also have **“Layout on phones”** (“Grid” or “Swipe row”) and **“Card detail”**, see [Collections](05-collections.md#product-cards). The headings of “Product recommendations” and “Recently viewed” are large section titles; for “Recently viewed”, choose “Card stock” in the color scheme of the section the block sits in. Mortar and Pumice add an info pop-up and a different gallery, see [Theme styles](02-presets.md).
 
-Collapsible blocks placed directly below each other (description, metafield content, mandatory information, product safety) share one divider and read as a single stack.
+### Data sheet below the buy button
+
+In the templates, only rows follow the buy button. Your customers find every detail in the same place, and the result shows on the right even while a row is closed:
+
+1. **Delivery:** stock status with delivery date, shipping costs, pickup, “Compare”.
+2. **Badges** as small tags.
+3. **Collapsibles:** description (open), calculators, usage, mandatory information, product safety, legal guarantee.
+
+These blocks have settings for it:
+
+| Block | Setting | Effect |
+|---|---|---|
+| Supply calculator, Savings calculator, Profile scales | **“Collapsible”**, “Open by default” | The block becomes a row. The calculators show their result in the title (“45 days”, “saves €27.92”); it follows pack size, purchase option and usage. |
+| Info pop-up | **“Style” “Row”** with **“Short answer”** and **“Collapsible”** | see [Info pop-up](#info-pop-up-size-chart-and-dosage-table) |
+| Legal guarantee (EU) | **“Style” “Row”** | last row with an arrow; the window stays the same |
+| Mandatory information, Product safety | – | While closed, the designation and the manufacturer’s name appear quietly next to the title if there is room. |
+
+Blocks placed directly below each other share their lines and read as one list, even if they differ. The heavy line sits only above the first collapsible. Another block in between (such as “Badges and certificates”) separates the lists. Rows your customers have opened stay open when they change size or purchase option.
 
 Gallery and buying column sit side by side from tablet width (windows from about 765 px, including tablets in portrait), and stack on phones.
 
@@ -41,11 +56,15 @@ Gallery and buying column sit side by side from tablet width (windows from about
 | “Stacked” | All images full width, one below the other |
 | “Even grid (2 columns)” | Equal-size images in two columns |
 | “Mosaic (one large, two small)” | Alternates one large and two small images |
-| “Slider” | One image at a time, arrows on hover, arrow keys |
+| “Slider” | One image at a time, arrows in the free corner at the bottom right, arrow keys |
 
 With **Slider**, two more settings appear: **“Thumbnails”** (“Below”, “Above”, “Left”, “Right” or “None (dots or counter)”) and – only with “None” – **“Show position as”** (“Counter (1 / 4)” or “Dots”). Thumbnails on the left or right move below the image on phones. If a product has only one image, there are no thumbnails.
 
-**“Aspect ratio”**: 1 : 1 or 4 : 5. For the “Label” style we recommend 1 : 1: title and key figures then still fit on the first phone screen. On phones the gallery is always a swipeable strip with a counter (“1 / 5” bottom right) or thumbnails. Products sit at the bottom of the image area; thumbnails have a thin border, the current one a border twice as strong. Videos, YouTube/Vimeo and 3D models live in the same gallery. YouTube and Vimeo first show their cover image with “Play video”; only the click loads the video, and no data goes to the provider before that. Phones with AR show “View in your space”.
+**“Aspect ratio”**: 1 : 1 or 4 : 5. For the “Label” style we recommend 1 : 1: title and key figures then still fit on the first phone screen. On phones the gallery is always a swipeable strip with a counter (“1 / 5” bottom right) or thumbnails. Products sit at the bottom of the image area; thumbnails have a thin border, the current one a border twice as strong.
+
+**Landscape photos** (from 1.2 : 1) fill their tile to the edge instead of standing between two empty strips. Packs always stay whole: with Theme settings → “Product data” → **“Image fit”** › “Show whole image”, this doesn't apply to the first image, images of a variant and freely cropped PNG files. The focal point set in Shopify (Content → Files) decides which part is visible; full screen shows the whole photo.
+
+**Videos, YouTube/Vimeo and 3D models** live in the same gallery. They first show their whole cover image, with a button in the free corner at the bottom right; a click anywhere on the image starts them. YouTube and Vimeo only load then, and no data goes to the provider before that. Phones with AR show “View in your space”.
 
 ### Variant image
 
@@ -102,12 +121,15 @@ Without reviews (or with 0 reviews) the block stays hidden; the editor shows a h
 | “Size” | Small, medium, large (the tap target is always at least 44 px). |
 | “Tiles without border” | A filled area instead of an outline; not with “Rows”. |
 | “Show swatch only” | Just the swatch; the name shows on hover and above the picker. Only visible when “Show color swatches” is on in theme settings. |
+| “Show prices” | Only with “Images (variant images)”: large images side by side, each with price, unit price and number of servings; the lowest unit price is highlighted. On very narrow phones the tiles stack. Off by default. |
+
+With **“Rows”**, each pack size shows how long it lasts (“lasts 100 days”), what one day costs and a bar in proportion to the largest pack. The theme calculates with the serving data of the product and counts as set in **“Count reach in”**; with a subscription selected, its price applies. Supply, price per day and the prices in the tiles appear for products with exactly one option. Without serving data, or if all sizes last equally long, the rows stay without these details.
 
 **Swatches** come from Shopify: give the product a category with an attribute such as “Color” and connect the option to that category metafield; each value then gets a color or an image.
 
-Pack sizes appear as fields of equal width (two per row on phones), the selected one in ink; swatches are 36 px and square. Purchase options (one-time or subscription, with fill bar) are covered in [Subscriptions](10-subscriptions.md).
+Pack sizes appear as fields of equal width (two per row on phones), the selected one in ink; swatches are 36 px and square. Purchase options (subscription or one-time purchase as tabs or rows, with fill bar) are covered in [Subscriptions](10-subscriptions.md#2-purchase-options-on-the-product-page).
 
-**Buy button:** quantity on the left, button on the right with the price of the selected purchase option (“Add to cart · €19.90”, with a subscription “Add subscription to cart · €17.91”); from two items on it shows the total, including volume prices from your B2B catalog; in narrow columns the price is below the text, on very narrow phones the button is below the quantity. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. If stock is below the minimum quantity (B2B), the disabled button says “Unavailable” and the reason is shown below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
+**Buy button:** quantity on the left with its supply below (“90 days” or “100 cups”; it follows the quantity and is left out without serving data), button on the right with the price of the selected purchase option (“Add to cart · €19.90”, with a subscription “Add subscription to cart · €17.91”); from two items on it shows the total, including volume prices from your B2B catalog; in narrow columns the price is below the text, on very narrow phones the button is below the quantity. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. If stock is below the minimum quantity (B2B), the disabled button says “Unavailable” and the reason is shown below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
 
 ## Linked products (varieties as separate products)
 
@@ -119,7 +141,7 @@ Many stores list every variety (scent, flavor, color) as its own product: it the
 | Setting | Effect |
 |---|---|
 | “Heading” | e.g. “Scent” or “Flavor”. Empty: “Variety” in the language of the page. |
-| “Style” | “Tiles” (name with the swatch in front), “Color swatches” (color only, the name appears above) or “Images (product images)”. |
+| “Style” | “Tiles” (name with the swatch in front), “Color swatches” (color only, the name appears above), “Color cards” (large color areas with the name below, a check mark on the variety of the page; if one of the products has no swatch, tiles appear) or “Images (product images)”. |
 | “Size”, “Tiles without border” | as in the variant picker. |
 
 - The variety of the page is highlighted; sold-out varieties are struck through and stay clickable.
@@ -130,7 +152,9 @@ Many stores list every variety (scent, flavor, color) as its own product: it the
 
 ## Delivery date
 
-The **“Delivery date”** block shows one line such as “Estimated delivery by Wed, Nov 25”, plus “if you order by 2 pm” on shipping days before the cut-off. The browser calculates the date in your store's time zone.
+The **“Delivery date”** block is the first row of the delivery list: “Delivery” on the left, “with you by Wed, Nov 25” on the right, with “if you order by 2 pm” below it on shipping days before the cut-off. The browser calculates the date in your store's time zone.
+
+**“Show stock status”** replaces “Delivery” on the left with the stock (“In stock”, “Only 3 left”), so both share one row. Then turn off “Show stock status” in the “Buy buttons” block, otherwise it appears twice. **“Low stock below”** sets when the number of items is shown.
 
 | Group | Setting | Meaning |
 |---|---|---|
@@ -143,19 +167,26 @@ The **“Delivery date”** block shows one line such as “Estimated delivery b
 
 **Delivery time per product:** create the product metafield `custom.delivery_days` (single line text) and enter business days, e.g. `3` or `3-5`.
 
+More blocks follow right below as rows:
+
+- **“Free shipping progress”:** a bar up to the threshold from Theme settings → “Cart”. On product pages, the selected pack already counts (“This pack · €30.10 to free shipping”), with size, purchase option and quantity. What is already in the cart appears as its own part in front. On other pages it shows the cart only.
+- **“Pickup availability”:** a single location sits in the row with its pickup time. From two locations, the row shows their number and opens the list with times and addresses.
+- **“Compare”:** the checkbox for the product comparison.
+
 The line uses the data font and has no icon. It is hidden for sold-out variants and pre-orders. Without JavaScript it reads “Delivery: 1–2 business days after dispatch”. The fill bar in the purchase options uses the same date for “With you”, see [Subscriptions](10-subscriptions.md#4-delivery-timeline).
 
 ## Sticky buy bar
 
-The **“Sticky buy bar”** block appears on phones from the first scroll and stays while the actual buy button is out of view; at the very top and while the buy button is visible it is hidden. On the left it shows the purchase option (variant and subscription plan, or “One-time purchase”) and the price, on the right the button. It keeps clear of the iPhone home indicator. **“Also on large screens”** shows it on desktop too. Without JavaScript it stays hidden.
+The **“Sticky buy bar”** block appears on phones from the first scroll and stays while the actual buy button is out of view; at the very top and while the buy button is visible it is hidden. On the left it shows the purchase option (variant and subscription plan, or “One-time purchase”) and the price, on the right the button. It keeps clear of the iPhone home indicator. If the page has a quick order list, the buy bar disappears while the list's own bar is visible. **“Also on large screens”** shows it on desktop too, there with variant image, product name, purchase option, price and unit price. Without JavaScript it stays hidden.
 
 ## Often bought together
 
-The **“Often bought together”** block (category “Product: buying”) shows the product on the page with up to three add-ons. Each row has a square checkbox (filled when selected), image and title (both linked), below it the variants as buttons in one row (a dropdown from three options, the variant name when there is no choice) and below that price and unit price – all rows the same height as in [Build a set](07-cart-and-checkout.md#build-a-set). The total stands large in a cell in the lead color (on a product page with purchase options on card stock, see below) – next to the list when there is room, otherwise below it – together with **“Add all”** or **“Add selected”**. On the “Label” color scheme (scheme 5) the cell is white. One click adds everything in a single step and opens the cart. Products sold only as a subscription state below the price which subscription goes into the cart. A pre-order is shown there too. With a minimum quantity (B2B) the price names it (“6 × €9.90”), the button adds that quantity and the total includes it.
+The **“Often bought together”** block (category “Product: buying”) shows the product on the page with up to three add-ons. **“Display”** “Shelf” stands the packs next to each other on a board, with a checkbox in the corner and a plus sign between them; name, size and price are below. In the “Rows” display, each row has a square checkbox (filled when selected), image and title (both linked), below it the variants as buttons in one row (a dropdown from three options, the variant name when there is no choice) and below that price and unit price – all rows the same height as in [Build a set](07-cart-and-checkout.md#build-a-set). The total stands large in a cell in the lead color (on a product page with purchase options on card stock, see below) – next to the list when there is room, otherwise below it – together with **“Add all”** or **“Add selected”**. On the “Label” color scheme (scheme 5) the cell is white. One click adds everything in a single step and opens the cart. Products sold only as a subscription state below the price which subscription goes into the cart. A pre-order is shown there too. With a minimum quantity (B2B) the price names it (“6 × €9.90”), the button adds that quantity and the total includes it.
 
 | Setting | Effect |
 |---|---|
 | “Heading” | Default “Frequently bought together”. |
+| “Display” | “Rows” (default) or “Shelf” (packs next to each other, variants as a dropdown). |
 | “Offer text” | E.g. “Save 10% when bought together” – only if you've set up the discount (see below). |
 | “Source” | “Automatic (Shopify recommendations)”, “Fixed selection” or “Product list metafield”. |
 | “Fixed selection” | Up to three products; with “Automatic” they fill any empty slots. |
@@ -181,7 +212,7 @@ Each **“Step”** has **“Time”** (a short label like “Morning” or “S
 | Setting | Effect |
 |---|---|
 | “Heading”, “Introduction” | Top of the block; both optional. |
-| “Layout” | “Stacked” (default, numbered list with the card on the right from 600 px width) or “Side by side” (columns from 600 px, stacked when narrower). |
+| “Layout” | “Stacked” (default, numbered list with the card on the right from 600 px width) or “Side by side”: columns from 600 px, each step starts with a large product image with the number in its free corner, followed by text, name, price and picker. Narrower, the steps are stacked with the image to the left of the text. The theme setting “Product cards” → “Image fit” applies here too: with “Show whole image” a cut-out pack stands on the bottom edge of the field, with “Fill frame” the photo fills it. |
 | “Layout”: “Tiles with large image” | From 600 px width, one tile per step with a large image, name, variant, uses per pack, price, price per use and unit price; narrower, a list of rows (image left, price right), with the variant when it can’t be chosen. Uses and price per use only appear when [servings per pack](09-product-data.md) are maintained. “Tile background” gives the tiles a surface. |
 | “Variants selectable” | Off: each step shows its first available variant as text; that variant goes into the cart. |
 | “Button label”, “Show total in the button” | Your own text instead of “Add all to cart”; the total sits in the button (“… · €32.80”) instead of on its own line. |
@@ -203,13 +234,15 @@ The theme does not grant a routine discount. To offer one, create an automatic d
 
 ## Info pop-up: size chart and dosage table
 
-A link or button opens a window with extra information – a size chart, a dosage or feeding table, or a grind-size guide. The picker (category “Collapsibles and tabs”) has four versions: **“Info pop-up”**, **“Info pop-up: table”**, **“Info pop-up: dosage table”** and **“Info pop-up: size chart”**.
+A link, a button or a row opens a window with extra information – a size chart, a dosage or feeding table, or a grind-size guide. The picker (category “Collapsibles and tabs”) has four versions: **“Info pop-up”**, **“Info pop-up: table”**, **“Info pop-up: dosage table”** and **“Info pop-up: size chart”**.
 
 | Setting | Effect |
 |---|---|
 | “Type” | “General”, “Dosage table” or “Size chart” – sets the label and icon while “Label” is empty. |
 | “Label”, “Window heading” | Link text and heading in the window (empty = label). |
-| “Style” | “Text link” or “Button”; “Show icon”. |
+| “Style” | “Text link”, “Button” or “Row”; “Show icon”. |
+| “Short answer” | Only with “Row”: the answer on the right, e.g. “100 g makes about 50 cups”. The whole row opens the window. Without window content it is plain text. If the content itself is one short sentence (up to 48 characters) and the short answer is empty, the sentence appears as the answer. For a different answer per product, connect the field to a metafield, e.g. `custom.usage_short` (single line text) with “4 capsules a day”. |
+| “Collapsible” | Only with “Row”: the content opens inside the row instead of a window; the row then joins the collapsibles above and below it. |
 | “Source” | “Text”, “Page” or “Product metafield”. |
 | “Text” | Only with source “Text”: formatted text without tables. |
 | “Page” | A Shopify page whose content appears in the window. |
@@ -241,6 +274,8 @@ For any product detail without its own block – care, material, dimensions, ori
 4. **“Text (if the metafield is empty)”**: fallback for products without a value. It applies to every product using this template.
 5. **“Collapsible”** (on by default) and **“Open by default”** (only with a heading).
 
+**Short values** (a word or a number, up to 24 characters) appear large in the same row as the heading, with nothing to open, e.g. “Period after opening · 12 months”. With “Collapsible” the row joins the collapsibles; without it, it stands on its own.
+
 Without a value and without fallback text, the block hides. It also works inside a tab.
 
 ## Facts table: rolling numbers
@@ -261,12 +296,18 @@ The **“Breadcrumbs”** block above the product: Home › Collection › Produ
 Search engines always see option 1, the collection from the address or option 3. To show a specific collection, set
 the metafield.
 
+**On phones** a single step back replaces the full path: an arrow with the name of the level above – the collection on the
+product page, the blog on a blog post, otherwise the home page. On blog posts the blog name in the line above the title is
+left out in return. The structured data still lists the full path.
+
 ## Featured product
 
 The **“Featured product”** block and section template show any product on any page, with gallery (including video and 3D), title, price, variant picker, purchase options and buy buttons just like the product page.
 
 1. Choose a **“Product”**. Without one, the editor shows a prompt.
-2. Under **“Content”**, switch parts on or off: **“Show gallery”** (with **“Layout on large screens”** – “Slider” with thumbnails, the default, or “Grid” –, **“Image / content split”**, **“Media position”** (“Left” or “Right”) and **“Aspect ratio”**), **“Show title”** (with **“Show label line”**), **“Show price”**, **“Show linked products”** (off by default), **“Show variant picker”** (with **“Style”**), **“Show purchase options”**, **“Show buy buttons”** (with **“Show quantity”** and **“Show dynamic checkout buttons”**) and **“Show “View details” link”**.
+2. Under **“Content”**, switch parts on or off: **“Show gallery”** (with **“Layout on large screens”** – “Slider” with thumbnails, the default, or “Grid” –, **“Image / content split”**, **“Media position”** (“Left” or “Right”) and **“Aspect ratio”**), **“Show title”** (with **“Show label line”**), **“Show price”**, **“Show linked products”** (off by default), **“Show variant picker”** (with **“Style”**), **“Show purchase options”** (with **“Style”**: “Rows” or “Tabs”), **“Show buy buttons”** (with **“Show quantity”** and **“Show dynamic checkout buttons”**) and **“Show “View details” link”**.
+
+**“Style” “Card”** fits everything on one screen, for example on the home page: the pack in large on its own area on the left; title, key figures, size, subscription or one-time purchase on the right, and the buy button across the full width at the bottom. Customers choose the delivery interval in a dropdown; for the one-time purchase, a higher compare-at price appears below as “instead of €39.80”. The same conditions as for “Tabs” apply (one plan group with up to four intervals), otherwise the plans are listed one by one. Gallery, quantity, dynamic checkout buttons and the supply calculator are left out, and their settings are hidden. Cut-out images (PNG or WebP) stand on the floor of the card; JPEG photos fill the area, and so do all images when **“Image fit”** (theme settings → “Product data”) is set to “Fill frame (crop)”. The default is “Detailed”.
 
 Add your own text or badges as further blocks next to it in the same section; inside the block, only app blocks are possible.
 

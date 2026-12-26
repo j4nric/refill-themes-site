@@ -2,7 +2,7 @@
  "slug": "shipping-progress",
  "kind": "block",
  "source": "blocks/shipping-progress.liquid",
- "source_sha1": "a1c8afdeba57",
+ "source_sha1": "1875113f8418",
  "accepts_blocks": false,
  "en": {
   "name": "Free shipping progress",
@@ -10,7 +10,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Shows how much is missing for free shipping. Threshold: Theme settings › Cart. Without a threshold the block is hidden."
+    "content": "Shows how much is missing for free shipping. On product pages, the selected pack already counts, next to what is in the cart. Threshold: Theme settings › Cart. Without a threshold the block is hidden."
    },
    {
     "type": "checkbox",
@@ -26,7 +26,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Zeigt, wie viel bis zum kostenlosen Versand fehlt. Schwelle: Theme-Einstellungen › Warenkorb. Ohne Schwelle entfällt der Block."
+    "content": "Zeigt, wie viel bis zum kostenlosen Versand fehlt. Auf Produktseiten zählt die gewählte Packung schon mit, neben dem, was im Warenkorb liegt. Schwelle: Theme-Einstellungen › Warenkorb. Ohne Schwelle entfällt der Block."
    },
    {
     "type": "checkbox",

@@ -2,7 +2,7 @@
  "slug": "group",
  "kind": "block",
  "source": "blocks/group.liquid",
- "source_sha1": "2144e33d920f",
+ "source_sha1": "607a65e0a5c2",
  "accepts_blocks": true,
  "en": {
   "name": "Group",

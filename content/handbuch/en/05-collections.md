@@ -6,7 +6,7 @@ Product cards appear wherever products sit in a grid: collections, search, “Pr
 
 **Theme settings → “Product data” → “Product cards”** – applies to every grid in your store:
 
-**Card layout (“Etikett” style):** The card has a 1 px ink border. At the top the image sits on the media surface of the color scheme (aspect ratio 20 : 21, i.e. 1 : 1.05; cut-out packs stand at the bottom), with a [badge](#badges) such as “Sale” in the top-left corner if the product has one. Below come the name (always in full; the cards in a row stay aligned even if one name is longer), the “Compare” checkbox, the supply bar and a line with the rating stars on the left and the price per day on the right. At the very bottom is the **foot**: the price large in the heading font (a compare-at price small above it, the unit price below) and “Add to cart +” on the right. The whole foot is the button – clicking the price also adds to the cart or opens the selection; on hover it fills with the lead color. With the keyboard it is a single tab stop. If price and label don't fit side by side (two columns on a phone, long labels), the label moves below, aligned right. The style switch **“Cards” → “Tile”** (Theme settings → “Style”) removes the border and rounds only the image.
+**Card layout (“Etikett” style):** The card has a 1 px ink border. At the top the image sits on the media surface of the color scheme (aspect ratio 20 : 21, i.e. 1 : 1.05; cut-out packs stand at the bottom), with a [badge](#badges) such as “Sale” in the top-left corner if the product has one. Below come the name (always in full; the cards in a row stay aligned even if one name is longer), the “Compare” checkbox, the supply bar and the rating stars. Directly above the price there are up to three matching lines, name on the left, number on the right: the **size** (as a selector; as plain text if there is only one version), the **price per day** or serving, and the **subscription savings**. At the very bottom is the **foot**: the price large in the heading font (a compare-at price small above it, the unit price below) and “Add to cart +” on the right. The whole foot is the button – clicking the price also adds to the cart or opens the selection; on hover it fills with the lead color. With the keyboard it is a single tab stop. If price and label don't fit side by side (two columns on a phone, long labels), the label moves below, aligned right. The style switch **“Cards” → “Tile”** (Theme settings → “Style”) removes the border and rounds only the image.
 
 The card shows the price per day for products with several pack sizes too: it applies to the cheapest variant (its price shows as “From …” in the foot), using that variant's servings; if the servings are only stored on the product, only when the cheapest variant is the first one (that's how the import stores product-level servings).
 
@@ -43,7 +43,7 @@ Custom badges and badge colors (see [Badges](#badges)) follow below.
 
 The unit price (e.g. “€16.86/100 g”) stays visible at every level: in the EU it is usually required wherever a price is shown for goods sold by weight, volume or length. The field is available in “Products from collection”, “Collection: product list”, “Search: results” (also for the suggestions on an empty search), “Ingredient: products”, “Recently viewed”, “Product finder” (results on the page) and in the “Product recommendations” section. **“Variant selection on the card”** stays a separate switch next to it (default: on, see [Compact cards](#compact-cards-without-variant-selection)); it does not appear with “Minimal”.
 
-**Swipe row on phones:** “Products from collection”, “Recently viewed” and “Product recommendations” have **“Layout on phones”**: “Grid” (default) or “Swipe row”. Below a window width of 750 px the cards then sit in one row you swipe sideways, with the next card peeking in; from 750 px up the grid stays. This saves height on home pages with several product rows. Cards in the swipe row are wider than in the two-column grid; “Columns on small screens” is hidden with “Swipe row”.
+**Swipe row on phones:** “Products from collection”, “Recently viewed” and “Product recommendations” have **“Layout on phones”**: “Grid” (default) or “Swipe row”. Below a window width of 750 px the cards then sit in one row you swipe sideways, with the next card peeking in; from 750 px up the grid stays. This saves height on home pages with several product rows. Cards in the swipe row are wider than in the two-column grid; “Columns on small screens” is hidden with “Swipe row”. “Recently viewed” has this setting only in the “Cards” display; the “Strip” can always be swiped on phones.
 
 Product titles always show in full on cards, even long ones. Prices and buttons in a row stay aligned. In the cart drawer and in cart recommendations, very long titles end in “…”. Headings and titles only hyphenate a word when it doesn't fit on a line by itself.
 
@@ -128,7 +128,7 @@ Wide cards show two badges, narrow ones (two columns on phones) the most importa
 | **“Paper tag”** | A tag with clipped corners and an eyelet in the heading font, also in a cutout (default in the “Mortar” preset) |
 | **“Flush in the corner”** | A label on top of the photo, flush with the top-left corner. The right choice if there is a color gradient behind your cards: a cutout is always a single color. |
 
-The shape also applies to the product image, the menu highlight, popup, quick view and info window (where the close button gets its own corner), the promo tile, the “Badge” block, the scroll story and video reels.
+The shape also applies to the product image, the menu highlight, popup, quick view and info window (where the close button gets its own corner), the promo tile, the “Badge” and “Badges and certificates” blocks and everything that sits in a corner of an image: collection name, caption, play button of videos, carousel arrows, scroll story and video reels.
 
 **Content and position:** **Theme settings → “Product data”**
 
@@ -165,6 +165,7 @@ Block **“Collection: header”** (default as before: text left, image right):
 
 | Setting | Effect |
 |---|---|
+| “Style” | **“Large”** (default) or **“Compact”**: the name on one line, the image small beside it, and a slim bar with count and sorting below. The first products are then visible without scrolling. “Image position”, “Overlay opacity”, “Height” and “Show product count” only exist with “Large”. The Mortar and Pumice demo stores use “Compact”. |
 | “Show product count” | Small label “12 products” next to the title (below it when centered or right-aligned; off by default, on in the included template). |
 | “Image” | “No image”, “Collection image (otherwise custom image)” (default) or “Always custom image”; **“Custom image”** is used for collections without an image. “Custom image”, “Image position” and “Overlay opacity” only appear with an image. |
 | “Image position” | Right or left of the text, above the text or **“As background behind the text”**. |
@@ -180,12 +181,14 @@ Block **“Collection: header”** (default as before: text left, image right):
 | Group | Settings |
 |---|---|
 | “Appearance” | “Columns on large screens” (2–5, default 4), “Columns on small screens” (1–2), “Image aspect ratio” (20 : 21 = 1 : 1.05 by default, 1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), “Card detail”, “Show price per day or serving”, “Variant selection on the card”, “Variant shown on the card” (see [Show a specific variant](#show-a-specific-variant)) |
-| “Filtering and sorting” | “Show filters”, “Show sorting”, “Default sorting” |
+| “Filtering and sorting” | “Show filters”, “Filters on desktop”, “Show sorting”, “Default sorting” |
 | “Pagination” | “Products per page”, “Pagination” |
 
 Next to a filter sidebar, cards never get narrower than about 200 px; if space is tight, the grid shows one column fewer than you set. The gap between cards is 12 px on phones and 24 px from 750 px (style switch “Spacing” → “Airy”: a little more).
 
 On phones (list narrower than 900 px) the **“Filter”** and **“Sort by”** buttons sit side by side in one row between two lines, with the product count centered below; the number of active filters shows as a small label in the button. “Filter” opens the filters in a full-width panel. From 900 px the filters are a sidebar on the left, the count on the left and sorting on the right above the list. Filter groups open with plus/minus; each value is a row with a checkbox, selected values get the selection surface and a filled box. Active filters appear as chips with a cross above the grid.
+
+**Filters on desktop:** with **“Bar above products”** (instead of “Column beside products”), every filter is a button in one line above the grid, next to the count and sorting, and the products use the full width. A click opens the filter's panel; a click elsewhere or Escape closes it, and only one is open at a time. Filters that don't fit on the line are behind **“All filters”**: the button opens all filters in a panel at the edge. Nothing changes on phones. The **“Search: results”** block has the same setting.
 
 **Filters** are set up in the **Search & Discovery** app (availability, price, product type, options, metafields). Color values with swatches appear as swatches.
 
@@ -244,17 +247,33 @@ The **“Subcollections”** block shows a bar of collections as chips above the
 
 The chips sit in one row that scrolls sideways when there are many (on desktop too); the current collection is an ink surface with light text. The first chip, “All”, links to the current collection. If you use a different key, enter it in the block under **“Data source” → “Metafield: subcollections”**.
 
+**Style:** instead of chips, the collections can also be shown differently:
+
+| Value | Effect |
+|---|---|
+| “Chips” (default) | A bar of chips, as described above. |
+| “In the heading” | The collections sit side by side as the page heading, the current one large. The title in the collection header is then only there for screen readers. |
+| “Tabs” | Index-card tabs: the current collection opens seamlessly into the area with title and description, the others sit next to it. If the current collection isn't in the list, it comes first; instead of “All”, the first tab shows the name of the parent collection. Works with the large and the compact header. |
+
+For “In the heading” and “Tabs”, place the block **directly above “Collection: header”**.
+
 | Metafield | Resource | Type | Used for |
 |---|---|---|---|
 | `custom.subcollections` | Collection | Collection (list) | Chips in the subcollections bar |
 
 ## Collection list
 
-**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Number of collections”** per page). **“Columns on small screens”**: 2 (default) or 1 for large stacked tiles on phones. **“Image aspect ratio”** (1 : 1, 4 : 5, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). Long names wrap inside the tile. Like product cards, the tiles have a 1 px border (style switch “Cards” → “Tile”: no border).
+**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Number of collections”** per page). **“Columns on small screens”**: 2 (default) or 1 for large stacked tiles on phones. **“Image aspect ratio”** (1 : 1, 20 : 21, 4 : 5, 4 : 3, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). The name sits in the free corner at the bottom left of the photo, long names on two lines and smaller, very long ones below the photo. With the style switch “Photo badges” → “Flush in the corner”, all names sit below the photo. The number of products is only read out by screen readers. Like product cards, the tiles have a 1 px border (style switch “Cards” → “Tile”: no border).
+
+**“Display” → “Shelf”:** Instead of tiles, each collection gets a shelf: its name on the left, up to eight packs next to it and the number of products on the right. The whole row links to the collection. **“Shelves side by side”**: 1 or 2 (always stacked on phones), **“Pack size”**: small, medium or large. The first products are shown in the order of the collection, as many as fit the width. This works best with cut-out packs (PNG or WebP with transparency); photos with a background appear as small tiles. With “Shelf”, columns, aspect ratio and image fit no longer apply.
 
 ## Search page
 
 The “Search” template contains **“Search: header”** and **“Search: results”** with filters, columns, “Card detail” and the same **“Pagination”** as collections (page numbers, “Load more”, “Automatically on scroll”). Image ratio and key figures of the cards come from the theme settings (see [Product cards](#product-cards)). On the “Search” section, **“Width”** switches the grid to “Full width”, as for collections. Under **“No results”** → **“Suggestions when empty”**, choose a collection; up to four of its products appear when a search finds nothing. Quick search in the header is covered in [Header and navigation](04-header.md#search).
+
+**The search term is the heading:** after a search with results, the term sits large on a line and is the search field at the same time – click it, change it, press Enter. Next to it are the number of results, a cross to clear the field and the search button; below are the tabs “All”, “Products”, “Pages” and “Articles” and, on desktop, sorting on the same line. With no results and on the 404 page, the usual field stays.
+
+**Matching article:** when a search only shows products, the best blog post for the term appears as a wide card after the first row. There is nothing to set up; the post needs an **image** (Blog posts → post → “Image”). Without a matching post, or with fewer products than one row, the list stays as it is.
 
 ## Product comparison
 
@@ -262,14 +281,16 @@ Customers put two to four products side by side: price, unit price, price per da
 
 1. **Turn on the “Compare” checkbox:** Theme settings → **“Product data”** → **“‘Compare’ checkbox on product cards”** (on in the Mortar and Pumice presets, off in Refill and without a preset; the Refill template has the checkbox on the product page). On the product page, add the **“Compare checkbox”** block, e.g. below the buy buttons. In individual blocks with product cards you can hide the checkbox with **“Card detail”** → “Compact” (see [Product cards](#product-cards)).
 2. **Design the comparison view:** Theme editor → Templates → Search → **compare**. The **“Product comparison”** block contains the rows as blocks (**“Comparison row”**): choose the content, the label is optional. “Price per day or serving” uses the serving metafields from Theme settings → “Product data” (only for products with one price).
-3. **“Compare” page (optional):** Create a page with the **compare** template. It shows the current selection with a “Compare” button and your **“Suggested comparisons”**: one comparison per line in the format “Title | handle-a, handle-b, handle-c” (2–4 product handles). The suggestions are links and work without JavaScript. The page works well in the menu.
+3. **“Compare” page (optional):** Create a page with the **compare** template. At the top there are four slots for the customer's own selection: the plus in an empty slot leads to all products, where every card shows the “Compare” checkbox even if it is off on cards elsewhere; a chosen product sits in its slot with name, image and a cross. From two products on, the “Compare” button is added. Below, your **“Suggested comparisons”** appear as tiles with the product images: one comparison per line in the format “Title | handle-a, handle-b, handle-c” (2–4 product handles). Shopify provides images for up to 20 different products per page; beyond that the tile has no images. Without JavaScript only the tiles are shown. The page works well in the menu.
 
 **Good to know:**
 
 - The selection is kept for the browser session, up to four products. A bar at the bottom shows it and leads to the comparison view. In the “Etikett” style the bar is an ink surface with the products as small tiles and “Compare” in the lead color; the checkbox on the card sits below the name.
+- **On phones** up to three products fit side by side without swiping: the label sits above the values, and the best value has a colored background. With four products, two are fully visible and the others follow by swiping. Availability only appears there if not everything is in stock.
+- The cross in the corner of the image removes a product from the comparison.
 - The checkbox needs JavaScript; without JavaScript it is hidden. The comparison view itself also loads without JavaScript.
 - **Best value:** in the rows “Price per day or serving” and “Unit price” the lowest value gets a small label **“Lowest”**, in the row **“Supply (days per pack)”** the highest gets **“Lasts longest”** – only when the values differ, and for the unit price only with the same reference quantity (e.g. per 100 g). Supply is calculated like on the product card: servings per pack divided by servings per day.
-- Rows without a value for all shown products are hidden. **“Highlight differences by default”** gives rows with differing values a background (card surface, bold). With **“Show ‘Highlight differences’ switch”**, customers can toggle this themselves; without the switch, your setting always applies.
+- Rows without a value for all shown products are hidden. **“Highlight differences by default”** gives rows with differing values a background (card surface, bold); on phones the rows with equal values recede instead. With **“Show ‘Highlight differences’ switch”**, customers can toggle this themselves; without the switch, your setting always applies.
 - **“Column spacing”** and **“Row spacing”** (section “Design”) set the space between the cells; “Default” gets a little tighter on phones. The **“Comparison table”** block has the same settings.
 - The comparison view has its own address like `/search?view=compare&type=product&q=handle:a OR handle:b`. You can link to it yourself, e.g. from a blog post. Search engines don’t index it.
 - Only published products are shown; unknown handles are dropped.

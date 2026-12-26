@@ -2,7 +2,7 @@
  "slug": "video",
  "kind": "block",
  "source": "blocks/video.liquid",
- "source_sha1": "b6b20b7e8fd8",
+ "source_sha1": "03256423e4c7",
  "accepts_blocks": false,
  "en": {
   "name": "Video",
@@ -74,12 +74,24 @@
    {
     "type": "text",
     "id": "title",
-    "label": "Button label",
+    "label": "Text next to the play button",
     "visible_if": [
      {
       "setting": "video_url",
       "label": "Or YouTube/Vimeo link",
       "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video from Shopify",
+      "op": "filled"
+     },
+     "and",
+     {
+      "setting": "autoplay",
+      "label": "Play muted in a loop",
+      "op": "off"
      }
     ],
     "hidden_by_default": true,
@@ -88,6 +100,18 @@
       "setting": "video_url",
       "label": "Or YouTube/Vimeo link",
       "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video from Shopify",
+      "op": "filled"
+     },
+     "and",
+     {
+      "setting": "autoplay",
+      "label": "Play muted in a loop",
+      "op": "off"
      }
     ]
    },
@@ -191,12 +215,24 @@
    {
     "type": "text",
     "id": "title",
-    "label": "Beschriftung des Buttons",
+    "label": "Text neben dem Startknopf",
     "visible_if": [
      {
       "setting": "video_url",
       "label": "Oder YouTube-/Vimeo-Link",
       "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video aus Shopify",
+      "op": "filled"
+     },
+     "and",
+     {
+      "setting": "autoplay",
+      "label": "Stumm in Schleife abspielen",
+      "op": "off"
      }
     ],
     "hidden_by_default": true,
@@ -205,6 +241,18 @@
       "setting": "video_url",
       "label": "Oder YouTube-/Vimeo-Link",
       "op": "filled"
+     },
+     "or",
+     {
+      "setting": "video",
+      "label": "Video aus Shopify",
+      "op": "filled"
+     },
+     "and",
+     {
+      "setting": "autoplay",
+      "label": "Stumm in Schleife abspielen",
+      "op": "off"
      }
     ]
    },

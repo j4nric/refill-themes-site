@@ -2,7 +2,7 @@
  "slug": "blog-posts",
  "kind": "block",
  "source": "blocks/blog-posts.liquid",
- "source_sha1": "707b0dad6911",
+ "source_sha1": "58d70172eee9",
  "accepts_blocks": false,
  "en": {
   "name": "Blog posts",
@@ -182,6 +182,10 @@
      {
       "value": "feature",
       "label": "First post double width"
+     },
+     {
+      "value": "beside",
+      "label": "First post large, list beside it"
      }
     ]
    },
@@ -215,6 +219,13 @@
       "label": "Layout",
       "op": "is_not",
       "value": "List"
+     },
+     "and",
+     {
+      "setting": "layout",
+      "label": "Layout",
+      "op": "is_not",
+      "value": "First post large, list beside it"
      }
     ]
    },
@@ -487,6 +498,10 @@
      {
       "value": "feature",
       "label": "Erster Beitrag doppelt breit"
+     },
+     {
+      "value": "beside",
+      "label": "Erster Beitrag groß, Liste daneben"
      }
     ]
    },
@@ -520,6 +535,13 @@
       "label": "Anordnung",
       "op": "is_not",
       "value": "Liste"
+     },
+     "and",
+     {
+      "setting": "layout",
+      "label": "Anordnung",
+      "op": "is_not",
+      "value": "Erster Beitrag groß, Liste daneben"
      }
     ]
    },

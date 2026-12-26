@@ -2,7 +2,7 @@
  "slug": "events",
  "kind": "block",
  "source": "blocks/events.liquid",
- "source_sha1": "839411bb8daa",
+ "source_sha1": "f4eec971393d",
  "accepts_blocks": false,
  "en": {
   "name": "Events",

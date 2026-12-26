@@ -2,7 +2,7 @@
  "slug": "quote",
  "kind": "block",
  "source": "blocks/quote.liquid",
- "source_sha1": "332a2875ebc1",
+ "source_sha1": "bd7358b31511",
  "accepts_blocks": false,
  "en": {
   "name": "Quote",

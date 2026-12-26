@@ -57,9 +57,12 @@ The sticky colors **“Background when sticky”** and **“Text when sticky”*
 | “Submenu text size” | “Small”, “Medium” (default) or “Large” for second-level links in the mega menu and in the list. “Small” helps with long names. Words that are too long break with hyphenation. |
 | “Show product counts” | Number of products next to collections. |
 | “Images on links” | “None”, “Small, next to the title” or “Large, above the title”. Shows the image of the linked collection or product; collections without an image use their first product's image. |
-| “Image tiles for these menu items” | Titles or handles of top-level menu items, separated by commas (for example `Tea`). These submenus show large images above the title regardless of “Images on links”, at most four per row when “Columns” is “Automatic”. |
+| “Show packs” | Only with “Small, next to the title”: in menus with up to four items and no third level, up to five products of the collection stand on the line at the end of each row, as many as fit. Works best with cutout images (theme setting “Image fit”: “Show whole image”); with “Fill frame” they are small tiles. The images load when the menu opens. |
+| “Image tiles for these menu items” | Titles or handles of top-level menu items, separated by commas (for example `Tea`). These submenus show large images above the title regardless of “Images on links”, at most four per row when “Columns” is “Automatic”. If the menu only spans the content width, seven or more items run four across the page width; if the last row has room, a feature without a product fills it as a tile. |
 | “Image ratio” | With “Large, above the title” and with image tiles: square, portrait (4:5) or landscape (3:2). |
 | “Menu panel color scheme” | Colors of the mega menu and the mobile menu. |
+
+**Open menu item:** on desktop it turns into an index tab and runs into the submenu without a line, in round styles as a rounded surface. Its color comes from the submenu's color scheme. If the menu wraps into two rows, the tab of the upper row is a closed box; with pill-style links the pill stays.
 
 ### Feature in submenu
 
@@ -186,9 +189,9 @@ The **“Announcement bar”** section sits above the header. Each **“Announce
 
 The theme only displays and copies the code; whether it applies is up to the discount in Shopify. There is intentionally no discount field in the cart: themes in the Shopify Theme Store aren't allowed to add one, and shoppers enter codes at checkout. Without JavaScript the code can still be selected; only the button is missing.
 
-Several announcements form a swipeable bar on phones; on desktop they wrap onto a second line when they don't fit side by side.
+Several announcements form a swipeable bar on phones. From a window width of 750 px they spread across one line between the edges of the page content, with fine dividers in between; if country and language are placed in the bar, they come last in the same line. When the announcements don't fit side by side, they change one after another, just like with the “Vertical” transition. The bar has the same height either way.
 
-**“Transition”** (“Announcement bar” section): **“Sideways (swipe)”** is the behavior described above. **“Vertical (fade upwards)”** shows one message at every width; the next one comes in from below while the old one leaves upwards. Small arrows to the left and right of the message go forward and back, and on phones a horizontal swipe does the same (vertical swiping still scrolls the page). With **“Change automatically”** (on by default) the message changes after **“Time per message”** (3–10 s, default 5 s); a button pauses it (required for accessibility), as do the pointer or keyboard focus on the bar. With “Reduce motion” nothing changes by itself, and arrows and swiping change without movement. Screen readers only announce changes someone triggers. The bar is as tall as the longest message, so nothing jumps.
+**“Transition”** (“Announcement bar” section): **“Sideways (swipe)”** is the behavior described above. **“Vertical (fade upwards)”** shows one message at every width; the next one comes in from below while the old one leaves upwards. Small arrows to the left and right of the message go forward and back, and on phones a horizontal swipe does the same (vertical swiping still scrolls the page). With **“Change automatically”** (on by default) the message changes after **“Time per message”** (3–10 s, default 5 s); both settings also apply to “Sideways” when the announcements don't fit on one line. A button pauses it (required for accessibility), as do the pointer or keyboard focus on the bar. With “Reduce motion” nothing changes by itself, and arrows and swiping change without movement. Screen readers only announce changes someone triggers. The bar is as tall as the longest message, so nothing jumps.
 
 Adjust texts such as “Free shipping over €49” to your actual terms, or delete the block.
 

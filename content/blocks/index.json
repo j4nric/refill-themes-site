@@ -57,7 +57,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 78
+  "demo_uses": 77
  },
  {
   "slug": "bundle-builder",
@@ -93,7 +93,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 69
+  "demo_uses": 65
  },
  {
   "slug": "buy-buttons",
@@ -201,7 +201,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 47
+  "demo_uses": 46
  },
  {
   "slug": "comparison-table",
@@ -297,7 +297,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 6
+  "demo_uses": 5
  },
  {
   "slug": "events",
@@ -381,7 +381,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 137
+  "demo_uses": 135
  },
  {
   "slug": "guarantee-notice",
@@ -1089,6 +1089,18 @@
   "demo_uses": 5
  },
  {
+  "slug": "topic-list",
+  "name": {
+   "en": "Topic list",
+   "de": "Themenliste"
+  },
+  "category": {
+   "en": "Collapsibles and tabs",
+   "de": "Aufklappen & Tabs"
+  },
+  "demo_uses": 1
+ },
+ {
   "slug": "trust-badges",
   "name": {
    "en": "Badges and certificates",
@@ -1122,7 +1134,7 @@
    "en": "Benefits and comparison",
    "de": "Vorteile & Vergleich"
   },
-  "demo_uses": 11
+  "demo_uses": 8
  },
  {
   "slug": "variant-picker",

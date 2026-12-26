@@ -2,7 +2,7 @@
  "slug": "savings-calculator",
  "kind": "block",
  "source": "blocks/savings-calculator.liquid",
- "source_sha1": "eddd10525be2",
+ "source_sha1": "de2311eff43f",
  "accepts_blocks": false,
  "en": {
   "name": "Savings calculator",
@@ -11,6 +11,34 @@
    {
     "type": "paragraph",
     "content": "Compares subscription and one-time purchase over a year: packs from usage and “Servings per pack”, price of the selected variant and of the matching plan with all its price adjustments. Shares the usage with the supply calculator on the same page. Hidden without servings, or without a subscription benefit and packaging figure."
+   },
+   {
+    "type": "checkbox",
+    "id": "collapsible",
+    "label": "Collapsible",
+    "info": "As a row with a plus, like the product description. Rows of neighboring blocks form one list. Calculators also show their result while closed.",
+    "default": false
+   },
+   {
+    "type": "checkbox",
+    "id": "open",
+    "label": "Open by default",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "collapsible",
+      "label": "Collapsible",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "collapsible",
+      "label": "Collapsible",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "text",
@@ -59,7 +87,7 @@
     "type": "text",
     "id": "label",
     "label": "Input label",
-    "info": "Empty: matches “Serving label” in Theme settings, e.g. “Number of cups”.",
+    "info": "Name of the number field for screen readers. Empty: matches “Serving label” in Theme settings, e.g. “Number of cups”.",
     "visible_if": [
      {
       "setting": "show_usage",
@@ -134,6 +162,34 @@
     "content": "Vergleicht Abo und Einzelkauf über ein Jahr: Packungen aus Verbrauch und „Portionen pro Packung“, Preis der gewählten Variante und des passenden Abo-Plans mit allen Preisanpassungen. Teilt den Verbrauch mit dem Reichweitenrechner derselben Seite. Ohne Portionen, oder ohne Abo-Vorteil und Verpackungsangabe, ausgeblendet."
    },
    {
+    "type": "checkbox",
+    "id": "collapsible",
+    "label": "Aufklappbar",
+    "info": "Als Zeile mit Plus wie die Produktbeschreibung. Zeilen benachbarter Blöcke bilden eine Liste. Rechner zeigen ihr Ergebnis auch zugeklappt.",
+    "default": false
+   },
+   {
+    "type": "checkbox",
+    "id": "open",
+    "label": "Standardmäßig geöffnet",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "collapsible",
+      "label": "Aufklappbar",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "collapsible",
+      "label": "Aufklappbar",
+      "op": "on"
+     }
+    ]
+   },
+   {
     "type": "text",
     "id": "heading",
     "label": "Überschrift",
@@ -180,7 +236,7 @@
     "type": "text",
     "id": "label",
     "label": "Bezeichnung des Eingabefelds",
-    "info": "Leer: passend zur „Bezeichnung der Portion“ in den Theme-Einstellungen, z. B. „Anzahl Tassen“.",
+    "info": "Name des Zahlenfelds für Screenreader. Leer: passend zur „Bezeichnung der Portion“ in den Theme-Einstellungen, z. B. „Anzahl Tassen“.",
     "visible_if": [
      {
       "setting": "show_usage",

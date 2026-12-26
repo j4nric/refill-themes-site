@@ -123,13 +123,13 @@ Wherever a block offers a color, choose between **“Scheme color”**, a **bran
 | **“Label”** | Panel (area with a bar), band (frame within a frame, double rule) or clear glass (paper with a border, lead color only on the main row) – label panel, data table, gift card |
 | **“Heavy rules”** | Bold (5 px), double or fine (1 px, dividers in the scheme’s rule color) – table head, FAQ, header, benefits bar, cart total |
 | **“Cards”** | Frame around the whole card, or tile (only the image as an area) |
-| **“Option rows”** | Joined with box, or separate with dot – purchase type, product finder, filters, quantity tiers |
+| **“Option rows”** | Joined with box, or separate with dot – purchase type, product finder, filters, quantity tiers; in the contact form the fields touch or stand separately |
 | **“Markers”** | Square or dot |
 | **“Fill level”** | Bar with ticks, or tube |
 | **“Shelf”** | Board, double line or hairline |
 | **“Spacing”** | Normal or airy (more space between sections and cards) |
 | **“Price tag”** | Plate or hang tag |
-| **“Photo badges”** | “Sale”, “Sold out” and custom badges on product cards and on the product image: in a cutout (the photo makes room), as a paper tag or flush in the corner. Popups, menu, scroll story and video reels follow the same shape |
+| **“Photo badges”** | “Sale”, “Sold out” and custom badges on product cards and on the product image: in a cutout (the photo makes room), as a paper tag or flush in the corner. All corners on images share this shape (collection name, caption, videos, carousel, scroll story, video reels), and so do certificates, menu and popups |
 | **“Disclosure icon”** | Plus / minus (default) or chevron – accordion, FAQ, collapsible blocks on the product page, filters and the extra fields in the cart (note, delivery date, gift) |
 
 ### Buttons
@@ -152,7 +152,7 @@ The arrangement of logo and menu (logo left or centered), images and featured co
 
 Under **Theme settings → “Layout”**, **Show “Back to top” button** adds a button that returns to the top of long pages. It appears after two screen heights, as soon as visitors scroll back up a little. Below it: **“Display”** (“Icon”: a square with an arrow, tap target at least 44 px, covers the least content; “Icon and text”; or “Icon on phones, icon and text on desktop” – screen readers always announce “Back to top”), **“Color”** (“Scheme: outline” as before, “Scheme: accent” or a brand color as a fill with black or white text), **“Font”** (data, heading or body font; only the data font is set in uppercase), **“Bold”** and **“Size”** (S, M, L).
 
-The button moves out of the way of fixed bars: it sits above the sticky buy bar, the compare bar and the cookie banner while they are visible. On the product page on phones, it only appears together with the sticky buy bar (above it), so it never covers prices in the buy area.
+The button moves out of the way of fixed bars: it sits above the sticky buy bar, the compare bar, the bar of the quick order list and the cookie banner while they are visible. On the product page on phones, it only appears together with the sticky buy bar (above it), so it never covers prices in the buy area.
 
 ### Announcement bar
 
@@ -171,11 +171,16 @@ Add new sections with **“Add section”**. Ready-made section templates such a
 
 ### Footer
 
-The **“Footer”** section holds **“Text”**, **“Menu”**, **“Newsletter”** and **“Social media”** blocks (up to eight blocks in total). If you leave a menu's **“Heading”** empty, the menu name is used; new menu blocks start with the Shopify menu **“Footer”**. The **“Bottom bar”** optionally shows **“Show country/region selector”**, **“Show language selector”**, **“Show payment icons”** and **“Show policy links”**, plus **“Show flags”** for the country selector. Country and language appear as compact buttons with a list (see [Header and navigation](04-header.md#country-and-language-in-the-footer)) and only appear once more than one country or language is active under **Settings → Markets**.
+The **“Footer”** section holds **“Text”**, **“Menu”**, **“Newsletter”** and **“Social media”** blocks (up to eight blocks in total). If you leave a menu's **“Heading”** empty, the menu name is used; new menu blocks start with the Shopify menu **“Footer”**. A menu with eight or more links runs in two columns; on phones every menu does. The **“Bottom bar”** optionally shows **“Show country/region selector”**, **“Show language selector”**, **“Show payment icons”** and **“Show policy links”**, plus **“Show flags”** for the country selector. Country and language appear as compact buttons with a list (see [Header and navigation](04-header.md#country-and-language-in-the-footer)) and only appear once more than one country or language is active under **Settings → Markets**.
 
-Above the policies, the **“Bottom bar”** has room for two **“Highlighted links”**, outlined and in normal text size, for example “Withdraw from contract here” and “Cancel contracts here”. **Show “Cookie settings”** adds a button that reopens the preferences of Shopify's cookie banner. What both are for is explained under [Mandatory information](11-compliance.md#9-withdrawal-withdraw-from-contract-here).
+Above the policies, the **“Bottom bar”** has room for two **“Highlighted links”**, outlined and in normal text size, for example “Withdraw from contract here” and “Cancel contracts here”; the payment icons sit to their right. **Show “Cookie settings”** adds a button at the end of the policies that reopens the preferences of Shopify's cookie banner. What both are for is explained under [Mandatory information](11-compliance.md#9-withdrawal-withdraw-from-contract-here).
 
-At the top, the shop name appears large in the heading font across the full width (long names wrap); on a dark color scheme in the lead color. Turn it off with **“Show large shop name on top”** in the **“Footer”** section. New shops start with scheme 4 (dark).
+**“Show large shop name”** in the **“Footer”** section shows the shop name large in the heading font, on a dark color scheme in the lead color. **“Position of the shop name”** decides where:
+
+- **“Bottom”** (how new shops start): the name fills the full width as the last thing on the page. Its size follows its length automatically; very short names are limited in height, names over 16 characters run in two lines on phones.
+- **“Top”**: the name sits above the columns in a fixed size; long names wrap.
+
+New shops start with scheme 4 (dark).
 
 In the **“Footer”** section itself, **“Column headings”** controls how the column headings look: **“Color”** (scheme color, brand color or custom color; the theme replaces weak contrasts with the scheme color) and **“Style”**: “Label (data font, small, uppercase)” (default), “Heading (heading font, large)” or “Plain (body font, medium)”.
 

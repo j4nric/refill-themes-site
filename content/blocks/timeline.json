@@ -2,7 +2,7 @@
  "slug": "timeline",
  "kind": "block",
  "source": "blocks/timeline.liquid",
- "source_sha1": "6875e9629835",
+ "source_sha1": "e0293b003d85",
  "accepts_blocks": true,
  "en": {
   "name": "Timeline",
@@ -56,12 +56,12 @@
     "type": "select",
     "id": "layout",
     "label": "Style",
-    "info": "“Steps”: the point in time large in the heading font; one row per step on mobile, all side by side on wide screens.",
+    "info": "“Line”: short points in time sit on the line in the heading font, up to 2 characters in a circle (“1”), up to 14 characters as a label (“Day 30”). If one is longer, all of them show a dot instead. “Steps”: the point in time large in the heading font; one row per step on mobile, all side by side on wide screens.",
     "default": "line",
     "options": [
      {
       "value": "line",
-      "label": "Line with dots"
+      "label": "Line"
      },
      {
       "value": "steps",
@@ -365,12 +365,12 @@
     "type": "select",
     "id": "layout",
     "label": "Darstellung",
-    "info": "„Schritte“: Zeitpunkt groß in der Überschriften-Schrift; am Handy je Schritt eine Zeile, auf breiten Bildschirmen alle nebeneinander.",
+    "info": "„Linie“: Kurze Zeitpunkte stehen in der Überschriften-Schrift auf der Linie, bis 2 Zeichen im Kreis („1“), bis 14 Zeichen als Schild („Tag 30“). Ist einer länger, zeigen alle stattdessen einen Punkt. „Schritte“: Zeitpunkt groß in der Überschriften-Schrift; am Handy je Schritt eine Zeile, auf breiten Bildschirmen alle nebeneinander.",
     "default": "line",
     "options": [
      {
       "value": "line",
-      "label": "Linie mit Punkten"
+      "label": "Linie"
      },
      {
       "value": "steps",

@@ -2,7 +2,7 @@
  "slug": "heading",
  "kind": "block",
  "source": "blocks/heading.liquid",
- "source_sha1": "8c764cc0fc9a",
+ "source_sha1": "3640bf43a4bb",
  "accepts_blocks": false,
  "en": {
   "name": "Heading",
@@ -13,6 +13,38 @@
     "id": "label",
     "label": "Eyebrow text",
     "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
+   },
+   {
+    "type": "select",
+    "id": "label_style",
+    "label": "Eyebrow text style",
+    "info": "The tab appears on the first heading of a section when the section above has a different color and at least medium spacing. Otherwise the text stays above the heading.",
+    "default": "above",
+    "options": [
+     {
+      "value": "above",
+      "label": "Above the heading"
+     },
+     {
+      "value": "tab",
+      "label": "Tab on the section edge"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "label",
+      "label": "Eyebrow text",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "label",
+      "label": "Eyebrow text",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "inline_richtext",
@@ -144,6 +176,38 @@
     "id": "label",
     "label": "Dachzeile",
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
+   },
+   {
+    "type": "select",
+    "id": "label_style",
+    "label": "Darstellung der Dachzeile",
+    "info": "Der Reiter erscheint bei der ersten Überschrift eines Abschnitts, wenn der Abschnitt darüber eine andere Farbe und mindestens mittleren Abstand hat. Sonst steht die Dachzeile über der Überschrift.",
+    "default": "above",
+    "options": [
+     {
+      "value": "above",
+      "label": "Über der Überschrift"
+     },
+     {
+      "value": "tab",
+      "label": "Reiter auf der Abschnittskante"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "label",
+      "label": "Dachzeile",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "label",
+      "label": "Dachzeile",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "inline_richtext",

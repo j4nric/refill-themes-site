@@ -119,11 +119,11 @@ These items are often overlooked. Go through them for the home page, a product p
 
 ## 6. Age verification
 
-For age-restricted products, there is an **“Age verification”** section in the footer group. It is hidden in the template.
+For age-restricted products, there is an **“Age verification”** section in the footer group. It is hidden in the template. It shows the minimum age huge on the lead color (on top on phones), next to the question and two buttons of equal size.
 
 1. Theme editor → show the **“Age verification”** section with the eye icon.
 2. Set **“Minimum age”**, **“Heading”** (`[age]` is replaced by the minimum age), **“Text”**, **“Button: confirm”** and **“Button: decline”**.
-3. **“Link when declined”**: the address “decline” leads to (empty: Google home page).
+3. **“Link when declined”**: the address “decline” leads to (empty: the dialog stays open and shows a short notice).
 4. **“Remember answer (days)”**: after confirming, the prompt does not appear again in that browser for this many days.
 
 The prompt opens on the first visit and cannot be closed with Escape. It is a prompt, not a technical lock: without JavaScript it does not appear. Check whether your products require real age verification.
@@ -210,7 +210,7 @@ According to the Händlerbund, a general contact form is not enough. The templat
 | Setting | Effect |
 |---|---|
 | “Notice” | “Link with a window” (default) or “Show directly”, for example on a page of its own |
-| “Label”, “Style” | Text of the link; “Text link” or “Button” |
+| “Label”, “Style” | Text of the link; “Text link”, “Button” or “Row” (last row below the collapsibles of the product page, as in the templates) |
 | “Language of the notice” | “Language of the page” (default) or a fixed language |
 | “Only show in EU countries” | On by default. Based on the country the visitor is shopping in. |
 
@@ -222,7 +222,7 @@ According to the Händlerbund, a general contact form is not enough. The templat
 
 **What applies:** withdrawing consent must be as easy as giving it ([Art. 7(3) GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679)). Anyone who agreed in the cookie banner therefore needs a way back to the preferences.
 
-**What the theme contributes:** a “Cookie settings” button next to the policies in the footer that reopens the preferences of Shopify's cookie banner. It only appears where your store shows this banner.
+**What the theme contributes:** a “Cookie settings” button as the last entry of the policies in the footer that reopens the preferences of Shopify's cookie banner. It only appears where your store shows this banner.
 
 **What the theme cannot do:** provide a banner or open the banner of an app. If you use an app, use its own link.
 

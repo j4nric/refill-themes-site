@@ -52,7 +52,7 @@
     "type": "text",
     "id": "fill_label",
     "label": "Text in the bar",
-    "info": "Empty: automatic with “Product”, e.g. “Refill on day 30”.",
+    "info": "Empty: automatic with “Product”, e.g. “30 days until the next pack”.",
     "visible_if": [
      {
       "setting": "source",
@@ -166,7 +166,7 @@
     "type": "text",
     "id": "fill_label",
     "label": "Text im Balken",
-    "info": "Leer: bei „Produkt“ automatisch, z. B. „Nachschub an Tag 30“.",
+    "info": "Leer: bei „Produkt“ automatisch, z. B. „30 Tage bis zur nächsten Packung“.",
     "visible_if": [
      {
       "setting": "source",

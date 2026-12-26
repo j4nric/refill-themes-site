@@ -2,7 +2,7 @@
  "slug": "trust-badges",
  "kind": "block",
  "source": "blocks/trust-badges.liquid",
- "source_sha1": "dc8b87a5fda3",
+ "source_sha1": "cc1b7f74e367",
  "accepts_blocks": false,
  "en": {
   "name": "Badges and certificates",

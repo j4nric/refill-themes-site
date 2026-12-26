@@ -2,7 +2,7 @@
  "slug": "product-finder",
  "kind": "block",
  "source": "blocks/product-finder.liquid",
- "source_sha1": "1dd1bce76dea",
+ "source_sha1": "efd497b3437f",
  "accepts_blocks": true,
  "en": {
   "name": "Product finder",
@@ -53,6 +53,13 @@
       "label": "Normal text"
      }
     ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_images",
+    "label": "Show images",
+    "info": "For “Answer option” blocks: each answer becomes a tile with the image of its collection. If one answer has no image, all of them stay a list.",
+    "default": false
    },
    {
     "type": "header",
@@ -382,6 +389,13 @@
       "label": "Normaler Text"
      }
     ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_images",
+    "label": "Bilder zeigen",
+    "info": "Für Blöcke „Antwortmöglichkeit“: Jede Antwort wird zur Kachel mit dem Bild ihrer Kollektion. Hat eine Antwort kein Bild, bleibt es für alle bei der Liste.",
+    "default": false
    },
    {
     "type": "header",

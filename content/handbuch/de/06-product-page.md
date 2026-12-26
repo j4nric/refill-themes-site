@@ -15,11 +15,9 @@ So ist die Vorlage `product` im Stil Refill bestückt (von oben nach unten in de
 | Kennzahlen | Portion, Reichweite, Preis pro Tag | [Produktdaten](09-product-data.md) |
 | Verwandte Produkte | andere Sorten als eigene Produkte; unsichtbar, solange das Metafeld leer ist | [unten](#verwandte-produkte-sorten-als-eigene-produkte) |
 | Variantenauswahl, Kaufoptionen mit Füllbalken, Preis (nur Hinweise), Kauf-Buttons | Auswahl und Kauf | [unten](#variantenauswahl), [Abo](10-subscriptions.md) |
-| Lieferdatum, Abholung im Geschäft | Lieferung | [unten](#lieferdatum) |
-| Info-Popup, Profil-Skalen, Rechner | Anwendung | siehe Info-Popup unten |
-| Siegel & Zertifikate, Vorteilsliste (USPs) | Vertrauen | [unten](#vorteilsliste-usps) |
-| Produktbeschreibung, Metafeld-Inhalt, Pflichtangaben, Produktsicherheit | aufklappbare Angaben | [unten](#metafeld-inhalt), [Pflichtangaben](11-compliance.md) |
-| Gewährleistung (EU) | Link zur amtlichen EU-Mitteilung | [Pflichtangaben](11-compliance.md#11-gesetzliche-gewährleistung-die-eu-mitteilung) |
+| Lieferdatum mit Bestand, Versandkosten-Fortschritt, Abholung im Geschäft, Vergleichen | Lieferung, als eine Liste | [unten](#lieferdatum) |
+| Siegel & Zertifikate | Vertrauen | [Produktdaten](09-product-data.md#siegel-und-prüfbericht) |
+| Produktbeschreibung (offen), Profil-Skalen, Reichweiten- und Ersparnisrechner, Info-Popup „Verzehrempfehlung“, Metafeld-Inhalt, Pflichtangaben, Produktsicherheit, Gewährleistung (EU) | Datenblatt: Zeilen zum Aufklappen | [unten](#datenblatt-unter-dem-kaufknopf) |
 | Häufig zusammen gekauft | Ergänzungen („Passt gut dazu“) | [unten](#häufig-zusammen-gekauft) |
 | Fixierte Kaufleiste | am Handy ab dem ersten Scrollen | [unten](#fixierte-kaufleiste) |
 
@@ -27,7 +25,24 @@ Die Reihenfolge folgt dem Stil „Etikett“: Am Handy stehen Titel, Kennzahlen,
 
 Darunter folgen die Abschnitte „Datentafel und Inhaltsstoffe“, „Routine mit Produkten“, Produktempfehlungen und „Zuletzt angesehen“. „Produktempfehlungen“ hat wie jeder Abschnitt „Farbschema“ (Standard „Karton“, Schema 2: eine ruhige Fläche, die die Empfehlungen vom Kaufbereich absetzt), „Abstand oben und unten“, „Breite“ und „Linie über dem Abschnitt“. „Produktempfehlungen“ und „Zuletzt angesehen“ haben außerdem **„Darstellung am Handy“** („Raster“ oder „Wischreihe“) und **„Karten-Detail“**, siehe [Kollektionen](05-collections.md#produktkarten). Die Überschriften von „Produktempfehlungen“ und „Zuletzt angesehen“ stehen groß als Abschnittstitel; für „Zuletzt angesehen“ wählen Sie „Karton“ im Farbschema des Abschnitts, in dem der Block steht. Mortar und Pumice ergänzen ein Info-Popup und eine andere Galerie, siehe [Stile](02-presets.md).
 
-Aufklappbare Blöcke, die direkt untereinander stehen (Beschreibung, Metafeld-Inhalt, Pflichtangaben, Produktsicherheit), teilen sich eine Trennlinie und wirken wie ein gemeinsamer Stapel.
+### Datenblatt unter dem Kaufknopf
+
+Nach dem Kaufknopf kommen in den Vorlagen nur noch Zeilen. So findet Ihre Kundschaft jede Angabe an derselben Stelle, und das Ergebnis steht auch zugeklappt am rechten Rand:
+
+1. **Lieferung:** Bestand mit Lieferdatum, Versandkosten, Abholung, „Vergleichen“.
+2. **Siegel** als kleine Schilder.
+3. **Aufklapper:** Beschreibung (offen), Rechner, Anwendung, Pflichtangaben, Produktsicherheit, Gewährleistung.
+
+Diese Blöcke lassen sich dafür einstellen:
+
+| Block | Einstellung | Wirkung |
+|---|---|---|
+| Reichweitenrechner, Ersparnisrechner, Profil-Skalen | **„Aufklappbar“**, „Standardmäßig geöffnet“ | Der Block wird eine Zeile. Die Rechner zeigen ihr Ergebnis im Titel („45 Tage“, „spart 27,92 €“), es folgt Packungsgröße, Kaufart und Verbrauch. |
+| Info-Popup | **„Darstellung“ „Zeile“** mit **„Kurzantwort“** und **„Aufklappbar“** | siehe [Info-Popup](#info-popup-größen-und-dosiertabelle) |
+| Gewährleistung (EU) | **„Darstellung“ „Zeile“** | letzte Zeile mit Pfeil; das Fenster bleibt gleich |
+| Pflichtangaben, Produktsicherheit | – | Zugeklappt stehen Bezeichnung und Herstellername leise daneben, solange Platz ist. |
+
+Blöcke, die direkt untereinander stehen, teilen sich ihre Linien und wirken wie eine Liste, auch wenn sie verschieden sind. Die starke Linie steht nur über dem ersten Aufklapper. Ein anderer Block dazwischen (z. B. „Siegel & Zertifikate“) trennt die Listen. Was Kunden aufgeklappt haben, bleibt offen, wenn sie Größe oder Kaufart wechseln.
 
 Galerie und Kaufspalte stehen ab Tablet-Breite (Fenster ab etwa 765 px, auch Tablet hochkant) nebeneinander, am Handy untereinander.
 
@@ -41,11 +56,15 @@ Block **„Produktbilder“** → **„Anordnung auf großen Bildschirmen“**:
 | „Untereinander“ | alle Bilder in voller Breite untereinander |
 | „Raster gleichmäßig (2 Spalten)“ | gleich große Bilder in zwei Spalten |
 | „Mosaik (ein großes, zwei kleine)“ | abwechselnd ein großes und zwei kleine Bilder |
-| „Slider“ | ein Bild, Pfeile beim Überfahren, Pfeiltasten |
+| „Slider“ | ein Bild, Pfeile in der freien Ecke unten rechts, Pfeiltasten |
 
 Beim **Slider** erscheinen zwei weitere Einstellungen: **„Vorschaubilder“** („Unten“, „Oben“, „Links“, „Rechts“ oder „Keine (Punkte oder Zähler)“) und – nur bei „Keine“ – **„Position anzeigen als“** („Zähler (1 / 4)“ oder „Punkte“). Vorschaubilder links oder rechts stehen am Handy unten. Hat ein Produkt nur ein Bild, entfallen die Vorschaubilder.
 
-**„Seitenverhältnis“**: 1 : 1 oder 4 : 5. Für den Stil „Etikett“ empfehlen wir 1 : 1: Dann stehen am Handy Titel und Kennzahlen noch im ersten Bildschirm. Am Handy ist die Galerie immer eine Wischleiste mit Zähler („1 / 5“ unten rechts) bzw. Vorschaubildern. Produkte stehen unten auf der Bildfläche; Vorschaubilder haben einen dünnen Rahmen, das aktuelle einen doppelt so starken. Videos, YouTube/Vimeo und 3D-Modelle stehen in derselben Galerie. YouTube und Vimeo zeigen zuerst ihr Vorschaubild mit „Video abspielen“; erst der Klick lädt das Video, vorher gehen keine Daten an den Anbieter. Auf Handys mit AR erscheint „In deinem Raum ansehen“.
+**„Seitenverhältnis“**: 1 : 1 oder 4 : 5. Für den Stil „Etikett“ empfehlen wir 1 : 1: Dann stehen am Handy Titel und Kennzahlen noch im ersten Bildschirm. Am Handy ist die Galerie immer eine Wischleiste mit Zähler („1 / 5“ unten rechts) bzw. Vorschaubildern. Produkte stehen unten auf der Bildfläche; Vorschaubilder haben einen dünnen Rahmen, das aktuelle einen doppelt so starken.
+
+**Fotos im Querformat** (ab 1,2 : 1) füllen ihre Kachel bis zum Rand, statt zwischen zwei leeren Streifen zu stehen. Packungen bleiben immer ganz: Mit Theme-Einstellungen → „Produktdaten“ → **„Bildanpassung“** › „Ganzes Bild zeigen“ gilt das nicht für das erste Bild, Bilder einer Variante und frei zugeschnittene PNG-Dateien. Den Ausschnitt bestimmt der Fokuspunkt aus Shopify (Inhalte → Dateien); im Vollbild ist das ganze Foto zu sehen.
+
+**Videos, YouTube/Vimeo und 3D-Modelle** stehen in derselben Galerie. Sie zeigen zuerst ihr Vorschaubild ganz, mit einem Knopf in der freien Ecke unten rechts; ein Klick irgendwo auf das Bild startet. YouTube und Vimeo laden erst dann, vorher gehen keine Daten an den Anbieter. Auf Handys mit AR erscheint „In deinem Raum ansehen“.
 
 ### Variantenbild
 
@@ -102,12 +121,15 @@ Block **„Variantenauswahl“**:
 | „Größe“ | Klein, Mittel, Groß (Trefferfläche immer mindestens 44 px). |
 | „Kacheln ohne Rahmen“ | Fläche statt Rahmen; nicht bei „Zeilen“. |
 | „Bei Farbfeldern nur das Feld zeigen“ | Nur das Farbfeld, der Name erscheint beim Überfahren und über der Auswahl; nur sichtbar, wenn „Farbfelder anzeigen“ in den Theme-Einstellungen an ist. |
+| „Preise zeigen“ | Nur bei „Bilder (Variantenbilder)“: große Bilder nebeneinander, je mit Preis, Grundpreis und Zahl der Portionen; der niedrigste Grundpreis ist markiert. Auf sehr schmalen Handys stehen die Kacheln untereinander. Standard aus. |
+
+Bei **„Zeilen“** zeigt jede Packungsgröße, wie lange sie reicht („reicht 100 Tage“), was ein Tag kostet und einen Balken im Verhältnis zur größten Packung. Das Theme rechnet mit der Portionsangabe des Produkts und zählt nach **„Reichweite zählen in“**; mit gewähltem Abo gilt dessen Preis. Reichweite, Preis je Tag und die Preise in den Kacheln erscheinen bei Produkten mit genau einer Option. Fehlt die Portionsangabe oder reichen alle Größen gleich lang, bleiben die Zeilen ohne diese Angaben.
 
 **Farbfelder** kommen aus Shopify: Wählen Sie beim Produkt eine Produktkategorie mit einem Attribut wie „Farbe“ und verbinden Sie die Option mit diesem Kategorie-Metafeld; jeder Wert bekommt dort eine Farbe oder ein Bild.
 
-Die Packungsgröße steht als gleich breite Felder (zwei je Zeile am Handy), die gewählte in Tinte; Farbfelder sind 36 px groß und eckig. Kaufoptionen (Einmalkauf oder Abo, mit Füllbalken) beschreibt [Abo](10-subscriptions.md).
+Die Packungsgröße steht als gleich breite Felder (zwei je Zeile am Handy), die gewählte in Tinte; Farbfelder sind 36 px groß und eckig. Kaufoptionen (Abo oder Einmalkauf als Reiter oder Zeilen, mit Füllbalken) beschreibt [Abo](10-subscriptions.md#2-kaufoptionen-auf-der-produktseite).
 
-**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 19,90 €“, mit gewähltem Abo „Abo in den Warenkorb · 17,91 €“); ab zwei Stück steht dort die Summe, auch mit Mengenpreisen aus Ihrem B2B-Katalog; in schmalen Spalten steht der Preis unter dem Text, auf sehr schmalen Handys der Knopf unter der Menge. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Liegt der Bestand unter der Mindestmenge (B2B), heißt der gesperrte Knopf „Nicht verfügbar“, darunter steht der Grund. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
+**Kaufknopf:** Menge links, darunter ihre Reichweite („90 Tage“ bzw. „100 Tassen“; sie zählt mit, wenn sich die Menge ändert, und fehlt ohne Portionsangabe), Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 19,90 €“, mit gewähltem Abo „Abo in den Warenkorb · 17,91 €“); ab zwei Stück steht dort die Summe, auch mit Mengenpreisen aus Ihrem B2B-Katalog; in schmalen Spalten steht der Preis unter dem Text, auf sehr schmalen Handys der Knopf unter der Menge. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Liegt der Bestand unter der Mindestmenge (B2B), heißt der gesperrte Knopf „Nicht verfügbar“, darunter steht der Grund. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
 
 ## Verwandte Produkte (Sorten als eigene Produkte)
 
@@ -119,7 +141,7 @@ Viele Shops legen jede Sorte (Duft, Geschmack, Farbe) als eigenes Produkt an: Si
 | Einstellung | Wirkung |
 |---|---|
 | „Überschrift“ | z. B. „Duft“ oder „Geschmack“. Leer: „Sorte“ in der Sprache der Seite. |
-| „Darstellung“ | „Kacheln“ (Name, davor das Farbfeld), „Farbfelder“ (nur die Farbe, der Name steht darüber) oder „Bilder (Produktbilder)“. |
+| „Darstellung“ | „Kacheln“ (Name, davor das Farbfeld), „Farbfelder“ (nur die Farbe, der Name steht darüber), „Farbkarten“ (große Farbflächen mit dem Namen darunter, die Sorte der Seite mit Häkchen; fehlt einem der Produkte das Farbfeld, erscheinen Kacheln) oder „Bilder (Produktbilder)“. |
 | „Größe“, „Kacheln ohne Rahmen“ | wie bei der Variantenauswahl. |
 
 - Die Sorte der Seite ist hervorgehoben, ausverkaufte Sorten sind durchgestrichen und bleiben anklickbar.
@@ -130,7 +152,9 @@ Viele Shops legen jede Sorte (Duft, Geschmack, Farbe) als eigenes Produkt an: Si
 
 ## Lieferdatum
 
-Der Block **„Lieferdatum“** zeigt eine Zeile in der Daten-Schrift (ohne Symbol) wie „Voraussichtlich geliefert bis Mi., 25.11.“, an Versandtagen vor dem Bestellschluss ergänzt um „bei Bestellung bis 14 Uhr“. Das Datum rechnet der Browser in der Zeitzone des Shops.
+Der Block **„Lieferdatum“** ist die erste Zeile der Liste zur Lieferung: links „Lieferung“, rechts „bei dir bis Mi., 25.11.“, an Versandtagen vor dem Bestellschluss darunter „bei Bestellung bis 14 Uhr“. Das Datum rechnet der Browser in der Zeitzone des Shops.
+
+**„Bestand anzeigen“** setzt links statt „Lieferung“ den Bestand („Auf Lager“, „Nur noch 3 auf Lager“); so steht beides in einer Zeile. Schalten Sie „Bestand anzeigen“ dann im Block „Kauf-Buttons“ aus, sonst steht er doppelt da. **„Geringer Bestand unter“** legt fest, ab wann die Stückzahl erscheint.
 
 | Gruppe | Einstellung | Bedeutung |
 |---|---|---|
@@ -143,19 +167,26 @@ Der Block **„Lieferdatum“** zeigt eine Zeile in der Daten-Schrift (ohne Symb
 
 **Lieferzeit je Produkt:** Legen Sie das Produkt-Metafeld `custom.delivery_days` (Einzeiliger Text) an und tragen Sie die Werktage ein, z. B. `3` oder `3-5`.
 
+Direkt darunter schließen weitere Blöcke als Zeilen an:
+
+- **„Versandkosten-Fortschritt“:** ein Balken bis zur Schwelle aus Theme-Einstellungen → „Warenkorb“. Auf Produktseiten zählt die gewählte Packung schon mit („Diese Packung · 30,10 € bis Gratisversand“), mit Größe, Kaufart und Menge. Was schon im Warenkorb liegt, steht als eigenes Stück davor. Auf anderen Seiten zeigt er nur den Warenkorb.
+- **„Abholung im Geschäft“:** Bei einem Standort steht er mit der Abholzeit in der Zeile. Ab zwei Standorten steht dort ihre Zahl, die Liste mit Zeiten und Adressen klappt auf.
+- **„Vergleichen“:** das Häkchen für den Produktvergleich.
+
 Bei ausverkauften Varianten und bei Vorbestellungen blendet sich die Zeile aus. Ohne JavaScript steht dort „Lieferzeit: 1–2 Werktage nach Versand“. Der Füllbalken der Kaufoptionen nutzt dasselbe Datum für „Bei dir“, siehe [Abo](10-subscriptions.md#4-lieferzeitleiste).
 
 ## Fixierte Kaufleiste
 
-Der Block **„Fixierte Kaufleiste“** erscheint am Handy ab dem ersten Scrollen und bleibt, solange der eigentliche Kaufknopf nicht zu sehen ist; ganz oben und solange der Kaufknopf im Bild ist, ist sie verborgen. Links stehen Kaufart (Variante und Abo-Plan bzw. „Einmalkauf“) und Preis, rechts der Knopf. Sie hält Abstand zur Home-Leiste des iPhones. **„Auch auf großen Bildschirmen“** zeigt sie zusätzlich am Desktop. Ohne JavaScript bleibt sie aus.
+Der Block **„Fixierte Kaufleiste“** erscheint am Handy ab dem ersten Scrollen und bleibt, solange der eigentliche Kaufknopf nicht zu sehen ist; ganz oben und solange der Kaufknopf im Bild ist, ist sie verborgen. Links stehen Kaufart (Variante und Abo-Plan bzw. „Einmalkauf“) und Preis, rechts der Knopf. Sie hält Abstand zur Home-Leiste des iPhones. Steht eine Schnellbestellliste auf der Seite, verschwindet die Kaufleiste, solange deren eigene Leiste zu sehen ist. **„Auch auf großen Bildschirmen“** zeigt sie zusätzlich am Desktop, dort mit Bild der Variante, Produktname, Kaufart, Preis und Grundpreis. Ohne JavaScript bleibt sie aus.
 
 ## Häufig zusammen gekauft
 
-Der Block **„Häufig zusammen gekauft“** (Kategorie „Produkt: Kauf“) zeigt das Produkt der Seite mit bis zu drei Ergänzungen. Jede Zeile hat ein quadratisches Kästchen (gewählt: gefüllt), Bild und Titel (beide verlinkt), darunter die Varianten als Schalter in einer Zeile (ab drei Optionen eine Auswahlliste, ohne Wahl der Variantenname) und darunter Preis und Grundpreis – alle Zeilen gleich hoch wie im [Set](07-cart-and-checkout.md#set-zusammenstellen). Der Gesamtpreis steht groß in einer Zelle in der Leitfarbe (auf einer Produktseite mit Kaufoptionen auf Karton, siehe unten) – neben der Liste, wenn der Platz reicht, sonst darunter – zusammen mit **„Alle hinzufügen“** bzw. **„Auswahl hinzufügen“**. Auf dem Farbschema „Etikett“ (Schema 5) ist die Zelle weiß. Ein Klick legt alles mit einem Schritt in den Warenkorb, der sich danach öffnet. Produkte, die es nur im Abo gibt, nennen unter dem Preis das Abo, das mit hineingeht. Dort steht auch eine Vorbestellung. Mit einer Mindestmenge (B2B) nennt der Preis sie („6 × 9,90 €“), der Knopf legt sie hinein, und der Gesamtpreis rechnet mit ihr.
+Der Block **„Häufig zusammen gekauft“** (Kategorie „Produkt: Kauf“) zeigt das Produkt der Seite mit bis zu drei Ergänzungen. **„Darstellung“** „Regal“ stellt die Packungen nebeneinander auf ein Brett, mit Kästchen in der Ecke und einem Plus dazwischen; Name, Größe und Preis stehen darunter. In der Darstellung „Zeilen“ hat jede Zeile ein quadratisches Kästchen (gewählt: gefüllt), Bild und Titel (beide verlinkt), darunter die Varianten als Schalter in einer Zeile (ab drei Optionen eine Auswahlliste, ohne Wahl der Variantenname) und darunter Preis und Grundpreis – alle Zeilen gleich hoch wie im [Set](07-cart-and-checkout.md#set-zusammenstellen). Der Gesamtpreis steht groß in einer Zelle in der Leitfarbe (auf einer Produktseite mit Kaufoptionen auf Karton, siehe unten) – neben der Liste, wenn der Platz reicht, sonst darunter – zusammen mit **„Alle hinzufügen“** bzw. **„Auswahl hinzufügen“**. Auf dem Farbschema „Etikett“ (Schema 5) ist die Zelle weiß. Ein Klick legt alles mit einem Schritt in den Warenkorb, der sich danach öffnet. Produkte, die es nur im Abo gibt, nennen unter dem Preis das Abo, das mit hineingeht. Dort steht auch eine Vorbestellung. Mit einer Mindestmenge (B2B) nennt der Preis sie („6 × 9,90 €“), der Knopf legt sie hinein, und der Gesamtpreis rechnet mit ihr.
 
 | Einstellung | Wirkung |
 |---|---|
 | „Überschrift“ | Standard „Häufig zusammen gekauft“. |
+| „Darstellung“ | „Zeilen“ (Standard) oder „Regal“ (Packungen nebeneinander, Varianten als Auswahlliste). |
 | „Angebotstext“ | z. B. „Zusammen 10 % günstiger“ – nur, wenn Sie den Rabatt angelegt haben (siehe unten). |
 | „Quelle“ | „Automatisch (Shopify-Empfehlungen)“, „Feste Auswahl“ oder „Produktlisten-Metafeld“. |
 | „Feste Auswahl“ | bis zu drei Produkte; bei „Automatisch“ füllt sie fehlende Plätze auf. |
@@ -181,7 +212,7 @@ Jeder **„Schritt“** hat **„Zeitpunkt“** (kurzes Label wie „Morgens“ 
 | Einstellung | Wirkung |
 |---|---|
 | „Überschrift“, „Einleitung“ | Kopf des Blocks; beides optional. |
-| „Anordnung“ | „Untereinander“ (Standard, nummerierte Liste mit Karte rechts ab 600 px Breite) oder „Nebeneinander“ (Spalten ab 600 px, schmaler untereinander). |
+| „Anordnung“ | „Untereinander“ (Standard, nummerierte Liste mit Karte rechts ab 600 px Breite) oder „Nebeneinander“: Spalten ab 600 px, jeder Schritt beginnt mit einem großen Produktbild, die Nummer steht in seiner freien Ecke, darunter Text, Name, Preis und Auswahl. Schmaler stehen die Schritte untereinander, das Bild links neben dem Text. Die Theme-Einstellung „Produktkarten“ → „Bildanpassung“ gilt auch hier: Bei „Ganzes Bild zeigen“ steht eine freigestellte Packung auf der Unterkante des Felds, bei „Feld füllen“ füllt das Foto das Feld. |
 | „Anordnung“: „Kacheln mit großem Bild“ | Ab 600 px Breite je Schritt eine Kachel mit großem Bild, Name, Variante, Anwendungen je Packung, Preis, Preis je Anwendung und Grundpreis; schmaler eine Liste aus Zeilen (Bild links, Preis rechts), mit der Variante, wenn sie nicht wählbar ist. Anwendungen und Preis je Anwendung erscheinen nur, wenn die [Portionen je Packung](09-product-data.md) gepflegt sind. Mit „Kachel-Hintergrund“ bekommen die Kacheln eine Fläche. |
 | „Varianten wählbar“ | Aus: Jeder Schritt zeigt seine erste verfügbare Variante als Text; in den Warenkorb kommt diese Variante. |
 | „Beschriftung des Buttons“, „Summe im Button zeigen“ | Eigener Text statt „Alle in den Warenkorb“; die Summe steht im Knopf („… · 32,80 €“) statt in einer eigenen Zeile. |
@@ -203,13 +234,15 @@ Das Theme gewährt keinen Routine-Rabatt. Möchten Sie einen anbieten, legen Sie
 
 ## Info-Popup: Größen- und Dosiertabelle
 
-Ein Link oder Button öffnet ein Fenster mit Zusatzinformationen – etwa eine Größentabelle, Dosier- oder Fütterungstabelle oder einen Mahlgrad-Überblick. Im Picker (Kategorie „Aufklappen & Tabs“) gibt es vier Vorlagen: **„Info-Popup“**, **„Info-Popup: Tabelle“**, **„Info-Popup: Dosiertabelle“** und **„Info-Popup: Größentabelle“**.
+Ein Link, ein Button oder eine Zeile öffnet ein Fenster mit Zusatzinformationen – etwa eine Größentabelle, Dosier- oder Fütterungstabelle oder einen Mahlgrad-Überblick. Im Picker (Kategorie „Aufklappen & Tabs“) gibt es vier Vorlagen: **„Info-Popup“**, **„Info-Popup: Tabelle“**, **„Info-Popup: Dosiertabelle“** und **„Info-Popup: Größentabelle“**.
 
 | Einstellung | Wirkung |
 |---|---|
 | „Art“ | „Allgemein“, „Dosiertabelle“ oder „Größentabelle“ – setzt Beschriftung und Symbol, solange „Beschriftung“ leer ist. |
 | „Beschriftung“, „Überschrift im Fenster“ | Text des Links und Überschrift im Fenster (leer = Beschriftung). |
-| „Darstellung“ | „Textlink“ oder „Button“; „Icon zeigen“. |
+| „Darstellung“ | „Textlink“, „Button“ oder „Zeile“; „Icon zeigen“. |
+| „Kurzantwort“ | nur bei „Zeile“: Antwort am rechten Rand, z. B. „100 g ergeben etwa 50 Tassen“. Die ganze Zeile öffnet das Fenster. Ohne Fensterinhalt ist sie nur Text. Ist der Inhalt selbst ein kurzer Satz (bis 48 Zeichen) und die Kurzantwort leer, steht er gleich als Antwort da. Je Produkt verschieden: das Feld mit einem Metafeld verbinden, z. B. `custom.usage_short` (Einzeiliger Text) mit „4 Kapseln am Tag“. |
+| „Aufklappbar“ | nur bei „Zeile“: Der Inhalt klappt in der Zeile auf statt in einem Fenster; die Zeile gehört dann zu den Aufklappern darüber und darunter. |
 | „Quelle“ | „Text“, „Seite“ oder „Produkt-Metafeld“. |
 | „Text“ | nur bei Quelle „Text“: formatierter Text ohne Tabellen. |
 | „Seite“ | Shopify-Seite, deren Inhalt im Fenster erscheint. |
@@ -241,6 +274,8 @@ Für jede Produktangabe ohne eigenen Block – Pflege, Material, Maße, Herkunft
 4. **„Text (wenn kein Metafeld befüllt ist)“**: Rückfall für Produkte ohne Wert. Gilt für alle Produkte mit dieser Vorlage.
 5. **„Aufklappbar“** (Standard an) und **„Standardmäßig geöffnet“** (nur mit Überschrift).
 
+**Kurze Werte** (ein Wort oder eine Zahl, bis 24 Zeichen) stehen ohne Aufklappen groß in derselben Zeile wie die Überschrift, z. B. „Haltbar nach dem Öffnen · 12 Monate“. Mit „Aufklappbar“ reiht sich die Zeile zwischen die Aufklapper ein, ohne steht sie für sich.
+
 Ohne Wert und ohne Rückfalltext blendet sich der Block aus. Er funktioniert auch innerhalb eines Tabs.
 
 ## Datentafel: rollende Zahlen
@@ -261,12 +296,18 @@ Block **„Brotkrumen“** über dem Produkt: Startseite › Kollektion › Prod
 Suchmaschinen sehen immer Stufe 1, die Kollektion aus der Adresse oder Stufe 3. Soll eine bestimmte Kollektion
 erscheinen, setzen Sie das Metafeld.
 
+**Am Handy** steht statt des ganzen Pfads ein Schritt zurück: ein Pfeil mit dem Namen der Ebene darüber, auf der Produktseite
+also der Kollektion, im Beitrag dem Blog, sonst der Startseite. Im Beitrag entfällt dafür der Blogname in der Zeile über dem
+Titel. Die strukturierten Daten nennen weiter den ganzen Pfad.
+
 ## Hervorgehobenes Produkt
 
 Block und Abschnitt-Vorlage **„Hervorgehobenes Produkt“** zeigen ein beliebiges Produkt auf jeder Seite, mit Galerie (inklusive Video und 3D), Titel, Preis, Variantenauswahl, Kaufoptionen und Kauf-Buttons wie auf der Produktseite.
 
 1. **„Produkt“** wählen. Ohne Produkt zeigt der Editor eine Aufforderung.
-2. Unter **„Inhalt“** die Teile ein- oder ausschalten: **„Galerie anzeigen“** (mit **„Anordnung auf großen Bildschirmen“** – „Slider“ mit Vorschaubildern, Standard, oder „Raster“ –, **„Aufteilung Bild / Inhalt“**, **„Position der Medien“** („Links“ oder „Rechts“) und **„Seitenverhältnis“**), **„Titel anzeigen“** (mit **„Etikett-Zeile anzeigen“**), **„Preis anzeigen“**, **„Verwandte Produkte anzeigen“** (Standard aus), **„Variantenauswahl anzeigen“** (mit **„Darstellung“**), **„Kaufoptionen (Abo) anzeigen“**, **„Kauf-Buttons anzeigen“** (mit **„Menge anzeigen“** und **„Dynamische Checkout-Buttons anzeigen“**) und **„Link „Details ansehen“ anzeigen“**.
+2. Unter **„Inhalt“** die Teile ein- oder ausschalten: **„Galerie anzeigen“** (mit **„Anordnung auf großen Bildschirmen“** – „Slider“ mit Vorschaubildern, Standard, oder „Raster“ –, **„Aufteilung Bild / Inhalt“**, **„Position der Medien“** („Links“ oder „Rechts“) und **„Seitenverhältnis“**), **„Titel anzeigen“** (mit **„Etikett-Zeile anzeigen“**), **„Preis anzeigen“**, **„Verwandte Produkte anzeigen“** (Standard aus), **„Variantenauswahl anzeigen“** (mit **„Darstellung“**), **„Kaufoptionen (Abo) anzeigen“** (mit **„Darstellung“**: „Zeilen“ oder „Reiter“), **„Kauf-Buttons anzeigen“** (mit **„Menge anzeigen“** und **„Dynamische Checkout-Buttons anzeigen“**) und **„Link „Details ansehen“ anzeigen“**.
+
+**„Darstellung“ „Karte“** bringt alles auf einen Bildschirm, etwa auf der Startseite: links die Packung groß auf eigener Fläche, rechts Titel, Kennzahlen, Größe, Abo oder Einmalkauf und unten der Kaufknopf über die ganze Breite. Den Abstand des Abos wählt die Kundschaft in einem Auswahlfeld, beim Einmalkauf steht ein höherer Vergleichspreis als „statt 39,80 €“ darunter. Es gelten dieselben Bedingungen wie bei „Reiter“ (eine Plan-Gruppe mit höchstens vier Abständen), sonst stehen die Pläne einzeln da. Galerie, Menge, dynamische Checkout-Buttons und Reichweitenrechner entfallen, ihre Einstellungen sind dann ausgeblendet. Freigestellte Bilder (PNG oder WebP) stehen auf dem Boden der Karte; JPEG-Fotos füllen die Fläche, ebenso alle Bilder, wenn die **„Bildanpassung“** (Theme-Einstellungen → „Produktdaten“) auf „Feld füllen (zuschneiden)“ steht. Standard ist „Ausführlich“.
 
 Eigene Texte oder Badges setzen Sie als weitere Blöcke daneben in denselben Abschnitt; innerhalb des Blocks sind nur App-Blöcke möglich.
 

@@ -32,17 +32,24 @@ Prüfen Sie danach einen Eintrag im Shop über seine Adresse.
 3. Rechts unter **„Theme-Vorlage“** die Vorlage **`ingredients`** wählen, speichern.
 4. Seite in ein Menü aufnehmen (Onlineshop → Navigation).
 
-Die Vorlage enthält den Seiteninhalt und den Abschnitt „Inhaltsstoffe A–Z“ mit dem Block **„Inhaltsstoffe: Lexikon“**: alle Einträge nach Anfangsbuchstaben gruppiert, mit Sprungleiste und Form neben dem Namen. Ohne aktivierte Webseiten zeigt der Block nur die Namen ohne Links.
+Die Vorlage enthält den Seiteninhalt und den Abschnitt „Inhaltsstoffe A–Z“ mit dem Block **„Inhaltsstoffe: Lexikon“**: alle Einträge nach Anfangsbuchstaben gruppiert, mit der Form unter dem Namen. Ohne aktivierte Webseiten zeigt der Block nur die Namen ohne Links.
 
 ## Die Blöcke im Detail
 
 | Block | Einstellungen | Hinweis |
 |---|---|---|
-| „Inhaltsstoffe: Lexikon“ | „Überschrift“ | Listet alle aktiven Einträge. |
+| „Inhaltsstoffe: Lexikon“ | „Überschrift“ | Listet alle aktiven Einträge, höchstens 250. |
 | „Inhaltsstoff: Steckbrief“ | „Handle des Inhaltsstoffs“, „Bild anzeigen“ | Auf Lexikon-Seiten automatisch der aktuelle Eintrag; außerhalb den Handle des Eintrags eintragen (Inhalt → Metaobjekte → Inhaltsstoff → Eintrag → „Handle“, z. B. `magnesium`). |
-| „Inhaltsstoff: Produkte“ | „Überschrift“ (`[name]` wird durch den Namen ersetzt), „Handle des Inhaltsstoffs“, „Produkte aus Kollektion“, „Anzahl Produkte“ | Findet Produkte über `custom.key_ingredients` und die Datentafel-Zeilen (Feld `ingredient`). |
+| „Inhaltsstoff: Produkte“ | „Überschrift“ (`[name]` wird durch den Namen ersetzt), „Handle des Inhaltsstoffs“, „Produkte aus Kollektion“, „Anzahl Produkte“, „Darstellung“ | Findet Produkte über `custom.key_ingredients` und die Datentafel-Zeilen (Feld `ingredient`). |
 
-**Aussehen:** Das Lexikon zeigt oben eine Leiste mit den Anfangsbuchstaben als aneinanderstoßende Zellen (ab fünf Buchstaben), darunter je Buchstabe die Einträge als Zeilen auf feinen Linien – Name groß in der Überschriften-Schrift, Form klein in der Daten-Schrift rechts daneben. Der Steckbrief zeigt die Angaben wie die Pflichtangaben: kräftige Linie oben, Bezeichnung links, Wert rechts.
+**Produkte vergleichen:** Bei „Inhaltsstoff: Produkte“ wählen Sie unter **„Darstellung“** zwischen „Karten“ (Produktkarten im Raster) und **„Zeilen“** (in den mitgelieferten Vorlagen eingestellt). Eine Zeile zeigt Bild, Name und Größe, die **Menge dieses Inhaltsstoffs** (z. B. „400 mg“), wie lange die Packung reicht, den Preis pro Tag bzw. Portion, den Preis und den Knopf „In den Warenkorb“. Alle Zahlen einer Zeile stehen auf einer Linie, gleiche Angaben untereinander. Die Größe lässt sich in der Zeile wechseln, die Zahlen folgen.
+
+- Die Menge kommt aus der Datentafel des Produkts (`custom.data_table`): die Zeile, deren Feld `ingredient` auf den Eintrag verweist, mit dem Wert aus `amount`. Fehlt sie bei einem Produkt, bleibt die Zelle leer; fehlt sie bei allen, entfällt die Spalte.
+- Reichweite und Preis pro Tag brauchen die Portionen pro Packung (siehe [Produktdaten](09-product-data.md)). In den Zeilen steht der Preis pro Tag auch dann, wenn er auf Produktkarten ausgeschaltet ist.
+
+**Aussehen des Lexikons:** ein Register wie im Stichwortverzeichnis eines Buchs, am Computer in drei Spalten, am Handy in einer. Der Buchstabe steht als Feld am Rand, der Name in der Überschriften-Schrift, die Form klein darunter; die ganze Zeile führt zum Eintrag. Die Leiste mit den Anfangsbuchstaben erscheint dort, wo die Liste einspaltig ist (ab fünf Buchstaben), und bei mehr als 90 Einträgen auch am Computer.
+
+**Aussehen des Steckbriefs:** Auf der Seite eines Inhaltsstoffs steht der Name groß neben dem Foto, darunter Ihr Text und die Angaben als Felder. Zwei Pfeile führen zum vorigen und zum nächsten Eintrag, in derselben Reihenfolge wie im Lexikon. Am Handy kommt das Foto zuerst. Auf anderen Seiten und in schmalen Spalten bleibt der Steckbrief klein, ohne Pfeile: Dort stehen die Angaben wie die Pflichtangaben, Bezeichnung links, Wert rechts.
 
 > **Warum ein Handle statt einer Auswahlliste?** Der Shopify Theme Store erlaubt Auswahlfelder für Metaobjekte nur bei Shopifys Standard-Definitionen. „Inhaltsstoff“ ist eine eigene Definition, deshalb tragen Sie den Handle als Text ein.
 

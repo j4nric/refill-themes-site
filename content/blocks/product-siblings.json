@@ -2,7 +2,7 @@
  "slug": "product-siblings",
  "kind": "block",
  "source": "blocks/product-siblings.liquid",
- "source_sha1": "974ffcfe0a48",
+ "source_sha1": "943750ec5307",
  "accepts_blocks": false,
  "en": {
   "name": "Linked products",
@@ -22,7 +22,7 @@
     "type": "select",
     "id": "style",
     "label": "Style",
-    "info": "“Tiles” shows the name, with the color swatch in front if there is one. “Color swatches” shows only the color or, without a color, the product image; the name appears above.",
+    "info": "“Tiles” shows the name, with the color swatch in front if there is one. “Color swatches” shows only the color or, without a color, the product image; the name appears above. “Color cards” shows large color areas with the name below; if a product has no color swatch, tiles appear instead.",
     "default": "tiles",
     "options": [
      {
@@ -32,6 +32,10 @@
      {
       "value": "swatches",
       "label": "Color swatches"
+     },
+     {
+      "value": "cards",
+      "label": "Color cards"
      },
      {
       "value": "images",
@@ -63,7 +67,15 @@
     "type": "checkbox",
     "id": "borderless",
     "label": "Tiles without border",
-    "default": false
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Color cards"
+     }
+    ]
    }
   ]
  },
@@ -85,7 +97,7 @@
     "type": "select",
     "id": "style",
     "label": "Darstellung",
-    "info": "„Kacheln“ zeigt den Namen, davor das Farbfeld, wenn es eins gibt. „Farbfelder“ zeigt nur die Farbe, ohne Farbe das Produktbild; der Name steht darüber.",
+    "info": "„Kacheln“ zeigt den Namen, davor das Farbfeld, wenn es eins gibt. „Farbfelder“ zeigt nur die Farbe, ohne Farbe das Produktbild; der Name steht darüber. „Farbkarten“ zeigt große Farbflächen mit dem Namen darunter; fehlt einem Produkt das Farbfeld, erscheinen Kacheln.",
     "default": "tiles",
     "options": [
      {
@@ -95,6 +107,10 @@
      {
       "value": "swatches",
       "label": "Farbfelder"
+     },
+     {
+      "value": "cards",
+      "label": "Farbkarten"
      },
      {
       "value": "images",
@@ -126,7 +142,15 @@
     "type": "checkbox",
     "id": "borderless",
     "label": "Kacheln ohne Rahmen",
-    "default": false
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Farbkarten"
+     }
+    ]
    }
   ]
  }

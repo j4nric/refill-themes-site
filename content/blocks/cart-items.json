@@ -2,7 +2,7 @@
  "slug": "cart-items",
  "kind": "block",
  "source": "blocks/cart-items.liquid",
- "source_sha1": "a5207d5cbc1c",
+ "source_sha1": "ea7502f25743",
  "accepts_blocks": false,
  "en": {
   "name": "Cart: items",
@@ -18,6 +18,13 @@
     "label": "Show recommended products",
     "info": "“Goes well with” below the items. Source and number: Theme settings › Cart.",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "show_sample",
+    "label": "Show free sample",
+    "info": "A bar above the items (below them on mobile), each sample is the button. If you turn it on, turn off “Show free sample” in the “Cart: summary” block. Collection, threshold and number under theme settings › Cart › “Free sample”.",
+    "default": false
    },
    {
     "type": "collection",
@@ -41,6 +48,13 @@
     "label": "Empfohlene Produkte zeigen",
     "info": "„Passt dazu“ unter den Positionen. Quelle und Anzahl: Theme-Einstellungen › Warenkorb.",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "show_sample",
+    "label": "Gratisprobe zeigen",
+    "info": "Als Leiste über den Positionen (am Handy darunter), jede Probe ist selbst der Knopf. Schalten Sie dann „Gratisprobe zeigen“ im Block „Warenkorb: Übersicht“ aus. Kollektion, Schwelle und Anzahl unter Theme-Einstellungen › Warenkorb › „Gratisprobe“.",
+    "default": false
    },
    {
     "type": "collection",

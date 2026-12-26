@@ -2,7 +2,7 @@
  "slug": "collection-products",
  "kind": "block",
  "source": "blocks/collection-products.liquid",
- "source_sha1": "ee2fe853056b",
+ "source_sha1": "e02120ed7a85",
  "accepts_blocks": true,
  "en": {
   "name": "Collection: product list",
@@ -82,7 +82,7 @@
     "type": "select",
     "id": "first_row_loading",
     "label": "First row images",
-    "info": "Automatic: load immediately when the collection has no image. If the collection header hides its image, choose “Immediately”.",
+    "info": "Automatic: load immediately when the collection has no image. If the collection header hides its image or is compact, choose “Immediately”.",
     "default": "auto",
     "options": [
      {
@@ -184,6 +184,30 @@
     "label": "Show filters",
     "info": "Set up filters in the Search & Discovery app.",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "filter_layout",
+    "label": "Filters on desktop",
+    "info": "Bar: each filter is a button that opens its own panel, and products use the full width. Filters that don’t fit are behind “All filters”. Nothing changes on phones.",
+    "default": "column",
+    "options": [
+     {
+      "value": "column",
+      "label": "Column beside products"
+     },
+     {
+      "value": "bar",
+      "label": "Bar above products"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_filters",
+      "label": "Show filters",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -356,7 +380,7 @@
     "type": "select",
     "id": "first_row_loading",
     "label": "Bilder der ersten Reihe",
-    "info": "Automatisch: sofort laden, wenn die Kollektion kein Bild hat. Blendet der Kollektionskopf sein Bild aus, „Sofort“ wählen.",
+    "info": "Automatisch: sofort laden, wenn die Kollektion kein Bild hat. Blendet der Kollektionskopf sein Bild aus oder ist er flach, „Sofort“ wählen.",
     "default": "auto",
     "options": [
      {
@@ -458,6 +482,30 @@
     "label": "Filter anzeigen",
     "info": "Filter richten Sie in der App Search & Discovery ein.",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "filter_layout",
+    "label": "Filter am Computer",
+    "info": "Leiste: Jeder Filter ist ein Knopf und klappt sein Feld auf, die Produkte nutzen die ganze Breite. Was nicht in die Zeile passt, steht hinter „Alle Filter“. Am Handy ändert sich nichts.",
+    "default": "column",
+    "options": [
+     {
+      "value": "column",
+      "label": "Spalte neben den Produkten"
+     },
+     {
+      "value": "bar",
+      "label": "Leiste über den Produkten"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_filters",
+      "label": "Filter anzeigen",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "checkbox",

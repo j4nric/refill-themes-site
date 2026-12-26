@@ -32,17 +32,24 @@ Then check one entry in your store via its address.
 3. On the right under **“Theme template”**, choose **`ingredients`** and save.
 4. Add the page to a menu (Online Store → Navigation).
 
-The template contains the page content and an “Ingredients A–Z” section with the **“Ingredients: glossary”** block: all entries grouped by first letter, with a jump bar and the form next to each name. Without web pages turned on, the block shows only the names without links.
+The template contains the page content and an “Ingredients A–Z” section with the **“Ingredients: glossary”** block: all entries grouped by first letter, with the form below each name. Without web pages turned on, the block shows only the names without links.
 
 ## The blocks in detail
 
 | Block | Settings | Note |
 |---|---|---|
-| “Ingredients: glossary” | “Heading” | Lists all active entries. |
+| “Ingredients: glossary” | “Heading” | Lists all active entries, up to 250. |
 | “Ingredient: profile” | “Ingredient handle”, “Show image” | On glossary pages the current entry is used automatically; elsewhere enter the entry's handle (Content → Metaobjects → Ingredient → entry → “Handle”, for example `magnesium`). |
-| “Ingredient: products” | “Heading” (`[name]` is replaced by the name), “Ingredient handle”, “Products from collection”, “Number of products” | Finds products via `custom.key_ingredients` and the facts table rows (`ingredient` field). |
+| “Ingredient: products” | “Heading” (`[name]` is replaced by the name), “Ingredient handle”, “Products from collection”, “Number of products”, “Display” | Finds products via `custom.key_ingredients` and the facts table rows (`ingredient` field). |
 
-**Look:** The glossary shows a bar of initial letters as adjoining cells at the top (from five letters on), then the entries for each letter as rows on thin lines – the name large in the heading font, the form small in the data font next to it. The profile shows its details like the mandatory information: heavy line on top, label on the left, value on the right.
+**Compare products:** in “Ingredient: products”, choose under **“Display”** between “Cards” (product cards in a grid) and **“Rows”** (set in the included templates). A row shows the image, name and size, the **amount of this ingredient** (e.g. “400 mg”), how long the pack lasts, the price per day or serving, the price, and the “Add to cart” button. All numbers in a row sit on one line, and the same values sit below each other. The size can be changed right in the row, and the numbers follow.
+
+- The amount comes from the product's facts table (`custom.data_table`): the row whose `ingredient` field points to the entry, with the value from `amount`. If a product has none, its cell stays empty; if no product has one, the column is left out.
+- Supply and price per day need the servings per pack (see [Product data](09-product-data.md)). Rows show the price per day even if it is turned off on product cards.
+
+**Look of the glossary:** a register like the index of a book, in three columns on desktop and one on mobile. The letter sits in a tile at the edge, the name in the heading font with the form in small type below; the whole row leads to the entry. The bar of initial letters appears where the list has a single column (from five letters on), and with more than 90 entries on desktop too.
+
+**Look of the profile:** On an ingredient's page the name stands large next to the photo, followed by your text and the details as fields. Two arrows lead to the previous and the next entry, in the same order as in the glossary. On mobile the photo comes first. On other pages and in narrow columns the profile stays small, without arrows: there the details look like the mandatory information, label on the left, value on the right.
 
 > **Why a handle instead of a picker?** The Shopify Theme Store only allows metaobject pickers for Shopify's standard definitions. “Ingredient” is a custom definition, so you enter the handle as text.
 

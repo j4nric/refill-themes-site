@@ -2,7 +2,7 @@
  "slug": "portion-band",
  "kind": "block",
  "source": "blocks/portion-band.liquid",
- "source_sha1": "84e7825907b8",
+ "source_sha1": "0c2e19e0b195",
  "accepts_blocks": false,
  "en": {
   "name": "Portion band",

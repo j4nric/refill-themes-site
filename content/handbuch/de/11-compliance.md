@@ -119,11 +119,11 @@ Diese Punkte werden häufig übersehen. Gehen Sie sie vor dem Veröffentlichen f
 
 ## 6. Altersabfrage
 
-Für Produkte mit Altersgrenze gibt es den Abschnitt **„Altersabfrage“** in der Fußzeilen-Gruppe. Er ist in der Vorlage ausgeblendet.
+Für Produkte mit Altersgrenze gibt es den Abschnitt **„Altersabfrage“** in der Fußzeilen-Gruppe. Er ist in der Vorlage ausgeblendet. Das Mindestalter steht darin riesig auf der Leitfarbe (am Handy oben), daneben die Frage und zwei gleich große Buttons.
 
 1. Theme-Editor → Abschnitt **„Altersabfrage“** mit dem Augen-Symbol einblenden.
 2. **„Mindestalter“**, **„Überschrift“** (`[age]` wird durch das Mindestalter ersetzt), **„Text“**, **„Button: bestätigen“**, **„Button: ablehnen“** einstellen.
-3. **„Ziel bei Ablehnung“**: Adresse, zu der „Ablehnen“ führt (leer: Google-Startseite).
+3. **„Ziel bei Ablehnung“**: Adresse, zu der „Ablehnen“ führt (leer: Der Dialog bleibt offen und zeigt einen kurzen Hinweis).
 4. **„Antwort merken (Tage)“**: So lange erscheint die Abfrage in diesem Browser nach einer Bestätigung nicht mehr.
 
 Die Abfrage öffnet beim ersten Besuch und lässt sich nicht mit Escape schließen. Sie ist eine Abfrage, keine technische Sperre: Ohne JavaScript erscheint sie nicht. Prüfen Sie, ob für Ihre Produkte eine echte Altersprüfung nötig ist.
@@ -210,7 +210,7 @@ Ein allgemeines Kontaktformular genügt dafür laut Händlerbund nicht. Die Vorl
 | Einstellung | Wirkung |
 |---|---|
 | „Mitteilung“ | „Als Link mit Fenster“ (Standard) oder „Direkt zeigen“, z. B. auf einer eigenen Seite |
-| „Beschriftung“, „Darstellung“ | Text des Links; „Textlink“ oder „Button“ |
+| „Beschriftung“, „Darstellung“ | Text des Links; „Textlink“, „Button“ oder „Zeile“ (letzte Zeile unter den Aufklappern der Produktseite, so in den Vorlagen) |
 | „Sprache der Mitteilung“ | „Sprache der Seite“ (Standard) oder eine feste Sprache |
 | „Nur in EU-Ländern zeigen“ | Standard an. Es zählt das Land, in dem der Besucher einkauft. |
 
@@ -222,7 +222,7 @@ Ein allgemeines Kontaktformular genügt dafür laut Händlerbund nicht. Die Vorl
 
 **Was gilt:** Eine Einwilligung muss sich so einfach widerrufen lassen, wie sie erteilt wurde ([Art. 7 Abs. 3 DSGVO](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679)). Wer im Cookie-Banner zugestimmt hat, braucht also einen Weg zurück zur Auswahl.
 
-**Was das Theme beiträgt:** einen Knopf „Cookie-Einstellungen“ neben den Rechtstexten der Fußzeile, der die Auswahl von Shopifys Cookie-Banner wieder öffnet. Er erscheint nur, wo Ihr Shop dieses Banner zeigt.
+**Was das Theme beiträgt:** einen Knopf „Cookie-Einstellungen“ als letzten Eintrag der Rechtstexte in der Fußzeile, der die Auswahl von Shopifys Cookie-Banner wieder öffnet. Er erscheint nur, wo Ihr Shop dieses Banner zeigt.
 
 **Was das Theme nicht kann:** ein Banner bereitstellen oder das Banner einer App öffnen. Nutzen Sie eine App, nehmen Sie deren eigenen Link.
 

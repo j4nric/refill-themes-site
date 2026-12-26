@@ -2,7 +2,7 @@
  "slug": "breadcrumbs",
  "kind": "block",
  "source": "blocks/breadcrumbs.liquid",
- "source_sha1": "915d2d0242a6",
+ "source_sha1": "46d28ca34e66",
  "accepts_blocks": false,
  "en": {
   "name": "Breadcrumbs",
@@ -10,7 +10,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Shows the path to the current page, e.g. Home › Collection › Product. A product’s parent collection: metafield, otherwise the collection the visitor came from, otherwise the product’s first collection."
+    "content": "Shows the path to the current page, e.g. Home › Collection › Product; on phones only the level above, with a back arrow. A product’s parent collection: metafield, otherwise the collection the visitor came from, otherwise the product’s first collection."
    },
    {
     "type": "checkbox",
@@ -38,7 +38,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Zeigt den Pfad zur aktuellen Seite, z. B. Startseite › Kollektion › Produkt. Eltern-Kollektion eines Produkts: Metafeld, sonst die Kollektion, aus der jemand kommt, sonst die erste Kollektion des Produkts."
+    "content": "Zeigt den Pfad zur aktuellen Seite, z. B. Startseite › Kollektion › Produkt; am Handy nur die Ebene darüber mit einem Zurück-Pfeil. Eltern-Kollektion eines Produkts: Metafeld, sonst die Kollektion, aus der jemand kommt, sonst die erste Kollektion des Produkts."
    },
    {
     "type": "checkbox",

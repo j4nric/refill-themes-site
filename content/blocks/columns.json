@@ -2,7 +2,7 @@
  "slug": "columns",
  "kind": "block",
  "source": "blocks/columns.liquid",
- "source_sha1": "02d739d2ba99",
+ "source_sha1": "7224eaec9589",
  "accepts_blocks": true,
  "en": {
   "name": "Columns",
@@ -128,6 +128,28 @@
      {
       "value": "end",
       "label": "Bottom"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "sticky_column",
+    "label": "Keep short column in view",
+    "info": "Side by side, the columns start at the top. While scrolling, a shorter column stays in place until the longer one ends.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "vertical_alignment",
+      "label": "Vertical alignment",
+      "op": "is",
+      "value": "Equal height"
+     },
+     "or",
+     {
+      "setting": "vertical_alignment",
+      "label": "Vertical alignment",
+      "op": "is",
+      "value": "Top"
      }
     ]
    },
@@ -263,6 +285,28 @@
      {
       "value": "end",
       "label": "Unten"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "sticky_column",
+    "label": "Kurze Spalte läuft mit",
+    "info": "Nebeneinander beginnen die Spalten oben. Beim Scrollen bleibt eine kürzere Spalte stehen, bis die längere zu Ende ist.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "vertical_alignment",
+      "label": "Vertikale Ausrichtung",
+      "op": "is",
+      "value": "Gleiche Höhe"
+     },
+     "or",
+     {
+      "setting": "vertical_alignment",
+      "label": "Vertikale Ausrichtung",
+      "op": "is",
+      "value": "Oben"
      }
     ]
    },

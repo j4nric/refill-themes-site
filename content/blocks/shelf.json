@@ -2,7 +2,7 @@
  "slug": "shelf",
  "kind": "block",
  "source": "blocks/shelf.liquid",
- "source_sha1": "ea92176be361",
+ "source_sha1": "f99e42f21aa4",
  "accepts_blocks": true,
  "en": {
   "name": "Shelf",
@@ -16,7 +16,7 @@
     "type": "select",
     "id": "image_ground",
     "label": "Image background",
-    "info": "“Cut out” for images without a background (PNG or WebP with transparency, pack at the bottom of the image). “With background” places each image on the board as a tile.",
+    "info": "“Cut out” for images without a background (PNG or WebP with transparency): the pack stands on the board. “With background” places each image on the board as a tile.",
     "default": "cutout",
     "options": [
      {
@@ -67,15 +67,59 @@
    },
    {
     "type": "checkbox",
+    "id": "fill_width",
+    "label": "Use full width",
+    "info": "Spreads the packs across the whole width: up to six on large screens, four on tablets, three on phones. “Pack width” then sets their size.",
+    "default": false
+   },
+   {
+    "type": "checkbox",
     "id": "show_tags",
     "label": "Show price tags",
     "default": true
    },
    {
+    "type": "checkbox",
+    "id": "show_names",
+    "label": "Show names on the price tags",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_tags",
+      "label": "Show price tags",
+      "op": "on"
+     }
+    ]
+   },
+   {
     "type": "collection",
     "id": "collection",
     "label": "Collection",
-    "info": "Only without packs of its own in this shelf: the first three products of this collection then stand on the board, without a gap (e.g. on the 404 page)."
+    "info": "Only without packs of its own in this shelf: the first products of this collection then stand on the board, without a gap (e.g. on the 404 page)."
+   },
+   {
+    "type": "range",
+    "id": "limit",
+    "label": "Number of products",
+    "default": 3,
+    "min": 3,
+    "max": 6,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "collection",
+      "label": "Collection",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "collection",
+      "label": "Collection",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "text",
@@ -98,7 +142,7 @@
     "type": "select",
     "id": "image_ground",
     "label": "Bildhintergrund",
-    "info": "„Freigestellt“ für Bilder ohne Hintergrund (PNG oder WebP mit Transparenz, Packung unten im Bild). „Mit Hintergrund“ setzt jedes Bild als Kachel auf das Brett.",
+    "info": "„Freigestellt“ für Bilder ohne Hintergrund (PNG oder WebP mit Transparenz): Die Packung steht auf dem Brett. „Mit Hintergrund“ setzt jedes Bild als Kachel auf das Brett.",
     "default": "cutout",
     "options": [
      {
@@ -149,15 +193,59 @@
    },
    {
     "type": "checkbox",
+    "id": "fill_width",
+    "label": "Volle Breite nutzen",
+    "info": "Verteilt die Packungen über die ganze Breite: auf großen Bildschirmen bis zu sechs, am Tablet vier, am Handy drei. „Breite der Packungen“ bestimmt dann ihre Größe.",
+    "default": false
+   },
+   {
+    "type": "checkbox",
     "id": "show_tags",
     "label": "Preisschilder zeigen",
     "default": true
    },
    {
+    "type": "checkbox",
+    "id": "show_names",
+    "label": "Namen auf den Schildern zeigen",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_tags",
+      "label": "Preisschilder zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
     "type": "collection",
     "id": "collection",
     "label": "Kollektion",
-    "info": "Nur ohne eigene Packungen in diesem Regal: Dann stehen die ersten drei Produkte dieser Kollektion auf dem Brett, ohne Lücke (z. B. auf der 404-Seite)."
+    "info": "Nur ohne eigene Packungen in diesem Regal: Dann stehen die ersten Produkte dieser Kollektion auf dem Brett, ohne Lücke (z. B. auf der 404-Seite)."
+   },
+   {
+    "type": "range",
+    "id": "limit",
+    "label": "Anzahl Produkte",
+    "default": 3,
+    "min": 3,
+    "max": 6,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "collection",
+      "label": "Kollektion",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "collection",
+      "label": "Kollektion",
+      "op": "filled"
+     }
+    ]
    },
    {
     "type": "text",

@@ -2,7 +2,7 @@
  "slug": "contact-form",
  "kind": "block",
  "source": "blocks/contact-form.liquid",
- "source_sha1": "84b3ff1d46c9",
+ "source_sha1": "f66fc0b93af9",
  "accepts_blocks": true,
  "en": {
   "name": "Contact form",

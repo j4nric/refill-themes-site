@@ -6,6 +6,122 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 26, 2026 – Ninety improvements to blocks and sections
+
+**Please check**
+- **Spacing between sections:** if two sections share the same background, only the larger of the two spacings counts between them, so pages get a little shorter. To go back: turn off Theme settings → “Layout” →
+  **“Single spacing between sections with the same background”**.
+- **New styles** only apply to newly added blocks and the theme’s templates. Your existing blocks stay as they are until you change their “Style”.
+- **Product media:** landscape photos now fill their tile instead of standing between two empty strips. Packs stay whole. The focal point in Shopify (Content → Files) decides which part is visible. See [Product media](06-product-page.md#product-media).
+- **Quotes** are larger and use the heading font, in italics in stores that highlight words in italics. Too large or too bold? **“Font size”** and **“Font weight”** in the “Quote” and “Carousel” blocks work as before.
+- **“Video” block:** videos from Shopify now also start with their cover image and a large play button. The **“Text next to the play button”** (previously “Button label”) is now visible beside it.
+
+**Product page and subscriptions**
+- **Subscription or one-time purchase as tabs:** the “Purchase options” and “Featured product” blocks have a new “Tabs” style. Both options appear side by side with price and unit price, with the delivery intervals below. It is on in the templates; existing stores keep the rows until you switch.
+- **Key figures:** the number is large, the unit small next to it, the label below.
+- **Variant picker:** with the “Rows” style, each pack size shows how long it lasts and what one day costs. Image tiles can show price, unit price, and number of servings (“Show prices”).
+- **Quantity:** the line below the number shows how long the selected quantity lasts.
+- **Linked products:** new “Color cards” style with large color areas.
+- **Sticky buy bar:** on large screens with image, name, and unit price.
+- **Featured product:** new “Card” style that fits pack, key figures, size, purchase option, and button on one screen.
+- **Fill bar with reserve:** The bar below the purchase options, in the cart, in the facts label and in the “Fill bar” block now shows the whole pack: dark until the next delivery, light for what is left then. There is nothing to set up; for custom values there is a “Reserve text” field.
+- **Calculators you can read:** “At 2 cups per day, one pack lasts 25 days.” Your customers change the number inside the sentence. The savings calculator shows one large number with two bars below it. With “Pack in the sentence” you write “one tub” or “one pouch”.
+- **Usage, profile scales, subscription in steps and the sustainability balance** have a new look: one card instead of two panels, one row per property, the schedule first, the saving as a gap in the bar. Your content stays as it is.
+- **Countdown:** Choose “Row” to show the time left in a single row. Enter the start of your offer with “Number boxes”, and a bar shows how much time is left.
+- **Data sheet below the buy button:** in the templates, only rows follow the buy button: delivery, badges, then everything that opens. The supply and savings calculators and the profile scales have a “Collapsible” setting for this; the calculators show their result even while closed.
+- **Delivery as a list:** stock status and delivery date share one row (“Show stock status” in the “Delivery date” block), followed by shipping costs, pickup, and “Compare”. Pickup at several locations opens a list.
+- **Free shipping progress:** on product pages, the selected pack already counts, with size, subscription, and quantity; what is in the cart appears in front of it.
+- **Short answer:** entries in “Collapsible content” and “FAQ” can show a short answer on the right, even while closed.
+- **Info pop-up and legal guarantee:** new “Row” style; the info pop-up comes with a short answer and can open in place instead of in a window.
+- **Metafield content:** short values up to 24 characters appear large in the row, with nothing to open.
+- **Badges and certificates** are small tags in the shape of your badges.
+- **In existing stores:** your templates stay as you set them up. For the new layout, turn on “Collapsible” and arrange the blocks as described in the docs under “Data sheet below the buy button”.
+- **Carousel:** **“Controls position”** › “In the corner” puts the arrows into a free corner of the last visible slide and shows quotes on cards with a name tag.
+- **Customer voices:** **“Layout”** › “One large” sets your first voice large on the lead color, with the others in rows next to it.
+- **Product media:** the slider arrows are always visible, not only on hover. Videos and 3D models show their whole image and start with a click anywhere on it.
+- **Video reels:** on phones, the next video peeks in at the edge.
+
+**Collections, cards and search**
+- **Product cards:** size, price per day and subscription savings are matching lines directly above the price. Products with only one version now show their size too.
+- **Collection page:** the header has a “Compact” style: name on one line, small image beside it, first products visible without scrolling. **Subcollections** can be shown as index-card tabs (“Style” → “Tabs”).
+- **Filters on desktop:** in “Collection: product list” and “Search: results”, choose between the column beside the products and a bar above them.
+- **Search page:** the search term is the heading and the search field at the same time. When a search only shows products, the best blog post for the term (with an image) appears in between.
+- **Ingredient pages:** “Ingredient: products” can show products as rows for comparison, with amount, supply, price per day and price on one line (“Display” → “Rows”). Existing stores keep cards until you switch.
+- **Often bought together:** “Display” → “Shelf” stands the packs next to each other on a board, with a checkbox on each and plus signs in between.
+- **Build a set:** The bottom of the window now shows how the set fills up: one place per piece, “2 of 3”, what is still missing, the total and the button.
+- **Reorder:** The packs are filled to the level that is left, with the days in large type next to them. Photos with a background keep the narrow bar.
+- **Collection list:** “Display” → “Shelf” gives each collection its own shelf with name, packs and product count.
+- **Shelf:** New settings “Use full width” and “Show names on the price tags”, and up to six products from a collection. Cut-out packs now always stand on the board, even if the image has a transparent margin.
+- **Counter bar:** “Style” → “Shelf” stands the numbers very large on a line across the page.
+- **Recently viewed:** “Display” → “Strip” shows image, name and price small in one row. New blocks start this way, your existing ones stay with cards.
+- **Product recommendations and “Recently viewed”:** With only two or three cards, the heading moves to their left from 990 px.
+
+**Cart, quick order and comparison**
+- **Cart page:** every item is one row with image, quantity, price and a cross to remove it. On phones, subscription and quantity share one line.
+- **Free samples** appear on the cart page as a bar above the items, one click adds the sample; “Checkout” is visible on computers without scrolling. In existing stores: turn on “Show free sample” in the “Cart: items” block and turn it off in the “Cart: summary” block.
+- **Quick order list:** the product appears once, with all sizes below it. A bar at the bottom counts items and total and adds everything to the cart at once.
+- **Product comparison on phones:** up to three products fit side by side without swiping, the label sits above the values, the best value is highlighted. A cross in the image removes a product.
+- **Compare page:** four slots for the customer's selection and your suggested comparisons as tiles with the product images. The plus leads to all products, where every card shows the “Compare” checkbox.
+
+**Content and journal**
+- **Heading:** the eyebrow text can sit as a tab on the top edge of the section (“Eyebrow text style”). **Group:** when a card starts with a badge, it moves into a free corner and the content starts level with its neighbors. **Columns:** “Keep short column in view” keeps a short introduction visible next to a long list.
+- **Buttons** with a product show the price in a large field of its own. **Numbered lists** in texts appear as steps with large numerals.
+- **New “Topic list” block:** collects the headings of your FAQ blocks in a list that stays in place while scrolling and shows the current topic.
+- **Team** has the “ID card” style. **Blog posts:** “List” now looks like a table of contents, and “First post large, list beside it” is new. **Blog post:** title, introduction and featured image can sit side by side. **Pages:** “Subheadings beside the text” makes long pages easier to scan.
+- **Collections:** The name now sits in the free corner of the photo instead of a line below it. Long names get smaller or move below the image.
+- **Product finder:** With “Show images”, your customers see the answers as image tiles. Images come from the collection or from the new field on the answer.
+- **Image:** new “Caption” field.
+- **Image with text:** new “Photo shape” setting. “Label” gives the photo the shape of your style, for example a paper tag with a string.
+- **Icon with text:** new “Label” layout: the tile becomes a paper tag, a label row or a soft card.
+- **Timeline:** Short points in time such as “Day 30” or “1” sit large on the line. From 15 characters on, dots remain.
+- **Routine “Side by side”:** large product images with the step number in the corner. The image links to the product.
+- **Ingredient spotlight:** With an image, the name sits in the corner of the photo.
+
+**Forms, events, stores and origins**
+- **Forms:** contact, withdrawal, cancellation and comments now appear as one sheet: the label sits inside the field, optional fields are marked, errors appear at the field.
+- **Glossary:** long lists run in columns like an index. On an ingredient’s page the name stands large, with links to the previous and next entry below.
+- **Events:** the next event stands large with photo and button, the others are rows that open. A new “Few left” field on the event shows the places on a tag.
+- **Store locator:** the city stands large at the start, a “Route” button opens Google Maps, or Apple Maps on Apple devices, with “Call” next to it on phones. With one column each location is a row.
+- **Shoppable image:** “Add all products to cart” turns legend and shopping into one list with the marker numbers. New layout “Lines: labels left and right”.
+- **Origin map:** one place is always open, with image, altitude and products in the free corner of the map; a thread leads to its point, arrows browse. New: “Place shown first” and the land color “Scheme: background”.
+
+**Header and footer**
+- **Desktop menu:** the open menu item turns into an index tab and runs into the submenu without a line.
+- **Packs in the menu:** with **“Show packs”** in the “Menu” block, short menus with small images show up to five products of the collection in each row. The images load when the menu opens.
+- **Image tiles in the menu:** if the menu only spans the content width, seven or more items run four across; a feature without a product fills the free spot.
+- **Announcement bar:** several messages share one line. If they do not fit, they take turns.
+- **Breadcrumbs:** on phones, a single step back to the level above.
+- **Footer:** new setting **“Position of the shop name”**: at the bottom, the name fills the full width as the last thing on the page. Long link lists run in two columns, the bottom bar has three clear rows, and the payment icons no longer sit in boxes.
+- **Newsletter signup:** new style **“Line”**: the address appears large in the heading font on a line.
+- **Age verification:** the minimum age stands huge next to the question.
+
+**Motion**
+- **Dimming:** Behind the cart, filters, sorting, windows and the size picker on phones, the page now darkens and brightens softly, in time with the movement in front of it.
+- **Info popup and quick view** are ready after about 0.3 seconds with every motion character instead of up to a second. When closed, windows fold into their close button.
+- **Size picker on product cards** rolls open from its row on computers. On phones it now slides out again as well, and so does the compare bar.
+- **Page transition:** The product image also travels back into its card on the way back. With “Calm” and “Soft”, the old page leaves first, then the new one arrives, and the header stays put.
+- **Comparison table:** The highlighted column runs down in one go, in dark colors too.
+- **“Portion band”** finishes in about 1.5 seconds instead of just over 3.
+- **Motion character “Soft”:** Surfaces with photos and text appear as a whole. With every motion character, markers in headings only sweep across the words once they are in place.
+- **“Scroll story”:** The slide number rolls on like a counter.
+- **Tabs:** If the new content is shorter or longer, the edge below glides to its place instead of the page jumping.
+- **Paper tags** on photos swing once on hover. To turn this off: Theme settings → “Animation” → **“Hover and buttons”**.
+- **Cart drawer:** It no longer opens empty. The item is there with the click, with photo, name and size; prices and the total follow as soon as the store has answered.
+- **Cart:** Lines fold closed when removed and open when added instead of vanishing and appearing. The progress bar runs to its new level, and a tier changes color once the bar reaches it.
+- **“Checkout”** fills with the lead color after the click until the checkout loads.
+- **Product cards:** The photo answers the click right away, until the product page is there.
+- **Filtering and sorting:** Cards that remain glide to their new place, new ones fade in.
+- **Buttons:** On hover, the label changes color along the same edge as the button. To turn this off: Theme settings → “Animation” → **“Hover and buttons”**.
+- **Purchase options:** The selected area travels between “Subscription” and “One-time purchase” and from interval to interval.
+- **Gallery:** A thumbnail leads straight to its image; the images in between no longer roll past.
+- **Phone menu:** It rolls down, and the announcement bar and header glide along instead of jumping. In the “Shelf” menu, the tiles of a section drop in one after another.
+- **Country and language:** The list unfolds at its button in 0.2 seconds.
+- **“Nordform” style:** Menu and search roll down instead of cross-fading (“Header” section → **“Animation”** is set to “Slide down”). Existing stores keep their setting.
+
+**Fixed**
+- **Page transition:** If the same product also appeared in the menu, its image did not travel.
+- **Product finder on phones:** The list vanished abruptly when closed.
+
 ### December 26, 2026 – One style for every corner
 
 **Please check**

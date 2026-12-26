@@ -6,7 +6,7 @@ Produktkarten erscheinen überall, wo Produkte in einem Raster stehen: Kollektio
 
 **Theme-Einstellungen → „Produktdaten“ → „Produktkarten“** – gilt für alle Raster im Shop:
 
-**Aufbau der Karte (Stil „Etikett“):** Die Karte hat einen 1-px-Rand in Tinte. Oben das Bild auf der Bildfläche des Farbschemas (Seitenverhältnis 20 : 21, also 1 : 1,05; freigestellte Packungen stehen unten), in der linken oberen Ecke ein [Badge](#badges) wie „Angebot“, wenn das Produkt eines hat. Darunter der Name (immer ganz; die Karten einer Reihe bleiben auf einer Linie, auch wenn ein Name länger ist), das Häkchen „Vergleichen“, der Reichweiten-Strich und eine Zeile mit den Bewertungssternen links und dem Preis pro Tag rechts. Ganz unten der **Fuß**: Preis groß in der Überschriften-Schrift (ein Streichpreis klein darüber, der Grundpreis darunter) und rechts „In den Warenkorb +“. Der ganze Fuß ist der Knopf – ein Klick auf den Preis legt also ebenfalls in den Warenkorb bzw. öffnet die Auswahl; beim Überfahren färbt er sich in der Leitfarbe. Mit der Tastatur ist er ein einziger Tab-Stopp. Passen Preis und Knopftext nicht nebeneinander (zwei Spalten am Handy, lange Texte), steht der Knopftext rechtsbündig darunter. Der Stil-Schalter **„Karten“ → „Kachel“** (Theme-Einstellungen → „Stil“) nimmt den Rand weg und rundet nur das Bild.
+**Aufbau der Karte (Stil „Etikett“):** Die Karte hat einen 1-px-Rand in Tinte. Oben das Bild auf der Bildfläche des Farbschemas (Seitenverhältnis 20 : 21, also 1 : 1,05; freigestellte Packungen stehen unten), in der linken oberen Ecke ein [Badge](#badges) wie „Angebot“, wenn das Produkt eines hat. Darunter der Name (immer ganz; die Karten einer Reihe bleiben auf einer Linie, auch wenn ein Name länger ist), das Häkchen „Vergleichen“, der Reichweiten-Strich und die Bewertungssterne. Direkt über dem Preis stehen bis zu drei gleiche Zeilen, links der Name, rechts die Zahl: die **Größe** (als Auswahl; bei nur einer Ausführung als Text), der **Preis pro Tag** bzw. Portion und die **Abo-Ersparnis**. Ganz unten der **Fuß**: Preis groß in der Überschriften-Schrift (ein Streichpreis klein darüber, der Grundpreis darunter) und rechts „In den Warenkorb +“. Der ganze Fuß ist der Knopf – ein Klick auf den Preis legt also ebenfalls in den Warenkorb bzw. öffnet die Auswahl; beim Überfahren färbt er sich in der Leitfarbe. Mit der Tastatur ist er ein einziger Tab-Stopp. Passen Preis und Knopftext nicht nebeneinander (zwei Spalten am Handy, lange Texte), steht der Knopftext rechtsbündig darunter. Der Stil-Schalter **„Karten“ → „Kachel“** (Theme-Einstellungen → „Stil“) nimmt den Rand weg und rundet nur das Bild.
 
 Den Preis pro Tag zeigt die Karte auch bei mehreren Packungsgrößen: Er gilt für die günstigste Variante (deren Preis steht als „ab …“ im Fuß), mit deren Portionen; sind die Portionen nur am Produkt hinterlegt, nur dann, wenn die günstigste Variante die erste ist (so legt der Import die Portionen am Produkt an).
 
@@ -43,7 +43,7 @@ Darunter folgen eigene Badges und Badge-Farben (siehe [Badges](#badges)).
 
 Der Grundpreis (z. B. „16,86 €/100 g“) bleibt in jeder Stufe sichtbar: Die Preisangabenverordnung verlangt ihn bei Waren nach Gewicht, Volumen oder Länge in der Regel überall, wo ein Preis steht. Das Feld gibt es in „Produkte aus Kollektion“, „Kollektion: Produktliste“, „Suche: Ergebnisse“ (auch für die Vorschläge bei leerer Suche), „Inhaltsstoff: Produkte“, „Zuletzt angesehen“, „Produktfinder“ (Ergebnisse auf der Seite) und im Abschnitt „Produktempfehlungen“. Eigener Schalter daneben bleibt **„Variantenwahl auf der Karte“** (Standard: an, siehe [Kompakte Karten](#kompakte-karten-ohne-variantenwahl)); er erscheint nicht bei „Minimal“.
 
-**Wischreihe am Handy:** „Produkte aus Kollektion“, „Zuletzt angesehen“ und „Produktempfehlungen“ haben **„Darstellung am Handy“**: „Raster“ (Standard) oder „Wischreihe“. Unter 750 px Fensterbreite stehen die Karten dann in einer Zeile zum seitlichen Wischen, die nächste Karte ist angeschnitten; ab 750 px bleibt das Raster. Das spart Höhe auf Startseiten mit mehreren Produktreihen. Die Karten sind in der Wischreihe breiter als im zweispaltigen Raster; „Spalten auf kleinen Bildschirmen“ ist bei „Wischreihe“ ausgeblendet.
+**Wischreihe am Handy:** „Produkte aus Kollektion“, „Zuletzt angesehen“ und „Produktempfehlungen“ haben **„Darstellung am Handy“**: „Raster“ (Standard) oder „Wischreihe“. Unter 750 px Fensterbreite stehen die Karten dann in einer Zeile zum seitlichen Wischen, die nächste Karte ist angeschnitten; ab 750 px bleibt das Raster. Das spart Höhe auf Startseiten mit mehreren Produktreihen. Die Karten sind in der Wischreihe breiter als im zweispaltigen Raster; „Spalten auf kleinen Bildschirmen“ ist bei „Wischreihe“ ausgeblendet. „Zuletzt angesehen“ hat diese Einstellung nur in der Darstellung „Karten“; der „Streifen“ lässt sich am Handy immer wischen.
 
 Produkttitel stehen auf Karten immer ganz, auch lange. Preise und Knöpfe einer Reihe bleiben dabei auf einer Linie. Im Warenkorb-Drawer und bei Empfehlungen im Warenkorb enden sehr lange Titel mit „…“. Überschriften und Titel trennen Wörter nur, wenn ein Wort allein nicht in die Zeile passt.
 
@@ -128,7 +128,7 @@ Auf breiten Karten sind zwei Badges zu sehen, auf schmalen (zwei Spalten am Hand
 | **„Papieranhänger“** | Schild mit gestutzten Ecken und Öse in der Schrift der Überschriften, ebenfalls in einer Aussparung (Standard im Stil „Mortar“) |
 | **„Bündig in der Ecke“** | Schild auf dem Foto, bündig in der linken oberen Ecke. Richtig, wenn hinter Ihren Karten ein Farbverlauf liegt: Eine Aussparung ist immer einfarbig. |
 
-Die Form gilt auch für das Produktbild, die Hervorhebung im Menü, Popup, Schnellansicht und Info-Fenster (dort hat das Kreuz seine eigene Ecke), die Brecher-Kachel, den Block „Badge“, die Scroll-Story und Video-Reels.
+Die Form gilt auch für das Produktbild, die Hervorhebung im Menü, Popup, Schnellansicht und Info-Fenster (dort hat das Kreuz seine eigene Ecke), die Brecher-Kachel, die Blöcke „Badge“ und „Siegel & Zertifikate“ und für alles, was in einer Ecke am Bild steht: Name der Kollektion, Bildunterschrift, Abspielknopf von Videos, Pfeile des Karussells, Scroll-Story und Video-Reels.
 
 **Inhalt und Ort:** **Theme-Einstellungen → „Produktdaten“**
 
@@ -165,6 +165,7 @@ Block **„Kollektion: Kopfbereich“** (Standard wie bisher: Text links, Bild r
 
 | Einstellung | Wirkung |
 |---|---|
+| „Darstellung“ | **„Groß“** (Standard) oder **„Flach“**: der Name in einer Zeile, das Bild klein daneben, darunter eine schmale Leiste mit Anzahl und Sortierung. So stehen die ersten Produkte schon ohne Scrollen im Bild. „Bildposition“, „Deckkraft der Überlagerung“, „Höhe“ und „Anzahl der Produkte anzeigen“ gibt es nur bei „Groß“. Die Stilvarianten Mortar und Pumice nutzen in ihren Demo-Shops „Flach“. |
 | „Anzahl der Produkte anzeigen“ | Kleines Etikett „12 Produkte“ neben dem Titel (bei mittiger oder rechter Ausrichtung darunter; Standard aus, in der mitgelieferten Vorlage an). |
 | „Bild“ | „Kein Bild“, „Kollektionsbild (sonst eigenes Bild)“ (Standard) oder „Immer eigenes Bild“; **„Eigenes Bild“** springt bei Kollektionen ohne Bild ein. „Eigenes Bild“, „Bildposition“ und „Deckkraft der Überlagerung“ erscheinen nur mit Bild. |
 | „Bildposition“ | Rechts oder links neben dem Text, über dem Text oder **„Als Hintergrund hinter dem Text“**. |
@@ -180,12 +181,14 @@ Block **„Kollektion: Produktliste“**:
 | Gruppe | Einstellungen |
 |---|---|
 | „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5, Standard 4), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (20 : 21 = 1 : 1,05 als Standard, 1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), „Karten-Detail“, „Preis pro Tag bzw. Portion anzeigen“, „Variantenwahl auf der Karte“, „Gezeigte Variante auf der Karte“ (siehe [Bestimmte Variante zeigen](#bestimmte-variante-zeigen)) |
-| „Filter & Sortierung“ | „Filter anzeigen“, „Sortierung anzeigen“, „Standard-Sortierung“ |
+| „Filter & Sortierung“ | „Filter anzeigen“, „Filter am Computer“, „Sortierung anzeigen“, „Standard-Sortierung“ |
 | „Seitennavigation“ | „Produkte pro Seite“, „Seitennavigation“ |
 
 Neben einer Filterleiste werden Karten nie schmaler als etwa 200 px; bei wenig Platz zeigt das Raster dann eine Spalte weniger als eingestellt. Der Abstand zwischen den Karten ist 12 px am Handy und 24 px ab 750 px (Stil-Schalter „Luft“ → „Luftig“: etwas mehr).
 
 Am Handy (Liste schmaler als 900 px) stehen die Knöpfe **„Filter“** und **„Sortieren nach“** nebeneinander in einer Zeile zwischen zwei Linien, darunter mittig die Zahl der Produkte; die Zahl aktiver Filter steht als kleines Etikett im Knopf. „Filter“ öffnet die Filter in einem Panel über die ganze Breite. Ab 900 px stehen die Filter als Seitenleiste links, die Zahl links und die Sortierung rechts über der Liste. Filtergruppen klappen mit Plus/Minus auf; jeder Wert ist eine Zeile mit Kästchen, gewählte Werte haben die Auswahlfläche und ein gefülltes Kästchen. Aktive Filter stehen als Chips mit Kreuz über dem Raster.
+
+**Filter am Computer:** Mit **„Leiste über den Produkten“** (statt „Spalte neben den Produkten“) steht jeder Filter als Knopf in einer Zeile über dem Raster, daneben Anzahl und Sortierung; die Produkte nutzen die ganze Breite. Ein Klick klappt das Feld des Filters auf, ein Klick daneben oder Escape schließt es, und es ist immer nur eins offen. Was nicht in die Zeile passt, steht hinter **„Alle Filter“**: Der Knopf öffnet alle Filter in einem Fenster am Rand. Am Handy ändert sich nichts. Dieselbe Einstellung hat der Block **„Suche: Ergebnisse“**.
 
 **Filter** richten Sie in der App **Search & Discovery** ein (Verfügbarkeit, Preis, Produkttyp, Optionen, Metafelder). Farbwerte mit Swatches erscheinen als Farbfelder.
 
@@ -244,17 +247,33 @@ Block **„Unterkollektionen“** zeigt über der Produktliste eine Leiste mit K
 
 Die Chips stehen in einer Zeile, die sich bei vielen Einträgen waagerecht wischen lässt (auch am Desktop); die aktuelle Kollektion ist eine Tintenfläche mit heller Schrift. Der erste Chip „Alle“ führt zur aktuellen Kollektion. Haben Sie einen anderen Schlüssel, tragen Sie ihn im Block unter **„Datenquelle“ → „Metafeld: Unterkollektionen“** ein.
 
+**Darstellung:** Statt der Chips können die Kollektionen auch anders stehen:
+
+| Wert | Wirkung |
+|---|---|
+| „Chips“ (Standard) | Leiste mit Chips, wie oben beschrieben. |
+| „In der Überschrift“ | Die Kollektionen stehen nebeneinander als Überschrift der Seite, die aktuelle groß. Der Titel im Kollektionskopf ist dann nur noch für Screenreader da. |
+| „Reiter“ | Karteireiter: Die aktuelle Kollektion geht ohne Kante in die Fläche mit Titel und Beschreibung über, die anderen stehen daneben. Steht die aktuelle Kollektion nicht in der Liste, führt sie die Reihe an; statt „Alle“ trägt der erste Reiter den Namen der übergeordneten Kollektion. Passt zum großen und zum flachen Kopf. |
+
+Für „In der Überschrift“ und „Reiter“ stellen Sie den Block **direkt über „Kollektion: Kopfbereich“**.
+
 | Metafeld | Ressource | Typ | Wofür |
 |---|---|---|---|
 | `custom.subcollections` | Kollektion | Kollektion (Liste) | Chips der Unterkollektionen-Leiste |
 
 ## Kollektionsliste
 
-Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Anzahl Kollektionen“** je Seite). **„Spalten auf kleinen Bildschirmen“**: 2 (Standard) oder 1 für große Kacheln untereinander am Handy. **„Bild-Seitenverhältnis“** (1 : 1, 4 : 5, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Lange Namen brechen in der Kachel um. Die Kacheln haben wie die Produktkarten einen 1-px-Rand (Stil-Schalter „Karten“ → „Kachel“: ohne Rand).
+Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Anzahl Kollektionen“** je Seite). **„Spalten auf kleinen Bildschirmen“**: 2 (Standard) oder 1 für große Kacheln untereinander am Handy. **„Bild-Seitenverhältnis“** (1 : 1, 20 : 21, 4 : 5, 4 : 3, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Der Name steht unten links in der freien Ecke des Fotos, lange Namen zweizeilig und kleiner, sehr lange unter dem Foto. Mit dem Stil-Schalter „Badges am Foto“ → „Bündig in der Ecke“ stehen alle Namen unter dem Foto. Die Zahl der Produkte lesen nur Screenreader vor. Die Kacheln haben wie die Produktkarten einen 1-px-Rand (Stil-Schalter „Karten“ → „Kachel“: ohne Rand).
+
+**„Darstellung“ → „Regal“:** Statt Kacheln steht je Kollektion ein Regalbrett: links der Name, daneben bis zu acht Packungen, rechts die Zahl der Produkte. Die ganze Reihe führt zur Kollektion. **„Regale nebeneinander“**: 1 oder 2 (am Handy immer untereinander), **„Größe der Packungen“**: klein, mittel oder groß. Gezeigt werden die ersten Produkte in der Reihenfolge der Kollektion, so viele, wie in die Breite passen. Am schönsten wirkt das mit freigestellten Packungen (PNG oder WebP mit Transparenz); Fotos mit Hintergrund erscheinen als kleine Kacheln. Bei „Regal“ entfallen Spalten, Seitenverhältnis und Bildanpassung.
 
 ## Suchseite
 
 Die Vorlage „Suche“ enthält **„Suche: Kopfbereich“** und **„Suche: Ergebnisse“** mit Filtern, Spalten, „Karten-Detail“ und derselben **„Seitennavigation“** wie die Kollektion (Seitenzahlen, „Mehr laden“, „Automatisch beim Scrollen“). Bildformat und Kennzahlen der Karten kommen aus den Theme-Einstellungen (siehe [Produktkarten](#produktkarten)). Am Abschnitt „Suche“ stellt **„Breite“** das Raster auf „Volle Breite“, wie bei der Kollektion. Unter **„Keine Treffer“** → **„Vorschläge, wenn leer“** wählen Sie eine Kollektion, aus der bei leerer Suche bis zu vier Produkte erscheinen. Die Schnellsuche in der Kopfzeile beschreibt [Kopfzeile und Navigation](04-header.md#suche).
+
+**Das Suchwort ist die Überschrift:** Nach einer Suche mit Treffern steht das Suchwort groß auf einer Linie und ist zugleich das Suchfeld – anklicken, ändern, Enter. Daneben stehen die Zahl der Ergebnisse, ein Kreuz zum Leeren und die Lupe; darunter die Reiter „Alle“, „Produkte“, „Seiten“, „Beiträge“ und am Computer in derselben Zeile die Sortierung. Ohne Treffer und auf der 404-Seite bleibt das gewohnte Feld.
+
+**Passender Beitrag:** Zeigt die Suche nur Produkte, erscheint hinter der ersten Reihe der beste Blogbeitrag zum Suchwort als breite Karte. Sie brauchen dafür nichts einzustellen; der Beitrag braucht ein **Bild** (Blogbeiträge → Beitrag → „Bild“). Ohne passenden Beitrag oder bei weniger als einer Reihe Produkte bleibt die Liste, wie sie ist.
 
 ## Produktvergleich
 
@@ -262,14 +281,16 @@ Kundinnen und Kunden stellen zwei bis vier Produkte nebeneinander: Preis, Grundp
 
 1. **Häkchen „Vergleichen“ einschalten:** Theme-Einstellungen → **„Produktdaten“** → **„Häkchen ‚Vergleichen‘ auf Produktkarten“** (in den Stilvarianten Mortar und Pumice an, in Refill und ohne Stilvariante aus; die Refill-Vorlage hat das Häkchen auf der Produktseite). Auf der Produktseite fügen Sie den Block **Häkchen „Vergleichen“** hinzu, z. B. unter den Kauf-Buttons. In einzelnen Blöcken mit Produktkarten blenden Sie das Häkchen mit **„Karten-Detail“** → „Kompakt“ aus (siehe [Produktkarten](#produktkarten)).
 2. **Vergleichsansicht gestalten:** Theme-Editor → Vorlagen → Suche → **compare**. Der Block **„Produktvergleich“** enthält die Zeilen als Blöcke (**„Vergleichszeile“**): Inhalt wählen, Bezeichnung optional. „Preis pro Tag oder Portion“ nutzt die Portionen-Metafelder aus Theme-Einstellungen → „Produktdaten“ (nur bei Produkten mit einem Preis).
-3. **Seite „Vergleich“ (optional):** Legen Sie eine Seite mit der Vorlage **compare** an. Sie zeigt die aktuelle Auswahl mit dem Knopf „Vergleichen“ und Ihre **„Vorgeschlagenen Vergleiche“**: eine Zeile je Vergleich im Format „Titel | handle-a, handle-b, handle-c“ (2–4 Produkt-Handles). Die Vorschläge sind Links und funktionieren ohne JavaScript. Die Seite eignet sich fürs Menü.
+3. **Seite „Vergleich“ (optional):** Legen Sie eine Seite mit der Vorlage **compare** an. Oben stehen vier Plätze für die eigene Auswahl: Das Plus in einem leeren Platz führt zu allen Produkten; dort zeigt jede Karte das Häkchen „Vergleichen“, auch wenn es sonst auf den Karten aus ist; ein gewähltes Produkt steht mit Name, Bild und Kreuz im Platz. Ab zwei Produkten kommt der Knopf „Vergleichen“ dazu. Darunter stehen Ihre **„Vorgeschlagenen Vergleiche“** als Kacheln mit den Produktbildern: eine Zeile je Vergleich im Format „Titel | handle-a, handle-b, handle-c“ (2–4 Produkt-Handles). Shopify liefert Bilder für bis zu 20 verschiedene Produkte je Seite; darüber hinaus bleibt die Kachel ohne Bilder. Ohne JavaScript stehen nur die Kacheln da. Die Seite eignet sich fürs Menü.
 
 **Gut zu wissen:**
 
 - Die Auswahl gilt für die Sitzung im Browser, höchstens vier Produkte. Eine Leiste am unteren Rand zeigt sie und führt zur Vergleichsansicht. Im Stil „Etikett“ ist die Leiste eine Tintenfläche mit den Produkten als kleinen Kacheln und „Vergleichen“ in der Leitfarbe; das Häkchen auf der Karte steht unter dem Namen.
+- **Am Handy** passen bis zu drei Produkte ohne Wischen nebeneinander: Die Bezeichnung steht über den Werten, der beste Wert ist farbig hinterlegt. Bei vier Produkten sind zwei ganz zu sehen, die übrigen folgen beim Wischen. Die Verfügbarkeit erscheint dort nur, wenn nicht alles auf Lager ist.
+- Das Kreuz in der Ecke des Bildes nimmt ein Produkt aus dem Vergleich.
 - Das Häkchen braucht JavaScript; ohne JavaScript ist es ausgeblendet. Die Vergleichsansicht selbst lädt auch ohne JavaScript.
 - **Bester Wert:** In den Zeilen „Preis pro Tag oder Portion“ und „Grundpreis“ trägt der niedrigste Wert ein kleines Etikett **„Günstigster“**, in der Zeile **„Reichweite (Tage je Packung)“** der höchste **„Reicht am längsten“** – nur, wenn sich die Werte unterscheiden, beim Grundpreis nur bei derselben Bezugsmenge (z. B. je 100 g). Die Reichweite rechnet wie die Produktkarte: Portionen je Packung geteilt durch Portionen pro Tag.
-- Zeilen ohne Wert bei allen gezeigten Produkten blendet der Shop aus. **„Unterschiede standardmäßig hervorheben“** hinterlegt Zeilen mit unterschiedlichen Werten (Fläche Karton, fett). Mit **„Schalter ‚Unterschiede hervorheben‘ anzeigen“** können Kunden das selbst umschalten; ohne Schalter gilt Ihre Einstellung dauerhaft.
+- Zeilen ohne Wert bei allen gezeigten Produkten blendet der Shop aus. **„Unterschiede standardmäßig hervorheben“** hinterlegt Zeilen mit unterschiedlichen Werten (Fläche Karton, fett); am Handy treten stattdessen die Zeilen mit gleichen Werten zurück. Mit **„Schalter ‚Unterschiede hervorheben‘ anzeigen“** können Kunden das selbst umschalten; ohne Schalter gilt Ihre Einstellung dauerhaft.
 - Die Vergleichsansicht hat eine eigene Adresse wie `/search?view=compare&type=product&q=handle:a OR handle:b`. Sie können sie selbst verlinken, z. B. aus einem Blogartikel. Suchmaschinen indexieren sie nicht.
 - Es erscheinen nur veröffentlichte Produkte; unbekannte Handles fallen weg.
 - **„Spaltenabstand“** und **„Zeilenabstand“** (Bereich „Gestaltung“) stellen den Abstand zwischen den Zellen ein; „Standard“ wird am Handy etwas enger. Dieselben Einstellungen hat der Block **„Vergleichstabelle“**.

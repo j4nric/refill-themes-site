@@ -9,6 +9,7 @@ Refill has a slide-out cart (drawer) and a cart page. Both show the same content
 - Below “Checkout” there is one line in the data font: **“Delivery date +”** and **“Gift options +”** (when turned on, see [Preferred delivery date](#preferred-delivery-date) and [Gift options](#gift-options)) and **“View cart”**. A click opens the field at the top of the footer, above the subtotal; only one is open at a time. This keeps “Checkout” visible on phones without scrolling with one item.
 - With many items only the list scrolls; subtotal and “Checkout” stay at the bottom. Long product titles take up at most three lines.
 - On phones the drawer fills the screen; on computers it is 480 px wide.
+- When someone adds an item, the drawer opens with the click and shows it with photo and name; prices and the total follow with the store’s answer. If the store declines, the item disappears again and the message is shown.
 - When someone removes an item, **“Undo”** stays there for eight seconds. With the mouse or keyboard on it, it stays.
 - Items from an app that belong together (warranty, engraving, bundle) name their product or their components. If the app locks quantity or removal, the buttons for it are left out.
 - Closes with Escape, a click outside or the close button; focus returns to where it came from.
@@ -47,10 +48,10 @@ Theme settings → **“Cart”** → **“Cart count”**. The style applies to
 
 The “Cart” template with the **“Cart”** section and two blocks:
 
-- **“Cart: items”**: large “CART” title, items with image, options (for example “Size: 500 g”), subscription plan, quantity selector and remove. **“Show recommended products”** (on by default) adds “Goes well with” below the items.
+- **“Cart: items”**: large “CART” title, below it one row per item with image, name, variant (for example “30 capsules”), subscription plan, quantity, price and the cross to remove it. **“Show free sample”** places the [free samples](#free-sample-in-the-cart) as a bar above the items. **“Show recommended products”** (on by default) adds “Goes well with” below the items.
 - **“Cart: summary”**: progress bar, large subtotal below a heavy rule, subscription savings, tax and shipping note, **“Checkout →”**. Below it a line **“Order note +” · “Delivery date +” · “Gift options +”**: each opens its field above the line; an order note that has already been written stays open. Settings: **“Show order note”**, **“Show dynamic checkout buttons”** (below the line).
 
-On computers the items sit on the left and the summary on the right as a card with a thin border that stays in place while scrolling. On phones the summary sits below the items.
+On computers the items sit on the left and the summary on the right as a card with a thin border that stays in place while scrolling. On phones the summary sits below the items; subscription plan and quantity share one line there, below image and name.
 
 **Subscription savings:** if the cart contains subscription items, the drawer and the summary show a line “SUBSCRIPTION SAVINGS −€1.99” below the subtotal: the price without subscription minus the subscription price, times the quantity, added up. Without subscription items it is left out.
 
@@ -60,13 +61,13 @@ On computers the items sit on the left and the summary on the right as a card wi
 
 | Detail | Example |
 |---|---|
-| Line price, large, to the right of the quantity, with the regular price struck through above it for discounts or subscriptions | ~~€19.90~~ €17.91 |
+| Line price, large, on the right, with the regular price struck through above it for discounts or subscriptions | ~~€19.90~~ €17.91 |
 | Unit price from quantity 2 | “€19.90 each” |
 | Unit price per measure | “€23.43/100 g” |
-| Subscription plan as a small label in the lead color, with “Change subscription” next to it | “DELIVER EVERY 30 DAYS” (see [Subscriptions](10-subscriptions.md#6-subscriptions-in-the-cart)) |
-| Supply and next delivery for subscription items, with a narrow fill bar below | “LASTS 30 DAYS · NEXT: 12/28” |
+| Subscription plan with the savings in the lead color; a click opens the selection | “Every 30 days · −10%” (see [Subscriptions](10-subscriptions.md#6-subscriptions-in-the-cart)) |
+| Supply and next delivery for subscription items, with a narrow fill bar between them (cart page only) | “LASTS 30 DAYS · NEXT: 12/28” |
 | Without a subscription, if the variant has a plan | “SUBSCRIBE AND SAVE €1.99” |
-| “Remove” as a text link below the quantity | |
+| Remove | Cross at the end of the row; on phones, at quantity 1, the trash can in the quantity field; in the drawer on computers the text link “Remove” |
 
 The fill bar shows how far the delivered quantity lasts until the next delivery: full if it lasts at least that long (quantity 2 lasts twice as long). This needs **servings per pack** on the product (optionally servings per day, see [Product data](09-product-data.md)); without them the bar and “Lasts …” are left out, “Next: …” stays.
 
@@ -191,13 +192,14 @@ Don’t add samples to other collections. Convenient: an **automated collection*
 | “Sample collection” | Without a collection the feature is off. Up to 8 available products appear. |
 | “Minimum order value” | Amount in store currency **without** samples, e.g. `40`. `0` = no minimum (at least one other product must be in the cart). |
 | “Samples per order” | 1–3, default 1. |
-| “Show selection in cart drawer” | On by default. On the cart page, the **“Cart: summary”** block → **“Show free sample”** controls the display (below the progress bar). |
+| “Show selection in cart drawer” | On by default. On the cart page the selection is a bar above the items (below them on phones): **“Cart: items”** block → **“Show free sample”**. Alternatively in the summary below the progress bar: **“Cart: summary”** block → **“Show free sample”**. Turn on only one of the two. |
 | “Hide samples in product lists” | On by default. See above. |
 
 **What customers see:**
 
 - **Below the threshold** the [progress bar](#progress-bar-with-tiers) shows the tier “Free sample” and “€12.10 away from a free sample” – there is no separate notice, so nothing appears twice. Tier and selection only appear while at least one sample is in stock.
-- **From the threshold** the label “FREE SAMPLE” appears on card with “Choose your free sample.” and the samples as small tiles (image, title, “Free”, button “Choose”). A chosen sample is marked “✓ Selected” with “Remove”. With one sample allowed, “Swap” exchanges it for another.
+- **From the threshold, cart page:** a bar “Pick your free sample” shows the samples with image, name and a plus; one click adds the sample to the cart. After that only the chosen sample stays, and “Swap” opens the others. If two or three samples are allowed, chosen ones carry a check mark and another click removes them. This keeps “Checkout” visible on computers without scrolling. If all samples start with the same words up to a colon (“Sample: …”), the bar leaves that part out.
+- **From the threshold, cart drawer:** the label “FREE SAMPLE” appears on card with “Choose your free sample.” and the samples as small tiles (image, title, “Free”, button “Choose”). A chosen sample is marked “✓ Selected” with “Remove”. With one sample allowed, “Swap” exchanges it for another.
 - **If the cart drops below the threshold** (quantity reduced, item removed), the theme removes the sample and shows “Free sample removed: the order value without samples is below €40.00.” If there are more samples than allowed or a sample twice, it corrects this without a notice.
 - **Other currencies (markets):** the threshold is converted like the progress bar; without an exchange rate the selection stays hidden.
 - **On a sample's product page** (variant at €0, product in the sample collection) there is no quantity field and no “Buy it now”; the button adds one sample to the cart.
@@ -236,6 +238,8 @@ Customers choose several products from a collection and add them to the cart tog
 4. Under **Discounts**, create a matching **automatic discount**, e.g. 10 % on products in this collection from 3 items. The theme does not apply any discount itself – the offer text must match the discount rule.
 
 Each product sits in a row of fixed height: image, name, below it the variants, below that price and unit price, quantity on the right (next to the price on mobile). Products with several available variants show their values as buttons in one row – one click chooses, several options sit side by side, and when space is short the row can be swiped sideways (a fade at the edge shows this). Values that are sold out entirely are disabled, combinations that don’t exist are struck through. With **more than two options** or many or long values (together more than about 42 characters, counted with padding) a dropdown with all combinations appears instead, e.g. “Vanilla / 500 g”. Products without a choice show the variant name in the same place (“500 g”). Without JavaScript the dropdown is always shown.
+
+**The set fills up visibly:** The bottom of the window shows what is already in the set. There is one place for each piece of the minimum quantity: empty, it is a dashed gap; chosen products stand in it as packs. Next to it the theme shows “2 of 3” and what is still missing (“One more to go”, “from at least 3 different products”, “The set is complete”), plus the total and the button. Cut-out images stand on a board, photos with a background appear as tiles. The bar stays at the bottom while customers scroll through the list and ends with the set. With a minimum quantity above eight pieces, a fill bar shows the progress instead.
 
 **“Display”:** **“Rows”** (default, above) or **“Tiles”** – one tile per product with image (4 : 3), name on two lines, price, a fixed area for two options and the quantity across the full width. All tiles in a row are the same height; the number of columns follows the width (at least about 144 px per tile: two on mobile and in a third of the page, three in half the page). Tiles need more height than rows – good for a few products with strong images. Items already in the cart are kept. If the products that can currently be ordered are not enough to fill the set (too few pieces or too few different products), the store hides the block; in the editor it stays visible with a note. Customers cannot choose more than is in stock, and quantity rules from the B2B catalog apply here too.
 
@@ -303,11 +307,11 @@ The block reads the variant metafields **“Metafield: products in the bundle”
 
 ## Reorder
 
-The **“Reorder”** block shows signed-in customers their last order (**“Number of items”**) and adds all available items back to the cart with one click. If less is in stock than was ordered then, or a minimum quantity applies by now, the row shows the quantity available today and the reason. It is hidden for guests and customers without orders. Requirement: customer accounts are turned on. Items use the same row format as in a set: image, name, below it the variant, below that quantity and notes such as “Sold out” or “Pre-order: mid-December”.
+The **“Reorder”** block shows signed-in customers their last order (**“Number of items”**) and adds all available items back to the cart with one click. If less is in stock than was ordered then, or a minimum quantity applies by now, the row shows the quantity available today and the reason. It is hidden for guests and customers without orders. Requirement: customer accounts are turned on. The packs stand next to each other on a board, with name, quantity and variant (“2 × 180 capsules”) below and notes such as “Sold out” or “Pre-order: mid-December”. On phones, five or more items can be swiped sideways.
 
 ### Remaining supply
 
-With **“Show remaining supply”** (default: off; on in the home pages of the Refill and Mortar presets), the block estimates how long each item still lasts: “Lasts about 8 more days”, “Runs out around today” or “Ran out about 5 days ago”, with a narrow fill bar. Quantity and variant then share one line, e.g. “2 × 180 capsules”.
+With **“Show remaining supply”** (default: off; on in the home pages of the Refill and Mortar presets), the block estimates how long each item still lasts. The pack is then filled to that level: pale above, full below, with a line in between. Next to it, “About 8 days left” stands in large type; once it is used up, the line reads “Ran out about 5 days ago”. This needs a cut-out product image (PNG or WebP with transparency) or, with the theme setting **“Blend product photos on white into the background”**, a studio photo on a plain light background. Other photos are shown in full with a narrow fill bar below.
 
 The estimate uses **servings per pack** times quantity, divided by **servings per day** (one if not set), see [Product data](09-product-data.md). It counts from the day you marked the item as fulfilled, otherwise from the order date. If your store counts supply in servings, the line reads “About 16 cups left”; this needs “servings per day” on the product.
 

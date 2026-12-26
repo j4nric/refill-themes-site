@@ -2,7 +2,7 @@
  "slug": "featured-product",
  "kind": "block",
  "source": "blocks/featured-product.liquid",
- "source_sha1": "d6512d5541ab",
+ "source_sha1": "67c2f9e04c9c",
  "accepts_blocks": true,
  "en": {
   "name": "Featured product",
@@ -13,6 +13,23 @@
     "id": "product",
     "label": "Product",
     "info": "All parts of this block show the selected product. App blocks appear below the buy buttons."
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Style",
+    "info": "“Card” fits on one screen: product image, title, key figures, size, subscription or one-time purchase, and a full-width button. Quantity, thumbnails, and the supply calculator stay on the product page.",
+    "default": "full",
+    "options": [
+     {
+      "value": "full",
+      "label": "Detailed"
+     },
+     {
+      "value": "card",
+      "label": "Card"
+     }
+    ]
    },
    {
     "type": "header",
@@ -44,6 +61,13 @@
       "setting": "show_media",
       "label": "Show gallery",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Card"
      }
     ]
    },
@@ -84,6 +108,13 @@
       "setting": "show_media",
       "label": "Show gallery",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Card"
      }
     ]
    },
@@ -131,6 +162,13 @@
       "setting": "show_media",
       "label": "Show gallery",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Card"
      }
     ]
    },
@@ -164,6 +202,13 @@
       "setting": "show_title",
       "label": "Show title",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Card"
      }
     ]
    },
@@ -171,7 +216,15 @@
     "type": "checkbox",
     "id": "show_price",
     "label": "Show price",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Card"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -220,11 +273,50 @@
     "default": true
    },
    {
+    "type": "select",
+    "id": "purchase_style",
+    "label": "Style",
+    "info": "Tabs show subscription and one-time purchase side by side, with the delivery intervals below. This needs one plan group with up to four intervals; products with several groups, prepaid plans, or prices that change after the first deliveries keep the rows.",
+    "default": "rows",
+    "options": [
+     {
+      "value": "rows",
+      "label": "Rows"
+     },
+     {
+      "value": "tabs",
+      "label": "Tabs"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_purchase_options",
+      "label": "Show purchase options",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Card"
+     }
+    ]
+   },
+   {
     "type": "checkbox",
     "id": "show_supply_calculator",
     "label": "Show supply calculator",
     "info": "Like the “Supply calculator” block, with the subscription interval of this block’s purchase options. Needs “Servings per pack”.",
-    "default": false
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Card"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -242,6 +334,13 @@
       "setting": "show_buy_buttons",
       "label": "Show buy buttons",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Card"
      }
     ]
    },
@@ -256,6 +355,13 @@
       "setting": "show_buy_buttons",
       "label": "Show buy buttons",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Card"
      }
     ]
    },
@@ -276,6 +382,23 @@
     "id": "product",
     "label": "Produkt",
     "info": "Alle Teile dieses Blocks zeigen das gewählte Produkt. App-Blöcke erscheinen unter den Kauf-Buttons."
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "info": "„Karte“ passt auf einen Bildschirm: Produktbild, Titel, Kennzahlen, Größe, Abo oder Einmalkauf und ein Knopf über die ganze Breite. Menge, kleine Bilder und Reichweitenrechner bleiben auf der Produktseite.",
+    "default": "full",
+    "options": [
+     {
+      "value": "full",
+      "label": "Ausführlich"
+     },
+     {
+      "value": "card",
+      "label": "Karte"
+     }
+    ]
    },
    {
     "type": "header",
@@ -307,6 +430,13 @@
       "setting": "show_media",
       "label": "Galerie anzeigen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Karte"
      }
     ]
    },
@@ -347,6 +477,13 @@
       "setting": "show_media",
       "label": "Galerie anzeigen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Karte"
      }
     ]
    },
@@ -394,6 +531,13 @@
       "setting": "show_media",
       "label": "Galerie anzeigen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Karte"
      }
     ]
    },
@@ -427,6 +571,13 @@
       "setting": "show_title",
       "label": "Titel anzeigen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Karte"
      }
     ]
    },
@@ -434,7 +585,15 @@
     "type": "checkbox",
     "id": "show_price",
     "label": "Preis anzeigen",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Karte"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -483,11 +642,50 @@
     "default": true
    },
    {
+    "type": "select",
+    "id": "purchase_style",
+    "label": "Darstellung",
+    "info": "Reiter zeigen Abo und Einmalkauf nebeneinander, darunter die Lieferabstände. Dafür braucht es eine Plan-Gruppe mit höchstens vier Abständen; Produkte mit mehreren Gruppen, vorausbezahlten Abos oder Preisen, die sich nach den ersten Lieferungen ändern, behalten die Zeilen.",
+    "default": "rows",
+    "options": [
+     {
+      "value": "rows",
+      "label": "Zeilen"
+     },
+     {
+      "value": "tabs",
+      "label": "Reiter"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_purchase_options",
+      "label": "Kaufoptionen (Abo) anzeigen",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Karte"
+     }
+    ]
+   },
+   {
     "type": "checkbox",
     "id": "show_supply_calculator",
     "label": "Reichweitenrechner anzeigen",
     "info": "Wie der Block „Reichweitenrechner“, mit dem Abo-Intervall der Kaufoptionen dieses Blocks. Braucht „Portionen pro Packung“.",
-    "default": false
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Karte"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -505,6 +703,13 @@
       "setting": "show_buy_buttons",
       "label": "Kauf-Buttons anzeigen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Karte"
      }
     ]
    },
@@ -519,6 +724,13 @@
       "setting": "show_buy_buttons",
       "label": "Kauf-Buttons anzeigen",
       "op": "on"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Karte"
      }
     ]
    },

@@ -2,7 +2,7 @@
  "slug": "subscription-steps",
  "kind": "block",
  "source": "blocks/subscription-steps.liquid",
- "source_sha1": "4e618e60d2ba",
+ "source_sha1": "d302b3f7db7d",
  "accepts_blocks": true,
  "en": {
   "name": "Subscription in steps",
@@ -75,7 +75,7 @@
     "type": "checkbox",
     "id": "show_calendar",
     "label": "Show example schedule",
-    "info": "Today and the next deliveries, counted from the day the page is shown. An example, not a delivery promise.",
+    "info": "Today and the next deliveries, counted from the day the page is shown. An example, not a delivery promise. On product pages with servings data, a bar shows how long the pack lasts.",
     "default": true
    },
    {
@@ -246,7 +246,7 @@
     "type": "checkbox",
     "id": "show_calendar",
     "label": "Beispielkalender zeigen",
-    "info": "Heute und die nächsten Lieferungen, gerechnet ab dem Tag des Seitenaufrufs. Ein Beispiel, keine Lieferzusage.",
+    "info": "Heute und die nächsten Lieferungen, gerechnet ab dem Tag des Seitenaufrufs. Ein Beispiel, keine Lieferzusage. Auf Produktseiten mit Angabe der Portionen zeigt ein Balken, wie lange die Packung reicht.",
     "default": true
    },
    {

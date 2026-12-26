@@ -2,7 +2,7 @@
  "slug": "info-popup",
  "kind": "block",
  "source": "blocks/info-popup.liquid",
- "source_sha1": "85f3dc753879",
+ "source_sha1": "a9f3ebfaed46",
  "accepts_blocks": false,
  "en": {
   "name": "Info pop-up",
@@ -62,6 +62,57 @@
      {
       "value": "button",
       "label": "Button"
+     },
+     {
+      "value": "row",
+      "label": "Row"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "short_answer",
+    "label": "Short answer",
+    "info": "Shown at the end of the row, e.g. “100 g makes about 50 cups”. Without window content, the row is plain text; if the content is one short sentence, it becomes the answer.",
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Row"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Row"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "collapsible",
+    "label": "Collapsible",
+    "info": "The content opens inside the row instead of a window. The row then joins the collapsibles above and below it (product description, mandatory information).",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Row"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Row"
      }
     ]
    },
@@ -69,7 +120,21 @@
     "type": "checkbox",
     "id": "show_icon",
     "label": "Show icon",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Row"
+     },
+     "or",
+     {
+      "setting": "collapsible",
+      "label": "Collapsible",
+      "op": "off"
+     }
+    ]
    },
    {
     "type": "header",
@@ -223,6 +288,57 @@
      {
       "value": "button",
       "label": "Button"
+     },
+     {
+      "value": "row",
+      "label": "Zeile"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "short_answer",
+    "label": "Kurzantwort",
+    "info": "Steht rechts in der Zeile, z. B. „100 g ergeben etwa 50 Tassen“. Ohne Fensterinhalt ist die Zeile nur Text; ist der Inhalt ein einziger kurzer Satz, wird er zur Antwort.",
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Zeile"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Zeile"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "collapsible",
+    "label": "Aufklappbar",
+    "info": "Der Inhalt klappt in der Zeile auf statt in einem Fenster. Die Zeile gehört dann zu den Aufklappern darüber und darunter (Beschreibung, Pflichtangaben).",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Zeile"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Zeile"
      }
     ]
    },
@@ -230,7 +346,21 @@
     "type": "checkbox",
     "id": "show_icon",
     "label": "Icon zeigen",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Zeile"
+     },
+     "or",
+     {
+      "setting": "collapsible",
+      "label": "Aufklappbar",
+      "op": "off"
+     }
+    ]
    },
    {
     "type": "header",

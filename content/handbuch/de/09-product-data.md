@@ -62,7 +62,9 @@ Der Block **„Kennzahlen“** auf der Produktseite und die Produktkarten zeigen
 | Portion, z. B. „Tagesdosis 2 Kapseln“ | Bezeichnung aus „Bezeichnung der Portion“ + `custom.serving_size` |
 | Portionen | `custom.servings_per_container` |
 | Preis pro Tag / Portion | Preis der gewählten Variante (bzw. Abo-Preis) ÷ Portionen pro Packung; bei „Preis pro“ = „Tag“ zusätzlich × Portionen pro Tag |
-| „Reicht 30 Tage – bis …“ | Portionen pro Packung ÷ Portionen pro Tag; das Datum rechnet der Browser des Besuchers |
+| Reichweite: „30 Tage“, darunter „Reicht bis 25. Jan.“ | Portionen pro Packung ÷ Portionen pro Tag; das Datum rechnet der Browser des Besuchers |
+
+Im Block steht die Zahl groß, ihre Einheit klein dahinter und die Bezeichnung darunter: „**30** Tage · Reicht bis 25. Jan.“. Die Zahlen einer Leiste sind gleich groß; ist ein Wert lang („1 gestrichener Messlöffel“), werden alle kleiner.
 
 So richten Sie es ein:
 
@@ -92,8 +94,8 @@ Für Produkte, die man nicht nach Tagen verbraucht – Tee, Kaffee, Gewürze –
 |---|---|---|
 | Reichweiten-Strich der Produktkarte und Hervorhebung im Mega-Menü | „Reicht · 30 Tage“, Strich voll ab 100 Tagen | „Ergibt · 50 Tassen“, Strich voll ab 100 Portionen |
 | Etikett-Tafel | „Eine Packung reicht · 30 Tage“ | „Eine Packung ergibt · 50 Tassen“ |
-| Füllbalken (Quelle „Produkt“) | Höchstwert Intervall, Füllung Reichweite: voll „Nachschub an Tag 21“, reicht die Packung kürzer „15 Tage Vorrat“ mit Lücke bis „Tag 21: nächste Lieferung“ | Höchstwert Portionen je Intervall (Intervall × Portionen pro Tag), Füllung Portionen der Packung: voll „8 Tassen übrig“, mit Lücke „12 Tassen je Packung“; ohne Portionen pro Tag voll, „50 Tassen je Packung“ |
-| Kennzahlen | „Reicht · 30 Tage – bis …“ | „Ergibt · 50 Tassen“ (ohne Datum) |
+| Füllbalken (Quelle „Produkt“) | Der Balken ist die Packung: dunkel „21 Tage bis zur nächsten Packung“, hell die Reserve „+8 Tage“; reicht die Packung kürzer „15 Tage Vorrat“ mit Lücke bis „Tag 21: nächste Lieferung“ | dieselbe Skala in Portionen (bis zur Lieferung Intervall × Portionen pro Tag): „42 Tassen bis zur nächsten Packung“, Reserve „8 Tassen übrig“, mit Lücke „12 Tassen je Packung“; ohne Portionen pro Tag voll, „50 Tassen je Packung“ |
+| Kennzahlen | „30 Tage · Reicht bis 25. Jan.“ | „50 Tassen · Ergibt“ (ohne Datum) |
 | Kaufoptionen (Füllbalken beim Abo) | Höchstwert Intervall, Füllung Reichweite | Höchstwert Portionen je Intervall (Intervall × Portionen pro Tag), Füllung Portionen der Packung, „50 Tassen je Packung“ |
 | Warenkorb (Abo-Position) | „Reicht 60 Tage“ | „Ergibt 100 Tassen“ (Portionen × Menge) |
 | „Erneut bestellen“ mit Restreichweite | „Reicht noch etwa 8 Tage“ | „Noch etwa 16 Tassen übrig“, nur mit Portionen pro Tag |
@@ -197,7 +199,7 @@ Badges wirken, solange sie selten sind: Vergeben Sie sie für Neues, Saisonware 
 
 ## Profil-Skalen
 
-Der Block **„Profil-Skalen“** (Kategorie „Produkt: Angaben“) zeigt Eigenschaften als Skala – etwa das Geschmacksprofil eines Tees (herb, blumig, rauchig), die Textur einer Creme (leicht ↔ reichhaltig) oder die Löslichkeit eines Pulvers. Je Eigenschaft stehen Bezeichnung und Wert („3/5“) in der Daten-Schrift, darunter Kästchen, Punkte oder ein Balken und die Beschriftung der beiden Enden. Screenreader hören „Säure: 2 von 5, Skala von mild bis kräftig“.
+Der Block **„Profil-Skalen“** (Kategorie „Produkt: Angaben“) zeigt Eigenschaften als Skala – etwa das Geschmacksprofil eines Tees (herb, blumig, rauchig), die Textur einer Creme (leicht ↔ reichhaltig) oder die Löslichkeit eines Pulvers. Jede Eigenschaft ist eine Zeile: links die Bezeichnung, rechts Kästchen, Punkte oder ein Balken zwischen den Beschriftungen der beiden Enden, auf Wunsch dahinter der Wert („3/5“). In sehr schmalen Spalten stehen die Teile untereinander, in breiten Abschnitten zwei Eigenschaften nebeneinander. Screenreader hören „Säure: 2 von 5, Skala von mild bis kräftig“.
 
 **Daten je Produkt:** Legen Sie ein Produkt-Metafeld `custom.profile` an (Schlüssel änderbar unter Theme-Einstellungen → „Produktdaten“ → „Metafeld: Profil-Skalen“ oder im Block). Zwei Formate:
 
@@ -210,7 +212,7 @@ Werte sind Zahlen mit Komma oder Punkt (halbe Stufen füllen ein Kästchen zur H
 
 **Ohne Metafeld:** Im Block unter **„Eigenschaft“** Einträge hinzufügen – **„Bezeichnung“**, **„Wert“** (0–10, halbe Stufen), **„Stufen“**, **„Beschriftung links (niedrig)“** und **„Beschriftung rechts (hoch)“**. Diese Einträge gelten für alle Produkte der Vorlage ohne Metafeld-Werte. Ist das Metafeld befüllt, hat es Vorrang; der Editor weist darauf hin.
 
-**Einstellungen:** „Überschrift“, **„Darstellung“** (Kästchen, Punkte – rund oder eckig nach „Ecken“ –, Balken), **„Skalenbreite“** („Automatisch“: Punkte schmal, Kästchen und Balken über die ganze Breite; „Schmal“: Skala und Beschriftung der Enden höchstens etwa 190 px breit; „Volle Breite“), **„Wert als Zahl zeigen (3/5)“**, „Hinweis“ (z. B. „Einschätzung unseres Verkostungsteams“) und **„Produkt“** – leer ist es das Produkt der Seite; mit gewähltem Produkt funktioniert der Block auf jeder Seite, etwa neben „Hervorgehobenes Produkt“. Punkte verteilen sich über die ganze Skala: Der erste und der letzte Punkt stehen immer über den Beschriftungen der Enden („Mild“ – „Herb“). In schmalen Spalten (z. B. zwei Spalten in der Kaufspalte) bleibt die Skala mit „Schmal“ kompakt und lesbar.
+**Einstellungen:** „Überschrift“, **„Darstellung“** (Kästchen, Punkte – rund oder eckig nach „Ecken“ –, Balken), **„Skalenbreite“** („Automatisch“ und „Schmal“: Die Skala bleibt kurz, alle Skalen stehen genau untereinander; „Volle Breite“: Sie nimmt den freien Platz der Zeile), **„Wert als Zahl zeigen (3/5)“**, „Hinweis“ (z. B. „Einschätzung unseres Verkostungsteams“) und **„Produkt“** – leer ist es das Produkt der Seite; mit gewähltem Produkt funktioniert der Block auf jeder Seite, etwa neben „Hervorgehobenes Produkt“. Der erste und der letzte Punkt stehen immer an den Enden der Skala.
 
 **Auf Produktkarten:** Theme-Einstellungen → „Produktdaten“ → „Produktkarten“ → **„Profil-Skalen in Produktkarten zeigen“**: bis zu drei Eigenschaften aus demselben Metafeld als einzeilige Skala unter den Kennzahlen (Kollektionen, Suche, Produktlisten).
 
@@ -226,7 +228,7 @@ Skalen beschreiben Eigenschaften, keine Wirkung. Schreiben Sie keine Gesundheits
 
 ## Anwendung und Zubereitung
 
-Block **„Anwendung“**: Schritte aus `custom.usage` (Mehrzeiliger Text, eine Zeile = ein Schritt) oder aus **„Schritte (wenn kein Metafeld befüllt ist)“**. Unter **„Kennwerte“** stehen **„Temperatur“**, **„Zeit“** und **„Menge“**, z. B. „85 °C · 3 min · 2 g / 250 ml“. Leere Felder entfallen; per dynamischer Quelle lassen sie sich an Metafelder binden. Die Kennwerte stehen als Spalten mit feinen Linien, groß in der Überschriften-Schrift (lange Werte werden kleiner oder brechen um); die Schritte ebenso als Spalten mit großer Nummer und dem Text darunter, am Handy untereinander.
+Block **„Anwendung“**: Schritte aus `custom.usage` (Mehrzeiliger Text, eine Zeile = ein Schritt) oder aus **„Schritte (wenn kein Metafeld befüllt ist)“**. Unter **„Kennwerte“** stehen **„Temperatur“**, **„Zeit“** und **„Menge“**, z. B. „85 °C · 3 min · 2 g / 250 ml“. Leere Felder entfallen; per dynamischer Quelle lassen sie sich an Metafelder binden. Mit Kennwerten stehen Werte und Schritte auf einer Karte: die Werte groß und alle gleich groß nebeneinander, rechts davon die Schritte als Liste (am Handy darunter; ab fünf Schritten immer darunter, in zwei Spalten). Die Form der Karte folgt Ihrem Stil: Anhänger bei „Preisschild: Anhänger“, sonst eine Tafel mit Rahmen oder eine Karte mit der Eckenrundung des Themes. Ohne Kennwerte stehen die Schritte in Spalten mit großer Nummer.
 
 ## Weitere Inhalte aus Metafeldern
 
@@ -267,7 +269,7 @@ Legen Sie `custom.sibling_swatch` an, Typ **Farbe** oder **Datei** (Bild, z. B. 
 
 ## Standorte
 
-Läden, Nachfüllstationen und Verkaufsstellen pflegen Sie als Metaobjekte, nicht im Theme-Editor. Der Block **„Standorte“** zeigt sie als Liste mit Suche, Merkmalen, „In meiner Nähe“, Links zur Route und optionaler Karte.
+Läden, Nachfüllstationen und Verkaufsstellen pflegen Sie als Metaobjekte, nicht im Theme-Editor. Der Block **„Standorte“** zeigt sie nach Ort, mit Suche, Merkmalen, „In meiner Nähe“ und optionaler Karte.
 
 ### Schritt 1: Metaobjekt-Definition „Standort“
 
@@ -303,12 +305,15 @@ Admin → **Inhalt → Metaobjekte → Standort** → Einträge anlegen, bis zu 
 
 Theme-Editor → Abschnitt hinzufügen → **„Standorte“**. Der Block enthält die Teile „Suche“, „Merkmale“, „Karte“ und „Liste“; Sie können sie umsortieren oder ausblenden. Ohne Standorte erscheint der Block im Shop nicht.
 
+- **Aufbau:** Der Ort steht groß vorn, daneben Name, Anschrift, Öffnungszeiten, Telefon und Merkmale. Mehrere Läden in einem Ort nennen ihn nur einmal. Ein Zusatz in Klammern, z. B. „Halle (Saale)“, steht nur in der Anschrift. Beschreibung, E-Mail und Website klappt **„Mehr“** auf.
+- **Zeilen oder Karten:** Im Teil „Liste“ legt **„Spalten“** fest, ob jeder Standort eine Zeile ist (eine Spalte) oder eine Karte (zwei oder drei Spalten). Am Handy steht unter jedem Standort **„Route“** und, mit Telefonnummer, **„Anrufen“**.
+- **Route:** Der Knopf öffnet Google Maps, auf Apple-Geräten Apple Karten – mit den Koordinaten als Ziel, sonst mit der Anschrift. Vor dem Klick wird nichts übertragen.
 - **Datenschutz:** „In meiner Nähe“ fragt die Position erst nach einem Klick ab, gerechnet wird nur im Browser. Die Karte (OpenStreetMap) lädt erst nach einem Klick auf „Karte laden“, davor steht ein Hinweis zur Datenübertragung. Tragen Sie im Teil „Karte“ den **„Link zur Datenschutzerklärung“** ein und nennen Sie OpenStreetMap dort.
 - **Abholung auf der Produktseite:** Im Block „Abholung im Geschäft“ **„Standorte des Store-Locators verlinken“** einschalten und unter **„Seite ‚Standorte‘“** Ihre Seite wählen. Zugeordnet wird über das Feld `shopify_location` oder, wenn es leer ist, über denselben Namen wie beim Shopify-Standort.
 
 ## Termine
 
-Verkostungen, Workshops oder Online-Termine pflegen Sie ebenfalls als Metaobjekte. Der Block **„Termine“** zeigt die kommenden als Liste oder Monatskalender; vergangene verschwinden von selbst.
+Verkostungen, Workshops oder Online-Termine pflegen Sie ebenfalls als Metaobjekte. Der Block **„Termine“** zeigt die kommenden als Liste oder Monatskalender; vergangene verschwinden von selbst. Der nächste Termin steht groß mit Foto, Text und Knopf, alle weiteren als kurze Zeilen, die sich aufklappen lassen.
 
 ### Schritt 1: Metaobjekt-Definition „Termin“
 
@@ -327,6 +332,7 @@ Wie bei den Standorten, mit dem Typ genau `event` und diesen Feldern:
 | `link` | URL | Link zur Anmeldung |
 | `product` | Produkt | optional, z. B. ein Ticket; erscheint mit Preis |
 | `seats` | Einzeiliger Text | Plätze, z. B. „Noch 4 Plätze“ oder „ausgebucht“ |
+| `few_seats` | Wahr oder falsch | optional, „Wenige frei“: Ist es gesetzt, stehen die Plätze auf einem Schild. Das Theme rät nicht aus dem Text; bleibt `seats` leer, steht dort „Nur noch wenige Plätze“ |
 
 ### Schritt 2: Termine eintragen
 
@@ -334,7 +340,7 @@ Admin → **Inhalt → Metaobjekte → Termin** → Einträge anlegen. Datum und
 
 ### Schritt 3: Auf eine Seite setzen
 
-Theme-Editor → Abschnitt hinzufügen → **„Termine“**. Am Block wählen Sie die **„Startansicht“**, wie viele **„Termine in der Liste“** stehen und ob nur eine Art erscheint.
+Theme-Editor → Abschnitt hinzufügen → **„Termine“**. Am Block wählen Sie die **„Startansicht“**, wie viele **„Termine in der Liste“** stehen und ob nur eine Art erscheint. Wählt ein Besucher eine Art oder blättert er im Kalender, steht der erste passende Termin groß.
 
 - **Keine Buchung:** Der Block zeigt Termine an. Anmeldungen laufen über Ihren Link oder über ein Ticket-Produkt im Warenkorb; freie Plätze tragen Sie selbst nach.
 - **Höchstens 250 Einträge, vergangene zählen mit:** Löschen Sie vergangene Termine regelmäßig, sonst können neue fehlen. Ab 250 Einträgen weist der Editor darauf hin.
@@ -342,7 +348,7 @@ Theme-Editor → Abschnitt hinzufügen → **„Termine“**. Am Block wählen S
 
 ## Herkunftskarte
 
-Der Block **„Herkunftskarte“** zeigt Anbaugebiete oder Rohstoffquellen als Punkte auf einer Landkarte und als Liste. Die Karte gehört zum Theme: Sie lädt nichts von Kartendiensten und braucht keinen Datenschutz-Hinweis.
+Der Block **„Herkunftskarte“** zeigt Anbaugebiete oder Rohstoffquellen als Punkte auf einer Landkarte. Ein Ort ist immer offen, mit Bild, Höhenlage, Text und Links zu den Produkten; darunter stehen alle Orte nach Land. Die Karte gehört zum Theme: Sie lädt nichts von Kartendiensten und braucht keinen Datenschutz-Hinweis.
 
 ### Schritt 1: Metaobjekt-Definition „Herkunft“
 
@@ -357,7 +363,7 @@ Wie bei den Standorten, mit dem Typ genau `origin` und diesen Feldern:
 | `latitude` | Dezimalzahl | Breitengrad, z. B. `27.04` |
 | `longitude` | Dezimalzahl | Längengrad, z. B. `88.26` |
 | `altitude` | Einzeiliger Text | Höhe, z. B. „600–2000 m“ |
-| `description` | Mehrzeiliger Text oder Rich Text | Text der Detailkarte |
+| `description` | Mehrzeiliger Text oder Rich Text | Text zum Ort, am besten zwei Sätze |
 | `image` | Datei (Bild) | optional, am besten 3 : 2 |
 | `products` | Liste von Produkten | Produkte aus dieser Herkunft |
 | `ingredient` | Metaobjekt-Verweis auf „Inhaltsstoff“ | optional: Link zum Eintrag im [Lexikon](12-ingredient-glossary.md) |
@@ -367,6 +373,8 @@ Wie bei den Standorten, mit dem Typ genau `origin` und diesen Feldern:
 Admin → **Inhalt → Metaobjekte → Herkunft** → Einträge anlegen, bis zu 250. Die Mitte des Anbaugebiets genügt als Koordinate; ohne Koordinaten steht der Ort nur in der Liste. Danach im Theme-Editor → Abschnitt hinzufügen → **„Herkunftskarte“**.
 
 - **„Kartenausschnitt“** „Automatisch (um alle Punkte)“ schneidet die Karte auf Ihre Orte zu. Bei „Welt“ oder „Europa“ stehen Orte außerhalb nur in der Liste.
+- **„Anordnung“** „Ort in der freien Ecke der Karte“ legt den offenen Ort in eine Ecke ohne Punkte, unten rechts zuerst. Ist keine frei oder die Karte zu flach, steht er unter der Karte. „Karte und Ort nebeneinander“ stellt ihn rechts daneben.
+- **„Zuerst gezeigter Ort“**: Name oder Handle eines Eintrags. Leer öffnet der erste Ort mit Bild.
 - Liegen Orte sehr nah beieinander, rückt die Karte die Punkte etwas auseinander, damit jeder antippbar bleibt.
 
 ## Vorbestellung und Swatches

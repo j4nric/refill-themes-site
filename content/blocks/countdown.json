@@ -2,7 +2,7 @@
  "slug": "countdown",
  "kind": "block",
  "source": "blocks/countdown.liquid",
- "source_sha1": "70a7a0e29aa9",
+ "source_sha1": "be404ff0febe",
  "accepts_blocks": false,
  "en": {
   "name": "Countdown",
@@ -28,6 +28,10 @@
      {
       "value": "cells",
       "label": "Number boxes"
+     },
+     {
+      "value": "row",
+      "label": "Row"
      }
     ]
    },
@@ -80,6 +84,50 @@
       "setting": "end_mode",
       "label": "Repeat",
       "op": "empty"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "start",
+    "label": "Start date",
+    "info": "With a start date, a bar shows how much of the time is left instead of number boxes. Same format as the end date. Enter the real start of your offer.",
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Number boxes"
+     },
+     "and",
+     {
+      "setting": "end_mode",
+      "label": "Repeat",
+      "op": "is_not",
+      "value": "Every week"
+     },
+     "and",
+     {
+      "setting": "end_mode",
+      "label": "Repeat",
+      "op": "is_not",
+      "value": "End of every month"
+     },
+     "and",
+     {
+      "setting": "end_mode",
+      "label": "Repeat",
+      "op": "is_not",
+      "value": "Every N days from date"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is",
+      "value": "Number boxes"
      }
     ]
    },
@@ -275,6 +323,10 @@
      {
       "value": "cells",
       "label": "Zahlenfelder"
+     },
+     {
+      "value": "row",
+      "label": "Zeile"
      }
     ]
    },
@@ -327,6 +379,50 @@
       "setting": "end_mode",
       "label": "Wiederholung",
       "op": "empty"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "start",
+    "label": "Beginn",
+    "info": "Mit einem Beginn zeigt ein Balken statt der Zahlenfelder, wie viel von der Laufzeit noch übrig ist. Format wie beim Enddatum. Tragen Sie den wirklichen Beginn Ihrer Aktion ein.",
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Zahlenfelder"
+     },
+     "and",
+     {
+      "setting": "end_mode",
+      "label": "Wiederholung",
+      "op": "is_not",
+      "value": "Jede Woche"
+     },
+     "and",
+     {
+      "setting": "end_mode",
+      "label": "Wiederholung",
+      "op": "is_not",
+      "value": "Jedes Monatsende"
+     },
+     "and",
+     {
+      "setting": "end_mode",
+      "label": "Wiederholung",
+      "op": "is_not",
+      "value": "Alle N Tage ab Datum"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Zahlenfelder"
      }
     ]
    },

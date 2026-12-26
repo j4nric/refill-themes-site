@@ -2,7 +2,7 @@
  "slug": "image-hotspots",
  "kind": "block",
  "source": "blocks/image-hotspots.liquid",
- "source_sha1": "54d235ef4477",
+ "source_sha1": "f20542b96c0d",
  "accepts_blocks": true,
  "en": {
   "name": "Shoppable image",
@@ -145,8 +145,15 @@
     "type": "checkbox",
     "id": "show_legend",
     "label": "Show legend",
-    "info": "Numbered list for the image: below it on phones, on desktop only with a column layout. Off: dots open their card on the image everywhere – useful when “Add all products to cart” shows the same products.",
-    "default": true
+    "info": "Numbered list for the image: below it on phones, on desktop only with columns or lines. Off: dots open their card on the image everywhere.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "look_add",
+      "label": "Add all products to cart",
+      "op": "off"
+     }
+    ]
    },
    {
     "type": "select",
@@ -166,12 +173,22 @@
      {
       "value": "columns_3",
       "label": "3 columns: image across two, legend"
+     },
+     {
+      "value": "lines",
+      "label": "Lines: labels left and right"
      }
     ],
     "visible_if": [
      {
       "setting": "show_legend",
       "label": "Show legend",
+      "op": "on"
+     },
+     "or",
+     {
+      "setting": "look_add",
+      "label": "Add all products to cart",
       "op": "on"
      }
     ]
@@ -515,8 +532,15 @@
     "type": "checkbox",
     "id": "show_legend",
     "label": "Legende anzeigen",
-    "info": "Nummerierte Liste zum Bild: am Handy darunter, am Desktop nur bei einer Anordnung mit Spalten. Aus: Punkte öffnen überall ihre Karte am Bild – sinnvoll, wenn „Alle Produkte in den Warenkorb“ dieselben Produkte zeigt.",
-    "default": true
+    "info": "Nummerierte Liste zum Bild: am Handy darunter, am Desktop nur bei einer Anordnung mit Spalten oder Linien. Aus: Punkte öffnen überall ihre Karte am Bild.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "look_add",
+      "label": "Alle Produkte in den Warenkorb",
+      "op": "off"
+     }
+    ]
    },
    {
     "type": "select",
@@ -536,12 +560,22 @@
      {
       "value": "columns_3",
       "label": "3 Spalten: Bild über zwei, Legende"
+     },
+     {
+      "value": "lines",
+      "label": "Linien: Beschriftung links und rechts"
      }
     ],
     "visible_if": [
      {
       "setting": "show_legend",
       "label": "Legende anzeigen",
+      "op": "on"
+     },
+     "or",
+     {
+      "setting": "look_add",
+      "label": "Alle Produkte in den Warenkorb",
       "op": "on"
      }
     ]

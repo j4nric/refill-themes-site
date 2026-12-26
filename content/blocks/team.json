@@ -2,7 +2,7 @@
  "slug": "team",
  "kind": "block",
  "source": "blocks/team.liquid",
- "source_sha1": "f576054e1b3f",
+ "source_sha1": "67f86c0a238c",
  "accepts_blocks": true,
  "en": {
   "name": "Team and experts",
@@ -62,6 +62,23 @@
    },
    {
     "type": "select",
+    "id": "style",
+    "label": "Style",
+    "info": "“ID card”: photo on the left, name, role and qualification as rows on the right. Two cards per row, one on phones.",
+    "default": "columns",
+    "options": [
+     {
+      "value": "columns",
+      "label": "Columns"
+     },
+     {
+      "value": "card",
+      "label": "ID card"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "image_ratio",
     "label": "Image aspect ratio",
     "default": "4 / 5",
@@ -81,6 +98,14 @@
      {
       "value": "16 / 9",
       "label": "16 : 9"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "ID card"
      }
     ]
    }
@@ -144,6 +169,23 @@
    },
    {
     "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "info": "„Ausweis“: Foto links, rechts Name, Rolle und Qualifikation als Zeilen. Zwei Karten je Reihe, am Handy eine.",
+    "default": "columns",
+    "options": [
+     {
+      "value": "columns",
+      "label": "Spalten"
+     },
+     {
+      "value": "card",
+      "label": "Ausweis"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "image_ratio",
     "label": "Bild-Seitenverhältnis",
     "default": "4 / 5",
@@ -163,6 +205,14 @@
      {
       "value": "16 / 9",
       "label": "16 : 9"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Ausweis"
      }
     ]
    }

@@ -2,7 +2,7 @@
  "slug": "supply-calculator",
  "kind": "block",
  "source": "blocks/supply-calculator.liquid",
- "source_sha1": "d676bd85d3e7",
+ "source_sha1": "8d65bf331dc2",
  "accepts_blocks": false,
  "en": {
   "name": "Supply calculator",
@@ -11,6 +11,34 @@
    {
     "type": "paragraph",
     "content": "Customers enter their usage and see how long a pack lasts, plus the matching subscription interval. Uses “Servings per pack” and “Servings per day” (Theme settings › Product data). Hidden without these values."
+   },
+   {
+    "type": "checkbox",
+    "id": "collapsible",
+    "label": "Collapsible",
+    "info": "As a row with a plus, like the product description. Rows of neighboring blocks form one list. Calculators also show their result while closed.",
+    "default": false
+   },
+   {
+    "type": "checkbox",
+    "id": "open",
+    "label": "Open by default",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "collapsible",
+      "label": "Collapsible",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "collapsible",
+      "label": "Collapsible",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "text",
@@ -43,9 +71,15 @@
    },
    {
     "type": "text",
+    "id": "pack_name",
+    "label": "Pack in the sentence",
+    "info": "Empty: “one pack”. Your own text, e.g. “one jar”, or a product metafield."
+   },
+   {
+    "type": "text",
     "id": "label",
     "label": "Input label",
-    "info": "Empty: matches “Serving label” in Theme settings, e.g. “Number of cups”."
+    "info": "Name of the number field for screen readers. Empty: matches “Serving label” in Theme settings, e.g. “Number of cups”."
    },
    {
     "type": "checkbox",
@@ -63,6 +97,34 @@
    {
     "type": "paragraph",
     "content": "Kunden geben ihren Verbrauch ein und sehen, wie lange eine Packung reicht, dazu das passende Abo-Intervall. Rechnet mit „Portionen pro Packung“ und „Portionen pro Tag“ (Theme-Einstellungen › Produktdaten). Ohne diese Angaben ausgeblendet."
+   },
+   {
+    "type": "checkbox",
+    "id": "collapsible",
+    "label": "Aufklappbar",
+    "info": "Als Zeile mit Plus wie die Produktbeschreibung. Zeilen benachbarter Blöcke bilden eine Liste. Rechner zeigen ihr Ergebnis auch zugeklappt.",
+    "default": false
+   },
+   {
+    "type": "checkbox",
+    "id": "open",
+    "label": "Standardmäßig geöffnet",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "collapsible",
+      "label": "Aufklappbar",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "collapsible",
+      "label": "Aufklappbar",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "text",
@@ -95,9 +157,15 @@
    },
    {
     "type": "text",
+    "id": "pack_name",
+    "label": "Packung im Satz",
+    "info": "Leer: „eine Packung“. Eigener Text, z. B. „ein Tiegel“, oder ein Metafeld des Produkts."
+   },
+   {
+    "type": "text",
     "id": "label",
     "label": "Bezeichnung des Eingabefelds",
-    "info": "Leer: passend zur „Bezeichnung der Portion“ in den Theme-Einstellungen, z. B. „Anzahl Tassen“."
+    "info": "Name des Zahlenfelds für Screenreader. Leer: passend zur „Bezeichnung der Portion“ in den Theme-Einstellungen, z. B. „Anzahl Tassen“."
    },
    {
     "type": "checkbox",

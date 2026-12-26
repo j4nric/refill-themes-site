@@ -2,7 +2,7 @@
  "slug": "product-compare",
  "kind": "block",
  "source": "blocks/product-compare.liquid",
- "source_sha1": "c1f60e663f29",
+ "source_sha1": "6e42d8562e55",
  "accepts_blocks": true,
  "en": {
   "name": "Product comparison",
@@ -69,7 +69,7 @@
     "type": "textarea",
     "id": "suggestions",
     "label": "Suggested comparisons",
-    "info": "Only on pages (template page.compare). One comparison per line: “Title | handle-a, handle-b, handle-c” (2–4 product handles)."
+    "info": "Only on pages (template page.compare). One comparison per line: “Title | handle-a, handle-b, handle-c” (2–4 product handles). Each line becomes a tile with the product images (up to 20 different products per page)."
    },
    {
     "type": "header",
@@ -207,7 +207,7 @@
     "type": "textarea",
     "id": "suggestions",
     "label": "Vorgeschlagene Vergleiche",
-    "info": "Nur auf Seiten (Vorlage page.compare). Ein Vergleich je Zeile: „Titel | handle-a, handle-b, handle-c“ (2–4 Produkt-Handles)."
+    "info": "Nur auf Seiten (Vorlage page.compare). Ein Vergleich je Zeile: „Titel | handle-a, handle-b, handle-c“ (2–4 Produkt-Handles). Jede Zeile wird eine Kachel mit den Produktbildern (bis zu 20 verschiedene Produkte je Seite)."
    },
    {
     "type": "header",

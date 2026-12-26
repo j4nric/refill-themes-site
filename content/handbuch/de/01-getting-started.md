@@ -123,13 +123,13 @@ Tipp: Ändern Sie zuerst „Akzent“ und „Text auf Akzent“ – das sind die
 | **„Etikett“** | Tafel (Fläche mit Balken), Banderole (Rahmen im Rahmen, Doppellinie) oder Klarglas (Papier mit Rand, Leitfarbe nur auf der Hauptzeile) – Etikett-Tafel, Datentafel, Gutschein |
 | **„Starke Linien“** | Kräftig (5 px), doppelt oder fein (1 px, Trennlinien in der Linienfarbe des Schemas) – Tabellenkopf, FAQ, Kopfzeile, Vorteils-Leiste, Summe im Warenkorb |
 | **„Karten“** | Rahmen um die ganze Karte oder Kachel (nur das Bild als Fläche) |
-| **„Auswahlzeilen“** | Verbunden mit Kästchen oder einzeln mit Punkt – Kaufart, Produktfinder, Filter, Mengenstaffel |
+| **„Auswahlzeilen“** | Verbunden mit Kästchen oder einzeln mit Punkt – Kaufart, Produktfinder, Filter, Mengenstaffel; im Kontaktformular stoßen die Felder aneinander oder stehen einzeln |
 | **„Markierungen“** | Quadrat oder Punkt |
 | **„Füllstand“** | Balken mit Teilstrichen oder Röhre |
 | **„Regalbrett“** | Brett, Doppellinie oder Haarlinie |
 | **„Luft“** | Normal oder luftig (mehr Abstand zwischen Abschnitten und Karten) |
 | **„Preisschild“** | Schild oder Anhänger |
-| **„Badges am Foto“** | „Angebot“, „Ausverkauft“ und eigene Badges auf Produktkarten und am Produktbild: in einer Aussparung (das Foto macht Platz), als Papieranhänger oder bündig in der Ecke. Popups, Menü, Scroll-Story und Video-Reels folgen derselben Form |
+| **„Badges am Foto“** | „Angebot“, „Ausverkauft“ und eigene Badges auf Produktkarten und am Produktbild: in einer Aussparung (das Foto macht Platz), als Papieranhänger oder bündig in der Ecke. Dieselbe Form haben alle Ecken am Bild (Name der Kollektion, Bildunterschrift, Videos, Karussell, Scroll-Story, Video-Reels), Siegel, Menü und Popups |
 | **„Aufklapper-Symbol“** | Plus / Minus (Standard) oder Pfeil – Akkordeon, FAQ, Aufklapper der Produktseite, Filter und die Zusatzfelder im Warenkorb (Notiz, Wunschtermin, Geschenk) |
 
 ### Buttons
@@ -152,7 +152,7 @@ Die Anordnung von Logo und Menü (Logo links oder mittig), Bilder und Hervorhebu
 
 Unter **Theme-Einstellungen → „Layout“** blenden Sie mit **Button „Nach oben“ anzeigen** auf langen Seiten einen Button zum Seitenanfang ein. Er erscheint nach zwei Bildschirmhöhen, sobald man wieder ein Stück nach oben scrollt. Darunter: **„Darstellung“** („Symbol“: ein Quadrat mit Pfeil, Tippfläche mindestens 44 px, verdeckt am wenigsten Inhalt; „Symbol und Text“; oder „Symbol am Handy, Symbol und Text am Desktop“ – Screenreader lesen in jedem Fall „Nach oben“ vor), **„Farbe“** („Schema: Umriss“ wie bisher, „Schema: Akzent“ oder eine Markenfarbe als Fläche mit schwarzer oder weißer Schrift), **„Schrift“** (Daten-, Überschriften- oder Fließtext-Schrift; nur die Daten-Schrift steht in Versalien), **„Fett“** und **„Größe“** (S, M, L).
 
-Der Button weicht fixierten Leisten aus: Er steht über der fixierten Kaufleiste, der Vergleichsleiste und dem Cookie-Banner, solange diese sichtbar sind. Auf der Produktseite am Handy erscheint er erst zusammen mit der fixierten Kaufleiste (über ihr), damit er im Kaufbereich keine Preise verdeckt.
+Der Button weicht fixierten Leisten aus: Er steht über der fixierten Kaufleiste, der Vergleichsleiste, der Leiste der Schnellbestellliste und dem Cookie-Banner, solange diese sichtbar sind. Auf der Produktseite am Handy erscheint er erst zusammen mit der fixierten Kaufleiste (über ihr), damit er im Kaufbereich keine Preise verdeckt.
 
 ### Ankündigungsleiste
 
@@ -171,11 +171,16 @@ Neue Abschnitte fügen Sie über **„Abschnitt hinzufügen“** ein. Fertige Vo
 
 ### Fußzeile
 
-Abschnitt **„Fußzeile“** mit Blöcken **„Text“**, **„Menü“**, **„Newsletter“** und **„Social Media“** (zusammen bis zu acht Blöcke). Lassen Sie die **„Überschrift“** eines Menüs leer, erscheint der Name des Menüs; neue Menü-Blöcke sind mit dem Shopify-Menü **„Footer“** vorbelegt. Die **„Untere Leiste“** zeigt optional **„Auswahl Land/Region anzeigen“**, **„Sprachauswahl anzeigen“**, **„Zahlungssymbole anzeigen“**, **„Links zu Rechtstexten anzeigen“**, dazu **„Flaggen anzeigen“** für die Länderauswahl. Land und Sprache erscheinen als kompakte Knöpfe mit Liste (siehe [Kopfzeile und Navigation](04-header.md#land-und-sprache-in-der-fu%C3%9Fzeile)), erst, wenn unter **Einstellungen → Märkte** mehr als ein Land bzw. eine Sprache aktiv ist.
+Abschnitt **„Fußzeile“** mit Blöcken **„Text“**, **„Menü“**, **„Newsletter“** und **„Social Media“** (zusammen bis zu acht Blöcke). Lassen Sie die **„Überschrift“** eines Menüs leer, erscheint der Name des Menüs; neue Menü-Blöcke sind mit dem Shopify-Menü **„Footer“** vorbelegt. Ein Menü ab acht Links steht in zwei Spalten, am Handy jedes Menü. Die **„Untere Leiste“** zeigt optional **„Auswahl Land/Region anzeigen“**, **„Sprachauswahl anzeigen“**, **„Zahlungssymbole anzeigen“**, **„Links zu Rechtstexten anzeigen“**, dazu **„Flaggen anzeigen“** für die Länderauswahl. Land und Sprache erscheinen als kompakte Knöpfe mit Liste (siehe [Kopfzeile und Navigation](04-header.md#land-und-sprache-in-der-fu%C3%9Fzeile)), erst, wenn unter **Einstellungen → Märkte** mehr als ein Land bzw. eine Sprache aktiv ist.
 
-Über den Rechtstexten hat die **„Untere Leiste“** Platz für zwei **„Hervorgehobene Links“**, umrandet und in normaler Schriftgröße, z. B. „Vertrag widerrufen“ und „Verträge hier kündigen“. **„Cookie-Einstellungen“ anzeigen** ergänzt einen Knopf, der die Auswahl von Shopifys Cookie-Banner wieder öffnet. Wofür beides gut ist, steht unter [Pflichtangaben](11-compliance.md#9-widerruf-vertrag-widerrufen).
+Über den Rechtstexten hat die **„Untere Leiste“** Platz für zwei **„Hervorgehobene Links“**, umrandet und in normaler Schriftgröße, z. B. „Vertrag widerrufen“ und „Verträge hier kündigen“; rechts daneben stehen die Zahlungssymbole. **„Cookie-Einstellungen“ anzeigen** ergänzt am Ende der Rechtstexte einen Knopf, der die Auswahl von Shopifys Cookie-Banner wieder öffnet. Wofür beides gut ist, steht unter [Pflichtangaben](11-compliance.md#9-widerruf-vertrag-widerrufen).
 
-Ganz oben steht der Shopname groß in der Überschriften-Schrift über die ganze Breite (lange Namen brechen um); auf dunklem Farbschema in der Leitfarbe. Abschalten mit **„Shopname groß oben zeigen“** im Abschnitt **„Fußzeile“**. Neue Shops starten mit Schema 4 (dunkel).
+**„Shopname groß zeigen“** im Abschnitt **„Fußzeile“** zeigt den Shopnamen groß in der Überschriften-Schrift, auf dunklem Farbschema in der Leitfarbe. **„Position des Shopnamens“** bestimmt, wo:
+
+- **„Unten“** (so starten neue Shops): Der Name füllt als Letztes auf der Seite die ganze Breite. Die Größe richtet sich von selbst nach seiner Länge; sehr kurze Namen sind in der Höhe begrenzt, Namen über 16 Zeichen stehen am Handy in zwei Zeilen.
+- **„Oben“**: Der Name steht über den Spalten in fester Größe; lange Namen brechen um.
+
+Neue Shops starten mit Schema 4 (dunkel).
 
 Im Abschnitt **„Fußzeile“** selbst stellen Sie unter **„Spaltenüberschriften“** ein, wie die Überschriften der Spalten aussehen: **„Farbe“** (Schema-Farbe, Markenfarbe oder eigene Farbe; zu schwache Kontraste ersetzt das Theme durch die Schema-Farbe) und **„Stil“**: „Etikett (Daten-Schrift, klein, Großbuchstaben)“ (Standard), „Überschrift (Überschriften-Schrift, groß)“ oder „Schlicht (Fließtext-Schrift, mittel)“.
 

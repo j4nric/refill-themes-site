@@ -2,7 +2,7 @@
  "slug": "profile-scales",
  "kind": "block",
  "source": "blocks/profile-scales.liquid",
- "source_sha1": "a420e48752ea",
+ "source_sha1": "475dfa350f58",
  "accepts_blocks": true,
  "en": {
   "name": "Profile scales",
@@ -47,6 +47,47 @@
     ]
    },
    {
+    "type": "checkbox",
+    "id": "collapsible",
+    "label": "Collapsible",
+    "info": "As a row with a plus, like the product description. Rows of neighboring blocks form one list. Calculators also show their result while closed.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "open",
+    "label": "Open by default",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "collapsible",
+      "label": "Collapsible",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "heading",
+      "label": "Heading",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "collapsible",
+      "label": "Collapsible",
+      "op": "on"
+     }
+    ]
+   },
+   {
     "type": "select",
     "id": "style",
     "label": "Style",
@@ -70,7 +111,7 @@
     "type": "select",
     "id": "scale_width",
     "label": "Scale width",
-    "info": "Automatic: dots narrow, segments and bar full width. With dots, the first and last dot always sit above the end labels.",
+    "info": "The scale sits between its end labels. “Full width” stretches it across the free space in the row, “Automatic” and “Narrow” keep it short.",
     "default": "auto",
     "options": [
      {
@@ -174,6 +215,47 @@
     ]
    },
    {
+    "type": "checkbox",
+    "id": "collapsible",
+    "label": "Aufklappbar",
+    "info": "Als Zeile mit Plus wie die Produktbeschreibung. Zeilen benachbarter Blöcke bilden eine Liste. Rechner zeigen ihr Ergebnis auch zugeklappt.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "open",
+    "label": "Standardmäßig geöffnet",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "collapsible",
+      "label": "Aufklappbar",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "heading",
+      "label": "Überschrift",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "collapsible",
+      "label": "Aufklappbar",
+      "op": "on"
+     }
+    ]
+   },
+   {
     "type": "select",
     "id": "style",
     "label": "Darstellung",
@@ -197,7 +279,7 @@
     "type": "select",
     "id": "scale_width",
     "label": "Skalenbreite",
-    "info": "Automatisch: Punkte schmal, Kästchen und Balken über die ganze Breite. Bei Punkten stehen der erste und der letzte Punkt immer über den Beschriftungen der Enden.",
+    "info": "Die Skala steht zwischen den Beschriftungen ihrer Enden. „Volle Breite“ streckt sie über den freien Platz der Zeile, „Automatisch“ und „Schmal“ halten sie kurz.",
     "default": "auto",
     "options": [
      {

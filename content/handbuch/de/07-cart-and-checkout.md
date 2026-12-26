@@ -9,6 +9,7 @@ Refill hat einen Warenkorb als seitliches Fenster (Drawer) und eine Warenkorbsei
 - Unter „Zur Kasse“ steht eine Zeile in der Daten-Schrift: **„Liefertermin +“** und **„Geschenkoptionen +“** (wenn eingeschaltet, siehe [Wunschliefertermin](#wunschliefertermin) und [Geschenkoptionen](#geschenkoptionen)) und **„Zum Warenkorb“**. Ein Klick öffnet das Feld oben im Fuß, über der Zwischensumme; es ist immer nur eines offen. So bleibt „Zur Kasse“ am Handy bei einer Position ohne Scrollen sichtbar.
 - Bei vielen Positionen scrollt nur die Liste; Zwischensumme und „Zur Kasse“ bleiben unten stehen. Lange Produkttitel stehen in höchstens drei Zeilen.
 - Am Handy füllt der Drawer den Bildschirm, am Computer ist er 480 px breit.
+- Legt jemand etwas in den Warenkorb, öffnet der Drawer mit dem Klick und zeigt den Artikel mit Foto und Name; Preise und Summe folgen mit der Antwort des Shops. Lehnt der Shop ab, verschwindet der Artikel wieder und die Meldung steht da.
 - Entfernt jemand einen Artikel, steht acht Sekunden lang **„Rückgängig“** da. Mit Maus oder Tastatur darauf bleibt es stehen.
 - Gehören Positionen aus einer App zusammen (Garantie, Gravur, Bundle), nennen sie ihr Produkt bzw. ihre Bestandteile. Sperrt die App Menge oder Entfernen, fehlen die Knöpfe dafür.
 - Schließt mit Escape, Klick daneben oder dem Schließen-Button; der Fokus kehrt zum Auslöser zurück.
@@ -46,10 +47,10 @@ Theme-Einstellungen → **„Warenkorb“** → **„Anzahl im Warenkorb“**. D
 
 Vorlage „Warenkorb“ mit dem Abschnitt **„Warenkorb“** und zwei Blöcken:
 
-- **„Warenkorb: Positionen“**: Titel „WARENKORB“ groß, Artikel mit Bild, Optionen (z. B. „Größe: 500 g“), Abo-Plan, Mengenauswahl und Entfernen. **„Empfohlene Produkte zeigen“** (Standard an) blendet „Passt dazu“ unter den Positionen ein.
+- **„Warenkorb: Positionen“**: Titel „WARENKORB“ groß, darunter eine Zeile je Artikel mit Bild, Name, Variante (z. B. „30 Kapseln“), Abo-Plan, Menge, Preis und dem Kreuz zum Entfernen. **„Gratisprobe zeigen“** stellt die [Gratisproben](#gratisprobe-im-warenkorb) als Leiste über die Positionen. **„Empfohlene Produkte zeigen“** (Standard an) blendet „Passt dazu“ unter den Positionen ein.
 - **„Warenkorb: Übersicht“**: Fortschrittsbalken, Zwischensumme groß unter einer kräftigen Linie, Abo-Ersparnis, Hinweis zu Steuern und Versand, **„Zur Kasse →“**. Darunter eine Zeile **„Notiz +“ · „Liefertermin +“ · „Geschenkoptionen +“**: Jede öffnet ihr Feld über der Zeile; eine schon geschriebene Notiz bleibt offen. Einstellungen: **„Bestellnotiz anzeigen“**, **„Dynamische Checkout-Buttons anzeigen“** (unter der Zeile).
 
-Am Computer stehen die Positionen links und die Übersicht rechts als Karte mit dünnem Rahmen, die beim Scrollen stehen bleibt. Am Handy steht die Übersicht unter den Positionen.
+Am Computer stehen die Positionen links und die Übersicht rechts als Karte mit dünnem Rahmen, die beim Scrollen stehen bleibt. Am Handy steht die Übersicht unter den Positionen; Abo-Plan und Menge teilen sich dort eine Zeile unter Bild und Name.
 
 **Abo-Ersparnis:** Liegen Abo-Positionen im Warenkorb, zeigen Drawer und Übersicht unter der Zwischensumme eine Zeile „ABO-ERSPARNIS −1,99 €“: die Summe aus Preis ohne Abo minus Abo-Preis, mal Menge. Ohne Abo-Positionen entfällt sie.
 
@@ -59,13 +60,13 @@ Am Computer stehen die Positionen links und die Übersicht rechts als Karte mit 
 
 | Angabe | Beispiel |
 |---|---|
-| Zeilenpreis groß rechts neben der Menge, bei Rabatt oder Abo mit durchgestrichenem Normalpreis darüber | ~~19,90 €~~ 17,91 € |
+| Zeilenpreis groß rechts, bei Rabatt oder Abo mit durchgestrichenem Normalpreis darüber | ~~19,90 €~~ 17,91 € |
 | Stückpreis ab Menge 2 | „je 19,90 €“ |
 | Grundpreis | „23,43 €/100 g“ |
-| Abo-Plan als kleines Etikett in der Leitfarbe, daneben „Abo ändern“ | „LIEFERUNG ALLE 30 TAGE“ (siehe [Abo](10-subscriptions.md#6-abo-im-warenkorb)) |
-| Reichweite und nächste Lieferung bei Abo-Positionen, darunter ein schmaler Füllbalken | „REICHT 30 TAGE · NÄCHSTE: 28.12.“ |
+| Abo-Plan mit der Ersparnis in der Leitfarbe; ein Klick öffnet die Auswahl | „Alle 30 Tage · −10 %“ (siehe [Abo](10-subscriptions.md#6-abo-im-warenkorb)) |
+| Reichweite und nächste Lieferung bei Abo-Positionen, dazwischen ein schmaler Füllbalken (nur auf der Warenkorbseite) | „REICHT 30 TAGE · NÄCHSTE: 28.12.“ |
 | Ohne Abo, wenn die Variante einen Plan hat | „IM ABO 1,99 € SPAREN“ |
-| „Entfernen“ als Textlink unter der Menge | |
+| Entfernen | Kreuz am Ende der Zeile; am Handy bei Menge 1 der Papierkorb im Mengenfeld; in der Seitenleiste am Computer der Textlink „Entfernen“ |
 
 Der Füllbalken zeigt, wie weit die gelieferte Menge bis zur nächsten Lieferung reicht: voll, wenn sie mindestens bis dahin reicht (Menge 2 reicht doppelt so lange). Dafür braucht das Produkt **Portionen pro Packung** (optional Portionen pro Tag, siehe [Produktdaten](09-product-data.md)); ohne diese Angaben entfallen Balken und „Reicht …“, „Nächste: …“ bleibt.
 
@@ -190,13 +191,14 @@ Proben in keine andere Kollektion legen. Bequem: eine **automatische Kollektion*
 | „Kollektion mit Proben“ | Ohne Kollektion ist die Funktion aus. Es erscheinen bis zu 8 verfügbare Produkte. |
 | „Ab Bestellwert“ | Betrag in Shop-Währung **ohne** Proben, z. B. `40`. `0` = ohne Mindestwert (mindestens ein anderes Produkt muss im Warenkorb liegen). |
 | „Proben pro Bestellung“ | 1–3, Standard 1. |
-| „Auswahl in der Seitenleiste zeigen“ | Standard an. Auf der Warenkorbseite steuert der Block **„Warenkorb: Übersicht“** → **„Gratisprobe zeigen“** die Anzeige (unter dem Fortschrittsbalken). |
+| „Auswahl in der Seitenleiste zeigen“ | Standard an. Auf der Warenkorbseite steht die Auswahl als Leiste über den Positionen (am Handy darunter): Block **„Warenkorb: Positionen“** → **„Gratisprobe zeigen“**. Alternativ in der Übersicht unter dem Fortschrittsbalken: Block **„Warenkorb: Übersicht“** → **„Gratisprobe zeigen“**. Schalten Sie nur eine der beiden Stellen ein. |
 | „Proben in Produktlisten ausblenden“ | Standard an. Siehe oben. |
 
 **So sieht es aus:**
 
 - **Unter der Schwelle** zeigt der [Fortschrittsbalken](#fortschrittsbalken-mit-stufen) die Stufe „Gratisprobe“ und „Noch 12,10 € bis zur Gratisprobe“ – ein eigener Hinweis entfällt, damit nichts doppelt steht. Stufe und Auswahl gibt es nur, solange mindestens eine Probe lieferbar ist.
-- **Ab der Schwelle** erscheint auf Karton das Etikett „GRATISPROBE“ mit „Wähle deine Gratisprobe.“ und den Proben als kleine Kacheln (Bild, Titel, „Gratis“, Button „Wählen“). Eine gewählte Probe ist mit „✓ Gewählt“ und „Entfernen“ markiert. Bei einer erlaubten Probe lässt sie sich mit „Tauschen“ gegen eine andere wechseln.
+- **Ab der Schwelle, Warenkorbseite:** Eine Leiste „Gratisprobe wählen“ zeigt die Proben mit Bild, Name und Plus; ein Klick legt die Probe in den Warenkorb. Danach steht nur noch die gewählte Probe da, „Tauschen“ öffnet die übrigen. Sind zwei oder drei Proben erlaubt, tragen gewählte einen Haken, ein weiterer Klick entfernt sie. So bleibt „Zur Kasse“ am Computer ohne Scrollen zu sehen. Beginnen alle Proben gleich bis zu einem Doppelpunkt („Probe: …“), lässt die Leiste diesen Teil weg.
+- **Ab der Schwelle, Seitenleiste:** Dort erscheint auf Karton das Etikett „GRATISPROBE“ mit „Wähle deine Gratisprobe.“ und den Proben als kleine Kacheln (Bild, Titel, „Gratis“, Button „Wählen“). Eine gewählte Probe ist mit „✓ Gewählt“ und „Entfernen“ markiert. Bei einer erlaubten Probe lässt sie sich mit „Tauschen“ gegen eine andere wechseln.
 - **Fällt der Warenkorb unter die Schwelle** (Menge verringert, Artikel entfernt), entfernt das Theme die Probe und zeigt „Gratisprobe entfernt: Der Bestellwert ohne Proben liegt unter 40,00 €.“ Liegen mehr Proben im Warenkorb als erlaubt oder eine Probe mehrfach, korrigiert es das ohne Hinweis.
 - **Andere Währungen (Märkte):** Die Schwelle wird wie beim Fortschrittsbalken umgerechnet; ohne Kurs bleibt die Auswahl verborgen.
 - **Auf der Produktseite einer Probe** (Variante zu 0 €, Produkt in der Proben-Kollektion) fehlen Mengenfeld und „Jetzt kaufen“; der Knopf legt eine Probe in den Warenkorb.
@@ -235,6 +237,8 @@ Kunden wählen aus einer Kollektion mehrere Produkte und legen sie gemeinsam in 
 4. Legen Sie unter **Rabatte** einen passenden **automatischen Rabatt** an, z. B. 10 % auf Produkte dieser Kollektion ab 3 Artikeln. Das Theme gewährt selbst keinen Rabatt – der Angebotstext muss zur Rabattregel passen.
 
 Jedes Produkt steht in einer Zeile mit fester Höhe: Bild, Name, darunter die Varianten, darunter Preis und Grundpreis, rechts die Menge (am Handy neben dem Preis). Produkte mit mehreren verfügbaren Varianten zeigen ihre Werte als Schalter in einer Zeile – ein Klick wählt, mehrere Optionen stehen nebeneinander, bei wenig Platz lässt sich die Leiste waagerecht wischen (ein Verlauf am Rand zeigt das an). Werte, die es nicht mehr gibt, sind gesperrt, Kombinationen, die es nicht gibt, durchgestrichen. Bei **mehr als zwei Optionen** oder vielen bzw. langen Werten (zusammen mehr als etwa 42 Zeichen, gezählt mit Innenabstand) steht stattdessen eine Auswahlliste mit allen Kombinationen, etwa „Vanille / 500 g“. Produkte ohne Wahl zeigen an derselben Stelle den Variantennamen („500 g“). Ohne JavaScript steht immer die Auswahlliste.
+
+**Das Set füllt sich sichtbar:** Unten im Fenster steht, was schon im Set ist. Für jedes Stück der Mindestmenge gibt es einen Platz: Leer ist er eine gestrichelte Lücke, gewählte Produkte stehen als Packung darin. Daneben zeigt das Theme „2 von 3“ und was noch fehlt („Noch eins fehlt“, „aus mindestens 3 verschiedenen Produkten“, „Das Set ist komplett“), dazu die Summe und den Knopf. Freigestellte Bilder stehen auf einem Brett, Fotos mit Hintergrund erscheinen als Kacheln. Die Leiste bleibt unten stehen, solange Kunden durch die Liste scrollen, und endet mit dem Set. Bei mehr als acht Stück Mindestmenge zeigt ein Füllbalken den Stand.
 
 **„Darstellung“:** **„Zeilen“** (Standard, oben) oder **„Kacheln“** – je Produkt eine Kachel mit Bild (4 : 3), Name in zwei Zeilen, Preis, festem Platz für zwei Optionen und der Menge über die ganze Breite. Alle Kacheln einer Reihe sind gleich hoch; die Spaltenzahl richtet sich nach der Breite (mindestens etwa 144 px je Kachel: am Handy und in einem Drittel der Seite zwei, in der halben Seite drei). Kacheln brauchen mehr Höhe als Zeilen – gut für wenige Produkte mit aussagekräftigen Bildern. Bereits vorhandene Positionen im Warenkorb bleiben erhalten. Lässt sich das Set mit den gerade bestellbaren Produkten nicht füllen (zu wenige Stück oder zu wenige verschiedene Produkte), blendet der Shop den Block aus; im Editor bleibt er mit einem Hinweis stehen. Mehr als der Bestand lässt sich nicht wählen, und Mengenregeln aus dem B2B-Katalog gelten auch hier.
 
@@ -302,11 +306,11 @@ Der Block liest die Varianten-Metafelder **„Metafeld: Produkte im Bundle“** 
 
 ## Erneut bestellen
 
-Der Block **„Erneut bestellen“** zeigt angemeldeten Kunden ihre letzte Bestellung (**„Anzahl Positionen“**) und legt alle verfügbaren Positionen mit einem Klick erneut in den Warenkorb. Ist weniger da als damals bestellt oder gilt inzwischen eine Mindestmenge, steht die Menge, die heute geht, mit Grund in der Zeile. Für Gäste und Kunden ohne Bestellung blendet er sich aus. Voraussetzung: Kundenkonten sind aktiviert. Die Positionen stehen im selben Zeilenformat wie im Set: Bild, Name, darunter die Variante, darunter Menge und Hinweise wie „Ausverkauft“ oder „Vorbestellung: Mitte Dezember“.
+Der Block **„Erneut bestellen“** zeigt angemeldeten Kunden ihre letzte Bestellung (**„Anzahl Positionen“**) und legt alle verfügbaren Positionen mit einem Klick erneut in den Warenkorb. Ist weniger da als damals bestellt oder gilt inzwischen eine Mindestmenge, steht die Menge, die heute geht, mit Grund in der Zeile. Für Gäste und Kunden ohne Bestellung blendet er sich aus. Voraussetzung: Kundenkonten sind aktiviert. Die Packungen stehen nebeneinander auf einem Brett, darunter Name, Menge und Variante („2 × 180 Kapseln“) und Hinweise wie „Ausverkauft“ oder „Vorbestellung: Mitte Dezember“. Am Handy lassen sich ab fünf Artikeln die Packungen seitlich wischen.
 
 ### Restreichweite
 
-Mit **„Restreichweite zeigen“** (Standard: aus, in den Startseiten der Stile Refill und Mortar an) schätzt der Block je Artikel, wie lange er noch reicht: „Reicht noch etwa 8 Tage“, „Reicht noch etwa bis heute“ oder „Seit etwa 5 Tagen aufgebraucht“, dazu ein schmaler Füllbalken. Menge und Variante stehen dann in einer Zeile, z. B. „2 × 180 Kapseln“.
+Mit **„Restreichweite zeigen“** (Standard: aus, in den Startseiten der Stile Refill und Mortar an) schätzt der Block je Artikel, wie lange er noch reicht. Die Packung ist dann so weit gefüllt, wie der Vorrat noch reicht: oben blass, unten voll, dazwischen eine Linie. Daneben steht groß „Noch etwa 8 Tage übrig“; ist der Vorrat zu Ende, steht dort „Seit etwa 5 Tagen aufgebraucht“. Das braucht ein freigestelltes Produktbild (PNG oder WebP mit Transparenz) oder, mit der Theme-Einstellung **„Produktfotos auf weißem Grund freistellen“**, ein Studiofoto auf einfarbigem hellem Grund. Andere Fotos stehen ganz da, mit einem schmalen Füllbalken darunter.
 
 Gerechnet wird mit **Portionen pro Packung** mal Menge, geteilt durch **Portionen pro Tag** (ohne Angabe eine), siehe [Produktdaten](09-product-data.md). Gezählt wird ab dem Tag, an dem Sie den Artikel als versendet markiert haben, sonst ab der Bestellung. Zählt Ihr Shop die Reichweite in Portionen, steht dort „Noch etwa 16 Tassen übrig“; dafür braucht das Produkt „Portionen pro Tag“.
 

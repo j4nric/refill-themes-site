@@ -2,7 +2,7 @@
  "slug": "quick-order",
  "kind": "block",
  "source": "blocks/quick-order.liquid",
- "source_sha1": "d57051af3d20",
+ "source_sha1": "53c7f31bf807",
  "accepts_blocks": false,
  "en": {
   "name": "Quick order list",
@@ -121,7 +121,24 @@
     "type": "checkbox",
     "id": "show_image",
     "label": "Show image",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Products of a collection"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Products of a collection"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -254,7 +271,24 @@
     "type": "checkbox",
     "id": "show_image",
     "label": "Bild anzeigen",
-    "default": true
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Produkte einer Kollektion"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Produkte einer Kollektion"
+     }
+    ]
    },
    {
     "type": "checkbox",

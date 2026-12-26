@@ -37,12 +37,24 @@ Mit Weg B sind die Namen schon richtig; die Theme-Einstellung brauchen Sie dann 
 
 Der Block **„Kaufoptionen“** ist in allen Produktvorlagen enthalten. Er erscheint nur bei Produkten mit Abo-Plänen.
 
-- Abo-Zeilen stehen zuerst, mit Ersparnis in Prozent und als Betrag („Du sparst 1,99 € pro Lieferung“), der Einmalkauf zuletzt.
+- Das Abo steht zuerst, der Einmalkauf danach. Mit der Einstellung **„Darstellung“** wählen Sie zwischen Reitern und Zeilen (siehe unten).
 - Ein Wechsel aktualisiert Preis, Kennzahlen (Preis pro Tag mit Abo-Preis) und Zeitleiste ohne Neuladen der Seite.
 - Der Kaufknopf heißt mit gewähltem Abo „Abo in den Warenkorb“, beim Einmalkauf „In den Warenkorb“ – ebenso in der fixierten Kaufleiste und in der Schnellansicht.
 - Darunter steht der Link „Abo-Bedingungen“, sobald Sie unter **Einstellungen → Richtlinien** eine Abo-Richtlinie eingetragen haben. Eine Einstellung im Theme gibt es dafür nicht.
 
-Einstellungen im Block: **„Füllbalken mit Lieferterminen anzeigen“** und **„Intervall passend zur Reichweite empfehlen“**.
+Einstellungen im Block: **„Darstellung“**, **„Füllbalken mit Lieferterminen anzeigen“** und **„Intervall passend zur Reichweite empfehlen“**.
+
+### Reiter oder Zeilen
+
+| Darstellung | So sieht es aus |
+|---|---|
+| „Reiter“ | „Abo“ und „Einmalkauf“ stehen nebeneinander, beide mit Preis und Grundpreis. Ist das Abo gewählt, erscheinen darunter die Lieferabstände als Felder mit ihrem Rabatt („30 Tage · passt zur Packung · −10 %“), der Füllbalken und der Satz „Du sparst 3,49 € pro Lieferung. Danach alle 30 Tage.“ Beim Einmalkauf nennt der Reiter „Abo“ den niedrigsten Preis mit „ab“ und alle Abstände. |
+| „Zeilen“ | Eine Zeile je Kaufart untereinander, mit Ersparnis in Prozent und als Betrag. |
+
+- Neue Blöcke und die mitgelieferten Vorlagen zeigen Reiter, bestehende Blöcke behalten nach dem Update die Zeilen.
+- Ein Klick auf „Abo“ wählt den Abstand, der zur Packung passt, oder den zuletzt gewählten.
+- Reiter brauchen **eine Plan-Gruppe mit höchstens vier Abständen**, die das Theme am Plannamen erkennt („Alle 30 Tage“, „Deliver every 3 weeks“). Bei mehreren Gruppen, Vorauszahlung, Einstiegsrabatt, Vorbestellungen und Plänen ohne erkennbaren Abstand („Monatsabo“) zeigt der Block von selbst die Zeilen, auch wenn „Reiter“ eingestellt ist.
+- Der Block **„Hervorgehobenes Produkt“** hat dieselbe Einstellung unter „Kaufoptionen (Abo) anzeigen“. Die Schnellansicht bleibt bei Zeilen.
 
 ### Intervall passend zur Reichweite
 
@@ -56,7 +68,7 @@ Dafür braucht das Produkt Portionen-Angaben (Portionen pro Packung, optional Po
 
 ### Viele Intervalle, mehrere Abo-Gruppen
 
-- **Bis zu vier Pläne** in einer Gruppe stehen als einzelne Zeilen untereinander.
+- **Bis zu vier Pläne** in einer Gruppe stehen als Felder unter dem Reiter „Abo“ bzw. als einzelne Zeilen untereinander.
 - **Ab fünf Plänen** zeigt das Theme eine Zeile mit dem Namen der Gruppe (z. B. „Spar-Abo“) und darunter das Auswahlfeld „Lieferintervall“. Preis, Ersparnis und Grundpreis der Zeile gehören zum Intervall im Feld; der Vorschlag passend zur Reichweite ist schon eingestellt. Gezählt wird je Variante, denn nicht jede Größe muss jeden Plan anbieten. Ohne JavaScript steht jeder Plan als eigene Zeile da.
 - **Mehrere Gruppen** an einem Produkt, z. B. „Spar-Abo“ und „Vorauszahlung“: Der Name der Gruppe steht über ihren Zeilen. Wählen Sie in der Abo-App darum Gruppennamen, die Ihre Kunden verstehen. Bei nur einer Gruppe mit bis zu vier Plänen erscheint der Name nicht.
 
@@ -101,7 +113,7 @@ Wenn ein Produkt in der App als „nur im Abo erhältlich“ eingerichtet ist, i
 
 ## 4. Lieferzeitleiste
 
-Bei gewähltem Abo zeigt ein Füllbalken unter den Kaufart-Zeilen, wie weit eine Packung im Lieferintervall reicht (dieselbe Skala haben Etikett-Tafel, Block „Füllbalken“, Reichweitenrechner und Warenkorb): Der ganze Balken ist das Intervall (z. B. 30 Tage), die Füllung die Reichweite der Packung (z. B. „30 Tage Vorrat“; reicht sie kürzer, bleibt der Rest leer). Ohne Portionsangabe ist der Balken voll und nennt das Intervall („Lieferung alle 30 Tage“). Mit „Reichweite zählen in: Portionen“ rechnet der Balken in Portionen („50 Tassen je Packung“) und braucht dafür die Portionen pro Tag, siehe [Produktdaten](09-product-data.md#reichweite-in-portionen-statt-tagen). Darunter stehen drei Marken:
+Bei gewähltem Abo zeigt ein Füllbalken unter den Kaufart-Zeilen, was die Packung bis zur nächsten Lieferung abdeckt (dieselbe Skala haben Etikett-Tafel, Block „Füllbalken“, „Abo in Schritten“ und Warenkorb): Der ganze Balken ist die Packung, dunkel bis zur nächsten Lieferung („30 Tage bis Lieferung 2“), hell mit Teilstrichen die Reserve, die dann noch da ist („+15 Tage“). Reicht die Packung kürzer als das Intervall, bleibt der Rest bis zur Lieferung leer („22 Tage Vorrat“). Ohne Portionsangabe ist der Balken voll. Mit „Reichweite zählen in: Portionen“ rechnet der Balken in Portionen („50 Tassen je Packung“) und braucht dafür die Portionen pro Tag, siehe [Produktdaten](09-product-data.md#reichweite-in-portionen-statt-tagen). Darunter stehen die Marken:
 
 | Punkt | Beispiel | Woher |
 |---|---|---|
@@ -125,7 +137,7 @@ Ist **„Schnellkauf auf Produktkarten“** aktiv, gilt:
 - Abo-Positionen zeigen den Namen des Plans als kleines Etikett und darunter die Reichweite mit der nächsten Lieferung, z. B. „Reicht 30 Tage · Nächste: 28.12.“, mit einem schmalen Füllbalken: voll, wenn die gelieferte Menge bis zur nächsten Lieferung reicht. Die nächste Lieferung rechnet wie auf der Produktseite ab dem Bestelltag plus Intervall (ohne erkennbares Intervall entfällt sie, ohne Portionen pro Packung entfallen Reichweite und Balken).
 - Der Preis ohne Abo steht durchgestrichen neben dem Abo-Preis, damit die Ersparnis sichtbar bleibt.
 - **Vorausbezahltes Abo:** Der Preis gilt für alle Lieferungen, darüber steht „6 Lieferungen im Voraus bezahlt“; durchgestrichen ist der Einzelpreis derselben Zahl von Lieferungen. **Zwei Preisstufen:** „Erste Lieferung 16,00 €, danach 18,00 €“ für die Menge der Position; mit einem Rabatt auf die Position entfällt der Satz.
-- **Abo ändern:** Neben dem Plannamen einer Abo-Position öffnet „Abo ändern“ darunter dieselbe Liste wie beim Wechsel zum Abo (Zeilen mit Kästchen), mit allen Plänen der Variante und „Einmalkauf“ (nicht bei Produkten, die es nur im Abo gibt); der aktuelle Plan ist gewählt, „Übernehmen“ stellt um. Danach steht der Tastaturfokus wieder auf „Abo ändern“. Ohne JavaScript führt „Abo ändern“ zur Produktseite.
+- **Abo ändern:** Ein Klick auf den Plan einer Abo-Position („Alle 30 Tage · −10 %“) öffnet darunter dieselbe Liste wie beim Wechsel zum Abo (Zeilen mit Kästchen), mit allen Plänen der Variante und „Einmalkauf“ (nicht bei Produkten, die es nur im Abo gibt); der aktuelle Plan ist gewählt, „Übernehmen“ stellt um. Danach steht der Tastaturfokus wieder auf dem Plan. Ohne JavaScript führt der Klick zur Produktseite.
 - Positionen **ohne** Abo, deren Produkt einen Plan hat, bieten einen Wechsel an: als Textlink „Im Abo 1,99 € sparen“ (die Ersparnis für die Menge der Position; wo Shopify den Abo-Preis nicht nennt, „Im Abo 10 % sparen“) bzw. „Als Abo bestellen“. Hat die Variante einen Plan, stellt ein Klick die Position darauf um (den Plannamen hören nur Screenreader); ist dieser Plan vorausbezahlt, öffnet sich erst die Liste. Bei mehreren Plänen öffnet der Hinweis eine Liste der Pläne mit Planname und Ersparnis (der erste ist gewählt, lange Namen brechen um und bleiben am Handy ganz lesbar), „Übernehmen“ stellt um; unterscheiden sich die Ersparnisse, heißt der Hinweis „Im Abo bis zu 2,98 € sparen“. Ohne JavaScript führt er zur Produktseite.
 - Dynamische Checkout-Buttons (PayPal, Apple Pay, Shop Pay) sind auf Produktseiten mit Abo ausgeblendet, weil sie Abos nicht abbilden.
 
@@ -151,28 +163,30 @@ Zwei Blöcke für die Produktseite helfen beim Entscheiden fürs Abo. Beide rech
 
 ### Reichweitenrechner „Wie lange reicht das?“
 
-Kunden tragen ihren Verbrauch ein (Zahl und „pro Tag“ oder „pro Woche“) und sehen sofort:
+Der Rechner ist ein Satz: „Bei 2 Tassen pro Tag reicht eine Packung 25 Tage, bis 20. Januar.“ Kunden ändern darin die Zahl (mit Minus und Plus oder als Eingabe) und „pro Tag“ oder „pro Woche“ und sehen sofort:
 
-- **Reicht etwa:** wie lange eine Packung der gewählten Variante reicht (Portionen pro Packung ÷ Verbrauch).
-- **Passendes Abo-Intervall:** der Abo-Plan mit dem längsten Lieferintervall, das der Vorrat noch abdeckt (wie die Empfehlung in den Kaufoptionen, mit etwa 10 % Spielraum; gerechnet mit ganzen Tagen wie die angezeigte Reichweite, damit Rechner und Kaufoptionen denselben Plan empfehlen). Ist jedes Intervall länger als der Vorrat, erscheint das kürzeste mit einem Hinweis. Reicht die Packung mehr als doppelt so lang wie das längste Intervall, steht statt einer Empfehlung, dass ein Einmalkauf besser passt.
+- **Das Ergebnis im Satz:** wie lange eine Packung der gewählten Variante reicht (Portionen pro Packung ÷ Verbrauch).
+- **Der passende Plan** in der Zeile darunter („Alle 30 Tage passt.“): der Abo-Plan mit dem längsten Lieferintervall, das der Vorrat noch abdeckt (wie die Empfehlung in den Kaufoptionen, mit etwa 10 % Spielraum; gerechnet mit ganzen Tagen wie die angezeigte Reichweite, damit Rechner und Kaufoptionen denselben Plan empfehlen). Ist jedes Intervall länger als der Vorrat, erscheint das kürzeste mit einem Hinweis. Reicht die Packung mehr als doppelt so lang wie das längste Intervall, steht statt einer Empfehlung, dass ein Einmalkauf besser passt.
 - **„Dieses Intervall wählen“** wählt den Plan im Block „Kaufoptionen“; Preis, Kennzahlen und Lieferzeitleiste ändern sich wie bei einer Auswahl von Hand.
 
-Der Startwert ist „Portionen pro Tag“ aus den Produktdaten. Das Eingabefeld heißt passend zur Theme-Einstellung **„Bezeichnung der Portion“**, z. B. „Anzahl Tagesdosen“, „Anzahl Tassen“ oder „Anzahl Anwendungen“.
+Der Startwert ist „Portionen pro Tag“ aus den Produktdaten. Die Einheit im Satz folgt der Theme-Einstellung **„Bezeichnung der Portion“**, z. B. „Tassen“, „Dosen“ oder „Anwendungen“.
 
-Einstellungen: **Überschrift** (leer: „Wie lange reicht das?“), **Text**, **Verbrauch eingeben pro** Tag oder Woche (Voreinstellung, Kunden können wechseln), **Bezeichnung des Eingabefelds** (leer: automatisch), **Passendes Abo-Intervall empfehlen**. Ohne Abo-Pläne zeigt der Block nur die Reichweite.
+Mit **„Aufklappbar“** wird der Rechner eine Zeile im [Datenblatt](06-product-page.md#datenblatt-unter-dem-kaufknopf): Die Reichweite („45 Tage“) steht auch zugeklappt da und folgt Größe und Verbrauch. Der Ersparnisrechner kann dasselbe („spart 27,92 €“).
 
-Die Reichweite steht als Ergebnis in einer Zelle in der Leitfarbe. Darunter zeigt ein Füllbalken mit derselben Skala wie die Kaufoptionen, ob die Packung bis zur nächsten Lieferung des empfohlenen Abos reicht: Der ganze Balken ist das Intervall, die Füllung die Reichweite. Reicht die Packung, ist er voll („Nachschub an Tag 30“); reicht sie kürzer, bleibt die Lücke leer („22 Tage Vorrat“, Marke „Tag 30: nächste Lieferung“). Ohne Empfehlung ist er voll („45 Tage Vorrat“). Balken und Werte folgen jeder Eingabe.
+Einstellungen: **Überschrift** (leer: „Wie lange reicht das?“), **Text**, **Verbrauch eingeben pro** Tag oder Woche (Voreinstellung, Kunden können wechseln), **Packung im Satz** (z. B. „eine Dose“ oder „ein Beutel“, auch aus einem Metafeld; leer: „eine Packung“), **Bezeichnung des Eingabefelds** (liest nur der Screenreader vor; leer: automatisch), **Passendes Abo-Intervall empfehlen**. Ohne Abo-Pläne zeigt der Block nur die Reichweite.
+
+Das Ergebnis steht im Satz auf der Leitfarbe; Satz und Plan folgen jeder Eingabe.
 
 Auch im Block **„Hervorgehobenes Produkt“** verfügbar: **„Reichweitenrechner anzeigen“** (Standard aus).
 
 ### Ersparnisrechner
 
-Vergleicht Abo und Einzelkauf, hochgerechnet auf ein Jahr:
+Zeigt eine große Zahl, die Ersparnis im Jahr, und darunter zwei Balken: Einzelkauf und Abo im Verhältnis ihrer Kosten. Mit „Verbrauch eingeben lassen“ steht der Verbrauch als Satz darüber („Bei 2 Tassen pro Tag“). Gerechnet wird so:
 
 - **Packungen** im Jahr: 365 Tage ÷ Reichweite, gerundet.
 - **Einzelkauf:** Packungen × Preis der gewählten Variante.
 - **Im Abo:** dieselben Packungen; so viele davon zum Preis des passenden Plans, wie der Plan im Jahr liefert (365 Tage ÷ Lieferintervall, gerundet), den Rest zum Einzelpreis. Beispiel: Packung reicht 22 Tage, Plan liefert alle 30 Tage – 17 Packungen im Jahr, davon 12 im Abo und 5 einzeln. Staffelt die Abo-App den Rabatt (z. B. „erste 3 Lieferungen −20 %, danach −10 %“), rechnet der Block jede Stufe mit, bei vorausbezahlten Abos mit dem Preis je Lieferung.
-- **Ersparnis:** die Differenz, als Ergebnis in einer Zelle in der Leitfarbe. Ohne Preisvorteil entfallen die drei Beträge.
+- **Ersparnis:** die Differenz, groß über den Balken. Ohne Preisvorteil entfallen Zahl und Balken.
 - **Weniger Verpackung** (optional): Gramm Verpackung, die eine Packung gegenüber dem Neukauf spart, × Packungen. Quelle: ein Zahlen-Metafeld (Einstellung **„Metafeld: gesparte Verpackung je Packung (g)“**, z. B. `custom.packaging_saved`; Varianten-Metafeld vor Produkt-Metafeld, so gilt der Wert nur für den Nachfüllbeutel) oder ein fester Wert.
 
 Einstellungen: **Überschrift** (leer: „Abo oder Einzelkauf?“), **Text**, **Verbrauch eingeben lassen**, **Verbrauch eingeben pro** (erscheint nur damit), **Bezeichnung des Eingabefelds**, **Hinweis zur Schätzung anzeigen** („Schätzung … ohne Versandkosten. Packungen über die Abo-Lieferungen hinaus sind zum Einzelpreis gerechnet.“), dazu die Verpackungsangaben (die **Bezeichnung** erscheint, sobald eine Verpackungsangabe eingetragen ist).
@@ -196,7 +210,7 @@ Der Block **„Set zusammenstellen“** verkauft auf Wunsch auch Abos: Kunden w�
 | Problem | Lösung |
 |---|---|
 | Reichweiten- oder Ersparnisrechner fehlt | „Portionen pro Packung“ für das Produkt bzw. die Variante befüllen. Der Ersparnisrechner braucht außerdem einen Abo-Plan mit Rabatt oder eine Verpackungsangabe; hat nur eine andere Variante einen Abo-Plan (z. B. der Nachfüllbeutel), erscheint er erst, wenn sie gewählt ist. |
-| Kein „Passendes Abo-Intervall“ | Intervall im Plan-Namen bzw. der ersten Option als Zahl plus Tag/Woche/Monat benennen (Abschnitt 1). |
+| Der Rechner empfiehlt kein Abo-Intervall | Intervall im Plan-Namen bzw. der ersten Option als Zahl plus Tag/Woche/Monat benennen (Abschnitt 1). |
 | „Dieses Intervall wählen“ fehlt | Der Block „Kaufoptionen“ muss auf derselben Seite (bzw. im selben „Hervorgehobenen Produkt“) stehen. |
 | Kaufoptionen erscheinen nicht | Plan in der Abo-App dem Produkt zuordnen; Block „Kaufoptionen“ in der Produktvorlage prüfen. |
 | Im Set fehlt die Abo-Wahl | „Set im Abo anbieten“ einschalten und allen Produkten und Varianten im Set denselben Plan zuordnen; der Hinweis im Editor nennt das Produkt, dem er fehlt (Abschnitt 10). |

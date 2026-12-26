@@ -2,7 +2,7 @@
  "slug": "image",
  "kind": "block",
  "source": "blocks/image.liquid",
- "source_sha1": "2c0fc3aee225",
+ "source_sha1": "ad36c68cb554",
  "accepts_blocks": false,
  "en": {
   "name": "Image",
@@ -33,6 +33,12 @@
       "op": "filled"
      }
     ]
+   },
+   {
+    "type": "inline_richtext",
+    "id": "caption",
+    "label": "Caption",
+    "info": "Optional: a short sentence or the photo credit. The image makes room for it in the bottom corner; on narrow images and with long text it appears below the image."
    },
    {
     "type": "url",
@@ -236,6 +242,12 @@
       "op": "filled"
      }
     ]
+   },
+   {
+    "type": "inline_richtext",
+    "id": "caption",
+    "label": "Bildunterschrift",
+    "info": "Optional: ein kurzer Satz oder der Bildnachweis. Das Bild macht ihr unten in der Ecke Platz; auf schmalen Bildern und bei langem Text steht sie unter dem Bild."
    },
    {
     "type": "url",

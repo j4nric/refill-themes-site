@@ -2,7 +2,7 @@
  "slug": "icon-with-text",
  "kind": "block",
  "source": "blocks/icon-with-text.liquid",
- "source_sha1": "3e43476f5ad9",
+ "source_sha1": "2dd78cc5d8f9",
  "accepts_blocks": false,
  "en": {
   "name": "Icon with text",
@@ -469,6 +469,10 @@
      {
       "value": "heading_row",
       "label": "Icon beside heading, text below"
+     },
+     {
+      "value": "label",
+      "label": "Label"
      }
     ],
     "visible_if": [
@@ -513,6 +517,13 @@
       "label": "Layout",
       "op": "is_not",
       "value": "Icon beside heading, text below"
+     },
+     "and",
+     {
+      "setting": "layout",
+      "label": "Layout",
+      "op": "is_not",
+      "value": "Label"
      },
      "and",
      {
@@ -1039,6 +1050,10 @@
      {
       "value": "heading_row",
       "label": "Icon neben Überschrift, Text darunter"
+     },
+     {
+      "value": "label",
+      "label": "Schild"
      }
     ],
     "visible_if": [
@@ -1083,6 +1098,13 @@
       "label": "Anordnung",
       "op": "is_not",
       "value": "Icon neben Überschrift, Text darunter"
+     },
+     "and",
+     {
+      "setting": "layout",
+      "label": "Anordnung",
+      "op": "is_not",
+      "value": "Schild"
      },
      "and",
      {

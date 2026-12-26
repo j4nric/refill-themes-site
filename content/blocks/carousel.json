@@ -2,7 +2,7 @@
  "slug": "carousel",
  "kind": "block",
  "source": "blocks/carousel.liquid",
- "source_sha1": "a2ff32bd72c0",
+ "source_sha1": "883d9f43f561",
  "accepts_blocks": true,
  "en": {
   "name": "Carousel",
@@ -30,7 +30,7 @@
     "type": "select",
     "id": "controls_position",
     "label": "Controls position",
-    "info": "“On the slides” places the arrows and counter in the bottom corner of the carousel (about 150 × 44 px) and suits images. For slides with text, product cards or videos with their own controls at the bottom, choose “Below the slides”. “On the slides, mobile only” applies while the carousel is narrower than 750 px, so also in narrow columns on desktop.",
+    "info": "“On the slides” places the arrows and counter over the slides (about 150 × 44 px) and suits images; “On the slides, mobile only” applies while the carousel is narrower than 750 px. “In the corner” puts the arrows into a free corner of the last visible slide, without a counter, and turns quotes into cards with a name tag. For product cards or videos with their own controls at the bottom, choose “Below the slides”.",
     "default": "below",
     "options": [
      {
@@ -44,6 +44,10 @@
      {
       "value": "overlay_mobile",
       "label": "On the slides, mobile only"
+     },
+     {
+      "value": "corner",
+      "label": "In the corner"
      }
     ]
    },
@@ -202,7 +206,7 @@
     "type": "select",
     "id": "controls_position",
     "label": "Position der Steuerung",
-    "info": "„Auf den Folien“ legt Pfeile und Zähler unten in die Ecke des Karussells (etwa 150 × 44 px) und passt zu Bildern. Bei Folien mit Text, Produktkarten oder Videos mit eigener Steuerung am unteren Rand „Unter den Folien“ wählen. „Auf den Folien, nur am Handy“ gilt, solange das Karussell schmaler als 750 px ist, also auch in schmalen Spalten am Desktop.",
+    "info": "„Auf den Folien“ legt Pfeile und Zähler über die Folien (etwa 150 × 44 px) und passt zu Bildern; „Auf den Folien, nur am Handy“ gilt, solange das Karussell schmaler als 750 px ist. „In der Ecke“ setzt die Pfeile ohne Zähler in eine freie Ecke der letzten sichtbaren Folie und macht aus Zitaten Karten mit Namensschild. Bei Produktkarten oder Videos mit eigener Steuerung unten „Unter den Folien“ wählen.",
     "default": "below",
     "options": [
      {
@@ -216,6 +220,10 @@
      {
       "value": "overlay_mobile",
       "label": "Auf den Folien, nur am Handy"
+     },
+     {
+      "value": "corner",
+      "label": "In der Ecke"
      }
     ]
    },

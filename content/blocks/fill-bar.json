@@ -2,7 +2,7 @@
  "slug": "fill-bar",
  "kind": "block",
  "source": "blocks/fill-bar.liquid",
- "source_sha1": "516271b1e9a8",
+ "source_sha1": "73b2fabab94d",
  "accepts_blocks": false,
  "en": {
   "name": "Fill bar",
@@ -78,7 +78,30 @@
     "type": "text",
     "id": "label",
     "label": "Text in the bar",
-    "info": "Empty: automatic with “Product”, e.g. “Refill on day 30”."
+    "info": "Empty: automatic with “Product”, e.g. “30 days until the next pack”."
+   },
+   {
+    "type": "text",
+    "id": "reserve",
+    "label": "Reserve text",
+    "info": "What is left when the next delivery arrives, from “Fill level” to “Maximum”, e.g. “+15 days”. If it is less than a quarter of the bar, the text appears below it.",
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Custom values"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Source",
+      "op": "is",
+      "value": "Custom values"
+     }
+    ]
    },
    {
     "type": "text",
@@ -187,7 +210,30 @@
     "type": "text",
     "id": "label",
     "label": "Text im Balken",
-    "info": "Leer: bei „Produkt“ automatisch, z. B. „Nachschub an Tag 30“."
+    "info": "Leer: bei „Produkt“ automatisch, z. B. „30 Tage bis zur nächsten Packung“."
+   },
+   {
+    "type": "text",
+    "id": "reserve",
+    "label": "Text der Reserve",
+    "info": "Was bei der nächsten Lieferung noch da ist, von „Füllstand“ bis „Höchstwert“, z. B. „+15 Tage“. Ist es weniger als ein Viertel des Balkens, steht der Text darunter.",
+    "visible_if": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Eigene Werte"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "source",
+      "label": "Quelle",
+      "op": "is",
+      "value": "Eigene Werte"
+     }
+    ]
    },
    {
     "type": "text",

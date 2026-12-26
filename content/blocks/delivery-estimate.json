@@ -2,7 +2,7 @@
  "slug": "delivery-estimate",
  "kind": "block",
  "source": "blocks/delivery-estimate.liquid",
- "source_sha1": "e31710d0675f",
+ "source_sha1": "67aedf79eab1",
  "accepts_blocks": false,
  "en": {
   "name": "Delivery date",
@@ -10,7 +10,38 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "One line with the estimated delivery date (“Estimated delivery by Wed, 25 Nov”), with the order cut-off on shipping days. Calculated in the browser from cut-off, handling time, transit time and holidays. The subscription timeline in purchase options uses the same date."
+    "content": "One line with the estimated delivery date (“with you by Wed, 25 Nov”), with the order cut-off on shipping days. Calculated in the browser from cut-off, handling time, transit time and holidays. The subscription timeline in purchase options uses the same date."
+   },
+   {
+    "type": "checkbox",
+    "id": "show_inventory",
+    "label": "Show stock status",
+    "info": "On the left in the same row: “In stock”, on the right the date. Then turn off “Show stock status” in the “Buy buttons” block.",
+    "default": false
+   },
+   {
+    "type": "range",
+    "id": "low_stock_threshold",
+    "label": "Low stock below",
+    "default": 5,
+    "min": 1,
+    "max": 20,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "show_inventory",
+      "label": "Show stock status",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_inventory",
+      "label": "Show stock status",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "header",
@@ -88,7 +119,38 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Eine Zeile mit dem voraussichtlichen Liefertermin („Voraussichtlich geliefert bis Mi., 25.11.“), am Bestelltag mit Bestellschluss. Gerechnet im Browser aus Bestellschluss, Bearbeitungszeit, Laufzeit und Feiertagen. Die Abo-Zeitleiste der Kaufoptionen nutzt denselben Termin."
+    "content": "Eine Zeile mit dem voraussichtlichen Liefertermin („… bis Mi., 25.11.“), am Bestelltag mit Bestellschluss. Gerechnet im Browser aus Bestellschluss, Bearbeitungszeit, Laufzeit und Feiertagen. Die Abo-Zeitleiste der Kaufoptionen nutzt denselben Termin."
+   },
+   {
+    "type": "checkbox",
+    "id": "show_inventory",
+    "label": "Bestand anzeigen",
+    "info": "Links in derselben Zeile: „Auf Lager“, rechts das Datum. „Bestand anzeigen“ im Block „Kauf-Buttons“ dann ausschalten.",
+    "default": false
+   },
+   {
+    "type": "range",
+    "id": "low_stock_threshold",
+    "label": "Geringer Bestand unter",
+    "default": 5,
+    "min": 1,
+    "max": 20,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "show_inventory",
+      "label": "Bestand anzeigen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_inventory",
+      "label": "Bestand anzeigen",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "header",

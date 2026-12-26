@@ -37,12 +37,24 @@ With way B the names are already right; you don't need the theme setting.
 
 The **“Purchase options”** block is included in all product templates. It only appears for products with subscription plans.
 
-- Subscription rows come first, with savings as a percentage and an amount (“You save €1.99 per delivery”); one-time purchase comes last.
+- The subscription comes first, one-time purchase second. The **“Style”** setting switches between tabs and rows (see below).
 - Switching updates price, key figures (price per day at the subscription price) and timeline without reloading the page.
 - With a subscription selected, the buy button reads “Add subscription to cart”, with a one-time purchase “Add to cart” – likewise in the sticky buy bar and in quick view.
 - Below the options there is a “Subscription policy” link as soon as you have entered a subscription policy under **Settings → Policies**. There is no theme setting for it.
 
-Block settings: **“Show fill bar with delivery dates”** and **“Recommend interval matching the supply”**.
+Block settings: **“Style”**, **“Show fill bar with delivery dates”** and **“Recommend interval matching the supply”**.
+
+### Tabs or rows
+
+| Style | What it looks like |
+|---|---|
+| “Tabs” | “Subscription” and “One-time purchase” sit side by side, each with its price and unit price. With the subscription selected, the delivery intervals appear below as fields with their discount (“30 days · fits your pack · −10%”), followed by the fill bar and the sentence “You save €3.49 per delivery. Then every 30 days.” With a one-time purchase selected, the “Subscription” tab shows the lowest price with “from” and all intervals. |
+| “Rows” | One row per purchase option, with savings as a percentage and an amount. |
+
+- New blocks and the included templates show tabs; existing blocks keep the rows after the update.
+- A click on “Subscription” selects the interval that matches the pack, or the one chosen last.
+- Tabs need **one plan group with up to four intervals** that the theme can read from the plan name (“Every 30 days”, “Deliver every 3 weeks”). With several groups, prepaid plans, introductory discounts, pre-orders and plans without a readable interval (“Monthly club”), the block shows rows on its own, even if “Tabs” is selected.
+- The **“Featured product”** block has the same setting below “Show purchase options”. Quick view keeps the rows.
 
 ### Interval matching the supply
 
@@ -56,7 +68,7 @@ This needs servings data on the product (servings per pack, optionally servings 
 
 ### Many intervals, several subscription groups
 
-- **Up to four plans** in a group appear as separate rows.
+- **Up to four plans** in a group appear as fields below the “Subscription” tab or as separate rows.
 - **From five plans**, the theme shows one row with the name of the group (e.g. “Subscribe & save”) and the “Delivery interval” drop-down below it. Price, saving and unit price of the row belong to the interval in the drop-down; the suggestion that matches the supply is already set. Plans are counted per variant, as not every size has to offer every plan. Without JavaScript, every plan has its own row.
 - **Several groups** on one product, e.g. “Subscribe & save” and “Pay in advance”: the name of the group appears above its rows. So choose group names in the subscription app that your customers understand. With a single group of up to four plans, the name does not appear.
 
@@ -101,7 +113,7 @@ If a product is set up in the app as “subscription only”, the first plan is 
 
 ## 4. Delivery timeline
 
-With a subscription selected, a fill bar below the purchase option rows shows how far one pack lasts within the delivery interval (the facts label, the “Fill bar” block, the supply calculator and the cart use the same scale): the whole bar is the interval (e.g. 30 days), the fill is the pack's supply (e.g. “30 days’ supply”; if it lasts less, the rest stays empty). Without serving data the bar is full and names the interval (“Delivery every 30 days”). With “Count reach in: Servings” the bar counts servings (“50 cups per pack”) and needs the servings per day for that, see [Product data](09-product-data.md#supply-in-servings-instead-of-days). Three marks sit below it:
+With a subscription selected, a fill bar below the purchase option rows shows what the pack covers until the next delivery (the facts label, the “Fill bar” block, “Subscription in steps” and the cart use the same scale): the whole bar is the pack, dark until the next delivery (“30 days until delivery 2”), light with tick marks for the reserve that is left then (“+15 days”). If the pack lasts less than the interval, the rest up to the delivery stays empty (“22 days’ supply”). Without serving data the bar is full. With “Count reach in: Servings” the bar counts servings (“50 cups per pack”) and needs the servings per day for that, see [Product data](09-product-data.md#supply-in-servings-instead-of-days). The marks sit below it:
 
 | Point | Example | Source |
 |---|---|---|
@@ -125,7 +137,7 @@ If **“Quick add on product cards”** is on:
 - Subscription items show the plan name as a small label and, below it, the supply with the next delivery, e.g. “Lasts 30 days · Next: 12/28”, with a narrow fill bar: full if the delivered quantity lasts until the next delivery. The next delivery is counted from the order date plus the interval, as on the product page (without a recognizable interval it is left out; without servings per pack the supply and the bar are left out).
 - The price without the subscription is struck through next to the subscription price, so the saving stays visible.
 - **Prepaid subscription:** the price covers all deliveries, with “6 deliveries paid in advance” above it; the struck-through price is the one-time price for the same number of deliveries. **Two price stages:** “First delivery €16.00, then €18.00” for the quantity of the item; with a discount on the item, the sentence is left out.
-- **Change subscription:** next to the plan name of a subscription item, “Change subscription” opens the same list below it as the switch to a subscription (rows with checkboxes), with all plans of the variant and “One-time purchase” (not for products sold only as a subscription); the current plan is selected, and “Apply” switches. Keyboard focus then returns to “Change subscription”. Without JavaScript, “Change subscription” leads to the product page.
+- **Change subscription:** a click on the plan of a subscription item (“Every 30 days · −10%”) opens the same list below it as the switch to a subscription (rows with checkboxes), with all plans of the variant and “One-time purchase” (not for products sold only as a subscription); the current plan is selected, and “Apply” switches. Keyboard focus then returns to the plan. Without JavaScript, the click leads to the product page.
 - Items **without** a subscription whose product has a plan offer a switch: a text link “Subscribe and save €1.99” (the saving for the item’s quantity; where Shopify does not give the subscription price, “Subscribe and save 10%”) or “Switch to subscription”. With one plan for the variant, one click moves the item to it (only screen readers hear the plan name); if that plan is prepaid, the list opens first. With several plans the hint opens a list of the plans with plan name and saving (the first is selected; long names wrap and stay fully readable on phones), and “Apply” switches; if the savings differ, the hint reads “Subscribe and save up to €2.98”. Without JavaScript it leads to the product page.
 - Dynamic checkout buttons (PayPal, Apple Pay, Shop Pay) are hidden on product pages with subscriptions because they cannot handle subscriptions.
 
@@ -151,28 +163,30 @@ Two product page blocks help customers decide on a subscription. Both only use y
 
 ### Supply calculator “How long does it last?”
 
-Customers enter their usage (a number and “per day” or “per week”) and immediately see:
+The calculator is a sentence: “At 2 cups per day, one pack lasts 25 days, until Jan 20.” Customers change the number in it (with minus and plus or by typing) and “per day” or “per week” and immediately see:
 
-- **Lasts about:** how long one pack of the selected variant lasts (servings per pack ÷ usage).
-- **Matching delivery interval:** the subscription plan with the longest delivery interval the supply still covers (like the recommendation in the purchase options, with about 10 % leeway; calculated in whole days like the supply shown, so the calculator and the purchase options recommend the same plan). If every interval is longer than the supply, the shortest one is shown with a note. If the pack lasts more than twice as long as the longest interval, the calculator says that a one-time purchase fits better instead of recommending an interval.
+- **The result in the sentence:** how long one pack of the selected variant lasts (servings per pack ÷ usage).
+- **The matching plan** in the line below (“Every 30 days fits.”): the subscription plan with the longest delivery interval the supply still covers (like the recommendation in the purchase options, with about 10 % leeway; calculated in whole days like the supply shown, so the calculator and the purchase options recommend the same plan). If every interval is longer than the supply, the shortest one is shown with a note. If the pack lasts more than twice as long as the longest interval, the calculator says that a one-time purchase fits better instead of recommending an interval.
 - **“Choose this interval”** selects the plan in the “Purchase options” block; price, key figures and delivery timeline update as if chosen by hand.
 
-The starting value is “servings per day” from the product data. The input label follows the theme setting **“Serving label”**, e.g. “Number of daily doses”, “Number of cups” or “Number of applications”.
+The starting value is “servings per day” from the product data. The unit in the sentence follows the theme setting **“Serving label”**, e.g. “cups”, “doses” or “applications”.
 
-Settings: **Heading** (empty: “How long does it last?”), **Text**, **Enter usage per** day or week (default; customers can switch), **Input label** (empty: automatic), **Recommend matching subscription interval**. Without subscription plans the block only shows how long the pack lasts.
+With **“Collapsible”** the calculator becomes a row in the [data sheet](06-product-page.md#data-sheet-below-the-buy-button): the supply (“45 days”) shows even while it is closed and follows size and usage. The savings calculator can do the same (“saves €27.92”).
 
-The supply is the result in a cell in the lead color. Below it a fill bar with the same scale as the purchase options shows whether the pack lasts until the next delivery of the recommended plan: the whole bar is the interval, the fill is the supply. If the pack lasts, the bar is full (“Refill on day 30”); if it runs out sooner, the gap stays empty (“22 days’ supply”, mark “Day 30: next delivery”). Without a recommendation it is full (“45 days’ supply”). Bar and values follow every input.
+Settings: **Heading** (empty: “How long does it last?”), **Text**, **Enter usage per** day or week (default; customers can switch), **Pack in the sentence** (e.g. “one tub” or “one pouch”, also from a metafield; empty: “one pack”), **Input label** (only read by screen readers; empty: automatic), **Recommend matching subscription interval**. Without subscription plans the block only shows how long the pack lasts.
+
+The result stands in the sentence on the lead color; sentence and plan follow every input.
 
 Also available in the **“Featured product”** block: **“Show supply calculator”** (off by default).
 
 ### Savings calculator
 
-Compares subscription and one-time purchase, projected over one year:
+Shows one large number, the saving per year, and two bars below it: one-time purchase and subscription in proportion to their cost. With “Let customers enter their usage” the usage stands above it as a sentence (“At 2 cups per day”). This is how it is calculated:
 
 - **Packs** per year: 365 days ÷ supply, rounded.
 - **One-time purchase:** packs × price of the selected variant.
 - **Subscription:** the same packs; as many of them at the price of the matching plan as the plan delivers in a year (365 days ÷ delivery interval, rounded), the rest at the one-time price. Example: a pack lasts 22 days, the plan delivers every 30 days – 17 packs a year, 12 of them by subscription and 5 bought once. If the subscription app staggers the discount (e.g. “first 3 deliveries −20 %, then −10 %”), each step is included; prepaid subscriptions count with their price per delivery.
-- **Savings:** the difference, as the result in a cell in the lead color. Without a price benefit, the three amounts are hidden.
+- **Savings:** the difference, large above the bars. Without a price benefit, number and bars are hidden.
 - **Less packaging** (optional): grams of packaging one pack saves compared with buying new, × packs. Source: a number metafield (setting **“Metafield: packaging saved per pack (g)”**, e.g. `custom.packaging_saved`; variant metafield before product metafield, so the value can apply to the refill pouch only) or a fixed value.
 
 Settings: **Heading** (empty: “Subscribe or buy once?”), **Text**, **Let customers enter their usage**, **Enter usage per** (only appears with it), **Input label**, **Show estimate note** (“Estimate … excluding shipping. Packs beyond your subscription deliveries are counted at the one-time price.”), plus the packaging fields (the **Label** appears once a packaging value is entered).
@@ -196,7 +210,7 @@ The **“Build a set”** block can also sell subscriptions: customers choose th
 | Problem | Solution |
 |---|---|
 | Supply or savings calculator missing | Fill in “servings per pack” for the product or variant. The savings calculator also needs a subscription plan with a discount or a packaging figure; if only another variant has a plan (e.g. the refill pouch), it appears once that variant is selected. |
-| No “Matching delivery interval” | Name the interval in the plan name or first option as a number plus day/week/month (section 1). |
+| The calculator recommends no interval | Name the interval in the plan name or first option as a number plus day/week/month (section 1). |
 | “Choose this interval” missing | The “Purchase options” block must be on the same page (or in the same “Featured product”). |
 | Purchase options do not appear | Assign the plan to the product in the subscription app; check that the product template contains the “Purchase options” block. |
 | No subscription choice in the set | Turn on “Offer set on subscription” and assign the same plan to all products and variants in the set; the note in the editor names the product that lacks it (section 10). |

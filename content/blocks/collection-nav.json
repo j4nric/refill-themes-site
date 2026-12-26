@@ -2,7 +2,7 @@
  "slug": "collection-nav",
  "kind": "block",
  "source": "blocks/collection-nav.liquid",
- "source_sha1": "225dc2afd576",
+ "source_sha1": "b93045481478",
  "accepts_blocks": false,
  "en": {
   "name": "Subcollections",
@@ -50,7 +50,7 @@
     "type": "select",
     "id": "style",
     "label": "Style",
-    "info": "In the heading: the collections appear side by side as the page heading, the current one large. Place the block above the collection header; the header’s title is then hidden visually.",
+    "info": "In the heading: the collections sit side by side as the page heading, the current one large; the title in the collection header is then visually hidden. Tabs: the current collection opens into the area below like an index card. For both, place the block directly above the collection header.",
     "default": "chips",
     "options": [
      {
@@ -60,6 +60,10 @@
      {
       "value": "heading",
       "label": "In the heading"
+     },
+     {
+      "value": "tabs",
+      "label": "Tabs"
      }
     ]
    },
@@ -367,7 +371,7 @@
     "type": "select",
     "id": "style",
     "label": "Darstellung",
-    "info": "In der Überschrift: Die Kollektionen stehen nebeneinander als Überschrift der Seite, die aktuelle groß. Block über den Kollektionskopf stellen; dessen Titel wird dann optisch ausgeblendet.",
+    "info": "In der Überschrift: Die Kollektionen stehen nebeneinander als Überschrift der Seite, die aktuelle groß; der Titel im Kollektionskopf wird dann optisch ausgeblendet. Reiter: Die aktuelle Kollektion geht wie eine Karteikarte in die Fläche darunter über. Für beide den Block direkt über den Kollektionskopf stellen.",
     "default": "chips",
     "options": [
      {
@@ -377,6 +381,10 @@
      {
       "value": "heading",
       "label": "In der Überschrift"
+     },
+     {
+      "value": "tabs",
+      "label": "Reiter"
      }
     ]
    },

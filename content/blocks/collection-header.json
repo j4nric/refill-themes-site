@@ -2,7 +2,7 @@
  "slug": "collection-header",
  "kind": "block",
  "source": "blocks/collection-header.liquid",
- "source_sha1": "26d8f879ddf7",
+ "source_sha1": "8a9e7e406de6",
  "accepts_blocks": false,
  "en": {
   "name": "Collection: header",
@@ -18,7 +18,15 @@
     "type": "checkbox",
     "id": "show_count",
     "label": "Show product count",
-    "default": false
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Compact"
+     }
+    ]
    },
    {
     "type": "select",
@@ -60,6 +68,23 @@
    },
    {
     "type": "select",
+    "id": "style",
+    "label": "Style",
+    "info": "Compact: the name on one line, the image small beside it and a slim toolbar below, so products show on the first screen.",
+    "default": "large",
+    "options": [
+     {
+      "value": "large",
+      "label": "Large"
+     },
+     {
+      "value": "flat",
+      "label": "Compact"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "image_position",
     "label": "Image position",
     "default": "right",
@@ -87,6 +112,13 @@
       "label": "Image",
       "op": "is_not",
       "value": "No image"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Compact"
      }
     ]
    },
@@ -113,6 +145,13 @@
       "label": "Image position",
       "op": "is",
       "value": "As background behind the text"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Compact"
      }
     ],
     "hidden_by_default": true,
@@ -153,6 +192,14 @@
      {
       "value": "large",
       "label": "Large"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Style",
+      "op": "is_not",
+      "value": "Compact"
      }
     ]
    },
@@ -200,7 +247,15 @@
     "type": "checkbox",
     "id": "show_count",
     "label": "Anzahl der Produkte anzeigen",
-    "default": false
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Flach"
+     }
+    ]
    },
    {
     "type": "select",
@@ -242,6 +297,23 @@
    },
    {
     "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "info": "Flach: der Name in einer Zeile, das Bild klein daneben, darunter eine schmale Werkzeugleiste. So stehen Produkte im ersten Bildschirm.",
+    "default": "large",
+    "options": [
+     {
+      "value": "large",
+      "label": "Groß"
+     },
+     {
+      "value": "flat",
+      "label": "Flach"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "image_position",
     "label": "Bildposition",
     "default": "right",
@@ -269,6 +341,13 @@
       "label": "Bild",
       "op": "is_not",
       "value": "Kein Bild"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Flach"
      }
     ]
    },
@@ -295,6 +374,13 @@
       "label": "Bildposition",
       "op": "is",
       "value": "Als Hintergrund hinter dem Text"
+     },
+     "and",
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Flach"
      }
     ],
     "hidden_by_default": true,
@@ -335,6 +421,14 @@
      {
       "value": "large",
       "label": "Groß"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Flach"
      }
     ]
    },

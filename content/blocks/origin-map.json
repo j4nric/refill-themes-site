@@ -2,7 +2,7 @@
  "slug": "origin-map",
  "kind": "block",
  "source": "blocks/origin-map.liquid",
- "source_sha1": "5c06084e50e9",
+ "source_sha1": "f0de1192d973",
  "accepts_blocks": false,
  "en": {
   "name": "Origin map",
@@ -10,7 +10,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Shows metaobjects of type “origin” as points on a map and as a list. A click opens the detail card with text and products. Fields: see the theme documentation, “Origin map”."
+    "content": "Shows metaobjects of type “origin” as points on a map. One place is always open with photo, text and products; a click on a point or name shows another. Fields: see the theme documentation, “Origin map”."
    },
    {
     "type": "text",
@@ -43,18 +43,24 @@
     "type": "select",
     "id": "layout",
     "label": "Layout",
-    "info": "Next to the map from about 750 px block width, below it on narrower screens.",
+    "info": "On narrow screens and if no corner is free of points, the open place is below the map. All places are listed below by country.",
     "default": "side",
     "options": [
      {
       "value": "side",
-      "label": "List next to the map"
+      "label": "Map and place side by side"
      },
      {
       "value": "stacked",
-      "label": "List below the map"
+      "label": "Place in the free corner of the map"
      }
     ]
+   },
+   {
+    "type": "text",
+    "id": "first_place",
+    "label": "Place shown first",
+    "info": "Name or handle of the entry. Empty: the first place with an image."
    },
    {
     "type": "header",
@@ -122,6 +128,10 @@
      {
       "value": "rule",
       "label": "Scheme: line"
+     },
+     {
+      "value": "ground",
+      "label": "Scheme: background"
      },
      {
       "value": "media",
@@ -197,7 +207,7 @@
   "settings": [
    {
     "type": "paragraph",
-    "content": "Zeigt Metaobjekte vom Typ „origin“ als Punkte auf einer Karte und als Liste. Ein Klick öffnet die Detailkarte mit Text und Produkten. Felder: siehe Theme-Dokumentation, „Herkunftskarte“."
+    "content": "Zeigt Metaobjekte vom Typ „origin“ als Punkte auf einer Karte. Ein Ort ist immer offen, mit Foto, Text und Produkten; ein Klick auf Punkt oder Namen zeigt einen anderen. Felder: siehe Theme-Dokumentation, „Herkunftskarte“."
    },
    {
     "type": "text",
@@ -230,18 +240,24 @@
     "type": "select",
     "id": "layout",
     "label": "Anordnung",
-    "info": "Neben der Karte ab etwa 750 px Blockbreite, schmaler darunter.",
+    "info": "Auf schmalen Bildschirmen und wenn in jeder Ecke Punkte liegen, steht der offene Ort unter der Karte. Darunter stehen alle Orte nach Land.",
     "default": "side",
     "options": [
      {
       "value": "side",
-      "label": "Liste neben der Karte"
+      "label": "Karte und Ort nebeneinander"
      },
      {
       "value": "stacked",
-      "label": "Liste unter der Karte"
+      "label": "Ort in der freien Ecke der Karte"
      }
     ]
+   },
+   {
+    "type": "text",
+    "id": "first_place",
+    "label": "Zuerst gezeigter Ort",
+    "info": "Name oder Handle des Eintrags. Leer: der erste Ort mit Bild."
    },
    {
     "type": "header",
@@ -309,6 +325,10 @@
      {
       "value": "rule",
       "label": "Schema: Linie"
+     },
+     {
+      "value": "ground",
+      "label": "Schema: Grundfarbe"
      },
      {
       "value": "media",

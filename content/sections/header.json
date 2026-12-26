@@ -2,7 +2,7 @@
  "slug": "header",
  "kind": "section",
  "source": "sections/header.liquid",
- "source_sha1": "d597673edfe7",
+ "source_sha1": "c9166cfe4987",
  "accepts_blocks": true,
  "en": {
   "name": "Header",
@@ -635,7 +635,7 @@
    "slug": "_header-menu",
    "kind": "block",
    "source": "blocks/_header-menu.liquid",
-   "source_sha1": "56e4ab020994",
+   "source_sha1": "eb246641a890",
    "accepts_blocks": true,
    "en": {
     "name": "Menu",
@@ -894,6 +894,37 @@
         "label": "Submenu style",
         "op": "is_not",
         "value": "List like dropdowns"
+       }
+      ]
+     },
+     {
+      "type": "checkbox",
+      "id": "show_packs",
+      "label": "Show packs",
+      "info": "In menus with up to four items and no third level, up to five products of the collection stand at the end of the row. Their images load when the menu opens.",
+      "default": false,
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Submenu style",
+        "op": "is_not",
+        "value": "List like dropdowns"
+       },
+       "and",
+       {
+        "setting": "link_images",
+        "label": "Images on links",
+        "op": "is",
+        "value": "Small, next to the title"
+       }
+      ],
+      "hidden_by_default": true,
+      "hidden_by": [
+       {
+        "setting": "link_images",
+        "label": "Images on links",
+        "op": "is",
+        "value": "Small, next to the title"
        }
       ]
      },
@@ -1632,6 +1663,37 @@
         "label": "Darstellung der Untermenüs",
         "op": "is_not",
         "value": "Liste wie Auswahlfelder"
+       }
+      ]
+     },
+     {
+      "type": "checkbox",
+      "id": "show_packs",
+      "label": "Packungen zeigen",
+      "info": "In Menüs mit bis zu vier Punkten ohne dritte Ebene stehen am Ende der Zeile bis zu fünf Produkte der Kollektion. Ihre Bilder laden erst beim Öffnen.",
+      "default": false,
+      "visible_if": [
+       {
+        "setting": "submenu_style",
+        "label": "Darstellung der Untermenüs",
+        "op": "is_not",
+        "value": "Liste wie Auswahlfelder"
+       },
+       "and",
+       {
+        "setting": "link_images",
+        "label": "Bilder an Links",
+        "op": "is",
+        "value": "Klein neben dem Titel"
+       }
+      ],
+      "hidden_by_default": true,
+      "hidden_by": [
+       {
+        "setting": "link_images",
+        "label": "Bilder an Links",
+        "op": "is",
+        "value": "Klein neben dem Titel"
        }
       ]
      },
@@ -2441,7 +2503,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "56c5b80d72ea",
+   "source_sha1": "010c3dee381c",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",

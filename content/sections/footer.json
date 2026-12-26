@@ -2,7 +2,7 @@
  "slug": "footer",
  "kind": "section",
  "source": "sections/footer.liquid",
- "source_sha1": "870ca0bd6b84",
+ "source_sha1": "431cc1bdfb59",
  "accepts_blocks": true,
  "en": {
   "name": "Footer",
@@ -17,9 +17,33 @@
    {
     "type": "checkbox",
     "id": "show_name",
-    "label": "Show large shop name on top",
-    "info": "In the heading font across the full width. In the lead color on a dark color scheme.",
+    "label": "Show large shop name",
+    "info": "In the heading font. In the lead color on a dark color scheme.",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "name_position",
+    "label": "Position of the shop name",
+    "info": "At the bottom, the name fills the full width as the last thing on the page.",
+    "default": "top",
+    "options": [
+     {
+      "value": "top",
+      "label": "Top"
+     },
+     {
+      "value": "bottom",
+      "label": "Bottom"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_name",
+      "label": "Show large shop name",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "header",
@@ -119,9 +143,33 @@
    {
     "type": "checkbox",
     "id": "show_name",
-    "label": "Shopname groß oben zeigen",
-    "info": "In der Überschriften-Schrift über die ganze Breite. Auf dunklem Farbschema in der Leitfarbe.",
+    "label": "Shopname groß zeigen",
+    "info": "In der Überschriften-Schrift. Auf dunklem Farbschema in der Leitfarbe.",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "name_position",
+    "label": "Position des Shopnamens",
+    "info": "Unten füllt der Name als Letztes auf der Seite die ganze Breite.",
+    "default": "top",
+    "options": [
+     {
+      "value": "top",
+      "label": "Oben"
+     },
+     {
+      "value": "bottom",
+      "label": "Unten"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_name",
+      "label": "Shopname groß zeigen",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "header",
@@ -259,7 +307,7 @@
    "slug": "_footer-menu",
    "kind": "block",
    "source": "blocks/_footer-menu.liquid",
-   "source_sha1": "fe3630c65a9a",
+   "source_sha1": "6bfd9a54a8b6",
    "accepts_blocks": false,
    "en": {
     "name": "Menu",
@@ -449,7 +497,7 @@
    "slug": "_footer-bottom",
    "kind": "block",
    "source": "blocks/_footer-bottom.liquid",
-   "source_sha1": "886da3d9e725",
+   "source_sha1": "d692e6a3e41c",
    "accepts_blocks": false,
    "en": {
     "name": "Bottom bar",

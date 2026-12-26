@@ -2,7 +2,7 @@
  "slug": "ingredient-index",
  "kind": "block",
  "source": "blocks/ingredient-index.liquid",
- "source_sha1": "0900a4dc2193",
+ "source_sha1": "abc8b38cd44d",
  "accepts_blocks": false,
  "en": {
   "name": "Ingredients: glossary",

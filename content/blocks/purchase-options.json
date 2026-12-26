@@ -2,7 +2,7 @@
  "slug": "purchase-options",
  "kind": "block",
  "source": "blocks/purchase-options.liquid",
- "source_sha1": "cf816379a187",
+ "source_sha1": "6bafbe60b852",
  "accepts_blocks": false,
  "en": {
   "name": "Purchase options",
@@ -11,6 +11,23 @@
    {
     "type": "paragraph",
     "content": "Only appears for products with subscription options from a subscription app."
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Style",
+    "info": "Tabs show subscription and one-time purchase side by side, with the delivery intervals below. This needs one plan group with up to four intervals; products with several groups, prepaid plans, or prices that change after the first deliveries keep the rows.",
+    "default": "rows",
+    "options": [
+     {
+      "value": "rows",
+      "label": "Rows"
+     },
+     {
+      "value": "tabs",
+      "label": "Tabs"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -42,6 +59,23 @@
    {
     "type": "paragraph",
     "content": "Erscheint nur bei Produkten mit Abo-Optionen aus einer Abo-App."
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "info": "Reiter zeigen Abo und Einmalkauf nebeneinander, darunter die Lieferabstände. Dafür braucht es eine Plan-Gruppe mit höchstens vier Abständen; Produkte mit mehreren Gruppen, vorausbezahlten Abos oder Preisen, die sich nach den ersten Lieferungen ändern, behalten die Zeilen.",
+    "default": "rows",
+    "options": [
+     {
+      "value": "rows",
+      "label": "Zeilen"
+     },
+     {
+      "value": "tabs",
+      "label": "Reiter"
+     }
+    ]
    },
    {
     "type": "checkbox",

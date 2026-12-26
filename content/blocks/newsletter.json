@@ -2,12 +2,29 @@
  "slug": "newsletter",
  "kind": "block",
  "source": "blocks/newsletter.liquid",
- "source_sha1": "173526f6966d",
+ "source_sha1": "c97765af0f4f",
  "accepts_blocks": false,
  "en": {
   "name": "Newsletter signup",
   "category": "Forms",
   "settings": [
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Style",
+    "info": "“Line” shows the address large in the heading font on a line, with the button at its end. Made for sections of its own, not for popups.",
+    "default": "field",
+    "options": [
+     {
+      "value": "field",
+      "label": "Field"
+     },
+     {
+      "value": "line",
+      "label": "Line"
+     }
+    ]
+   },
    {
     "type": "text",
     "id": "tags",
@@ -21,6 +38,23 @@
   "name": "Newsletter-Anmeldung",
   "category": "Formulare",
   "settings": [
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "info": "„Linie“ zeigt die Adresse groß in der Überschriften-Schrift auf einer Linie, mit dem Button an ihrem Ende. Gedacht für eigene Abschnitte, nicht für Popups.",
+    "default": "field",
+    "options": [
+     {
+      "value": "field",
+      "label": "Feld"
+     },
+     {
+      "value": "line",
+      "label": "Linie"
+     }
+    ]
+   },
    {
     "type": "text",
     "id": "tags",

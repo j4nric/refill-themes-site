@@ -2,7 +2,7 @@
  "slug": "collection-list",
  "kind": "block",
  "source": "blocks/collection-list.liquid",
- "source_sha1": "cf630ad26af3",
+ "source_sha1": "2fb7ce9d3241",
  "accepts_blocks": false,
  "en": {
   "name": "Collection list",
@@ -52,13 +52,113 @@
     "step": 1
    },
    {
+    "type": "header",
+    "content": "Appearance"
+   },
+   {
+    "type": "select",
+    "id": "list_style",
+    "label": "Display",
+    "info": "“Shelf” gives each collection a board with its name and packs. Works best with cut-out product images; photos with a background appear as small tiles.",
+    "default": "tiles",
+    "options": [
+     {
+      "value": "tiles",
+      "label": "Tiles"
+     },
+     {
+      "value": "shelf",
+      "label": "Shelf"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "shelf_columns",
+    "label": "Shelves side by side",
+    "info": "Two only on wide screens, always one on phones.",
+    "default": "1",
+    "options": [
+     {
+      "value": "1",
+      "label": "1"
+     },
+     {
+      "value": "2",
+      "label": "2"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is",
+      "value": "Shelf"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is",
+      "value": "Shelf"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "pack_size",
+    "label": "Pack size",
+    "default": "s",
+    "options": [
+     {
+      "value": "s",
+      "label": "Small"
+     },
+     {
+      "value": "m",
+      "label": "Medium"
+     },
+     {
+      "value": "l",
+      "label": "Large"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is",
+      "value": "Shelf"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is",
+      "value": "Shelf"
+     }
+    ]
+   },
+   {
     "type": "range",
     "id": "columns",
     "label": "Columns on large screens",
     "default": 4,
     "min": 2,
     "max": 5,
-    "step": 1
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is_not",
+      "value": "Shelf"
+     }
+    ]
    },
    {
     "type": "select",
@@ -74,6 +174,14 @@
       "value": "2",
       "label": "2"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is_not",
+      "value": "Shelf"
+     }
     ]
    },
    {
@@ -87,8 +195,16 @@
       "label": "1 : 1"
      },
      {
+      "value": "20 / 21",
+      "label": "20 : 21"
+     },
+     {
       "value": "4 / 5",
       "label": "4 : 5"
+     },
+     {
+      "value": "4 / 3",
+      "label": "4 : 3"
      },
      {
       "value": "3 / 2",
@@ -97,6 +213,14 @@
      {
       "value": "16 / 9",
       "label": "16 : 9"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is_not",
+      "value": "Shelf"
      }
     ]
    },
@@ -115,6 +239,14 @@
       "value": "cover",
       "label": "Fill frame (crop)"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is_not",
+      "value": "Shelf"
+     }
     ]
    },
    {
@@ -131,6 +263,14 @@
      {
       "value": "product",
       "label": "First product"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is_not",
+      "value": "Shelf"
      }
     ]
    }
@@ -184,13 +324,113 @@
     "step": 1
    },
    {
+    "type": "header",
+    "content": "Darstellung"
+   },
+   {
+    "type": "select",
+    "id": "list_style",
+    "label": "Darstellung",
+    "info": "„Regal“ zeigt je Kollektion ein Brett mit Name und Packungen. Am schönsten mit freigestellten Produktbildern; Fotos mit Hintergrund erscheinen als kleine Kacheln.",
+    "default": "tiles",
+    "options": [
+     {
+      "value": "tiles",
+      "label": "Kacheln"
+     },
+     {
+      "value": "shelf",
+      "label": "Regal"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "shelf_columns",
+    "label": "Regale nebeneinander",
+    "info": "Zwei nur auf breiten Bildschirmen, am Handy immer eins.",
+    "default": "1",
+    "options": [
+     {
+      "value": "1",
+      "label": "1"
+     },
+     {
+      "value": "2",
+      "label": "2"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Regal"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Regal"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "pack_size",
+    "label": "Größe der Packungen",
+    "default": "s",
+    "options": [
+     {
+      "value": "s",
+      "label": "Klein"
+     },
+     {
+      "value": "m",
+      "label": "Mittel"
+     },
+     {
+      "value": "l",
+      "label": "Groß"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Regal"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Regal"
+     }
+    ]
+   },
+   {
     "type": "range",
     "id": "columns",
     "label": "Spalten auf großen Bildschirmen",
     "default": 4,
     "min": 2,
     "max": 5,
-    "step": 1
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
+     }
+    ]
    },
    {
     "type": "select",
@@ -206,6 +446,14 @@
       "value": "2",
       "label": "2"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
+     }
     ]
    },
    {
@@ -219,8 +467,16 @@
       "label": "1 : 1"
      },
      {
+      "value": "20 / 21",
+      "label": "20 : 21"
+     },
+     {
       "value": "4 / 5",
       "label": "4 : 5"
+     },
+     {
+      "value": "4 / 3",
+      "label": "4 : 3"
      },
      {
       "value": "3 / 2",
@@ -229,6 +485,14 @@
      {
       "value": "16 / 9",
       "label": "16 : 9"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
      }
     ]
    },
@@ -247,6 +511,14 @@
       "value": "cover",
       "label": "Feld füllen (zuschneiden)"
      }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
+     }
     ]
    },
    {
@@ -263,6 +535,14 @@
      {
       "value": "product",
       "label": "Erstes Produkt"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
      }
     ]
    }
