@@ -6,6 +6,64 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 25, 2026 – Badges, subscriptions, linked products, EU requirements
+
+**Please check**
+- **Badges on product cards:** The subscription discount and details from metafields now appear below, next to the price, instead of on the photo. The
+  photo makes room for “Sale”, “Sold out” and custom badges. To go back to the previous look: set **“Photo badges”** (under “Style”) to “Flush in the
+  corner” and **“Tag position”** (under “Product data”) to “On the photo”. See [Badges](05-collections.md#badges).
+- **“Preselect subscription”** is off in new stores and when you switch the style; Shopify recommends showing the one-time purchase when a page first
+  loads. Your saved value does not change. To turn it back on: Theme settings → “Product data” → **“Preselect subscription”**.
+- **Accessibility panel removed:** Shopify no longer allows themes to include features that replicate an app. If the panel was switched on in your
+  store, its button disappears; an app from the Shopify App Store can replace it. The theme itself follows the settings of the device, see
+  [Accessibility](13-accessibility.md).
+
+**New**
+- **Linked products:** If you list every variety (scent, flavor, color) as its own product, a metafield brings them back together: on the product page
+  as a choice above the pack size and, if you like, as swatches on product cards and in quick view. Without an entry, nothing changes. Setup: [Product
+  data](09-product-data.md#setting-up-linked-products).
+- **“Reorder” knows what is about to run out:** With **“Show remaining supply”**, every item of the last order reads “Lasts about 8 more days” with a
+  fill bar, most urgent first if you like. **“Short hint”** shows only the item that runs out next, with a button to reorder it. Your products need
+  “servings per pack” for this. See [Remaining supply](07-cart-and-checkout.md#remaining-supply).
+- **“Build a set” on subscription:** Turn on **“Offer set on subscription”** in the block and customers choose between a one-time purchase and your
+  subscription plans for the whole set. All products and variants in the set need the same plan. See [Set on
+  subscription](07-cart-and-checkout.md#set-on-subscription).
+- **Prepaid subscriptions and introductory prices:** if your customers pay for several deliveries at once, or if the price changes after the first
+  deliveries, the theme now says so everywhere: “€48.00 upfront for 6 deliveries”, “First delivery €8.00, then €9.00”. Comparisons always use the price
+  of one delivery. See [Prepaid subscriptions](10-subscriptions.md#prepaid-subscriptions).
+- **Many delivery intervals:** from five plans in a group, a drop-down replaces the long list. With several subscription groups, their names appear
+  above the rows.
+- **“Subscription policy” link** below the purchase options as soon as you have entered a subscription policy under Settings → Policies.
+- **Contact form with your own fields:** add **“Form field”** blocks to the “Contact form” block: text, dropdown, checkbox, date, number or phone
+  number. Name, phone and message can each be shown and made required. Introduction, button and the text after sending are up to you, and the
+  confirmation can show the date, the time and a copy of the answers. After an error, all entries stay in place.
+- **Two page templates:** `withdrawal` (“Withdraw from contract here”) and `cancellation` (“Cancel contracts here”).
+- **Footer:** two highlighted links and a **“Cookie settings”** button that reopens Shopify's cookie banner. You set up both in the **“Bottom bar”**.
+- **Legal guarantee (EU):** the new block shows the official EU notice on the legal guarantee in 24 languages. New stores already have it on the product
+  page; in existing stores, add it yourself.
+- **Handbook:** what applies since when, what the theme contributes and what it cannot do is explained under [Mandatory
+  information](11-compliance.md#9-withdrawal-withdraw-from-contract-here). It is not legal advice.
+- **Badges:** Three shapes, the discount in percent on the “Sale” badge (can be turned off) and **“Lead color”** for custom badges.
+- **Tax note can be turned off:** Theme settings → “Product data” → **“Show tax and shipping note”** applies to the quick view, the cart and “Featured
+  product”. The switch for the product page stays in the “Price” block. In Germany the note is mandatory: keep both on there.
+
+**Changed**
+- **Buy button:** with a subscription selected it reads “Add subscription to cart”, also in the sticky buy bar and in quick view.
+- **Increased contrast:** Visitors who switch this on for their device see text over videos and accent areas on a calm background.
+- **Quick order list:** It no longer appears for products with a single variant.
+
+**Fixed**
+- **Minimum quantities (B2B):** If stock doesn’t cover the minimum, cards, quick view, comparison, reels, “Shoppable image” and “Goes well with” no
+  longer offer the purchase.
+- **Subscription only:** Variants without a plan no longer show a price of 0 and can’t be chosen. Assign a plan to every variant.
+- **Buying on a poor connection:** A click on “Add to cart” is no longer lost when a script fails to load.
+- **“Show account”:** Turned off, the account also disappears from the mobile menu.
+- **Announcement bar:** Without an announcement, no empty strip remains. In the editor you still find the bar, with a note.
+- **Country and language in the announcement bar:** The editor only shows settings that work there.
+- **Carousel:** Texts and forms use the full slide, and the page count is right.
+- **Links:** Ctrl- or Cmd-clicking a video or “Load map” opens a new tab.
+- After sending the contact form, the confirmation and the error message are no longer hidden under the sticky header.
+
 ### December 25, 2026 – Review of the whole theme
 
 **Please check**

@@ -13,11 +13,13 @@ This is the `product` template in the Refill style (top to bottom in the buy col
 | Product media | Gallery on the left | [Gallery](#product-media) |
 | Product title with label line (product type · rating) | Top of the buy column | [below](#title-and-price) |
 | Key figures | Serving, supply duration, price per day | [Product data](09-product-data.md) |
+| Linked products | other varieties as separate products; invisible as long as the metafield is empty | [below](#linked-products-varieties-as-separate-products) |
 | Variant picker, Purchase options with fill bar, Price (notes only), Buy buttons | Choosing and buying | [below](#variant-picker), [Subscriptions](10-subscriptions.md) |
 | Delivery date, Pickup availability | Delivery | [below](#delivery-date) |
 | Info pop-up, Profile scales, calculators | Usage | see Info pop-up below |
 | Badges and certificates, Benefit list (USPs) | Trust | [below](#benefit-list-usps) |
 | Product description, Metafield content, Mandatory information, Product safety | Collapsible details | [below](#metafield-content), [Mandatory information](11-compliance.md) |
+| Legal guarantee (EU) | Link to the official EU notice | [Mandatory information](11-compliance.md#11-legal-guarantee-the-eu-notice) |
 | Often bought together | Add-ons (“Goes well with”) | [below](#often-bought-together) |
 | Sticky buy bar | On phones from the first scroll | [below](#sticky-buy-bar) |
 
@@ -105,7 +107,26 @@ Without reviews (or with 0 reviews) the block stays hidden; the editor shows a h
 
 Pack sizes appear as fields of equal width (two per row on phones), the selected one in ink; swatches are 36 px and square. Purchase options (one-time or subscription, with fill bar) are covered in [Subscriptions](10-subscriptions.md).
 
-**Buy button:** quantity on the left, button on the right with the price of the selected purchase option (“Add to cart · €17.91”); from two items on it shows the total, including volume prices from your B2B catalog; in narrow columns the price is below the text. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. If stock is below the minimum quantity (B2B), the disabled button says “Unavailable” and the reason is shown below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
+**Buy button:** quantity on the left, button on the right with the price of the selected purchase option (“Add to cart · €19.90”, with a subscription “Add subscription to cart · €17.91”); from two items on it shows the total, including volume prices from your B2B catalog; in narrow columns the price is below the text, on very narrow phones the button is below the quantity. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. If stock is below the minimum quantity (B2B), the disabled button says “Unavailable” and the reason is shown below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
+
+## Linked products (varieties as separate products)
+
+Many stores list every variety (scent, flavor, color) as its own product: it then has its own images, its own reviews and its own search result. The **“Linked products”** block brings the varieties back together. It looks like the variant picker, but a click opens the product page of the variety.
+
+1. Create the metafield and connect the products, see [Product data](09-product-data.md#setting-up-linked-products).
+2. In the included product templates, the block is already above the variant picker. As long as the metafield is empty, it is invisible in the store; the editor shows what is missing. In your own templates: **“Add block”** → **“Linked products”** (category “Product: buying”).
+
+| Setting | Effect |
+|---|---|
+| “Heading” | e.g. “Scent” or “Flavor”. Empty: “Variety” in the language of the page. |
+| “Style” | “Tiles” (name with the swatch in front), “Color swatches” (color only, the name appears above) or “Images (product images)”. |
+| “Size”, “Tiles without border” | as in the variant picker. |
+
+- The variety of the page is highlighted; sold-out varieties are struck through and stay clickable.
+- Each variety is a normal link: it works without JavaScript, and search engines find all varieties. The page opens with the first available variant; a selected pack size is not carried over.
+- The order is the same on every page if the metafield names the same list or the same collection everywhere.
+- On product cards, the theme setting **“Show linked products on cards”** shows them, see [Collections and product cards](05-collections.md#linked-products-on-cards).
+- With Shopify Plus and combined listings you do not need the block: the variant picker then leads to the connected products on its own.
 
 ## Delivery date
 
@@ -245,7 +266,7 @@ the metafield.
 The **“Featured product”** block and section template show any product on any page, with gallery (including video and 3D), title, price, variant picker, purchase options and buy buttons just like the product page.
 
 1. Choose a **“Product”**. Without one, the editor shows a prompt.
-2. Under **“Content”**, switch parts on or off: **“Show gallery”** (with **“Layout on large screens”** – “Slider” with thumbnails, the default, or “Grid” –, **“Image / content split”**, **“Media position”** (“Left” or “Right”) and **“Aspect ratio”**), **“Show title”** (with **“Show label line”**), **“Show price”**, **“Show variant picker”** (with **“Style”**), **“Show purchase options”**, **“Show buy buttons”** (with **“Show quantity”** and **“Show dynamic checkout buttons”**) and **“Show “View details” link”**.
+2. Under **“Content”**, switch parts on or off: **“Show gallery”** (with **“Layout on large screens”** – “Slider” with thumbnails, the default, or “Grid” –, **“Image / content split”**, **“Media position”** (“Left” or “Right”) and **“Aspect ratio”**), **“Show title”** (with **“Show label line”**), **“Show price”**, **“Show linked products”** (off by default), **“Show variant picker”** (with **“Style”**), **“Show purchase options”**, **“Show buy buttons”** (with **“Show quantity”** and **“Show dynamic checkout buttons”**) and **“Show “View details” link”**.
 
 Add your own text or badges as further blocks next to it in the same section; inside the block, only app blocks are possible.
 
@@ -257,6 +278,7 @@ Add your own text or badges as further blocks next to it in the same section; in
 | `custom.delivery_days` | Single line text, e.g. `3` or `3-5` | Delivery time per product in “Delivery date” |
 | `custom.usps` | List of single line texts or multi-line text | Benefit list per product |
 | `custom.breadcrumb_collection` | Collection | Parent collection in the breadcrumbs |
+| `custom.siblings`, `custom.sibling_name`, `custom.sibling_swatch` | Product (list) or collection; single line text; color or file | “Linked products” block and product cards, see [Product data](09-product-data.md#setting-up-linked-products) |
 | `shopify--discovery--product_recommendation.complementary_products` | Product (list) | Complementary products from Search & Discovery |
 | your own key, e.g. `custom.bought_together` | Product (list) | “Often bought together” with source “Product list metafield” |
 | your own key, e.g. `custom.care`, `custom.size_chart` | Rich text, text, page, file or metaobject | “Metafield content”, “Info pop-up” |

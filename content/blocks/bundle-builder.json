@@ -2,7 +2,7 @@
  "slug": "bundle-builder",
  "kind": "block",
  "source": "blocks/bundle-builder.liquid",
- "source_sha1": "fec4672caa0c",
+ "source_sha1": "e7dd671097b5",
  "accepts_blocks": false,
  "en": {
   "name": "Build a set",
@@ -119,6 +119,41 @@
     "label": "Offer text",
     "info": "Describe the discount you set up as an automatic discount in Shopify. Text in double square brackets is highlighted, e.g. [[refill]].",
     "default": "Choose your products, then add the set to your cart."
+   },
+   {
+    "type": "checkbox",
+    "id": "offer_subscription",
+    "label": "Offer set on subscription",
+    "info": "Customers choose “One-time purchase” or a subscription plan for the whole set. Only appears when all products and variants in the set share at least one plan. Subscription-only products are then part of the set too.",
+    "default": false
+   },
+   {
+    "type": "checkbox",
+    "id": "discount_subscription",
+    "label": "Discount also applies to subscriptions",
+    "info": "Automatic discounts in Shopify often apply to one-time purchases only. When off, the purchase option says so, and the offer text disappears while a subscription is selected.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "offer_subscription",
+      "label": "Offer set on subscription",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "offer",
+      "label": "Offer text",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "offer_subscription",
+      "label": "Offer set on subscription",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "header",
@@ -298,6 +333,41 @@
     "label": "Angebotstext",
     "info": "Beschreiben Sie den Rabatt, den Sie als automatischen Rabatt in Shopify angelegt haben. Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]].",
     "default": "Wähle deine Produkte und lege das Set in den Warenkorb."
+   },
+   {
+    "type": "checkbox",
+    "id": "offer_subscription",
+    "label": "Set im Abo anbieten",
+    "info": "Kunden wählen für das ganze Set „Einmalkauf“ oder einen Abo-Plan. Erscheint nur, wenn alle Produkte und Varianten im Set mindestens einen gemeinsamen Plan haben. Produkte, die es nur im Abo gibt, stehen dann mit im Set.",
+    "default": false
+   },
+   {
+    "type": "checkbox",
+    "id": "discount_subscription",
+    "label": "Rabatt gilt auch im Abo",
+    "info": "Automatische Rabatte gelten in Shopify oft nur beim Einmalkauf. Ausgeschaltet steht das bei der Kaufart, und mit gewähltem Abo verschwindet der Angebotstext.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "offer_subscription",
+      "label": "Set im Abo anbieten",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "offer",
+      "label": "Angebotstext",
+      "op": "filled"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "offer_subscription",
+      "label": "Set im Abo anbieten",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "header",

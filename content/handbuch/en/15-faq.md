@@ -13,8 +13,9 @@ Go through these points in order:
 |---|---|
 | “Purchase options” | the product has subscription plans |
 | “Pickup availability” | local pickup is turned on under Settings → Shipping and delivery |
-| “Reorder” | a customer is signed in and has at least one order |
+| “Reorder” | a customer is signed in and has at least one order; as a “Short hint” also only when an item that can be ordered is about to run out or has run out |
 | “Build a set” | the set can be filled from the collection: enough products are in stock and available without a subscription |
+| Subscription choice in “Build a set” | “Offer set on subscription” is on and all products and variants in the set share the same subscription plan |
 | “Recently viewed” | the visitor has viewed products in the last 30 days and, where required, agreed in the cookie banner |
 | “Countdown” | the end is in the future, or a “Text after the end” is set |
 | “Sticky buy bar” | the “Buy buttons” block is on the page and scrolls out of view; on large screens only with “Also on large screens” |
@@ -56,7 +57,7 @@ In “Products from collection”, “Recently viewed” and “Product recommen
 1. Is a subscription app installed and a plan created?
 2. Is the plan assigned to **this product**?
 3. Does the product template used by the product contain the **“Purchase options”** block?
-4. The “Subscribe −…%” badge on cards only appears for percentage discounts.
+4. The subscription discount on cards only appears for percentage discounts and if “Card tag” is set to “Subscription discount”.
 5. The delivery timeline needs a recognizable interval in the plan (“30 days”, “Every 2 weeks”).
 
 More in [Subscriptions](10-subscriptions.md).
@@ -110,7 +111,7 @@ The stars read the standard metafields `reviews.rating` and `reviews.rating_coun
 
 ## Animations don't show
 
-Check **Theme settings → “Animation” → “Enable animations”** and the individual effect. If your device has reduced motion turned on (operating system or accessibility panel), everything stays still. Content in the first visible area is never animated, by design. See [Animation](08-animation.md).
+Check **Theme settings → “Animation” → “Enable animations”** and the individual effect. If your device has reduced motion turned on (a setting of the operating system), everything stays still. Content in the first visible area is never animated, by design. See [Animation](08-animation.md).
 
 ## Is there a wishlist?
 

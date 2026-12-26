@@ -13,8 +13,9 @@ Gehen Sie diese Punkte der Reihe nach durch:
 |---|---|
 | „Kaufoptionen“ | das Produkt Abo-Pläne hat |
 | „Abholung im Geschäft“ | Abholung unter Einstellungen → Versand und Zustellung aktiv ist |
-| „Erneut bestellen“ | ein Kunde angemeldet ist und mindestens eine Bestellung hat |
+| „Erneut bestellen“ | ein Kunde angemeldet ist und mindestens eine Bestellung hat; als „Kurzer Hinweis“ außerdem erst, wenn ein bestellbarer Artikel bald ausgeht oder schon aufgebraucht ist |
 | „Set zusammenstellen“ | sich das Set aus der Kollektion füllen lässt: Genug Produkte sind lieferbar und auch ohne Abo erhältlich |
+| Abo-Wahl in „Set zusammenstellen“ | „Set im Abo anbieten“ an ist und alle Produkte und Varianten im Set denselben Abo-Plan haben |
 | „Zuletzt angesehen“ | der Besucher in den letzten 30 Tagen Produkte angesehen hat und, wo nötig, im Cookie-Banner zugestimmt hat |
 | „Countdown“ | das Ende in der Zukunft liegt oder ein „Text nach Ablauf“ eingetragen ist |
 | „Fixierte Kaufleiste“ | der Block „Kauf-Buttons“ auf der Seite steht und beim Scrollen verschwindet; auf großen Bildschirmen nur mit „Auch auf großen Bildschirmen“ |
@@ -56,7 +57,7 @@ In „Produkte aus Kollektion“, „Zuletzt angesehen“ und „Produktempfehlu
 1. Ist eine Abo-App installiert und ein Plan angelegt?
 2. Ist der Plan **diesem Produkt** zugeordnet?
 3. Steht der Block **„Kaufoptionen“** in der Produktvorlage, die das Produkt nutzt?
-4. Das Badge „Abo −…%“ auf Karten erscheint nur bei prozentualen Rabatten.
+4. Der Abo-Rabatt auf Karten erscheint nur bei prozentualen Rabatten und wenn „Etikett an der Karte“ auf „Abo-Rabatt“ steht.
 5. Die Lieferzeitleiste braucht ein erkennbares Intervall im Plan („30 Tage“, „Alle 2 Wochen“).
 
 Mehr in [Abo](10-subscriptions.md).
@@ -110,7 +111,7 @@ Die Sterne lesen die Standard-Metafelder `reviews.rating` und `reviews.rating_co
 
 ## Animationen sind nicht zu sehen
 
-Prüfen Sie **Theme-Einstellungen → „Animation“ → „Animationen aktivieren“** und den einzelnen Effekt. Ist auf Ihrem Gerät „Bewegung reduzieren“ eingestellt (Betriebssystem oder Bedienhilfen-Panel), bleibt alles ruhig. Inhalte im ersten sichtbaren Bereich werden bewusst nie animiert. Siehe [Animation](08-animation.md).
+Prüfen Sie **Theme-Einstellungen → „Animation“ → „Animationen aktivieren“** und den einzelnen Effekt. Ist auf Ihrem Gerät „Bewegung reduzieren“ eingestellt (Einstellung des Betriebssystems), bleibt alles ruhig. Inhalte im ersten sichtbaren Bereich werden bewusst nie animiert. Siehe [Animation](08-animation.md).
 
 ## Gibt es eine Merkliste?
 

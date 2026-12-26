@@ -12,7 +12,8 @@ Refill gibt es in drei Stilen. Alle drei nutzen denselben Code, dieselben Blöck
 | „Ecken“ | „Eckig“ | „Rund“, Buttons als Pille | „Sehr rund“, Buttons und Eingabefelder als Pille |
 | „Bezeichnung der Portion“ | „Tagesdosis“ | „Tasse“ | „Anwendung“ |
 | „Preis pro“ | „Tag“ | „Tasse“ | „Anwendung“ |
-| „Stil eigener Badges“ | „Neutral (Rahmen)“ | „Akzentfarbe“ | „Neutral (Rahmen)“ |
+| „Badges am Foto“ | „In einer Aussparung“ (gestufte Ecke) | „Papieranhänger“ | „In einer Aussparung“ (weicher Bogen) |
+| „Stil eigener Badges“ | „Neutral“ | „Leitfarbe“ | „Neutral“ |
 | Pflichtangaben: „Produktart“ | „Nahrungsergänzung“ | „Lebensmittel (z. B. Kaffee, Tee, Gewürze)“ | „Kosmetik“ |
 | Datentafel: „Tafeltyp“ | „Nahrungsergänzung (Menge · % NRV)“ | „Eigene Spalten“ | „Zusammensetzung (Bestandteil · Anteil oder Funktion)“ |
 | Kopfzeile | Linie unten, Ankündigung in Tinte, im Mega-Menü ein hervorgehobenes Produkt als gelbes Feld, Warenkorb als dunkles Feld mit Anzahl | Versalien mit weitem Abstand, Untermenü gleitet auf, Suche klappt in der Leiste aus, Globus, klebt immer | Linie unten, Ankündigung in Tannengrün, Menüpunkte als Pillen, Untermenü nach Inhalt mit Bildkacheln, Suche, Konto und Warenkorb als Text |
@@ -27,9 +28,9 @@ Alle Werte lassen sich nachträglich ändern. Die Begriffe stehen unter **Theme-
 
 ## Refill – Nahrungsergänzung
 
-**Startseite:** Aufmacher mit Portionsband („Portion 28 von 30“), „Erneut bestellen“, Etikett-Tafel mit Füllbalken, ein hervorgehobenes Produkt mit Kaufoptionen, Vergleich „Nachfüllen statt neu kaufen“, „Set zusammenstellen“, das Abo in vier Schritten (Zeitleiste), Bestseller, ein Hinweis auf die Schnellbestellung und häufige Fragen. Der Aufmacher hat einen eigenen Abschnitt fürs Handy (**„Sichtbarkeit“** „Nur Handy (unter 750 px)“).
+**Startseite:** Aufmacher mit Portionsband („Portion 28 von 30“), „Erneut bestellen“, Etikett-Tafel mit Füllbalken, ein hervorgehobenes Produkt mit Kaufoptionen, Vergleich „Nachfüllen statt neu kaufen“, „Set zusammenstellen“ (einmalig oder im Abo), das Abo in vier Schritten (Zeitleiste), Bestseller, ein Hinweis auf die Schnellbestellung und häufige Fragen. Der Aufmacher hat einen eigenen Abschnitt fürs Handy (**„Sichtbarkeit“** „Nur Handy (unter 750 px)“).
 
-**Produktseite:** Produktbilder, Titel mit Bewertungssternen, Kennzahlen (Tagesdosis, Reichweite, Preis pro Tag), Variantenauswahl, Kaufoptionen mit Füllbalken, Preis, Kauf-Buttons, Versandkosten-Fortschritt, Lieferdatum, Abholung, „Vergleichen“, Info-Popup, Profil-Skalen, Reichweiten- und Ersparnisrechner, Siegel, Vorteilsliste, Beschreibung, „Pflege und Handhabung“ (Metafeld-Inhalt), Pflichtangaben, Produktsicherheit, „Häufig zusammen gekauft“. Darunter der Abschnitt „Datentafel und Inhaltsstoffe“ mit **„Datentafel“** und **„Inhaltsstoffe: Im Fokus“**, ein Vergleich „Kapseln oder Pulver?“, eine Routine, Empfehlungen und „Zuletzt angesehen“ – ohne Trennlinien zwischen den Abschnitten.
+**Produktseite:** Produktbilder, Titel mit Bewertungssternen, Kennzahlen (Tagesdosis, Reichweite, Preis pro Tag), Variantenauswahl, Kaufoptionen mit Füllbalken, Preis, Kauf-Buttons, Versandkosten-Fortschritt, Lieferdatum, Abholung, „Vergleichen“, Info-Popup, Profil-Skalen, Reichweiten- und Ersparnisrechner, Siegel, Vorteilsliste, Beschreibung, „Pflege und Handhabung“ (Metafeld-Inhalt), Pflichtangaben, Produktsicherheit, Gewährleistung (EU), „Häufig zusammen gekauft“. Darunter der Abschnitt „Datentafel und Inhaltsstoffe“ mit **„Datentafel“** und **„Inhaltsstoffe: Im Fokus“**, ein Vergleich „Kapseln oder Pulver?“, eine Routine, Empfehlungen und „Zuletzt angesehen“ – ohne Trennlinien zwischen den Abschnitten.
 
 **Pflichtangaben:** Produktart „Nahrungsergänzung“. Die **„Standard-Bezeichnung“** und die **„Standard-Hinweise“** gelten für alle Produkte ohne eigenes Metafeld. Produkte, die keine Nahrungsergänzung sind (z. B. Proteinriegel), erhalten das Tag aus **„Ausschluss-Tag für Standardangaben“** (Standard `kein-nem`).
 
@@ -43,7 +44,7 @@ Die Vorlage **Produkt (Abo)** (`product.subscription`) stellt die Kaufoptionen d
 
 **Produktseite:** wie Refill, ohne Siegel, Versandkosten-Fortschritt und Rechner, mit Info-Popup „Welche Beutelgröße?“. Unter der Kaufspalte stehen Tabs für Zubereitung (Block **„Anwendung“** und eine Übersicht der Ziehzeiten), Herkunft und Zutaten (mit **„Datentafel“**, Tafeltyp „Eigene Spalten“), danach eine Routine, Empfehlungen und „Zuletzt angesehen“.
 
-**Vorlage „Produkt (Nachfüllen)“** (`product.refill`): für Ware in einer Dose oder einem Glas mit Nachfüllpackung, in der Demo die Gewürze. Unter dem Titel steht die Aussage „Dose einmal kaufen. Aus dem Beutel nachfüllen.“, die Packungen stehen als Zeilen, darunter ein Hinweis zur Nachfüllpackung. Die Kaufoptionen zeigen keinen Füllbalken, und es gibt keine Kennzahlen pro Tasse. Weisen Sie die Vorlage im Produkt rechts unter **„Theme-Vorlage“** zu (`refill`). Ob „Einmal kaufen“ vorausgewählt ist, steuert die Theme-Einstellung **„Abo vorauswählen“** für alle Vorlagen gemeinsam (im Stil Mortar aus).
+**Vorlage „Produkt (Nachfüllen)“** (`product.refill`): für Ware in einer Dose oder einem Glas mit Nachfüllpackung, in der Demo die Gewürze. Unter dem Titel steht die Aussage „Dose einmal kaufen. Aus dem Beutel nachfüllen.“, die Packungen stehen als Zeilen, darunter ein Hinweis zur Nachfüllpackung. Die Kaufoptionen zeigen keinen Füllbalken, und es gibt keine Kennzahlen pro Tasse. Weisen Sie die Vorlage im Produkt rechts unter **„Theme-Vorlage“** zu (`refill`). Ob „Einmal kaufen“ vorausgewählt ist, steuert die Theme-Einstellung **„Abo vorauswählen“** für alle Vorlagen gemeinsam (in neuen Shops aus).
 
 **Kennzahl als Skala:** Im Block **„Kennzahlen“** lassen sich bis zu zwei weitere Werte ergänzen. Ein Wert wie „3/5“ erscheint als Balken – gut für Röstgrad, Schärfe oder Intensität.
 
@@ -53,7 +54,7 @@ Die Vorlage **Produkt (Abo)** (`product.subscription`) stellt die Kaufoptionen d
 
 ## Pumice – Naturkosmetik und Drogerie
 
-**Startseite:** Aufmacher mit zwei Routinen (morgens und abends) zum direkten Kauf, „Erneut bestellen“, Bild mit Markierungen, eine weitere Routine, Vergleich „Nachfüllen statt neu kaufen“ mit den Stufen „2 Beutel −5 %“ und „3 Beutel −10 %“, „Inhaltsstoffe: Im Fokus“ mit Profil-Skalen, Video-Reels, Bestseller (vier Karten), Kundenzitate im Karussell, häufige Fragen und Newsletter-Anmeldung. Bild mit Markierungen und Video-Reels sind nach der Installation ausgeschaltet, bis Sie ein eigenes Bild bzw. eigene Videos einsetzen.
+**Startseite:** Aufmacher mit zwei Routinen (morgens und abends) zum direkten Kauf, „Erneut bestellen“ als kurzer Hinweis (erst, wenn etwas bald ausgeht), Bild mit Markierungen, eine weitere Routine, Vergleich „Nachfüllen statt neu kaufen“ mit den Stufen „2 Beutel −5 %“ und „3 Beutel −10 %“, „Inhaltsstoffe: Im Fokus“ mit Profil-Skalen, Video-Reels, Bestseller (vier Karten), Kundenzitate im Karussell, häufige Fragen und Newsletter-Anmeldung. Bild mit Markierungen und Video-Reels sind nach der Installation ausgeschaltet, bis Sie ein eigenes Bild bzw. eigene Videos einsetzen.
 
 **Produktseite:** wie Refill, ohne Siegel und Versandkosten-Fortschritt, mit Info-Popup „Welche Packung passt?“. Darunter ein Abschnitt mit Anwendung, Haltbarkeit nach dem Öffnen, der **„Datentafel“** als INCI-Liste (Tafeltyp „Zusammensetzung“) und aufklappbaren Angaben, danach eine Routine, Empfehlungen und „Zuletzt angesehen“.
 
@@ -69,7 +70,7 @@ Die Vorlage **Produkt (Abo)** (`product.subscription`) stellt die Kaufoptionen d
 - **Menüs**: Mortar und Pumice nutzen die in jedem Shop vorhandenen Menüs „Main menu“ und „Footer menu“.
 - **Logo-Leisten** sind bewusst ohne Beispiel-Logos: Erfundene Presse-Erwähnungen wären irreführend.
 - **Bewertungssterne** und **„Häufig zusammen gekauft“** (Quelle „Automatisch“) stehen in allen Produktvorlagen; ohne Bewertungs-App bzw. ohne Empfehlungen bleiben sie unsichtbar.
-- **Bedienhilfen-Panel** und der Knopf **„Follow on Shop“** sind in allen Stilen aus.
+- Der Knopf **„Follow on Shop“** ist in allen Stilen aus.
 
 ## Tiernahrung und andere Branchen
 

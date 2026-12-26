@@ -12,7 +12,7 @@ Refill ist auf die Anforderungen der WCAG 2.2, Stufe AA, ausgelegt. Das Theme sc
 | Formulare | Nach dem Absenden steht der Fokus auf der Bestätigung. Ungültige Felder werden farbig umrandet, die Fehlermeldung ist mit dem Feld verbunden, die Eingabe bleibt stehen (Kontakt, Kommentar, Newsletter, Benachrichtigung bei Verfügbarkeit, Passwort). |
 | Kontrast | Alle Farbschemata der drei Stile mit mindestens 4,5 : 1 für Text und 3 : 1 für Bedienelemente. Statusfarben (Erfolg, Hinweis, Fehler) passen sich je Farbschema an und erreichen auch auf dunklen Schemata mindestens 4,5 : 1. |
 | Vergrößerung | Layout bis 320 px Breite ohne waagerechtes Scrollen, Text bis 200 % vergrößerbar, Formularfelder am Handy mindestens 16 px. |
-| Bewegung | Die Systemeinstellung „Bewegung reduzieren“ (oder dieselbe Option im Bedienhilfen-Panel) schaltet alle Effekte aus [Animation](08-animation.md), Übergänge, Laufband und Seitenübergänge ab; die Scroll-Story steht dann als normale Abschnitte untereinander. Was sich von selbst bewegt, hat einen Button zum Anhalten: Laufband, Logo-Leiste, Hintergrundvideo, Video-Reels, Ankündigungsleiste mit **„Automatisch wechseln“** und Karussell, wenn Sie bei **„Weiterblättern“** „Nach Zeit“ wählen. |
+| Bewegung | Die Systemeinstellung „Bewegung reduzieren“ schaltet alle Effekte aus [Animation](08-animation.md), Übergänge, Laufband und Seitenübergänge ab; die Scroll-Story steht dann als normale Abschnitte untereinander. Was sich von selbst bewegt, hat einen Button zum Anhalten: Laufband, Logo-Leiste, Hintergrundvideo, Video-Reels, Ankündigungsleiste mit **„Automatisch wechseln“** und Karussell, wenn Sie bei **„Weiterblättern“** „Nach Zeit“ wählen. |
 | Zeit | „Rückgängig“ nach dem Entfernen im Warenkorb steht 8 Sekunden; die Zeit hält an, solange Mauszeiger oder Fokus darauf liegen. Der Countdown ist rein informativ. Das Popup erscheint frühestens nach der eingestellten Verzögerung und schließt mit Escape oder Klick daneben. |
 | Zielgröße | Mindestens 24 × 24 px oder entsprechend Abstand zum nächsten Ziel; Buttons, Auswahlfelder und Menüpunkte ab 36 px Höhe. |
 | Sprache | Seitensprache aus der Shop-Sprache; alle Bedientexte in 12 Sprachen (Deutsch, Englisch, Französisch, Italienisch, Spanisch, Niederländisch, Dänisch, Schwedisch, Finnisch, Polnisch, Tschechisch, Portugiesisch). |
@@ -29,18 +29,17 @@ Vor jeder neuen Fassung laufen automatische Prüfungen mit axe-core auf Start-, 
 
 Alt-Texte und Kontraste prüfen Sie vor dem Start anhand der Liste [Vor dem Start prüfen](11-compliance.md#5-vor-dem-start-prüfen).
 
-## Bedienhilfen-Panel (optional)
+## Einstellungen des Geräts
 
-Unter **Theme-Einstellungen → „Bedienhilfen“** schalten Sie mit **„Bedienhilfen-Panel anzeigen“** einen schwebenden Button ein (standardmäßig aus). Er öffnet ein Panel, in dem Besucher die Darstellung für sich anpassen:
+Das Theme folgt dem, was Besucher in ihrem Gerät oder Browser schon eingestellt haben:
 
-- **Schriftgröße** in vier Stufen (100 bis 150 %),
-- **Hoher Kontrast** (Schwarz auf Weiß, mindestens 7 : 1; Auswahl und Etiketten in Gelb mit Schwarz),
-- **Zeilen- und Buchstabenabstand**, **Gut lesbare Schrift** (Systemschrift), **Links unterstreichen**,
-- **Fokus deutlich hervorheben**, **Lesemaske** und **Bewegung reduzieren** (Animationen, Seitenübergänge, Laufband und automatisch startende Videos aus).
+- **Zoom und größere Schrift:** Inhalte brechen um, statt seitlich aus dem Bild zu laufen.
+- **Bewegung reduzieren:** Alle Effekte aus [Animation](08-animation.md), Seitenübergänge, Laufband und automatisch startende Videos sind aus, ebenso die Bewegung in Karussell, Galerie, Vollbild und Kopfzeile.
+- **Kontrast erhöhen** und erzwungene Farben (Windows): Hintergrundvideos, Muster und Bilder hinter Text entfallen, durchscheinende Flächen werden deckend.
 
-Die Auswahl bleibt im Browser des Besuchers gespeichert und gilt ab dem ersten Bild jeder Seite; es wird nichts übertragen, kein Fremdskript geladen und kein Inhalt verändert. „Bewegung reduzieren“ im Panel wirkt wie die Systemeinstellung: Es schaltet alle Effekte aus [Animation](08-animation.md) ab, ebenso die Bewegung in Karussell, Galerie, Vollbild und Kopfzeile. Mit **„Position des Buttons“** wählen Sie links oder rechts unten, unter **„Angebotene Funktionen“** blenden Sie einzelne Optionen aus. Unter **„Barrierefreiheitserklärung“** wählen Sie die Seite, die im Panel verlinkt wird; leer nimmt das Theme die Seite mit dem Handle `barrierefreiheit` oder `accessibility`.
+Ein eigenes Panel, in dem Besucher Schrift oder Kontrast im Shop verstellen, bringt das Theme nicht mit. Wer es anbieten möchte, findet dafür Apps im Shopify App Store.
 
-> Das Panel ist eine Komfortfunktion. Es ersetzt keine barrierefreien Inhalte und ist kein Nachweis für das BFSG – das Theme ist auch ohne Panel auf WCAG 2.2 AA ausgelegt.
+> So ein Panel ist eine Komfortfunktion. Es ersetzt keine barrierefreien Inhalte und ist kein Nachweis für das BFSG – das Theme ist auch ohne Panel auf WCAG 2.2 AA ausgelegt.
 
 ## Barrierefreiheitserklärung anlegen
 

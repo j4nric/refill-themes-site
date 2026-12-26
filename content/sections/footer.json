@@ -2,7 +2,7 @@
  "slug": "footer",
  "kind": "section",
  "source": "sections/footer.liquid",
- "source_sha1": "85afb9c660c9",
+ "source_sha1": "870ca0bd6b84",
  "accepts_blocks": true,
  "en": {
   "name": "Footer",
@@ -449,7 +449,7 @@
    "slug": "_footer-bottom",
    "kind": "block",
    "source": "blocks/_footer-bottom.liquid",
-   "source_sha1": "e032cb8f7f37",
+   "source_sha1": "886da3d9e725",
    "accepts_blocks": false,
    "en": {
     "name": "Bottom bar",
@@ -552,9 +552,44 @@
      },
      {
       "type": "checkbox",
+      "id": "show_cookie_settings",
+      "label": "Show “Cookie settings”",
+      "info": "Opens the preferences of Shopify’s cookie banner. Only appears in countries where your store shows the banner.",
+      "default": false
+     },
+     {
+      "type": "checkbox",
       "id": "show_powered_by",
       "label": "Show “Powered by Shopify”",
       "default": false
+     },
+     {
+      "type": "header",
+      "content": "Highlighted links"
+     },
+     {
+      "type": "paragraph",
+      "content": "Outlined and in normal text size at the top of the bottom bar, on every page, for example “Withdraw from contract here” and “Cancel contracts here”. Each link needs a label and a destination. [Learn more](https://refill-themes.com/docs/compliance/)"
+     },
+     {
+      "type": "text",
+      "id": "link_1_label",
+      "label": "First link: label"
+     },
+     {
+      "type": "url",
+      "id": "link_1",
+      "label": "First link: destination"
+     },
+     {
+      "type": "text",
+      "id": "link_2_label",
+      "label": "Second link: label"
+     },
+     {
+      "type": "url",
+      "id": "link_2",
+      "label": "Second link: destination"
      }
     ]
    },
@@ -659,9 +694,44 @@
      },
      {
       "type": "checkbox",
+      "id": "show_cookie_settings",
+      "label": "„Cookie-Einstellungen“ anzeigen",
+      "info": "Öffnet die Einstellungen von Shopifys Cookie-Banner. Erscheint nur in Ländern, in denen Ihr Shop das Banner zeigt.",
+      "default": false
+     },
+     {
+      "type": "checkbox",
       "id": "show_powered_by",
       "label": "„Powered by Shopify“ anzeigen",
       "default": false
+     },
+     {
+      "type": "header",
+      "content": "Hervorgehobene Links"
+     },
+     {
+      "type": "paragraph",
+      "content": "Umrandet und in normaler Schriftgröße oben in der unteren Leiste, auf jeder Seite, z. B. „Vertrag widerrufen“ und „Verträge hier kündigen“. Jeder Link braucht Beschriftung und Ziel. [Mehr im Handbuch](https://refill-themes.com/de/docs/compliance/)"
+     },
+     {
+      "type": "text",
+      "id": "link_1_label",
+      "label": "Erster Link: Beschriftung"
+     },
+     {
+      "type": "url",
+      "id": "link_1",
+      "label": "Erster Link: Ziel"
+     },
+     {
+      "type": "text",
+      "id": "link_2_label",
+      "label": "Zweiter Link: Beschriftung"
+     },
+     {
+      "type": "url",
+      "id": "link_2",
+      "label": "Zweiter Link: Ziel"
      }
     ]
    },

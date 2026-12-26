@@ -54,7 +54,7 @@ On computers the items sit on the left and the summary on the right as a card wi
 
 **Subscription savings:** if the cart contains subscription items, the drawer and the summary show a line “SUBSCRIPTION SAVINGS −€1.99” below the subtotal: the price without subscription minus the subscription price, times the quantity, added up. Without subscription items it is left out.
 
-**Tax and shipping note** (cart summary and drawer): follows your tax settings and the customer's country. With tax-inclusive prices it reads “Taxes included. Shipping calculated at checkout.”, otherwise “Taxes and shipping calculated at checkout.” If you have a shipping policy (Settings → Policies), “Shipping” links to it. If the cart only contains items without shipping (for example gift cards), the shipping part is left out. You can change the wording under Online Store → Themes → … → **Edit default theme content** (search for “taxes”).
+**Tax and shipping note** (cart summary and drawer): follows your tax settings and the customer's country. With tax-inclusive prices it reads “Taxes included. Shipping calculated at checkout.”, otherwise “Taxes and shipping calculated at checkout.” If you have a shipping policy (Settings → Policies), “Shipping” links to it. If the cart only contains items without shipping (for example gift cards), the shipping part is left out. You can change the wording under Online Store → Themes → … → **Edit default theme content** (search for “taxes”). To turn it off: Theme settings → “Product data” → **“Show tax and shipping note”**; this also applies to the quick view and “Featured product”, see [Compliance](11-compliance.md).
 
 ### What each item shows
 
@@ -72,7 +72,7 @@ The fill bar shows how far the delivered quantity lasts until the next delivery:
 
 **Stock:** If Shopify tracks a variant's inventory and overselling is off, the quantity can't be raised above stock – instead of a request, “Only 4 items available.” appears right away. If stock has dropped in the meantime or the item is sold out, the line shows “Only 2 items available.” or “Sold out – please remove it to check out.” above the quantity. In all other cases Shopify corrects the quantity and the theme shows its message.
 
-**Quantity rules (B2B):** If variants in a catalog have a minimum, increment or maximum (Shopify B2B “quantity rules”), the line shows “Minimum: 6 · Increments of 6”. “+” and “−” count in that increment, “−” at the minimum removes the line, and an entry like 7 is set to 6 (with a notice). The quantity field on the product page works the same way; without a quantity field, “Add to cart” adds the minimum. Quick add, routine, “Often bought together”, set and gift wrap do the same. With volume pricing, a “Volume pricing” list appears below the buy button (“1+ €9.90 each · 10+ €8.90 each”).
+**Quantity rules (B2B):** If variants in a catalog have a minimum, increment or maximum (Shopify B2B “quantity rules”), the line shows “Minimum: 6 · Increments of 6”. “+” and “−” count in that increment, “−” at the minimum removes the line, and an entry like 7 is set to 6 (with a notice). The quantity field on the product page works the same way; without a quantity field, “Add to cart” adds the minimum. Quick add, routine, “Often bought together”, set and gift wrap do the same. If stock doesn't cover the minimum, the theme doesn't offer the purchase: product page, cards, quick view and product comparison show “Unavailable”, video reels and “Shoppable image” show only the link to the product, “Goes well with” leaves it out, and the quick order list shows the rule instead of the quantity field. With volume pricing, a “Volume pricing” list appears below the buy button (“1+ €9.90 each · 10+ €8.90 each”).
 
 Discounts, stock and error messages use the status colors, which adapt to the color scheme – readable in a dark drawer too (see [Getting started](01-getting-started.md#colors)).
 
@@ -231,6 +231,7 @@ Customers choose several products from a collection and add them to the cart tog
    - **“Minimum number of different products”** – prevents reaching the minimum with a single product
    - **“Maximum quantity per product (pieces)”**
    - **“Offer text”** – describes the discount
+   - **“Offer set on subscription”** – see [Set on subscription](#set-on-subscription)
 4. Under **Discounts**, create a matching **automatic discount**, e.g. 10 % on products in this collection from 3 items. The theme does not apply any discount itself – the offer text must match the discount rule.
 
 Each product sits in a row of fixed height: image, name, below it the variants, below that price and unit price, quantity on the right (next to the price on mobile). Products with several available variants show their values as buttons in one row – one click chooses, several options sit side by side, and when space is short the row can be swiped sideways (a fade at the edge shows this). Values that are sold out entirely are disabled, combinations that don’t exist are struck through. With **more than two options** or many or long values (together more than about 42 characters, counted with padding) a dropdown with all combinations appears instead, e.g. “Vanilla / 500 g”. Products without a choice show the variant name in the same place (“500 g”). Without JavaScript the dropdown is always shown.
@@ -238,6 +239,24 @@ Each product sits in a row of fixed height: image, name, below it the variants, 
 **“Display”:** **“Rows”** (default, above) or **“Tiles”** – one tile per product with image (4 : 3), name on two lines, price, a fixed area for two options and the quantity across the full width. All tiles in a row are the same height; the number of columns follows the width (at least about 144 px per tile: two on mobile and in a third of the page, three in half the page). Tiles need more height than rows – good for a few products with strong images. Items already in the cart are kept. If the products that can currently be ordered are not enough to fill the set (too few pieces or too few different products), the store hides the block; in the editor it stays visible with a note. Customers cannot choose more than is in stock, and quantity rules from the B2B catalog apply here too.
 
 Below the list is a cell in the lead color: at the top “2 / 3 selected” with a narrow fill bar that fills with each choice (full at the minimum), below it the total of the selected products in large type and the button. The total uses the regular prices; Shopify deducts the discount in the cart. Until the minimum is reached, the button is outlined and disabled. Without JavaScript the bar stays empty and the total is hidden; the form still works.
+
+### Set on subscription
+
+With **“Offer set on subscription”** (default: off), customers choose between “One-time purchase” and your subscription plans for the whole set, for example “Every 30 days”. The choice sits between the list and the cell in the lead color; “One-time purchase” is preselected. With a subscription selected, all prices, the unit prices and the total show the subscription price, the button reads “Add subscription to cart”, and every product is added with this plan. From five plans on, a dropdown replaces the rows.
+
+To make the choice appear:
+
+1. In your subscription app, assign **the same** plan to **all** products and variants in the set. Two plans with the same name do not count as one.
+2. Turn on **“Offer set on subscription”** in the block.
+3. If the choice is missing, a note in the editor names the product without a shared plan.
+
+Only plans count where every delivery costs the same and is paid for separately. Prepaid plans, prices that change after some deliveries and pre-orders are left out because the total of the set would not be right for them.
+
+**Subscription-only products** are part of the set as soon as the choice is there. For a one-time purchase they are disabled and carry the note “Subscription only”. The set must also be fillable without them, otherwise it hides itself.
+
+**Discount:** automatic discounts in Shopify often apply to one-time purchases only. With an “Offer text”, the line “The quantity discount applies to one-time purchases.” therefore appears below the choice, and the offer text disappears while a subscription is selected. If your discount also applies to subscriptions, turn on **“Discount also applies to subscriptions”**.
+
+Without JavaScript the choice does not appear; the set can then be bought once.
 
 ## Quantity tiers
 
@@ -284,6 +303,29 @@ The block reads the variant metafields **“Metafield: products in the bundle”
 ## Reorder
 
 The **“Reorder”** block shows signed-in customers their last order (**“Number of items”**) and adds all available items back to the cart with one click. If less is in stock than was ordered then, or a minimum quantity applies by now, the row shows the quantity available today and the reason. It is hidden for guests and customers without orders. Requirement: customer accounts are turned on. Items use the same row format as in a set: image, name, below it the variant, below that quantity and notes such as “Sold out” or “Pre-order: mid-December”.
+
+### Remaining supply
+
+With **“Show remaining supply”** (default: off; on in the home pages of the Refill and Mortar presets), the block estimates how long each item still lasts: “Lasts about 8 more days”, “Runs out around today” or “Ran out about 5 days ago”, with a narrow fill bar. Quantity and variant then share one line, e.g. “2 × 180 capsules”.
+
+The estimate uses **servings per pack** times quantity, divided by **servings per day** (one if not set), see [Product data](09-product-data.md). It counts from the day you marked the item as fulfilled, otherwise from the order date. If your store counts supply in servings, the line reads “About 16 cups left”; this needs “servings per day” on the product.
+
+These show no estimate:
+
+- products without servings per pack
+- subscription items – they read “Ordered on subscription”
+- free samples, canceled and refunded orders, and pre-orders that have not shipped yet
+- items that should have run out more than 90 days ago
+
+**“Item order”**: “As ordered” (default) or “Most urgent first”. The latter puts items that have already run out or run out next at the top, and **“Number of items”** counts in this order.
+
+This is an estimate, which is why it always says “about”. The theme only sees the last order: customers who use a product irregularly or restock elsewhere will see a number that is too high or too low.
+
+### Short hint
+
+**“Display”** → **“Short hint”** shows only the item that runs out next instead of the list: image, name, remaining supply and the “Reorder” button, which adds exactly this item in the ordered quantity to the cart. A link leads to the whole order. The hint appears when the item lasts no longer than the number of days under **“Show when this many days are left”** (default 14) or has already run out. Before that, the store shows nothing, not even an empty section. Items already in the cart are skipped. This is how the block is set up on the home page of the Pumice preset.
+
+In both cases, **“Show with sample data in the editor”** helps with the design.
 
 ## Dynamic checkout buttons
 

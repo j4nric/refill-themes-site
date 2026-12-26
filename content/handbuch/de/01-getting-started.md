@@ -19,7 +19,7 @@ Dieses Handbuch beschreibt Version 1.0.0. Alle Bezeichnungen in Anführungszeich
 | [Abo](10-subscriptions.md) | Abo-App, Kaufoptionen, Lieferzeitleiste |
 | [Pflichtangaben](11-compliance.md) | Hersteller (GPSR), Pflichtangaben je Produktart, Grundpreis |
 | [Inhaltsstoff-Lexikon](12-ingredient-glossary.md) | Eigene Seiten je Inhaltsstoff, A–Z-Übersicht |
-| [Barrierefreiheit](13-accessibility.md) | Was das Theme leistet, Bedienhilfen-Panel, Barrierefreiheitserklärung |
+| [Barrierefreiheit](13-accessibility.md) | Was das Theme leistet, Einstellungen des Geräts, Barrierefreiheitserklärung |
 | [Ladezeit und SEO](14-performance-and-seo.md) | Seiten vorab laden, Bilder, strukturierte Daten |
 | [Häufige Fragen](15-faq.md) | Fehlerbehebung |
 | [Änderungsprotokoll](16-changelog.md) | Versionen |
@@ -44,7 +44,6 @@ Arbeiten Sie zuerst in der unveröffentlichten Kopie. Veröffentlichen Sie das T
 | „Produktdaten“ | „Bezeichnung der Portion“, „Preis pro“, „Reichweite zählen in“, „Abo vorauswählen“, „Preis auf der Karte“ |
 | „Suche“ | Felder, in denen die Schnellsuche auch sucht |
 | „Strukturierte Daten“ | „Rückgabefrist (Tage)“ (danach 0), „Rücksendekosten“, Bearbeitungs- und Laufzeiten, „Geschäftsadresse übermitteln“ (danach aus) |
-| „Bedienhilfen“ | „Bedienhilfen-Panel anzeigen“ (danach aus) |
 | „Sprache und Texte“ | „Anrede der Kundschaft“ (danach „Persönlich (du)“) |
 | „Farben“, „Markenfarben“, „Typografie“ | eigene Farben und Schriften |
 
@@ -130,6 +129,7 @@ Tipp: Ändern Sie zuerst „Akzent“ und „Text auf Akzent“ – das sind die
 | **„Regalbrett“** | Brett, Doppellinie oder Haarlinie |
 | **„Luft“** | Normal oder luftig (mehr Abstand zwischen Abschnitten und Karten) |
 | **„Preisschild“** | Schild oder Anhänger |
+| **„Badges am Foto“** | „Angebot“, „Ausverkauft“ und eigene Badges auf Produktkarten: in einer Aussparung (das Foto macht Platz), als Papieranhänger oder bündig in der Ecke |
 | **„Aufklapper-Symbol“** | Plus / Minus (Standard) oder Pfeil – Akkordeon, FAQ, Aufklapper der Produktseite, Filter und die Zusatzfelder im Warenkorb (Notiz, Wunschtermin, Geschenk) |
 
 ### Buttons
@@ -173,6 +173,8 @@ Neue Abschnitte fügen Sie über **„Abschnitt hinzufügen“** ein. Fertige Vo
 
 Abschnitt **„Fußzeile“** mit Blöcken **„Text“**, **„Menü“**, **„Newsletter“** und **„Social Media“** (zusammen bis zu acht Blöcke). Lassen Sie die **„Überschrift“** eines Menüs leer, erscheint der Name des Menüs; neue Menü-Blöcke sind mit dem Shopify-Menü **„Footer“** vorbelegt. Die **„Untere Leiste“** zeigt optional **„Auswahl Land/Region anzeigen“**, **„Sprachauswahl anzeigen“**, **„Zahlungssymbole anzeigen“**, **„Links zu Rechtstexten anzeigen“**, dazu **„Flaggen anzeigen“** für die Länderauswahl. Land und Sprache erscheinen als kompakte Knöpfe mit Liste (siehe [Kopfzeile und Navigation](04-header.md#land-und-sprache-in-der-fu%C3%9Fzeile)), erst, wenn unter **Einstellungen → Märkte** mehr als ein Land bzw. eine Sprache aktiv ist.
 
+Über den Rechtstexten hat die **„Untere Leiste“** Platz für zwei **„Hervorgehobene Links“**, umrandet und in normaler Schriftgröße, z. B. „Vertrag widerrufen“ und „Verträge hier kündigen“. **„Cookie-Einstellungen“ anzeigen** ergänzt einen Knopf, der die Auswahl von Shopifys Cookie-Banner wieder öffnet. Wofür beides gut ist, steht unter [Pflichtangaben](11-compliance.md#9-widerruf-vertrag-widerrufen).
+
 Ganz oben steht der Shopname groß in der Überschriften-Schrift über die ganze Breite (lange Namen brechen um); auf dunklem Farbschema in der Leitfarbe. Abschalten mit **„Shopname groß oben zeigen“** im Abschnitt **„Fußzeile“**. Neue Shops starten mit Schema 4 (dunkel).
 
 Im Abschnitt **„Fußzeile“** selbst stellen Sie unter **„Spaltenüberschriften“** ein, wie die Überschriften der Spalten aussehen: **„Farbe“** (Schema-Farbe, Markenfarbe oder eigene Farbe; zu schwache Kontraste ersetzt das Theme durch die Schema-Farbe) und **„Stil“**: „Etikett (Daten-Schrift, klein, Großbuchstaben)“ (Standard), „Überschrift (Überschriften-Schrift, groß)“ oder „Schlicht (Fließtext-Schrift, mittel)“.
@@ -195,7 +197,7 @@ Texte, die Sie selbst in Abschnitten und Blöcken eingeben (Überschriften, Abs�
 1. **Herstellerangaben eintragen**: Theme-Einstellungen → **„Pflichtangaben“**, siehe [Pflichtangaben](11-compliance.md).
 2. **Produktdaten verbinden**: Theme-Einstellungen → **„Produktdaten“**, siehe [Produktdaten](09-product-data.md).
 3. **Pflichtpunkte durchgehen**: Rechtstexte, Herstellerangaben, Grundpreise, Alt-Texte, Kontrast und Meta-Beschreibungen anhand der Liste [Vor dem Start prüfen](11-compliance.md#5-vor-dem-start-prüfen). Öffnen Sie Startseite, eine Produktseite und den Warenkorb und arbeiten Sie die Punkte ab.
-4. **Optionale Funktionen prüfen**: Animation (Theme-Einstellungen → „Animation“), Bedienhilfen-Panel (Theme-Einstellungen → „Bedienhilfen“) und „Follow on Shop“ (Fußzeile, Block „Social Media“) – siehe [Animation](08-animation.md) und [Barrierefreiheit](13-accessibility.md).
+4. **Optionale Funktionen prüfen**: Animation (Theme-Einstellungen → „Animation“) und „Follow on Shop“ (Fußzeile, Block „Social Media“) – siehe [Animation](08-animation.md).
 5. **Veröffentlichen**: Onlineshop → Themes → bei Refill **„Veröffentlichen“**.
 
 ## Hilfe

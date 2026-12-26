@@ -19,7 +19,7 @@ This guide covers version 1.0.0. All labels in quotation marks appear exactly li
 | [Subscriptions](10-subscriptions.md) | Subscription app, purchase options, delivery timeline |
 | [Mandatory information](11-compliance.md) | Manufacturer (GPSR), mandatory information per product type, unit price |
 | [Ingredient glossary](12-ingredient-glossary.md) | A page per ingredient, A–Z overview |
-| [Accessibility](13-accessibility.md) | What the theme does, accessibility panel, accessibility statement |
+| [Accessibility](13-accessibility.md) | What the theme does, device settings, accessibility statement |
 | [Performance and SEO](14-performance-and-seo.md) | Loading pages ahead, images, structured data |
 | [FAQ](15-faq.md) | Troubleshooting |
 | [Changelog](16-changelog.md) | Versions |
@@ -44,7 +44,6 @@ Work in the unpublished copy first. Publish the theme once you have completed th
 | “Product data” | “Serving label”, “Price per”, “Count reach in”, “Preselect subscription”, “Price on the card” |
 | “Search” | Fields that predictive search also searches |
 | “Structured data” | “Return window (days)” (0 afterwards), “Return shipping costs”, handling and transit times, “Include business address” (off afterwards) |
-| “Accessibility options” | “Show accessibility panel” (off afterwards) |
 | “Language and text” | “Customer address form” (“Informal” afterwards) |
 | “Colors”, “Brand colors”, “Typography” | Your own colors and fonts |
 
@@ -130,6 +129,7 @@ Wherever a block offers a color, choose between **“Scheme color”**, a **bran
 | **“Shelf”** | Board, double line or hairline |
 | **“Spacing”** | Normal or airy (more space between sections and cards) |
 | **“Price tag”** | Plate or hang tag |
+| **“Photo badges”** | “Sale”, “Sold out” and custom badges on product cards: in a cutout (the photo makes room), as a paper tag or flush in the corner |
 | **“Disclosure icon”** | Plus / minus (default) or chevron – accordion, FAQ, collapsible blocks on the product page, filters and the extra fields in the cart (note, delivery date, gift) |
 
 ### Buttons
@@ -173,6 +173,8 @@ Add new sections with **“Add section”**. Ready-made section templates such a
 
 The **“Footer”** section holds **“Text”**, **“Menu”**, **“Newsletter”** and **“Social media”** blocks (up to eight blocks in total). If you leave a menu's **“Heading”** empty, the menu name is used; new menu blocks start with the Shopify menu **“Footer”**. The **“Bottom bar”** optionally shows **“Show country/region selector”**, **“Show language selector”**, **“Show payment icons”** and **“Show policy links”**, plus **“Show flags”** for the country selector. Country and language appear as compact buttons with a list (see [Header and navigation](04-header.md#country-and-language-in-the-footer)) and only appear once more than one country or language is active under **Settings → Markets**.
 
+Above the policies, the **“Bottom bar”** has room for two **“Highlighted links”**, outlined and in normal text size, for example “Withdraw from contract here” and “Cancel contracts here”. **Show “Cookie settings”** adds a button that reopens the preferences of Shopify's cookie banner. What both are for is explained under [Mandatory information](11-compliance.md#9-withdrawal-withdraw-from-contract-here).
+
 At the top, the shop name appears large in the heading font across the full width (long names wrap); on a dark color scheme in the lead color. Turn it off with **“Show large shop name on top”** in the **“Footer”** section. New shops start with scheme 4 (dark).
 
 In the **“Footer”** section itself, **“Column headings”** controls how the column headings look: **“Color”** (scheme color, brand color or custom color; the theme replaces weak contrasts with the scheme color) and **“Style”**: “Label (data font, small, uppercase)” (default), “Heading (heading font, large)” or “Plain (body font, medium)”.
@@ -195,7 +197,7 @@ Texts you enter yourself in sections and blocks (headings, paragraphs, button la
 1. **Enter manufacturer details**: Theme settings → **“Mandatory information”**, see [Mandatory information](11-compliance.md).
 2. **Connect product data**: Theme settings → **“Product data”**, see [Product data](09-product-data.md).
 3. **Go through the required items**: policies, manufacturer details, unit prices, alt texts, contrast and meta descriptions, using the list in [Check before launch](11-compliance.md#5-check-before-launch). Open the home page, a product page and the cart and work through the items.
-4. **Review optional features**: animation (Theme settings → “Animation”), the accessibility panel (Theme settings → “Accessibility options”) and Follow on Shop (footer, “Social media” block) – see [Animation](08-animation.md) and [Accessibility](13-accessibility.md).
+4. **Review optional features**: animation (Theme settings → “Animation”) and Follow on Shop (footer, “Social media” block) – see [Animation](08-animation.md).
 5. **Publish**: Online Store → Themes → **“Publish”** on Refill.
 
 ## Help

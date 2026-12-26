@@ -2,8 +2,8 @@
  "slug": "contact-form",
  "kind": "block",
  "source": "blocks/contact-form.liquid",
- "source_sha1": "f6009a558251",
- "accepts_blocks": false,
+ "source_sha1": "84b3ff1d46c9",
+ "accepts_blocks": true,
  "en": {
   "name": "Contact form",
   "category": "Forms",
@@ -15,10 +15,9 @@
     "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
    },
    {
-    "type": "checkbox",
-    "id": "show_phone",
-    "label": "Show phone field",
-    "default": false
+    "type": "richtext",
+    "id": "intro",
+    "label": "Introduction"
    },
    {
     "type": "select",
@@ -35,6 +34,122 @@
       "label": "Full column width"
      }
     ]
+   },
+   {
+    "type": "header",
+    "content": "Fields"
+   },
+   {
+    "type": "paragraph",
+    "content": "The email address is always required. Add your own fields as “Form field” blocks inside this form: each answer arrives with its label in the email to your store."
+   },
+   {
+    "type": "checkbox",
+    "id": "show_name_field",
+    "label": "Show name field",
+    "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "name_required",
+    "label": "Name is required",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_name_field",
+      "label": "Show name field",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_phone",
+    "label": "Show phone field",
+    "default": false
+   },
+   {
+    "type": "checkbox",
+    "id": "phone_required",
+    "label": "Phone number is required",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_phone",
+      "label": "Show phone field",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_phone",
+      "label": "Show phone field",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_message_field",
+    "label": "Show message field",
+    "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "message_required",
+    "label": "Message is required",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "show_message_field",
+      "label": "Show message field",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Sending and confirmation"
+   },
+   {
+    "type": "text",
+    "id": "button_label",
+    "label": "Button label",
+    "info": "Empty = “Send” in the store language."
+   },
+   {
+    "type": "text",
+    "id": "subject",
+    "label": "Subject in the email text",
+    "info": "Appears as “Subject” in the email to your store, for example to filter messages. Shopify does not allow changing the subject line of the email itself."
+   },
+   {
+    "type": "inline_richtext",
+    "id": "success_text",
+    "label": "Text after sending",
+    "info": "Empty = a short thank-you in the store language."
+   },
+   {
+    "type": "select",
+    "id": "confirmation",
+    "label": "Confirmation shows",
+    "info": "With date and time, the confirmation takes the place of the form. The copy can be printed or saved as a PDF. Shopify sends no email to the person who filled in the form.",
+    "default": "text",
+    "options": [
+     {
+      "value": "text",
+      "label": "Text only"
+     },
+     {
+      "value": "time",
+      "label": "Text, date and time"
+     },
+     {
+      "value": "copy",
+      "label": "Text, date, time and a copy of the answers"
+     }
+    ]
    }
   ]
  },
@@ -49,10 +164,9 @@
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
    },
    {
-    "type": "checkbox",
-    "id": "show_phone",
-    "label": "Telefonfeld anzeigen",
-    "default": false
+    "type": "richtext",
+    "id": "intro",
+    "label": "Einleitung"
    },
    {
     "type": "select",
@@ -67,6 +181,122 @@
      {
       "value": "full",
       "label": "Volle Spaltenbreite"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Felder"
+   },
+   {
+    "type": "paragraph",
+    "content": "Die E-Mail-Adresse ist immer Pflicht. Eigene Felder fügen Sie als Blöcke „Formularfeld“ in diesem Formular hinzu: Jede Antwort steht mit ihrer Bezeichnung in der E-Mail an Ihren Shop."
+   },
+   {
+    "type": "checkbox",
+    "id": "show_name_field",
+    "label": "Namensfeld anzeigen",
+    "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "name_required",
+    "label": "Name ist Pflicht",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_name_field",
+      "label": "Namensfeld anzeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_phone",
+    "label": "Telefonfeld anzeigen",
+    "default": false
+   },
+   {
+    "type": "checkbox",
+    "id": "phone_required",
+    "label": "Telefonnummer ist Pflicht",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "show_phone",
+      "label": "Telefonfeld anzeigen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_phone",
+      "label": "Telefonfeld anzeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_message_field",
+    "label": "Nachrichtenfeld anzeigen",
+    "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "message_required",
+    "label": "Nachricht ist Pflicht",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "show_message_field",
+      "label": "Nachrichtenfeld anzeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Absenden und Bestätigung"
+   },
+   {
+    "type": "text",
+    "id": "button_label",
+    "label": "Beschriftung des Buttons",
+    "info": "Leer = „Senden“ in der Sprache des Shops."
+   },
+   {
+    "type": "text",
+    "id": "subject",
+    "label": "Betreff im Text der E-Mail",
+    "info": "Steht als „Subject“ in der E-Mail an Ihren Shop, z. B. zum Filtern. Die Betreffzeile der E-Mail selbst lässt Shopify nicht ändern."
+   },
+   {
+    "type": "inline_richtext",
+    "id": "success_text",
+    "label": "Text nach dem Absenden",
+    "info": "Leer = ein kurzer Dank in der Sprache des Shops."
+   },
+   {
+    "type": "select",
+    "id": "confirmation",
+    "label": "Bestätigung zeigt",
+    "info": "Mit Datum und Uhrzeit steht die Bestätigung an der Stelle des Formulars. Die Kopie lässt sich drucken oder als PDF speichern. Eine E-Mail an den Absender verschickt Shopify nicht.",
+    "default": "text",
+    "options": [
+     {
+      "value": "text",
+      "label": "Nur den Text"
+     },
+     {
+      "value": "time",
+      "label": "Text, Datum und Uhrzeit"
+     },
+     {
+      "value": "copy",
+      "label": "Text, Datum, Uhrzeit und eine Kopie der Angaben"
      }
     ]
    }

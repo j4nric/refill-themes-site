@@ -2,7 +2,7 @@
  "slug": "sticky-buy-bar",
  "kind": "block",
  "source": "blocks/sticky-buy-bar.liquid",
- "source_sha1": "646b01f93c7a",
+ "source_sha1": "c4ef08caedaf",
  "accepts_blocks": false,
  "en": {
   "name": "Sticky buy bar",

@@ -13,11 +13,13 @@ So ist die Vorlage `product` im Stil Refill bestückt (von oben nach unten in de
 | Produktbilder | Galerie links | [Galerie](#produktbilder) |
 | Produkttitel mit Etikett-Zeile (Produkttyp · Bewertung) | Kopf der Kaufspalte | [unten](#titel-und-preis) |
 | Kennzahlen | Portion, Reichweite, Preis pro Tag | [Produktdaten](09-product-data.md) |
+| Verwandte Produkte | andere Sorten als eigene Produkte; unsichtbar, solange das Metafeld leer ist | [unten](#verwandte-produkte-sorten-als-eigene-produkte) |
 | Variantenauswahl, Kaufoptionen mit Füllbalken, Preis (nur Hinweise), Kauf-Buttons | Auswahl und Kauf | [unten](#variantenauswahl), [Abo](10-subscriptions.md) |
 | Lieferdatum, Abholung im Geschäft | Lieferung | [unten](#lieferdatum) |
 | Info-Popup, Profil-Skalen, Rechner | Anwendung | siehe Info-Popup unten |
 | Siegel & Zertifikate, Vorteilsliste (USPs) | Vertrauen | [unten](#vorteilsliste-usps) |
 | Produktbeschreibung, Metafeld-Inhalt, Pflichtangaben, Produktsicherheit | aufklappbare Angaben | [unten](#metafeld-inhalt), [Pflichtangaben](11-compliance.md) |
+| Gewährleistung (EU) | Link zur amtlichen EU-Mitteilung | [Pflichtangaben](11-compliance.md#11-gesetzliche-gewährleistung-die-eu-mitteilung) |
 | Häufig zusammen gekauft | Ergänzungen („Passt gut dazu“) | [unten](#häufig-zusammen-gekauft) |
 | Fixierte Kaufleiste | am Handy ab dem ersten Scrollen | [unten](#fixierte-kaufleiste) |
 
@@ -105,7 +107,26 @@ Block **„Variantenauswahl“**:
 
 Die Packungsgröße steht als gleich breite Felder (zwei je Zeile am Handy), die gewählte in Tinte; Farbfelder sind 36 px groß und eckig. Kaufoptionen (Einmalkauf oder Abo, mit Füllbalken) beschreibt [Abo](10-subscriptions.md).
 
-**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 17,91 €“); ab zwei Stück steht dort die Summe, auch mit Mengenpreisen aus Ihrem B2B-Katalog; in schmalen Spalten steht der Preis unter dem Text. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Liegt der Bestand unter der Mindestmenge (B2B), heißt der gesperrte Knopf „Nicht verfügbar“, darunter steht der Grund. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
+**Kaufknopf:** Menge links, Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 19,90 €“, mit gewähltem Abo „Abo in den Warenkorb · 17,91 €“); ab zwei Stück steht dort die Summe, auch mit Mengenpreisen aus Ihrem B2B-Katalog; in schmalen Spalten steht der Preis unter dem Text, auf sehr schmalen Handys der Knopf unter der Menge. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Liegt der Bestand unter der Mindestmenge (B2B), heißt der gesperrte Knopf „Nicht verfügbar“, darunter steht der Grund. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
+
+## Verwandte Produkte (Sorten als eigene Produkte)
+
+Viele Shops legen jede Sorte (Duft, Geschmack, Farbe) als eigenes Produkt an: Sie hat dann eigene Bilder, eigene Bewertungen und ein eigenes Suchergebnis. Der Block **„Verwandte Produkte“** verbindet die Sorten wieder. Er sieht aus wie die Variantenauswahl, ein Klick öffnet aber die Produktseite der Sorte.
+
+1. Metafeld anlegen und die Produkte verbinden, siehe [Produktdaten](09-product-data.md#verwandte-produkte-einrichten).
+2. Der Block steht in den mitgelieferten Produktvorlagen schon vor der Variantenauswahl. Solange das Metafeld leer ist, ist er im Shop unsichtbar; der Editor zeigt, was fehlt. In eigenen Vorlagen: **„Block hinzufügen“** → **„Verwandte Produkte“** (Kategorie „Produkt: Kauf“).
+
+| Einstellung | Wirkung |
+|---|---|
+| „Überschrift“ | z. B. „Duft“ oder „Geschmack“. Leer: „Sorte“ in der Sprache der Seite. |
+| „Darstellung“ | „Kacheln“ (Name, davor das Farbfeld), „Farbfelder“ (nur die Farbe, der Name steht darüber) oder „Bilder (Produktbilder)“. |
+| „Größe“, „Kacheln ohne Rahmen“ | wie bei der Variantenauswahl. |
+
+- Die Sorte der Seite ist hervorgehoben, ausverkaufte Sorten sind durchgestrichen und bleiben anklickbar.
+- Jede Sorte ist ein normaler Link: Er geht ohne JavaScript, und Suchmaschinen finden so alle Sorten. Die Seite öffnet mit der ersten verfügbaren Variante; eine gewählte Packungsgröße wandert nicht mit.
+- Die Reihenfolge ist auf jeder Seite dieselbe, wenn das Metafeld überall dieselbe Liste oder dieselbe Kollektion nennt.
+- Auf Produktkarten zeigt sie die Theme-Einstellung **„Verwandte Produkte auf Karten zeigen“**, siehe [Kollektionen und Produktkarten](05-collections.md#verwandte-produkte-auf-karten).
+- Mit Shopify Plus und „Combined Listings“ (von Shopify verbundene Produkte) brauchen Sie den Block nicht: Die Variantenauswahl führt dort von selbst auf die verbundenen Produkte.
 
 ## Lieferdatum
 
@@ -245,7 +266,7 @@ erscheinen, setzen Sie das Metafeld.
 Block und Abschnitt-Vorlage **„Hervorgehobenes Produkt“** zeigen ein beliebiges Produkt auf jeder Seite, mit Galerie (inklusive Video und 3D), Titel, Preis, Variantenauswahl, Kaufoptionen und Kauf-Buttons wie auf der Produktseite.
 
 1. **„Produkt“** wählen. Ohne Produkt zeigt der Editor eine Aufforderung.
-2. Unter **„Inhalt“** die Teile ein- oder ausschalten: **„Galerie anzeigen“** (mit **„Anordnung auf großen Bildschirmen“** – „Slider“ mit Vorschaubildern, Standard, oder „Raster“ –, **„Aufteilung Bild / Inhalt“**, **„Position der Medien“** („Links“ oder „Rechts“) und **„Seitenverhältnis“**), **„Titel anzeigen“** (mit **„Etikett-Zeile anzeigen“**), **„Preis anzeigen“**, **„Variantenauswahl anzeigen“** (mit **„Darstellung“**), **„Kaufoptionen (Abo) anzeigen“**, **„Kauf-Buttons anzeigen“** (mit **„Menge anzeigen“** und **„Dynamische Checkout-Buttons anzeigen“**) und **„Link „Details ansehen“ anzeigen“**.
+2. Unter **„Inhalt“** die Teile ein- oder ausschalten: **„Galerie anzeigen“** (mit **„Anordnung auf großen Bildschirmen“** – „Slider“ mit Vorschaubildern, Standard, oder „Raster“ –, **„Aufteilung Bild / Inhalt“**, **„Position der Medien“** („Links“ oder „Rechts“) und **„Seitenverhältnis“**), **„Titel anzeigen“** (mit **„Etikett-Zeile anzeigen“**), **„Preis anzeigen“**, **„Verwandte Produkte anzeigen“** (Standard aus), **„Variantenauswahl anzeigen“** (mit **„Darstellung“**), **„Kaufoptionen (Abo) anzeigen“**, **„Kauf-Buttons anzeigen“** (mit **„Menge anzeigen“** und **„Dynamische Checkout-Buttons anzeigen“**) und **„Link „Details ansehen“ anzeigen“**.
 
 Eigene Texte oder Badges setzen Sie als weitere Blöcke daneben in denselben Abschnitt; innerhalb des Blocks sind nur App-Blöcke möglich.
 
@@ -257,6 +278,7 @@ Eigene Texte oder Badges setzen Sie als weitere Blöcke daneben in denselben Abs
 | `custom.delivery_days` | Einzeiliger Text, z. B. `3` oder `3-5` | Lieferzeit je Produkt im Block „Lieferdatum“ |
 | `custom.usps` | Liste von einzeiligen Texten oder mehrzeiliger Text | Vorteilsliste je Produkt |
 | `custom.breadcrumb_collection` | Kollektion | Eltern-Kollektion in den Brotkrumen |
+| `custom.siblings`, `custom.sibling_name`, `custom.sibling_swatch` | Produkt (Liste) oder Kollektion; Einzeiliger Text; Farbe oder Datei | Block „Verwandte Produkte“ und Produktkarten, siehe [Produktdaten](09-product-data.md#verwandte-produkte-einrichten) |
 | `shopify--discovery--product_recommendation.complementary_products` | Produkt (Liste) | ergänzende Produkte aus Search & Discovery |
 | eigener Schlüssel, z. B. `custom.bought_together` | Produkt (Liste) | „Häufig zusammen gekauft“ mit Quelle „Produktlisten-Metafeld“ |
 | eigener Schlüssel, z. B. `custom.care`, `custom.size_chart` | Rich Text, Text, Seite, Datei oder Metaobjekt | „Metafeld-Inhalt“, „Info-Popup“ |

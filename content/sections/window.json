@@ -2,7 +2,7 @@
  "slug": "window",
  "kind": "section",
  "source": "sections/window.liquid",
- "source_sha1": "229c42c67a5a",
+ "source_sha1": "fe03ed22b978",
  "accepts_blocks": true,
  "en": {
   "name": "Window view",
@@ -374,7 +374,7 @@
     "type": "select",
     "id": "motion",
     "label": "On scroll",
-    "info": "With Reduce motion (operating system or accessibility panel) the background stays still in the window. Where the browser can’t do parallax, it looks like “Fixed”.",
+    "info": "With Reduce motion (a setting of the operating system) the background stays still in the window. Where the browser can’t do parallax, it looks like “Fixed”.",
     "default": "fixed",
     "options": [
      {
@@ -883,7 +883,7 @@
     "type": "select",
     "id": "motion",
     "label": "Beim Scrollen",
-    "info": "Bei „Bewegung reduzieren“ (Betriebssystem oder Bedienhilfen-Panel) steht der Hintergrund still im Fenster. Kann der Browser Parallax nicht, wirkt es wie „Fest“.",
+    "info": "Bei „Bewegung reduzieren“ (Einstellung des Betriebssystems) steht der Hintergrund still im Fenster. Kann der Browser Parallax nicht, wirkt es wie „Fest“.",
     "default": "fixed",
     "options": [
      {

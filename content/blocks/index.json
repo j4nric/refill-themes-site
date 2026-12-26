@@ -57,7 +57,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 76
+  "demo_uses": 78
  },
  {
   "slug": "bundle-builder",
@@ -225,7 +225,7 @@
    "en": "Forms",
    "de": "Formulare"
   },
-  "demo_uses": 3
+  "demo_uses": 5
  },
  {
   "slug": "countdown",
@@ -382,6 +382,18 @@
    "de": "Layout"
   },
   "demo_uses": 137
+ },
+ {
+  "slug": "guarantee-notice",
+  "name": {
+   "en": "Legal guarantee (EU)",
+   "de": "Gewährleistung (EU)"
+  },
+  "category": {
+   "en": "Product: facts",
+   "de": "Produkt: Angaben"
+  },
+  "demo_uses": 19
  },
  {
   "slug": "heading",
@@ -597,7 +609,7 @@
    "en": "Page templates",
    "de": "Seitenvorlagen"
   },
-  "demo_uses": 31
+  "demo_uses": 33
  },
  {
   "slug": "password-form",
@@ -773,6 +785,18 @@
   "category": {
    "en": "Product: facts",
    "de": "Produkt: Angaben"
+  },
+  "demo_uses": 19
+ },
+ {
+  "slug": "product-siblings",
+  "name": {
+   "en": "Linked products",
+   "de": "Verwandte Produkte"
+  },
+  "category": {
+   "en": "Product: buying",
+   "de": "Produkt: Kauf"
   },
   "demo_uses": 19
  },

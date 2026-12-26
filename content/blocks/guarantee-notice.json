@@ -1,0 +1,367 @@
+{
+ "slug": "guarantee-notice",
+ "kind": "block",
+ "source": "blocks/guarantee-notice.liquid",
+ "source_sha1": "2d8cfa562dce",
+ "accepts_blocks": false,
+ "en": {
+  "name": "Legal guarantee (EU)",
+  "category": "Product: facts",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Shows the official EU notice on the legal guarantee, unchanged and in the language of the page. Online stores that sell goods to consumers in the EU have had to display it prominently since September 27, 2026. [Learn more](https://refill-themes.com/docs/compliance/)"
+   },
+   {
+    "type": "select",
+    "id": "notice_display",
+    "label": "Notice",
+    "default": "dialog",
+    "options": [
+     {
+      "value": "dialog",
+      "label": "Link with a window"
+     },
+     {
+      "value": "inline",
+      "label": "Show directly"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Label",
+    "info": "Empty = “Your legal guarantee rights” in the store language.",
+    "visible_if": [
+     {
+      "setting": "notice_display",
+      "label": "Notice",
+      "op": "is",
+      "value": "Link with a window"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Style",
+    "default": "link",
+    "options": [
+     {
+      "value": "link",
+      "label": "Text link"
+     },
+     {
+      "value": "button",
+      "label": "Button"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "notice_display",
+      "label": "Notice",
+      "op": "is",
+      "value": "Link with a window"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "language",
+    "label": "Language of the notice",
+    "info": "Page languages without an official version show the English notice.",
+    "default": "auto",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Language of the page"
+     },
+     {
+      "value": "bg",
+      "label": "Български (BG)"
+     },
+     {
+      "value": "cs",
+      "label": "Čeština (CS)"
+     },
+     {
+      "value": "da",
+      "label": "Dansk (DA)"
+     },
+     {
+      "value": "de",
+      "label": "Deutsch (DE)"
+     },
+     {
+      "value": "el",
+      "label": "Ελληνικά (EL)"
+     },
+     {
+      "value": "en",
+      "label": "English (EN)"
+     },
+     {
+      "value": "es",
+      "label": "Español (ES)"
+     },
+     {
+      "value": "et",
+      "label": "Eesti (ET)"
+     },
+     {
+      "value": "fi",
+      "label": "Suomi (FI)"
+     },
+     {
+      "value": "fr",
+      "label": "Français (FR)"
+     },
+     {
+      "value": "ga",
+      "label": "Gaeilge (GA)"
+     },
+     {
+      "value": "hr",
+      "label": "Hrvatski (HR)"
+     },
+     {
+      "value": "hu",
+      "label": "Magyar (HU)"
+     },
+     {
+      "value": "it",
+      "label": "Italiano (IT)"
+     },
+     {
+      "value": "lt",
+      "label": "Lietuvių (LT)"
+     },
+     {
+      "value": "lv",
+      "label": "Latviešu (LV)"
+     },
+     {
+      "value": "mt",
+      "label": "Malti (MT)"
+     },
+     {
+      "value": "nl",
+      "label": "Nederlands (NL)"
+     },
+     {
+      "value": "pl",
+      "label": "Polski (PL)"
+     },
+     {
+      "value": "pt",
+      "label": "Português (PT)"
+     },
+     {
+      "value": "ro",
+      "label": "Română (RO)"
+     },
+     {
+      "value": "sk",
+      "label": "Slovenčina (SK)"
+     },
+     {
+      "value": "sl",
+      "label": "Slovenščina (SL)"
+     },
+     {
+      "value": "sv",
+      "label": "Svenska (SV)"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "eu_only",
+    "label": "Only show in EU countries",
+    "info": "Based on the country the visitor is shopping in.",
+    "default": true
+   }
+  ]
+ },
+ "de": {
+  "name": "Gewährleistung (EU)",
+  "category": "Produkt: Angaben",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Zeigt die amtliche EU-Mitteilung zur gesetzlichen Gewährleistung, unverändert und in der Sprache der Seite. Onlineshops, die Waren an Verbraucher in der EU verkaufen, müssen sie seit dem 27. September 2026 gut sichtbar zeigen. [Mehr im Handbuch](https://refill-themes.com/de/docs/compliance/)"
+   },
+   {
+    "type": "select",
+    "id": "notice_display",
+    "label": "Mitteilung",
+    "default": "dialog",
+    "options": [
+     {
+      "value": "dialog",
+      "label": "Als Link mit Fenster"
+     },
+     {
+      "value": "inline",
+      "label": "Direkt zeigen"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "label",
+    "label": "Beschriftung",
+    "info": "Leer = „Gesetzliche Gewährleistung“ in der Sprache des Shops.",
+    "visible_if": [
+     {
+      "setting": "notice_display",
+      "label": "Mitteilung",
+      "op": "is",
+      "value": "Als Link mit Fenster"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "default": "link",
+    "options": [
+     {
+      "value": "link",
+      "label": "Textlink"
+     },
+     {
+      "value": "button",
+      "label": "Button"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "notice_display",
+      "label": "Mitteilung",
+      "op": "is",
+      "value": "Als Link mit Fenster"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "language",
+    "label": "Sprache der Mitteilung",
+    "info": "Seitensprachen ohne amtliche Fassung zeigen die englische Mitteilung.",
+    "default": "auto",
+    "options": [
+     {
+      "value": "auto",
+      "label": "Sprache der Seite"
+     },
+     {
+      "value": "bg",
+      "label": "Български (BG)"
+     },
+     {
+      "value": "cs",
+      "label": "Čeština (CS)"
+     },
+     {
+      "value": "da",
+      "label": "Dansk (DA)"
+     },
+     {
+      "value": "de",
+      "label": "Deutsch (DE)"
+     },
+     {
+      "value": "el",
+      "label": "Ελληνικά (EL)"
+     },
+     {
+      "value": "en",
+      "label": "English (EN)"
+     },
+     {
+      "value": "es",
+      "label": "Español (ES)"
+     },
+     {
+      "value": "et",
+      "label": "Eesti (ET)"
+     },
+     {
+      "value": "fi",
+      "label": "Suomi (FI)"
+     },
+     {
+      "value": "fr",
+      "label": "Français (FR)"
+     },
+     {
+      "value": "ga",
+      "label": "Gaeilge (GA)"
+     },
+     {
+      "value": "hr",
+      "label": "Hrvatski (HR)"
+     },
+     {
+      "value": "hu",
+      "label": "Magyar (HU)"
+     },
+     {
+      "value": "it",
+      "label": "Italiano (IT)"
+     },
+     {
+      "value": "lt",
+      "label": "Lietuvių (LT)"
+     },
+     {
+      "value": "lv",
+      "label": "Latviešu (LV)"
+     },
+     {
+      "value": "mt",
+      "label": "Malti (MT)"
+     },
+     {
+      "value": "nl",
+      "label": "Nederlands (NL)"
+     },
+     {
+      "value": "pl",
+      "label": "Polski (PL)"
+     },
+     {
+      "value": "pt",
+      "label": "Português (PT)"
+     },
+     {
+      "value": "ro",
+      "label": "Română (RO)"
+     },
+     {
+      "value": "sk",
+      "label": "Slovenčina (SK)"
+     },
+     {
+      "value": "sl",
+      "label": "Slovenščina (SL)"
+     },
+     {
+      "value": "sv",
+      "label": "Svenska (SV)"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "eu_only",
+    "label": "Nur in EU-Ländern zeigen",
+    "info": "Es zählt das Land, in dem der Besucher einkauft.",
+    "default": true
+   }
+  ]
+ }
+}

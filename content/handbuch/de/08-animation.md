@@ -6,7 +6,7 @@ Drei Regeln gelten für alles:
 
 - **Keine Ladezeit-Einbußen.** Der Code für Effekte lädt nur, wenn mindestens ein Effekt eingeschaltet ist, und erst nach dem Seitenaufbau. Inhalte im ersten sichtbaren Bereich werden nie ausgeblendet oder verzögert.
 - **Ohne JavaScript ist alles sofort sichtbar.**
-- **„Bewegung reduzieren“ hat Vorrang.** Wer das im Betriebssystem oder im [Bedienhilfen-Panel](13-accessibility.md#bedienhilfen-panel-optional) einstellt, sieht keine Animationen – auch nicht nachträglich während des Besuchs. Das gilt ebenso für Karussell, Galerie, Vollbild, rollende Zahlen und die Panels der Kopfzeile.
+- **„Bewegung reduzieren“ hat Vorrang.** Wer das im Betriebssystem einstellt, sieht keine Animationen – auch nicht nachträglich während des Besuchs. Das gilt ebenso für Karussell, Galerie, Vollbild, rollende Zahlen und die Panels der Kopfzeile.
 
 Im Theme-Editor blenden die Effekte nichts aus, damit Sie alle Inhalte sehen und bearbeiten können.
 
@@ -120,7 +120,7 @@ Jeder **„Abschnitt“** hat eine Gruppe **„Akzent“**: ein ruhiges geometri
 | **„Animation“** | **„Keine“** (Standard): Das Muster steht still. **„Einblenden“** (erscheint beim Hereinscrollen), **„Parallax“** (die Ebenen gleiten verschieden schnell) oder **„Bewegung der Elemente“** (treiben leicht quer und drehen sich). |
 | **„Am Handy zeigen“** | Aus: Der Akzent entfällt unter 750 px Fensterbreite. |
 
-- **Alle Bewegung hängt am Scrollen**, nichts läuft von selbst. Bei „Bewegung reduzieren“ (System oder [Bedienhilfen-Panel](13-accessibility.md#bedienhilfen-panel-optional)) steht das Muster still. Browser ohne Scroll-Animationen (Firefox, Safari vor Version 26) zeigen es ebenfalls still.
+- **Alle Bewegung hängt am Scrollen**, nichts läuft von selbst. Bei „Bewegung reduzieren“ (Betriebssystem) steht das Muster still. Browser ohne Scroll-Animationen (Firefox, Safari vor Version 26) zeigen es ebenfalls still.
 - Der Akzent verschiebt nichts, fängt keine Klicks ab und wird von Screenreadern übersprungen. Bei „Hoher Kontrast“ und in erzwungenen Farben entfällt er.
 - Mit einem Hintergrundvideo liegt der Akzent über dem Video, beide hinter dem Inhalt.
 - Blöcke mit Kacheln (z. B. Zähler-Leiste, Zeitleiste) haben die Einstellung **„Kachel-Hintergrund“** für alle ihre Kacheln, damit Text über dem Muster gut lesbar bleibt (siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#das-prinzip)).
@@ -157,7 +157,7 @@ Tipps:
 
 - **Lesbarkeit:** Text steht direkt auf dem Bild nur mit genug Überlagerung (Kontrast mindestens 4,5 : 1). Bei unruhigen Bildern „Fläche hinter dem Text: Deckend“ wählen.
 - **Reihenfolge:** Screenreader und Tastatur folgen der Reihenfolge in der Seitenleiste, nicht der Position im Fenster. Stellen Sie die Inhalte in Lesereihenfolge an.
-- **Bewegung reduzieren** (Betriebssystem oder [Bedienhilfen-Panel](13-accessibility.md#bedienhilfen-panel-optional)): Der Hintergrund liegt still im Fenster. Browser ohne Parallax-Unterstützung (Firefox, Safari vor Version 26) zeigen Parallax wie „Fest“. Bei „Hoher Kontrast“ und erzwungenen Farben entfällt der Hintergrund.
+- **Bewegung reduzieren** (Betriebssystem): Der Hintergrund liegt still im Fenster. Browser ohne Parallax-Unterstützung (Firefox, Safari vor Version 26) zeigen Parallax wie „Fest“. Bei „Kontrast erhöhen“ (Betriebssystem) und erzwungenen Farben entfällt der Hintergrund.
 - Der Effekt braucht kein JavaScript und funktioniert auch auf dem iPhone. Er hängt nicht am Schalter „Animationen aktivieren“; nur das Einblenden der Inhalte folgt den Theme-Einstellungen.
 - Im Theme-Editor umrahmt die Auswahl bei „Frei (x/y)“ die ganze Fensterfläche – der Inhalt selbst steht an seiner Position.
 

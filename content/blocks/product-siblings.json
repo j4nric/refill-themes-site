@@ -1,0 +1,133 @@
+{
+ "slug": "product-siblings",
+ "kind": "block",
+ "source": "blocks/product-siblings.liquid",
+ "source_sha1": "974ffcfe0a48",
+ "accepts_blocks": false,
+ "en": {
+  "name": "Linked products",
+  "category": "Product: buying",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Varieties that are separate products, e.g. scents or flavors. They come from the “Linked products” metafield in Theme settings › Product data. Without an entry, the block stays hidden."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Heading",
+    "info": "E.g. “Scent” or “Flavor”. Empty: “Variety” in the language of the page."
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Style",
+    "info": "“Tiles” shows the name, with the color swatch in front if there is one. “Color swatches” shows only the color or, without a color, the product image; the name appears above.",
+    "default": "tiles",
+    "options": [
+     {
+      "value": "tiles",
+      "label": "Tiles"
+     },
+     {
+      "value": "swatches",
+      "label": "Color swatches"
+     },
+     {
+      "value": "images",
+      "label": "Images (product images)"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "size",
+    "label": "Size",
+    "default": "medium",
+    "options": [
+     {
+      "value": "small",
+      "label": "Small"
+     },
+     {
+      "value": "medium",
+      "label": "Medium"
+     },
+     {
+      "value": "large",
+      "label": "Large"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "borderless",
+    "label": "Tiles without border",
+    "default": false
+   }
+  ]
+ },
+ "de": {
+  "name": "Verwandte Produkte",
+  "category": "Produkt: Kauf",
+  "settings": [
+   {
+    "type": "paragraph",
+    "content": "Sorten, die eigene Produkte sind, z. B. Düfte oder Geschmacksrichtungen. Sie kommen aus dem Metafeld „Verwandte Produkte“ unter Theme-Einstellungen › Produktdaten. Ohne Eintrag bleibt der Block ausgeblendet."
+   },
+   {
+    "type": "text",
+    "id": "heading",
+    "label": "Überschrift",
+    "info": "Z. B. „Duft“ oder „Geschmack“. Leer: „Sorte“ in der Sprache der Seite."
+   },
+   {
+    "type": "select",
+    "id": "style",
+    "label": "Darstellung",
+    "info": "„Kacheln“ zeigt den Namen, davor das Farbfeld, wenn es eins gibt. „Farbfelder“ zeigt nur die Farbe, ohne Farbe das Produktbild; der Name steht darüber.",
+    "default": "tiles",
+    "options": [
+     {
+      "value": "tiles",
+      "label": "Kacheln"
+     },
+     {
+      "value": "swatches",
+      "label": "Farbfelder"
+     },
+     {
+      "value": "images",
+      "label": "Bilder (Produktbilder)"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "size",
+    "label": "Größe",
+    "default": "medium",
+    "options": [
+     {
+      "value": "small",
+      "label": "Klein"
+     },
+     {
+      "value": "medium",
+      "label": "Mittel"
+     },
+     {
+      "value": "large",
+      "label": "Groß"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "borderless",
+    "label": "Kacheln ohne Rahmen",
+    "default": false
+   }
+  ]
+ }
+}

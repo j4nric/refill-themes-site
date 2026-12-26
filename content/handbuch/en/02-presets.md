@@ -12,7 +12,8 @@ Refill comes in three styles. All three share the same code, blocks and metafiel
 | “Corners” | “Square” | “Round”, pill buttons | “Very round”, pill buttons and inputs |
 | “Serving label” | “Daily dose” | “Cup” | “Application” |
 | “Price per” | “Day” | “Cup” | “Application” |
-| “Custom badge style” | “Neutral (outline)” | “Accent color” | “Neutral (outline)” |
+| “Photo badges” | “In a cutout” (stepped corner) | “Paper tag” | “In a cutout” (soft curve) |
+| “Custom badge style” | “Neutral” | “Lead color” | “Neutral” |
 | Mandatory information: “Product type” | “Food supplement” | “Food (e.g. coffee, tea, spices)” | “Cosmetics” |
 | Facts table: “Table type” | “Supplements (amount · % NRV)” | “Custom columns” | “Composition (ingredient · share or function)” |
 | Header | Rule below, announcement bar in ink, a featured product as a yellow field in the mega menu, cart as a dark field with the count | Small uppercase with wide spacing, submenu slides down, search expands in the bar, globe icon, always sticky | Rule below, announcement bar in fir green, pill-shaped menu items, content-width submenu with image tiles, search, account and cart as text |
@@ -27,9 +28,9 @@ You can change all of these later. The terms are in **Theme settings → “Prod
 
 ## Refill – supplements
 
-**Home page:** hero with a portion band (“Portion 28 of 30”), “Reorder”, facts label with fill bar, a featured product with purchase options, comparison “Refill, don’t rebuy”, “Build a set”, the subscription in four steps (timeline), bestsellers, a link to the quick order list and FAQ. The hero has a separate section for phones (**“Visibility”** “Mobile only (below 750 px)”).
+**Home page:** hero with a portion band (“Portion 28 of 30”), “Reorder”, facts label with fill bar, a featured product with purchase options, comparison “Refill, don’t rebuy”, “Build a set” (one-time or on subscription), the subscription in four steps (timeline), bestsellers, a link to the quick order list and FAQ. The hero has a separate section for phones (**“Visibility”** “Mobile only (below 750 px)”).
 
-**Product page:** product media, title with rating stars, key figures (daily dose, supply duration, price per day), variant picker, purchase options with fill bar, price, buy buttons, free shipping progress, delivery date, pickup availability, “Compare”, info pop-up, profile scales, supply and savings calculators, badges and certificates, benefit list, description, “Care and handling” (metafield content), mandatory information, product safety, “Often bought together”. Below that, the “Facts and ingredients” section with **“Facts table”** and **“Ingredients: spotlight”**, a comparison “Capsules or powder?”, a routine, recommendations and “Recently viewed”, with no dividers between the sections.
+**Product page:** product media, title with rating stars, key figures (daily dose, supply duration, price per day), variant picker, purchase options with fill bar, price, buy buttons, free shipping progress, delivery date, pickup availability, “Compare”, info pop-up, profile scales, supply and savings calculators, badges and certificates, benefit list, description, “Care and handling” (metafield content), mandatory information, product safety, legal guarantee (EU), “Often bought together”. Below that, the “Facts and ingredients” section with **“Facts table”** and **“Ingredients: spotlight”**, a comparison “Capsules or powder?”, a routine, recommendations and “Recently viewed”, with no dividers between the sections.
 
 **Mandatory information:** product type “Food supplement”. The **“Default designation”** and **“Default warnings”** apply to all products without their own metafield. Products that are not food supplements (e.g. protein bars) get the tag from **“Exclusion tag for default information”** (default `kein-nem`).
 
@@ -43,7 +44,7 @@ The **Product (subscription)** template (`product.subscription`) places the purc
 
 **Product page:** like Refill, without badges, free shipping progress and calculators, with the info pop-up “Which bag size?”. Below the buy column are tabs for preparation (**“Usage”** block and an overview of steeping times), origin and ingredients (with the **“Facts table”**, table type “Custom columns”), followed by a routine, recommendations and “Recently viewed”.
 
-**“Product (refill)” template** (`product.refill`): for goods sold in a tin or jar with a refill pack – the spices in the demo. Below the title is the statement “Buy the tin once. Refill it from the bag.”, the packs are shown as rows, followed by a note about the refill pack. The purchase options show no fill bar, and there are no per-cup key figures. Assign it on the product, on the right under **“Theme template”** (`refill`). Whether “One-time purchase” is preselected is controlled by the theme setting **“Preselect subscription”** for all templates together (off in the Mortar style).
+**“Product (refill)” template** (`product.refill`): for goods sold in a tin or jar with a refill pack – the spices in the demo. Below the title is the statement “Buy the tin once. Refill it from the bag.”, the packs are shown as rows, followed by a note about the refill pack. The purchase options show no fill bar, and there are no per-cup key figures. Assign it on the product, on the right under **“Theme template”** (`refill`). Whether “One-time purchase” is preselected is controlled by the theme setting **“Preselect subscription”** for all templates together (off in new stores).
 
 **Key figure as a scale:** In the **“Key figures”** block you can add up to two more values. A value like “3/5” is shown as a bar – useful for roast level, heat or intensity.
 
@@ -53,7 +54,7 @@ The **Product (subscription)** template (`product.subscription`) places the purc
 
 ## Pumice – natural cosmetics and drugstore
 
-**Home page:** hero with two routines (morning and night) you can buy directly, “Reorder”, shoppable image, another routine, comparison “Refill instead of buying new” with the tiers “2 pouches −5%” and “3 pouches −10%”, “Ingredients: spotlight” with profile scales, video reels, bestsellers (four cards), customer quotes in a carousel, FAQ and newsletter signup. The shoppable image and the video reels are switched off after installing until you add your own image and videos.
+**Home page:** hero with two routines (morning and night) you can buy directly, “Reorder” as a short hint (only when something is about to run out), shoppable image, another routine, comparison “Refill instead of buying new” with the tiers “2 pouches −5%” and “3 pouches −10%”, “Ingredients: spotlight” with profile scales, video reels, bestsellers (four cards), customer quotes in a carousel, FAQ and newsletter signup. The shoppable image and the video reels are switched off after installing until you add your own image and videos.
 
 **Product page:** like Refill, without badges and free shipping progress, with the info pop-up “Which pack is right for me?”. Below that is a section with directions, period after opening, the **“Facts table”** as an INCI list (table type “Composition”) and collapsible details, followed by a routine, recommendations and “Recently viewed”.
 
@@ -69,7 +70,7 @@ The **Product (subscription)** template (`product.subscription`) places the purc
 - **Menus**: Mortar and Pumice use “Main menu” and “Footer menu”, which exist in every store.
 - **Logo lists** intentionally ship without sample logos: made-up press mentions would be misleading.
 - **Rating stars** and **“Often bought together”** (source “Automatic”) are in every product template; without a reviews app or recommendations they stay hidden.
-- The **accessibility panel** and the **Follow on Shop** button are off in every style.
+- The **Follow on Shop** button is off in every style.
 - **Headings in templates** (e.g. above the preparation steps) are pre-filled. Change them in the block's **“Heading”** setting to match your store's language.
 
 ## Pet food and other industries

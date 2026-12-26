@@ -6,7 +6,7 @@ Produktkarten erscheinen überall, wo Produkte in einem Raster stehen: Kollektio
 
 **Theme-Einstellungen → „Produktdaten“ → „Produktkarten“** – gilt für alle Raster im Shop:
 
-**Aufbau der Karte (Stil „Etikett“):** Die Karte hat einen 1-px-Rand in Tinte. Oben das Bild auf der Bildfläche des Farbschemas (Seitenverhältnis 20 : 21, also 1 : 1,05; freigestellte Packungen stehen unten), in der linken oberen Ecke höchstens ein Badge in der Leitfarbe. Darunter der Name (immer ganz; die Karten einer Reihe bleiben auf einer Linie, auch wenn ein Name länger ist), das Häkchen „Vergleichen“, der Reichweiten-Strich und eine Zeile mit den Bewertungssternen links und dem Preis pro Tag rechts. Ganz unten der **Fuß**: Preis groß in der Überschriften-Schrift (ein Streichpreis klein darüber, der Grundpreis darunter) und rechts „In den Warenkorb +“. Der ganze Fuß ist der Knopf – ein Klick auf den Preis legt also ebenfalls in den Warenkorb bzw. öffnet die Auswahl; beim Überfahren färbt er sich in der Leitfarbe. Mit der Tastatur ist er ein einziger Tab-Stopp. Passen Preis und Knopftext nicht nebeneinander (zwei Spalten am Handy, lange Texte), steht der Knopftext rechtsbündig darunter. Der Stil-Schalter **„Karten“ → „Kachel“** (Theme-Einstellungen → „Stil“) nimmt den Rand weg und rundet nur das Bild.
+**Aufbau der Karte (Stil „Etikett“):** Die Karte hat einen 1-px-Rand in Tinte. Oben das Bild auf der Bildfläche des Farbschemas (Seitenverhältnis 20 : 21, also 1 : 1,05; freigestellte Packungen stehen unten), in der linken oberen Ecke ein [Badge](#badges) wie „Angebot“, wenn das Produkt eines hat. Darunter der Name (immer ganz; die Karten einer Reihe bleiben auf einer Linie, auch wenn ein Name länger ist), das Häkchen „Vergleichen“, der Reichweiten-Strich und eine Zeile mit den Bewertungssternen links und dem Preis pro Tag rechts. Ganz unten der **Fuß**: Preis groß in der Überschriften-Schrift (ein Streichpreis klein darüber, der Grundpreis darunter) und rechts „In den Warenkorb +“. Der ganze Fuß ist der Knopf – ein Klick auf den Preis legt also ebenfalls in den Warenkorb bzw. öffnet die Auswahl; beim Überfahren färbt er sich in der Leitfarbe. Mit der Tastatur ist er ein einziger Tab-Stopp. Passen Preis und Knopftext nicht nebeneinander (zwei Spalten am Handy, lange Texte), steht der Knopftext rechtsbündig darunter. Der Stil-Schalter **„Karten“ → „Kachel“** (Theme-Einstellungen → „Stil“) nimmt den Rand weg und rundet nur das Bild.
 
 Den Preis pro Tag zeigt die Karte auch bei mehreren Packungsgrößen: Er gilt für die günstigste Variante (deren Preis steht als „ab …“ im Fuß), mit deren Portionen; sind die Portionen nur am Produkt hinterlegt, nur dann, wenn die günstigste Variante die erste ist (so legt der Import die Portionen am Produkt an).
 
@@ -17,6 +17,7 @@ Den Preis pro Tag zeigt die Karte auch bei mehreren Packungsgrößen: Er gilt f�
 |---|---|---|
 | „Bewertungssterne“ | Sterne und Anzahl der Bewertungen unter dem Titel, siehe [Produktseite](06-product-page.md#bewertungssterne). | an |
 | „Farbfelder anzeigen“ | Farbfelder (Swatches) auf Karten, in der Variantenauswahl und in Filtern. | an |
+| „Verwandte Produkte auf Karten zeigen“ | Sorten, die eigene Produkte sind (Duft, Geschmack), als Farbfelder unter dem Titel, siehe [Verwandte Produkte auf Karten](#verwandte-produkte-auf-karten). | aus (Stil Pumice: an) |
 | „Zweites Bild beim Überfahren“ | Mit der Maus blendet die Karte weich auf das zweite Produktbild über (nur bei Produkten mit mindestens zwei Bildern). | aus |
 | „Bildbewegung beim Überfahren“ | „Keine Bewegung“, „Leichter Zoom“ oder „Zoom mit Bewegung zur Maus“. | Zoom mit Bewegung zur Maus |
 | „Titel beim Überfahren unterstreichen“ | Unterstreicht den Produkttitel, sobald die Maus über der Karte steht. | an |
@@ -38,7 +39,7 @@ Darunter folgen eigene Badges und Badge-Farben (siehe [Badges](#badges)).
 |---|---|
 | „Wie Theme-Einstellungen“ (Standard) | alles, was unter Theme-Einstellungen → „Produktdaten“ eingeschaltet ist |
 | „Kompakt (ohne Profil-Skalen und ‚Vergleichen‘)“ | wie oben, ohne Profil-Skalen und ohne das Häkchen „Vergleichen“ |
-| „Minimal (nur Bild, Titel, Preis)“ | zusätzlich ohne Reichweiten-Strich, Preis pro Tag, Kennzahlen und Variantenwahl |
+| „Minimal (nur Bild, Titel, Preis)“ | zusätzlich ohne Reichweiten-Strich, Preis pro Tag, Kennzahlen, Variantenwahl und verwandte Produkte |
 
 Der Grundpreis (z. B. „16,86 €/100 g“) bleibt in jeder Stufe sichtbar: Die Preisangabenverordnung verlangt ihn bei Waren nach Gewicht, Volumen oder Länge in der Regel überall, wo ein Preis steht. Das Feld gibt es in „Produkte aus Kollektion“, „Kollektion: Produktliste“, „Suche: Ergebnisse“ (auch für die Vorschläge bei leerer Suche), „Inhaltsstoff: Produkte“, „Zuletzt angesehen“, „Produktfinder“ (Ergebnisse auf der Seite) und im Abschnitt „Produktempfehlungen“. Eigener Schalter daneben bleibt **„Variantenwahl auf der Karte“** (Standard: an, siehe [Kompakte Karten](#kompakte-karten-ohne-variantenwahl)); er erscheint nicht bei „Minimal“.
 
@@ -96,15 +97,50 @@ Wo die Optionszeilen zu viel Platz brauchen – etwa in einer schmalen Reihe auf
 
 Karten zeigen das Hauptbild des Produkts und den Preis nach [„Preis auf der Karte“](#preis-auf-der-karte). In einer Kollektion „Nachfüllen“ stehen so lauter Flaschen mit dem Preis der Flasche. Tragen Sie in „Kollektion: Produktliste“ oder „Produkte aus Kollektion“ unter **„Gezeigte Variante auf der Karte“** ein, welche Variante die Karten zeigen: Teile des Variantentitels oder der Artikelnummer (SKU), durch Komma getrennt, z. B. `Nachfüllbeutel` oder `-NB`. Groß- und Kleinschreibung ist egal.
 
-- Die Karte zeigt die erste passende Variante, die es zu kaufen gibt, in der Reihenfolge des Produkts. Bild, Preis (ohne „ab“), Grundpreis, Reichweite, Badge „Abo −10 %“, Link, Optionszeilen und Schnellansicht gehören dann zu ihr, und „In den Warenkorb“ legt genau sie in den Warenkorb.
+- Die Karte zeigt die erste passende Variante, die es zu kaufen gibt, in der Reihenfolge des Produkts. Bild, Preis (ohne „ab“), Grundpreis, Reichweite, Abo-Rabatt, Link, Optionszeilen und Schnellansicht gehören dann zu ihr, und „In den Warenkorb“ legt genau sie in den Warenkorb.
 - Sind alle passenden Varianten ausverkauft, zeigt die Karte die erste davon mit dem Knopf „Ausverkauft“.
 - Produkte ohne passende Variante sehen aus wie bisher. Filtert jemand die Liste, zählen nur Varianten, die zum Filter passen.
 - Variantentitel werden übersetzt: In mehrsprachigen Shops tragen Sie die Wörter aller Sprachen ein (`Nachfüllbeutel, Refill pouch`) oder einen Teil der Artikelnummer. Sie ist in allen Sprachen gleich.
 - Das Bild kommt aus dem Variantenbild in Shopify. Ohne Variantenbild bleibt das Hauptbild des Produkts.
 
+### Verwandte Produkte auf Karten
+
+Legen Sie jede Sorte (Duft, Geschmack, Farbe) als eigenes Produkt an, zeigt die Karte auf Wunsch auch die anderen: **Theme-Einstellungen → „Produktdaten“ → „Produktkarten“ → „Verwandte Produkte auf Karten zeigen“**. Welche Produkte zusammengehören, steht in einem Metafeld, siehe [Produktdaten](09-product-data.md#verwandte-produkte-einrichten).
+
+- Unter dem Titel stehen bis zu vier Sorten als Farbfelder; die Sorte der Karte ist umrandet. Gibt es mehr, folgt „+2“. Ohne Farbe zeigt das Feld das Produktbild, ohne beides steht der Name da.
+- Jedes Feld führt auf die Seite dieser Sorte. Der Rest der Karte öffnet wie immer das Produkt der Karte.
+- Die Variantenwahl bleibt daneben stehen: oben die Sorte (ein anderes Produkt), unten die Packungsgröße. Nur wenn das Produkt selbst mehrere Farben mit Farbfeldern zur Wahl hat, bleibt es bei diesen – zwei Reihen Farben mit verschiedener Wirkung wären verwirrend.
+- Bei „Karten-Detail“ → „Minimal“ entfällt die Reihe.
+- Mit der Einstellung stehen die Sorten auch in der Schnellansicht. Dort wechselt ein Klick das Produkt im selben Fenster.
+- Karten sehen aus Rücksicht auf die Ladezeit nur die ersten fünf Einträge des Metafelds an. Stellen Sie die wichtigsten Sorten nach vorn. Sind mehr als fünf verbunden, kann „+2“ auch Produkte mitzählen, die gerade nicht veröffentlicht sind.
+
 ### Badges
 
-Karten zeigen automatisch „Ausverkauft“, „Angebot“ und „Abo −10 %“, dazu bis zu zwei eigene Badges aus dem Produkt-Tag `badge:…` oder einem Metafeld (siehe [Produktdaten](09-product-data.md#badges-auf-produktkarten)). Statt „Abo −10 %“ kann die Karte einen Text aus Metafeldern zeigen, etwa die Brühangabe „90 °C · 3 min“: **Theme-Einstellungen → „Produktdaten“ → „Etikett an der Karte“** → „Metafeld“. Haben die Abo-Pläne eines Produkts verschiedene Rabatte, nennt das Etikett den Rabatt des vorausgewählten Plans – desselben, den „In den Warenkorb“ nimmt; ist kein Abo vorausgewählt, heißt es „Abo bis −15 %“.
+**Am Foto** steht, was nur wenige Produkte haben: „Ausverkauft“, „Angebot −12 %“ und bis zu zwei eigene Badges aus dem Produkt-Tag `badge:…` oder einem Metafeld (siehe [Produktdaten](09-product-data.md#badges-auf-produktkarten)). **Unten beim Text** steht, was viele Produkte haben: der Abo-Rabatt als Zeile über dem Preis („Abo · −10 %“) und Angaben aus Metafeldern wie „90 °C · 3 min“ links neben dem Preis pro Tasse. So bleiben die Fotos frei, und ein Angebot fällt auf.
+
+Auf breiten Karten sind zwei Badges zu sehen, auf schmalen (zwei Spalten am Handy) das wichtigste: zuerst „Ausverkauft“, dann „Angebot“, dann Ihre eigenen. Screenreader lesen alle vor.
+
+**Form:** **Theme-Einstellungen → „Stil“ → „Badges am Foto“**
+
+| Auswahl | Aussehen |
+|---|---|
+| **„In einer Aussparung“** (Standard) | Das Foto macht dem Badge Platz. Ohne Eckenrundung ist das eine Stufe, um die auch der Rahmen der Karte läuft, mit Rundung ein weicher Bogen. |
+| **„Papieranhänger“** | Schild mit gestutzten Ecken und Öse in der Schrift der Überschriften, ebenfalls in einer Aussparung (Standard im Stil „Mortar“) |
+| **„Bündig in der Ecke“** | Schild auf dem Foto, bündig in der linken oberen Ecke. Richtig, wenn hinter Ihren Karten ein Farbverlauf liegt: Eine Aussparung ist immer einfarbig. |
+
+**Inhalt und Ort:** **Theme-Einstellungen → „Produktdaten“**
+
+| Einstellung | Wirkung |
+|---|---|
+| **„Etikett an der Karte“** | „Abo-Rabatt“ oder „Metafeld“, etwa für die Brühangabe eines Tees |
+| **„Ort des Etiketts“** | „Unten beim Text“ (Standard) oder „Am Foto“. Am Foto steht es als erstes Badge. |
+| **„Abo-Rabatt zusätzlich über dem Preis“** | Nur bei „Metafeld“: zeigt neben der Angabe aus dem Metafeld auch die Abo-Zeile. Die Karten werden dadurch höher. |
+| **„Rabatt in Prozent am Badge „Angebot““** | „Angebot −12 %“ statt „Angebot“. Die Zahl ist abgerundet, damit sie nie mehr verspricht, als der Preis hält. Mit der Variantenwahl auf der Karte ändert sie sich mit. Zeigt die Karte den Abo-Preis, steht dort nur „Angebot“, denn durchgestrichen ist dann der Einmalpreis. |
+| **„Stil eigener Badges“** | „Neutral“, „Akzentfarbe“ oder „Leitfarbe“ |
+
+Haben die Abo-Pläne eines Produkts verschiedene Rabatte, nennt die Karte den Rabatt des vorausgewählten Plans – desselben, den „In den Warenkorb“ nimmt; ist kein Abo vorausgewählt, heißt es „bis zu −15 %“. In Listen mit dem Karten-Detail „Minimal“ entfallen Abo-Zeile und Metafeld-Angabe.
+
+Eigene Farben für bestimmte Badges: **Theme-Einstellungen → „Produktdaten“ → „Badge-Farben“**. Tragen Sie unter **„Badge 1: Text“** den Text des Badges ein (z. B. `Neu`; Groß- und Kleinschreibung egal), danach erscheinen **„Hintergrund“** und **„Textfarbe“**. Ohne Textfarbe wählt das Theme Schwarz oder Weiß, je nachdem, was besser lesbar ist. Vier Badges lassen sich so einfärben.
 
 ### Preis auf der Karte
 
@@ -113,8 +149,6 @@ Karten zeigen automatisch „Ausverkauft“, „Angebot“ und „Abo −10 %“
 ### Schnellkauf in schmalen Karten
 
 Passt „In den Warenkorb +“ in schmalen Karten (zwei Spalten am Handy) nicht in eine Zeile, steht dort die Kurzform „Dazu +“. Screenreader hören „Dazu – In den Warenkorb: Produktname“; der sichtbare Text ist damit Teil des Namens. Kurze Beschriftungen (Englisch „Add to cart“) bleiben unverändert.
-
-Eigene Farben für bestimmte Badges: **Theme-Einstellungen → „Produktdaten“ → „Badge-Farben“**. Tragen Sie unter **„Badge 1: Text“** den Text des Badges ein (z. B. `Neu`; Groß- und Kleinschreibung egal), danach erscheinen **„Hintergrund“** und **„Textfarbe“**. Ohne Textfarbe wählt das Theme Schwarz oder Weiß, je nachdem, was besser lesbar ist. Vier Badges lassen sich so einfärben.
 
 ## Kollektionsseite
 

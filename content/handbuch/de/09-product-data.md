@@ -17,7 +17,7 @@ Jeder datengetriebene Block arbeitet in drei Stufen:
 | Portionen pro Packung | „Metafeld: Portionen pro Packung“ | `custom.servings_per_container` | Ganzzahl |
 | Portionen pro Tag | „Metafeld: Portionen pro Tag“ | `custom.servings_per_day` | Ganzzahl oder Dezimalzahl |
 | Eigene Badges | „Metafeld: eigene Badges“ | `custom.badge` | Einzeiliger Text oder Liste |
-| Etikett an der Karte (z. B. Brühangabe „90 °C · 3 min“) | „Etikett an der Karte“ = „Metafeld“ → „Metafelder des Etiketts“ | eigene Schlüssel, z. B. `custom.brew_temperature, custom.brew_time` | Einzeiliger Text oder Liste |
+| Angabe auf der Karte (z. B. Brühangabe „90 °C · 3 min“) | „Etikett an der Karte“ = „Metafeld“ → „Metafelder des Etiketts“ | eigene Schlüssel, z. B. `custom.brew_temperature, custom.brew_time` | Einzeiliger Text oder Liste |
 | Abo vorauswählen je Produkt | „Metafeld: Abo vorauswählen“ | `custom.subscription_default` | Wahr oder falsch |
 | Datentafel | Block „Datentafel“ → „Metafeld: Zeilen (Liste von Metaobjekten)“ | `custom.data_table` | Liste von Metaobjekt-Einträgen |
 | Profil-Skalen (Geschmack, Textur, Löslichkeit …) | „Metafeld: Profil-Skalen“ bzw. Block „Profil-Skalen“ → „Metafeld“ | `custom.profile` | JSON, Liste von einzeiligen Texten oder mehrzeiliger Text |
@@ -30,6 +30,9 @@ Jeder datengetriebene Block arbeitet in drei Stufen:
 | Lieferzeit des Produkts (Werktage, `3` oder `3-5`) | Block „Lieferdatum“ → „Metafeld: Lieferzeit des Produkts“ | `custom.delivery_days` | Einzeiliger Text |
 | Vorteile (USPs) | Block „Vorteilsliste (USPs)“ → „Metafeld: Vorteile“ | `custom.usps` | Liste von einzeiligen Texten oder mehrzeiliger Text |
 | Eltern-Kollektion in den Brotkrumen | Block „Brotkrumen“ → „Metafeld: Eltern-Kollektion“ | `custom.breadcrumb_collection` | Kollektion |
+| Verwandte Produkte (Sorten als eigene Produkte) | Theme-Einstellungen → „Produktdaten“ → „Metafeld: Verwandte Produkte“ | `custom.siblings` | Produkt (Liste) oder Kollektion, siehe [unten](#verwandte-produkte-einrichten) |
+| Name der Sorte | „Metafeld: Name der Sorte“ | `custom.sibling_name` | Einzeiliger Text |
+| Farbe der Sorte | „Metafeld: Farbe der Sorte“ | `custom.sibling_swatch` | Farbe oder Datei (Bild) |
 | Bewertung | Block „Bewertungssterne“ (fester Schlüssel) | `reviews.rating`, `reviews.rating_count` | Bewertung, Ganzzahl – befüllt die Bewertungs-App |
 | Ergänzungen für „Häufig zusammen gekauft“ | Block „Häufig zusammen gekauft“ → „Metafeld“ | eigener Schlüssel, z. B. `custom.bought_together` | Produkt (Liste) |
 | Freie Angaben (Pflege, Material, Größentabelle …) | Blöcke „Metafeld-Inhalt“ und „Info-Popup“ → „Metafeld“ | eigener Schlüssel, z. B. `custom.care` | je nach Inhalt |
@@ -93,6 +96,7 @@ Für Produkte, die man nicht nach Tagen verbraucht – Tee, Kaffee, Gewürze –
 | Kennzahlen | „Reicht · 30 Tage – bis …“ | „Ergibt · 50 Tassen“ (ohne Datum) |
 | Kaufoptionen (Füllbalken beim Abo) | Höchstwert Intervall, Füllung Reichweite | Höchstwert Portionen je Intervall (Intervall × Portionen pro Tag), Füllung Portionen der Packung, „50 Tassen je Packung“ |
 | Warenkorb (Abo-Position) | „Reicht 60 Tage“ | „Ergibt 100 Tassen“ (Portionen × Menge) |
+| „Erneut bestellen“ mit Restreichweite | „Reicht noch etwa 8 Tage“ | „Noch etwa 16 Tassen übrig“, nur mit Portionen pro Tag |
 
 **Portionen pro Tag:** Kaufoptionen und Warenkorb brauchen für ihren Balken das Metafeld `custom.servings_per_day` (ohne Wert entfällt der Balken; die Texte bleiben). Wie viele Tassen jemand am Tag trinkt, ist eine Annahme – tragen Sie einen üblichen Wert ein (bei Tee z. B. 2). Derselbe Wert wählt auch das passende Abo-Intervall vor. „Preis pro“ bleibt davon unabhängig (z. B. „Preis pro Tasse“). Reichweitenrechner und Produktvergleich rechnen weiter in Tagen.
 
@@ -178,14 +182,18 @@ Dieselben Einträge speisen das [Inhaltsstoff-Lexikon](12-ingredient-glossary.md
 
 ## Badges auf Produktkarten
 
-Neben „Ausverkauft“, „Angebot“ und „Abo −10 %“ zeigen Karten bis zu zwei eigene Badges:
+Neben „Ausverkauft“ und „Angebot“ zeigen Karten am Foto bis zu zwei eigene Badges:
 
 - **Produkt-Tag** in der Form `badge:Neu` – das Tag `badge:Neu` erzeugt das Badge „Neu“.
 - **Metafeld** aus **„Metafeld: eigene Badges“** (Standard `custom.badge`), Einzeiliger Text oder Liste von Texten.
 
-**Etikett an der Karte statt Abo-Rabatt:** Unter **„Etikett an der Karte“** wählen Sie, was im ersten Etikett links oben steht: **„Abo-Rabatt“** (Standard, „Abo −15 %“ an Produkten mit Abo-Plänen) oder **„Metafeld“**. Bei „Metafeld“ tragen Sie unter **„Metafelder des Etiketts“** bis zu drei Produkt-Metafelder durch Komma getrennt ein, z. B. `custom.brew_temperature, custom.brew_time` – die Karte zeigt dann „90 °C · 3 min“. Produkte ohne Wert (z. B. Gewürze ohne Brühangabe) tragen kein Etikett; „Ausverkauft“ geht weiter vor. Der Abo-Rabatt steht dann nur noch in den Kaufoptionen.
+Badges wirken, solange sie selten sind: Vergeben Sie sie für Neues, Saisonware oder Auszeichnungen, nicht für jedes zweite Produkt.
 
-**„Stil eigener Badges“**: „Neutral (Rahmen)“ oder „Akzentfarbe“. Einzelne Badges färben Sie unter **„Badge-Farben“** eigens ein, siehe [Kollektionen und Produktkarten](05-collections.md#badges).
+**Etikett an der Karte:** Unter **„Etikett an der Karte“** wählen Sie zwischen dem **„Abo-Rabatt“** (Standard, an Produkten mit Abo-Plänen) und einem **„Metafeld“**. Bei „Metafeld“ tragen Sie unter **„Metafelder des Etiketts“** bis zu drei Produkt-Metafelder durch Komma getrennt ein, z. B. `custom.brew_temperature, custom.brew_time` – die Karte zeigt dann „90 °C · 3 min“. Produkte ohne Wert (z. B. Gewürze ohne Brühangabe) tragen kein Etikett. Der Abo-Rabatt steht dann nur noch in den Kaufoptionen, auf Wunsch mit **„Abo-Rabatt zusätzlich über dem Preis“** auch auf der Karte.
+
+**„Ort des Etiketts“:** „Unten beim Text“ (Standard) stellt den Abo-Rabatt als Zeile über den Preis und die Angabe aus Metafeldern links neben den Preis pro Tasse. „Am Foto“ setzt beides als erstes Badge ans Foto; „Ausverkauft“ geht dort vor.
+
+**„Stil eigener Badges“**: „Neutral“, „Akzentfarbe“ oder „Leitfarbe“. Damit je Karte nur eine Sache die Leitfarbe trägt, bleiben eigene Badges neutral, wenn schon der Abo-Rabatt in der Leitfarbe steht. Einzelne Badges färben Sie unter **„Badge-Farben“** eigens ein. Form, Reihenfolge und alle Einstellungen: [Kollektionen und Produktkarten](05-collections.md#badges).
 
 ## Profil-Skalen
 
@@ -225,6 +233,37 @@ Block **„Anwendung“**: Schritte aus `custom.usage` (Mehrzeiliger Text, eine 
 - **„Metafeld-Inhalt“**: Überschrift eingeben, Metafeld verknüpfen (**„Metafeld“**), Darstellung wählen; mit **„Aufklappbar“** als aufklappbarer Bereich. Ohne Metafeld-Wert zeigt er den Text im Block. Einzelheiten in [Produktseite](06-product-page.md#metafeld-inhalt). (Der ältere Block „Aufklapper aus Metafeld“ funktioniert in bestehenden Vorlagen weiter, steht aber nicht mehr im Picker.)
 - **„Info-Popup“**: Inhalt aus einem Produkt-Metafeld (Rich Text, Text, Seiten-Verweis, Bild, Metaobjekt) in einem Fenster, z. B. eine Größen- oder Dosiertabelle je Produkt, siehe [Produktseite](06-product-page.md#info-popup-größen-und-dosiertabelle).
 - **„Registerkarten (Tabs)“**: Den **„Inhalt“** eines Tabs über das Symbol für dynamische Quellen an ein Metafeld (Rich Text oder mehrzeiliger Text) binden. Leere Tabs entfallen.
+
+## Verwandte Produkte einrichten
+
+Für Sorten, die eigene Produkte sind, etwa „Shampoo Kamille“ und „Shampoo Brennnessel“. Ein Metafeld verbindet sie; danach zeigen sie sich gegenseitig auf der [Produktseite](06-product-page.md#verwandte-produkte-sorten-als-eigene-produkte) und auf Wunsch auf [Produktkarten](05-collections.md#verwandte-produkte-auf-karten). Zwei weitere Metafelder für Name und Farbe sind freiwillig.
+
+### Schritt 1: Produkte verbinden
+
+Admin → **Einstellungen → Metafelder und Metaobjekte → Produkte → Definition hinzufügen**, Name „Verwandte Produkte“, Namespace und Schlüssel `custom.siblings`. Beim Typ haben Sie die Wahl:
+
+| Typ | So pflegen Sie es | Gut für |
+|---|---|---|
+| **Produkt**, „Liste von Produkten“ | Bei jeder Sorte alle Sorten eintragen, am besten auch sie selbst und überall in derselben Reihenfolge. | wenige Sorten |
+| **Kollektion**, „Eine Kollektion“ | Eine Kollektion mit allen Sorten anlegen und bei jeder Sorte diese Kollektion wählen. Reihenfolge wie in der Kollektion. | viele Sorten, häufige Neuheiten |
+
+- **Es gilt nur, was am Produkt selbst steht.** Nennt nur „Rosmarin“ die Sorte „Lavendel“, zeigt die Seite von „Lavendel“ nichts. Tragen Sie das Metafeld bei jeder Sorte ein.
+- Das Produkt der Seite ist immer dabei. Fehlt es in der Liste, steht es vorn; dann wechselt die Reihenfolge von Seite zu Seite.
+- Doppelte und nicht veröffentlichte Produkte fallen weg.
+- Die Kollektion muss im Vertriebskanal „Onlineshop“ veröffentlicht sein. Sie braucht keinen Platz im Menü.
+- Die Produktseite zeigt bis zu 50 Sorten, Karten vier.
+
+### Schritt 2: Name der Sorte (freiwillig)
+
+Ohne Eintrag nimmt das Theme den Produkttitel und lässt weg, womit alle Titel beginnen oder enden: Aus „Shampoo Kamille“ und „Shampoo Brennnessel“ werden „Kamille“ und „Brennnessel“, aus „Nettle Shampoo“ und „Chamomile Shampoo“ werden „Nettle“ und „Chamomile“. Passt das nicht, legen Sie `custom.sibling_name` an (Typ **Einzeiliger Text**) und tragen den Namen ein, z. B. „Rosmarin“. Weitere Sprachen übersetzen Sie mit „Translate & Adapt“.
+
+### Schritt 3: Farbe der Sorte (freiwillig)
+
+Legen Sie `custom.sibling_swatch` an, Typ **Farbe** oder **Datei** (Bild, z. B. ein Ausschnitt der Zutat), und tragen Sie den Wert bei jeder Sorte ein. Ohne Farbe zeigen Karten das Produktbild. Farbfelder erscheinen nur mit **„Farbfelder anzeigen“** (Theme-Einstellungen → „Produktdaten“ → „Produktkarten“).
+
+### Schritt 4: Prüfen
+
+Öffnen Sie eine der Produktseiten im Theme-Editor. Fehlt etwas, steht an der Stelle des Blocks ein Hinweis mit dem Namen des Metafelds. Haben Sie andere Schlüssel gewählt, tragen Sie sie unter **Theme-Einstellungen → „Produktdaten“** bei **„Metafeld: Verwandte Produkte“**, **„Metafeld: Name der Sorte“** und **„Metafeld: Farbe der Sorte“** ein.
 
 ## Standorte
 

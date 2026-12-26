@@ -53,7 +53,7 @@ Am Computer stehen die Positionen links und die Übersicht rechts als Karte mit 
 
 **Abo-Ersparnis:** Liegen Abo-Positionen im Warenkorb, zeigen Drawer und Übersicht unter der Zwischensumme eine Zeile „ABO-ERSPARNIS −1,99 €“: die Summe aus Preis ohne Abo minus Abo-Preis, mal Menge. Ohne Abo-Positionen entfällt sie.
 
-**Hinweis zu Steuern und Versand** (Bestellübersicht und Drawer): folgt Ihren Steuereinstellungen und dem Land der Kundschaft. Bei Preisen inklusive Steuern erscheint „Inkl. MwSt. Versand wird an der Kasse berechnet.“, sonst „Steuern und Versand werden an der Kasse berechnet.“ Gibt es eine Versandrichtlinie (Einstellungen → Richtlinien), ist „Versand“ ein Link darauf. Enthält der Warenkorb nur Artikel ohne Versand (z. B. Gutscheine), entfällt der Versandteil. Die Texte ändern Sie unter Onlineshop → Themes → … → **Standard-Theme-Inhalte bearbeiten** (Suche „Steuern“).
+**Hinweis zu Steuern und Versand** (Bestellübersicht und Drawer): folgt Ihren Steuereinstellungen und dem Land der Kundschaft. Bei Preisen inklusive Steuern erscheint „Inkl. MwSt. Versand wird an der Kasse berechnet.“, sonst „Steuern und Versand werden an der Kasse berechnet.“ Gibt es eine Versandrichtlinie (Einstellungen → Richtlinien), ist „Versand“ ein Link darauf. Enthält der Warenkorb nur Artikel ohne Versand (z. B. Gutscheine), entfällt der Versandteil. Die Texte ändern Sie unter Onlineshop → Themes → … → **Standard-Theme-Inhalte bearbeiten** (Suche „Steuern“). Ausschalten: Theme-Einstellungen → „Produktdaten“ → **„Hinweis zu Steuern und Versand anzeigen“**; das gilt auch für Schnellansicht und „Hervorgehobenes Produkt“, siehe [Pflichtangaben](11-compliance.md).
 
 ### Was jede Position zeigt
 
@@ -71,7 +71,7 @@ Der Füllbalken zeigt, wie weit die gelieferte Menge bis zur nächsten Lieferung
 
 **Bestand:** Verfolgt Shopify den Bestand einer Variante und ist Überverkauf aus, lässt sich die Menge nicht über den Bestand erhöhen – statt einer Anfrage erscheint sofort „Nur noch 4 Stück verfügbar.“. Ist der Bestand inzwischen gesunken oder die Position ausverkauft, steht über der Menge „Nur noch 2 Stück verfügbar.“ bzw. „Ausverkauft – bitte entfernen, um zur Kasse zu gehen.“. In allen anderen Fällen korrigiert Shopify die Menge, und das Theme zeigt dessen Meldung.
 
-**Mengenregeln (B2B):** Haben Varianten in einem Katalog Mindestmenge, Schrittweite oder Höchstmenge (Shopify B2B, „Mengenregeln“), zeigt die Position „Mindestmenge: 6 · Schrittweite: 6“. „+“ und „−“ zählen in dieser Schrittweite, „−“ an der Mindestmenge entfernt die Position, eine Eingabe wie 7 wird auf 6 gesetzt (mit Hinweis). Auf der Produktseite gilt dasselbe am Mengenfeld; ohne Mengenfeld legt „In den Warenkorb“ die Mindestmenge hinein. Ebenso machen es Schnellkauf, Routine, „Häufig zusammen gekauft“, Set und Geschenkverpackung. Gibt es Mengenpreise, steht unter dem Kaufknopf die Liste „Mengenpreise: ab 1 je 9,90 € · ab 10 je 8,90 €“.
+**Mengenregeln (B2B):** Haben Varianten in einem Katalog Mindestmenge, Schrittweite oder Höchstmenge (Shopify B2B, „Mengenregeln“), zeigt die Position „Mindestmenge: 6 · Schrittweite: 6“. „+“ und „−“ zählen in dieser Schrittweite, „−“ an der Mindestmenge entfernt die Position, eine Eingabe wie 7 wird auf 6 gesetzt (mit Hinweis). Auf der Produktseite gilt dasselbe am Mengenfeld; ohne Mengenfeld legt „In den Warenkorb“ die Mindestmenge hinein. Ebenso machen es Schnellkauf, Routine, „Häufig zusammen gekauft“, Set und Geschenkverpackung. Reicht der Bestand nicht für die Mindestmenge, bietet das Theme den Kauf nicht an: Produktseite, Karten, Schnellansicht und Produktvergleich zeigen „Nicht verfügbar“, Video-Reels und „Bild mit Markierungen“ nur den Link zum Produkt, „Passt dazu“ lässt es weg, die Schnellbestellliste nennt statt des Mengenfelds die Regel. Gibt es Mengenpreise, steht unter dem Kaufknopf die Liste „Mengenpreise: ab 1 je 9,90 € · ab 10 je 8,90 €“.
 
 Rabatte, Bestands- und Fehlermeldungen erscheinen in den Statusfarben, die sich dem Farbschema anpassen – auch im dunklen Drawer gut lesbar (siehe [Erste Schritte](01-getting-started.md#farben)).
 
@@ -230,6 +230,7 @@ Kunden wählen aus einer Kollektion mehrere Produkte und legen sie gemeinsam in 
    - **„Davon mindestens verschiedene Produkte“** – verhindert, dass die Mindestmenge mit einem einzigen Produkt erreicht wird
    - **„Höchstmenge pro Produkt (Stück)“**
    - **„Angebotstext“** – beschreibt den Rabatt
+   - **„Set im Abo anbieten“** – siehe [Set im Abo](#set-im-abo)
 4. Legen Sie unter **Rabatte** einen passenden **automatischen Rabatt** an, z. B. 10 % auf Produkte dieser Kollektion ab 3 Artikeln. Das Theme gewährt selbst keinen Rabatt – der Angebotstext muss zur Rabattregel passen.
 
 Jedes Produkt steht in einer Zeile mit fester Höhe: Bild, Name, darunter die Varianten, darunter Preis und Grundpreis, rechts die Menge (am Handy neben dem Preis). Produkte mit mehreren verfügbaren Varianten zeigen ihre Werte als Schalter in einer Zeile – ein Klick wählt, mehrere Optionen stehen nebeneinander, bei wenig Platz lässt sich die Leiste waagerecht wischen (ein Verlauf am Rand zeigt das an). Werte, die es nicht mehr gibt, sind gesperrt, Kombinationen, die es nicht gibt, durchgestrichen. Bei **mehr als zwei Optionen** oder vielen bzw. langen Werten (zusammen mehr als etwa 42 Zeichen, gezählt mit Innenabstand) steht stattdessen eine Auswahlliste mit allen Kombinationen, etwa „Vanille / 500 g“. Produkte ohne Wahl zeigen an derselben Stelle den Variantennamen („500 g“). Ohne JavaScript steht immer die Auswahlliste.
@@ -237,6 +238,24 @@ Jedes Produkt steht in einer Zeile mit fester Höhe: Bild, Name, darunter die Va
 **„Darstellung“:** **„Zeilen“** (Standard, oben) oder **„Kacheln“** – je Produkt eine Kachel mit Bild (4 : 3), Name in zwei Zeilen, Preis, festem Platz für zwei Optionen und der Menge über die ganze Breite. Alle Kacheln einer Reihe sind gleich hoch; die Spaltenzahl richtet sich nach der Breite (mindestens etwa 144 px je Kachel: am Handy und in einem Drittel der Seite zwei, in der halben Seite drei). Kacheln brauchen mehr Höhe als Zeilen – gut für wenige Produkte mit aussagekräftigen Bildern. Bereits vorhandene Positionen im Warenkorb bleiben erhalten. Lässt sich das Set mit den gerade bestellbaren Produkten nicht füllen (zu wenige Stück oder zu wenige verschiedene Produkte), blendet der Shop den Block aus; im Editor bleibt er mit einem Hinweis stehen. Mehr als der Bestand lässt sich nicht wählen, und Mengenregeln aus dem B2B-Katalog gelten auch hier.
 
 Unter der Liste steht eine Zelle in der Leitfarbe: oben „2 / 3 gewählt“ mit einem schmalen Füllbalken, der sich mit jeder Auswahl füllt (voll ab der Mindestmenge), darunter die Summe der gewählten Produkte groß und der Knopf. Die Summe rechnet mit den Einzelpreisen; den Rabatt zieht Shopify erst im Warenkorb ab. Bis die Mindestmenge erreicht ist, ist der Knopf nur umrandet und gesperrt. Ohne JavaScript bleibt der Balken leer und die Summe entfällt; das Formular funktioniert trotzdem.
+
+### Set im Abo
+
+Mit **„Set im Abo anbieten“** (Standard: aus) wählen Kunden für das ganze Set zwischen „Einmalkauf“ und Ihren Abo-Plänen, etwa „Alle 30 Tage“. Die Wahl steht zwischen der Liste und der Zelle in der Leitfarbe; „Einmalkauf“ ist vorausgewählt. Mit gewähltem Abo zeigen alle Preise, die Grundpreise und die Summe den Abo-Preis, der Knopf heißt „Abo in den Warenkorb“, und jedes Produkt kommt mit diesem Plan hinein. Ab fünf Plänen steht statt der Zeilen eine Auswahlliste.
+
+So erscheint die Wahl:
+
+1. Ordnen Sie in Ihrer Abo-App **allen** Produkten und Varianten im Set **denselben** Plan zu. Zwei Pläne mit gleichem Namen gelten nicht als derselbe.
+2. Schalten Sie im Block **„Set im Abo anbieten“** ein.
+3. Fehlt die Wahl, nennt ein Hinweis im Editor das Produkt ohne gemeinsamen Plan.
+
+Es zählen nur Pläne, bei denen jede Lieferung dasselbe kostet und einzeln bezahlt wird. Vorauszahlung, ein Preis, der sich nach einigen Lieferungen ändert, und Vorbestellungen bleiben außen vor: Die Summe des Sets würde dafür nicht stimmen.
+
+**Produkte nur im Abo** stehen mit im Set, sobald die Wahl da ist. Beim Einmalkauf sind sie gesperrt und tragen den Hinweis „Nur im Abo erhältlich“. Das Set muss sich auch ohne sie füllen lassen, sonst blendet es sich aus.
+
+**Rabatt:** Automatische Rabatte gelten in Shopify oft nur beim Einmalkauf. Mit „Angebotstext“ steht deshalb unter der Wahl „Der Mengenrabatt gilt beim Einmalkauf.“, und mit gewähltem Abo verschwindet der Angebotstext. Gilt Ihre Rabattaktion auch für Abos, schalten Sie **„Rabatt gilt auch im Abo“** ein.
+
+Ohne JavaScript erscheint die Wahl nicht, das Set lässt sich dann einmalig kaufen.
 
 ## Mengenstaffel
 
@@ -283,6 +302,29 @@ Der Block liest die Varianten-Metafelder **„Metafeld: Produkte im Bundle“** 
 ## Erneut bestellen
 
 Der Block **„Erneut bestellen“** zeigt angemeldeten Kunden ihre letzte Bestellung (**„Anzahl Positionen“**) und legt alle verfügbaren Positionen mit einem Klick erneut in den Warenkorb. Ist weniger da als damals bestellt oder gilt inzwischen eine Mindestmenge, steht die Menge, die heute geht, mit Grund in der Zeile. Für Gäste und Kunden ohne Bestellung blendet er sich aus. Voraussetzung: Kundenkonten sind aktiviert. Die Positionen stehen im selben Zeilenformat wie im Set: Bild, Name, darunter die Variante, darunter Menge und Hinweise wie „Ausverkauft“ oder „Vorbestellung: Mitte Dezember“.
+
+### Restreichweite
+
+Mit **„Restreichweite zeigen“** (Standard: aus, in den Startseiten der Stile Refill und Mortar an) schätzt der Block je Artikel, wie lange er noch reicht: „Reicht noch etwa 8 Tage“, „Reicht noch etwa bis heute“ oder „Seit etwa 5 Tagen aufgebraucht“, dazu ein schmaler Füllbalken. Menge und Variante stehen dann in einer Zeile, z. B. „2 × 180 Kapseln“.
+
+Gerechnet wird mit **Portionen pro Packung** mal Menge, geteilt durch **Portionen pro Tag** (ohne Angabe eine), siehe [Produktdaten](09-product-data.md). Gezählt wird ab dem Tag, an dem Sie den Artikel als versendet markiert haben, sonst ab der Bestellung. Zählt Ihr Shop die Reichweite in Portionen, steht dort „Noch etwa 16 Tassen übrig“; dafür braucht das Produkt „Portionen pro Tag“.
+
+Ohne Angabe bleiben:
+
+- Produkte ohne Portionen pro Packung
+- Artikel aus einem Abo – dort steht „Im Abo bestellt“
+- Gratisproben, stornierte und erstattete Bestellungen sowie Vorbestellungen, die noch nicht verschickt sind
+- Artikel, die seit mehr als 90 Tagen aufgebraucht sein müssten
+
+**„Reihenfolge“**: „Wie bestellt“ (Standard) oder „Dringendstes zuerst“. Dann steht oben, was schon aufgebraucht ist oder als Nächstes ausgeht, und **„Anzahl Positionen“** zählt in dieser Reihenfolge.
+
+Die Angabe ist eine Schätzung, deshalb steht überall „etwa“. Das Theme sieht nur die letzte Bestellung: Wer unregelmäßig verbraucht oder anderswo nachkauft, liest eine zu hohe oder zu niedrige Zahl.
+
+### Kurzer Hinweis
+
+**„Darstellung“** → **„Kurzer Hinweis“** zeigt statt der Liste nur den Artikel, der als Nächstes ausgeht: Bild, Name, Restreichweite und den Knopf „Nachbestellen“, der genau diesen Artikel in der bestellten Menge in den Warenkorb legt. Ein Link führt zur ganzen Bestellung. Der Hinweis erscheint, wenn der Artikel höchstens so viele Tage reicht, wie unter **„Zeigen ab so vielen Tagen Restreichweite“** steht (Standard 14), oder schon aufgebraucht ist. Vorher ist im Shop nichts zu sehen, auch kein leerer Abschnitt. Artikel, die schon im Warenkorb liegen, lässt er aus. So steht er auf der Startseite im Stil Pumice.
+
+Zum Gestalten hilft in beiden Fällen **„Im Editor mit Beispieldaten zeigen“**.
 
 ## Dynamische Checkout-Buttons
 

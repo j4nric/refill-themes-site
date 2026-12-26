@@ -2,7 +2,7 @@
  "slug": "announcement-bar",
  "kind": "section",
  "source": "sections/announcement-bar.liquid",
- "source_sha1": "034c2d5c9a27",
+ "source_sha1": "8c07f1ee3d05",
  "accepts_blocks": true,
  "en": {
   "name": "Announcement bar",

@@ -2,7 +2,7 @@
  "slug": "reorder",
  "kind": "block",
  "source": "blocks/reorder.liquid",
- "source_sha1": "c5132e8d7cd0",
+ "source_sha1": "f7c9fe1574de",
  "accepts_blocks": false,
  "en": {
   "name": "Reorder",
@@ -19,13 +19,118 @@
     "info": "Text in double square brackets is highlighted, e.g. [[refill]]."
    },
    {
+    "type": "select",
+    "id": "list_style",
+    "label": "Display",
+    "info": "“Short hint” names only the item that runs out next, with its own reorder button. If everything lasts longer, the block is hidden.",
+    "default": "list",
+    "options": [
+     {
+      "value": "list",
+      "label": "List"
+     },
+     {
+      "value": "hint",
+      "label": "Short hint"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "hint_days",
+    "label": "Show when this many days are left",
+    "info": "Items that have already run out also trigger the hint, for up to 90 days.",
+    "default": 14,
+    "min": 1,
+    "max": 60,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is",
+      "value": "Short hint"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is",
+      "value": "Short hint"
+     }
+    ]
+   },
+   {
     "type": "range",
     "id": "limit",
     "label": "Number of items",
     "default": 6,
     "min": 2,
     "max": 12,
-    "step": 1
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is",
+      "value": "List"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_remaining",
+    "label": "Show remaining supply",
+    "info": "“Lasts about 8 more days”: estimated from servings per pack, quantity and the order’s shipping date. Products without servings and subscription items show no remaining supply.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is",
+      "value": "List"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "item_order",
+    "label": "Item order",
+    "default": "order",
+    "options": [
+     {
+      "value": "order",
+      "label": "As ordered"
+     },
+     {
+      "value": "urgent",
+      "label": "Most urgent first"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is",
+      "value": "List"
+     },
+     "and",
+     {
+      "setting": "show_remaining",
+      "label": "Show remaining supply",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_remaining",
+      "label": "Show remaining supply",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -51,13 +156,118 @@
     "info": "Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
    },
    {
+    "type": "select",
+    "id": "list_style",
+    "label": "Darstellung",
+    "info": "„Kurzer Hinweis“ nennt nur den Artikel, der als Nächstes ausgeht, mit eigenem Button zum Nachbestellen. Reicht alles noch länger, blendet sich der Block aus.",
+    "default": "list",
+    "options": [
+     {
+      "value": "list",
+      "label": "Liste"
+     },
+     {
+      "value": "hint",
+      "label": "Kurzer Hinweis"
+     }
+    ]
+   },
+   {
+    "type": "range",
+    "id": "hint_days",
+    "label": "Zeigen ab so vielen Tagen Restreichweite",
+    "info": "Auch schon Aufgebrauchtes löst den Hinweis aus, bis 90 Tage danach.",
+    "default": 14,
+    "min": 1,
+    "max": 60,
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Kurzer Hinweis"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Kurzer Hinweis"
+     }
+    ]
+   },
+   {
     "type": "range",
     "id": "limit",
     "label": "Anzahl Positionen",
     "default": 6,
     "min": 2,
     "max": 12,
-    "step": 1
+    "step": 1,
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Liste"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_remaining",
+    "label": "Restreichweite zeigen",
+    "info": "„Reicht noch etwa 8 Tage“: geschätzt aus Portionen pro Packung, Menge und Versanddatum der Bestellung. Produkte ohne Portionen und Abo-Artikel zeigen keine Restreichweite.",
+    "default": false,
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Liste"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "item_order",
+    "label": "Reihenfolge",
+    "default": "order",
+    "options": [
+     {
+      "value": "order",
+      "label": "Wie bestellt"
+     },
+     {
+      "value": "urgent",
+      "label": "Dringendstes zuerst"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is",
+      "value": "Liste"
+     },
+     "and",
+     {
+      "setting": "show_remaining",
+      "label": "Restreichweite zeigen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_remaining",
+      "label": "Restreichweite zeigen",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "checkbox",

@@ -2,7 +2,7 @@
  "slug": "button",
  "kind": "block",
  "source": "blocks/button.liquid",
- "source_sha1": "2bd265afd8f2",
+ "source_sha1": "d323cc7545f7",
  "accepts_blocks": false,
  "en": {
   "name": "Button",

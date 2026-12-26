@@ -7,7 +7,7 @@ Refill works with any subscription app that uses Shopify **selling plans**, for 
 1. Install a subscription app, e.g. “Shopify Subscriptions”.
 2. Create a plan in the app, e.g. “Subscribe & save” with deliveries every 30, 60 and 90 days and a discount.
 3. Assign the plan to the products you want.
-4. Add a subscription policy under **Settings → Policies**.
+4. Add a subscription policy under **Settings → Policies**. The theme then links to it as “Subscription policy” below the purchase options on the product page and in quick view.
 
 **Naming delivery intervals:** the delivery timeline reads the interval from the plan's first option or its name. It recognizes a number plus day, week or month, e.g. “30 days”, “Every 2 weeks”, “1 month”, “Alle 2 Wochen”. A month counts as 30 days. Without a recognizable interval, the timeline is hidden; the subscription still works.
 
@@ -18,6 +18,7 @@ Plan names come from the subscription app. “Shopify Subscriptions” creates t
 **A. Name them in the theme (storefront):** **Theme settings → “Product data” → “Name subscription plans with theme text”** (off by default). The theme then builds the name from the plan's interval and discount in the page language, e.g. “Every 3 weeks · 15% off”, in German “Alle 3 Wochen · 15 % Rabatt”. This applies to purchase options, quick view, product cards, the sticky buy bar, “Frequently bought together”, the calculators and the cart.
 - If the theme cannot recognize the interval reliably (e.g. “Monthly box” without a number, “every thirteen days”) or the plan has no recurring deliveries (pre-order, try before you buy), the app's name stays.
 - Discount: percentage or fixed amount. With a fixed price or two price stages (“first delivery −20%, then −10%”) the name shows only the interval; the line shows the price anyway.
+- In lists without a price, prepaid subscriptions get the addition “6 deliveries paid in advance”, also after the app's name.
 - Extras in the plan name such as “cancel anytime” are dropped. That is why the setting is off by default.
 - **Checkout, order confirmation, customer accounts and emails always show the app's name.** Shopify renders these pages, not the theme.
 
@@ -38,6 +39,9 @@ The **“Purchase options”** block is included in all product templates. It on
 
 - Subscription rows come first, with savings as a percentage and an amount (“You save €1.99 per delivery”); one-time purchase comes last.
 - Switching updates price, key figures (price per day at the subscription price) and timeline without reloading the page.
+- With a subscription selected, the buy button reads “Add subscription to cart”, with a one-time purchase “Add to cart” – likewise in the sticky buy bar and in quick view.
+- Below the options there is a “Subscription policy” link as soon as you have entered a subscription policy under **Settings → Policies**. There is no theme setting for it.
+
 Block settings: **“Show fill bar with delivery dates”** and **“Recommend interval matching the supply”**.
 
 ### Interval matching the supply
@@ -49,6 +53,24 @@ With **“Recommend interval matching the supply”** (on by default), the block
 - If the selected interval is longer than the pack lasts, a note appears (“This pack lasts about 30 days, but deliveries come every 60 days. A shorter interval avoids running out.”).
 
 This needs servings data on the product (servings per pack, optionally servings per day), see [Product data](09-product-data.md). Without it, the block behaves as if the setting were off.
+
+### Many intervals, several subscription groups
+
+- **Up to four plans** in a group appear as separate rows.
+- **From five plans**, the theme shows one row with the name of the group (e.g. “Subscribe & save”) and the “Delivery interval” drop-down below it. Price, saving and unit price of the row belong to the interval in the drop-down; the suggestion that matches the supply is already set. Plans are counted per variant, as not every size has to offer every plan. Without JavaScript, every plan has its own row.
+- **Several groups** on one product, e.g. “Subscribe & save” and “Pay in advance”: the name of the group appears above its rows. So choose group names in the subscription app that your customers understand. With a single group of up to four plans, the name does not appear.
+
+### Prepaid subscriptions
+
+With some subscription apps, customers pay for several deliveries at once, e.g. six deliveries for €48. The theme recognizes such plans by itself:
+
+- **Comparisons always use one delivery.** Purchase options, product cards, the comparison, unit price, price per day and savings use €8.00 “per delivery”, together with “€48.00 upfront for 6 deliveries”.
+- **What is paid today** appears on the buy button, in the sticky buy bar and in the cart: €48.00, together with “6 deliveries paid in advance”.
+- A prepaid subscription is only preselected, or recommended by the calculators, if the product has no other subscription.
+
+### The price changes after the first deliveries
+
+If a plan has two price stages, e.g. 20% off the first delivery and 10% after that, the purchase options show “From €8.00” with “First delivery €8.00, then €9.00” below. The label names the highest discount as “up to −20%”. The price block, quick view and the cart item show the same sentence (in the cart for the chosen quantity). It also works the other way round, when the discount grows over time.
 
 ### Pre-order and “try before you buy” from an app
 
@@ -64,14 +86,16 @@ The `product.subscription` template places the purchase options directly below t
 
 ## 3. Preselect subscription
 
-**Theme settings → “Product data” → “Preselect subscription”** (on by default):
+**Theme settings → “Product data” → “Preselect subscription”**. In new stores the setting is off in all three styles: Shopify recommends showing the one-time purchase when a page first loads. Turn it on if your store mainly lives from subscriptions (as in the Nordform demo store). In stores that already use the theme, an update does not change the saved value; switching to another style applies the value of that style.
+
+When it is on:
 
 - Products with subscription plans open with a subscription plan instead of one-time purchase.
 - Links in the theme (product cards, search, recommendations) lead directly to the first plan, so price and selection match from the start.
 - If the product page is opened without a plan (e.g. from a search engine), the theme selects the plan matching the supply, otherwise the first plan. The page already comes from the server this way: price, button and buy bar show the subscription right away, without reloading – also without JavaScript, in which case the subscription goes into the cart. The same applies to the “Featured product” block.
 - Customers can choose “One-time purchase” at any time; that choice is kept.
 
-If a product is set up in the app as “subscription only”, the first plan is always selected.
+If a product is set up in the app as “subscription only”, the first plan is always selected. Assign at least one plan to every variant in this case: Shopify doesn't accept a variant without a plan in the cart; the theme shows it as “Unavailable”, and routine and “Often bought together” don't offer it.
 
 **Per product:** The product metafield from **“Metafield: preselect subscription”** (default `custom.subscription_default`, type **True or false**) decides for individual products whether the subscription is preselected – regardless of the theme setting. Without a value, the theme setting applies. Example tea shop: “Preselect subscription” on, the metafield set to “false” on the spices – tea opens with the subscription, spices with one-time purchase. The metafield applies wherever the setting does: links, quick add on cards, quick view and the product page.
 
@@ -89,7 +113,7 @@ Below it reads “Then every 30 days. Change or cancel in your account.” If th
 
 ## 5. Subscriptions on product cards
 
-Product cards of subscription products show the badge “Subscribe −10 %” with the highest percentage saving of the plans. For a plan with price stages (“10%, 15% from the 4th delivery”) the discount from the first delivery counts (10%) – likewise in the purchase options, the cart and the product comparison.
+Product cards of subscription products show the row “Subscription · −10%” above the price, with the highest percentage saving of the plans (position and content: [Badges](05-collections.md#badges)). If it does not apply to every delivery (“10%, 15% from the 4th delivery”), it says “up to” – likewise in the purchase options, the cart and the product comparison. For prepaid subscriptions the card shows the price per delivery with “€48.00 upfront for 6 deliveries” below.
 
 If **“Quick add on product cards”** is on:
 
@@ -100,8 +124,9 @@ If **“Quick add on product cards”** is on:
 
 - Subscription items show the plan name as a small label and, below it, the supply with the next delivery, e.g. “Lasts 30 days · Next: 12/28”, with a narrow fill bar: full if the delivered quantity lasts until the next delivery. The next delivery is counted from the order date plus the interval, as on the product page (without a recognizable interval it is left out; without servings per pack the supply and the bar are left out).
 - The price without the subscription is struck through next to the subscription price, so the saving stays visible.
+- **Prepaid subscription:** the price covers all deliveries, with “6 deliveries paid in advance” above it; the struck-through price is the one-time price for the same number of deliveries. **Two price stages:** “First delivery €16.00, then €18.00” for the quantity of the item; with a discount on the item, the sentence is left out.
 - **Change subscription:** next to the plan name of a subscription item, “Change subscription” opens the same list below it as the switch to a subscription (rows with checkboxes), with all plans of the variant and “One-time purchase” (not for products sold only as a subscription); the current plan is selected, and “Apply” switches. Keyboard focus then returns to “Change subscription”. Without JavaScript, “Change subscription” leads to the product page.
-- Items **without** a subscription whose product has a plan offer a switch: a text link “Subscribe and save €1.99” (the saving for the item’s quantity; where Shopify does not give the subscription price, “Subscribe and save 10%”) or “Switch to subscription”. With one plan for the variant, one click moves the item to it (only screen readers hear the plan name). With several plans the hint opens a list of the plans with plan name and saving (the first is selected; long names wrap and stay fully readable on phones), and “Apply” switches; if the savings differ, the hint reads “Subscribe and save up to €2.98”. Without JavaScript it leads to the product page.
+- Items **without** a subscription whose product has a plan offer a switch: a text link “Subscribe and save €1.99” (the saving for the item’s quantity; where Shopify does not give the subscription price, “Subscribe and save 10%”) or “Switch to subscription”. With one plan for the variant, one click moves the item to it (only screen readers hear the plan name); if that plan is prepaid, the list opens first. With several plans the hint opens a list of the plans with plan name and saving (the first is selected; long names wrap and stay fully readable on phones), and “Apply” switches; if the savings differ, the hint reads “Subscribe and save up to €2.98”. Without JavaScript it leads to the product page.
 - Dynamic checkout buttons (PayPal, Apple Pay, Shop Pay) are hidden on product pages with subscriptions because they cannot handle subscriptions.
 
 ## 7. Link the customer portal
@@ -117,6 +142,8 @@ Requirements: customer accounts are turned on under **Settings → Customer acco
 ## 8. Reordering without a subscription
 
 For customers without a subscription there is the **“Reorder”** block (included on the home page): signed-in customers see their last order and add all available items back to the cart with one click. Subscription items are added as one-time purchases. For guests, the section is hidden.
+
+If you like, the block estimates how long the items still last (“Lasts about 8 more days”) or only shows a short hint with a button once something is about to run out, see [Remaining supply](07-cart-and-checkout.md#remaining-supply).
 
 ## 9. Supply and savings calculators
 
@@ -144,7 +171,7 @@ Compares subscription and one-time purchase, projected over one year:
 
 - **Packs** per year: 365 days ÷ supply, rounded.
 - **One-time purchase:** packs × price of the selected variant.
-- **Subscription:** the same packs; as many of them at the price of the matching plan as the plan delivers in a year (365 days ÷ delivery interval, rounded), the rest at the one-time price. Example: a pack lasts 22 days, the plan delivers every 30 days – 17 packs a year, 12 of them by subscription and 5 bought once. If the subscription app staggers the discount (e.g. “first 3 deliveries −20 %, then −10 %”), each step is included.
+- **Subscription:** the same packs; as many of them at the price of the matching plan as the plan delivers in a year (365 days ÷ delivery interval, rounded), the rest at the one-time price. Example: a pack lasts 22 days, the plan delivers every 30 days – 17 packs a year, 12 of them by subscription and 5 bought once. If the subscription app staggers the discount (e.g. “first 3 deliveries −20 %, then −10 %”), each step is included; prepaid subscriptions count with their price per delivery.
 - **Savings:** the difference, as the result in a cell in the lead color. Without a price benefit, the three amounts are hidden.
 - **Less packaging** (optional): grams of packaging one pack saves compared with buying new, × packs. Source: a number metafield (setting **“Metafield: packaging saved per pack (g)”**, e.g. `custom.packaging_saved`; variant metafield before product metafield, so the value can apply to the refill pouch only) or a fixed value.
 
@@ -160,6 +187,10 @@ Settings: **Heading** (empty: “Subscribe or buy once?”), **Text**, **Let cus
 | Tea and spices (Mortar) | “How long does the tea last?” – cups per day | Favourite tea on subscription |
 | Natural cosmetics (Pumice) | “How long does a refill last?” – applications per week | Refills on subscription, plus less packaging |
 
+## 10. Set on subscription
+
+The **“Build a set”** block can also sell subscriptions: customers choose their products and one plan for the whole set. This works when all products and variants in the set share the same plan, see [Set on subscription](07-cart-and-checkout.md#set-on-subscription).
+
 ## Common problems
 
 | Problem | Solution |
@@ -168,6 +199,9 @@ Settings: **Heading** (empty: “Subscribe or buy once?”), **Text**, **Let cus
 | No “Matching delivery interval” | Name the interval in the plan name or first option as a number plus day/week/month (section 1). |
 | “Choose this interval” missing | The “Purchase options” block must be on the same page (or in the same “Featured product”). |
 | Purchase options do not appear | Assign the plan to the product in the subscription app; check that the product template contains the “Purchase options” block. |
+| No subscription choice in the set | Turn on “Offer set on subscription” and assign the same plan to all products and variants in the set; the note in the editor names the product that lacks it (section 10). |
+| A drop-down appears instead of rows | From five plans in a group, the theme shows the “Delivery interval” drop-down (section 2). With up to four plans per group, they stay rows. |
+| “Subscription policy” link missing | Enter a subscription policy under **Settings → Policies**. |
 | No fill bar | Turn on “Show fill bar with delivery dates”; name the interval in the plan name or first option as a number plus day/week/month. |
 | No price per day for subscriptions | Fill in the servings metafields, see [Product data](09-product-data.md). |
 | English plan names on German pages | Save the plan in the subscription app without changes (generates the translations) or turn on “Name subscription plans with theme text”, see [Plan names in your store's language](#plan-names-in-your-store-s-language). Only the first way changes checkout and order confirmation. |

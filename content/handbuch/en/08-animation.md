@@ -6,7 +6,7 @@ Three rules apply to everything:
 
 - **No cost to loading speed.** The effects code only loads when at least one effect is on, and only after the page has rendered. Content in the first visible area is never hidden or delayed.
 - **Without JavaScript, everything is visible right away.**
-- **Reduced motion wins.** Visitors who ask for it in their operating system or in the [accessibility panel](13-accessibility.md#accessibility-panel-optional) see no animations – even if they switch it on mid-visit. This also covers the carousel, gallery, full screen view, rolling numbers and the header panels.
+- **Reduced motion wins.** Visitors who ask for it in their operating system see no animations – even if they switch it on mid-visit. This also covers the carousel, gallery, full screen view, rolling numbers and the header panels.
 
 In the theme editor, effects never hide anything, so you can see and edit all content.
 
@@ -120,7 +120,7 @@ Every **“Section”** has an **“Accent”** group: a calm geometric pattern 
 | **“Animation”** | **“None”** (default): the pattern stays still. **“Fade in”** (appears as it scrolls into view), **“Parallax”** (the layers glide at different speeds) or **“Moving elements”** (they drift slightly across and turn). |
 | **“Show on phones”** | Off: the accent is hidden below a window width of 750 px. |
 
-- **All motion follows scrolling**; nothing moves on its own. With “Reduce motion” (system or [accessibility panel](13-accessibility.md#accessibility-panel-optional)) the pattern stays still. Browsers without scroll animations (Firefox, Safari before version 26) show it still as well.
+- **All motion follows scrolling**; nothing moves on its own. With “Reduce motion” (operating system) the pattern stays still. Browsers without scroll animations (Firefox, Safari before version 26) show it still as well.
 - The accent moves nothing, doesn’t catch clicks and is skipped by screen readers. With “High contrast” and in forced colors it is hidden.
 - With a background video, the accent lies above the video, both behind the content.
 - Blocks with tiles (e.g. counter bar, timeline) have the setting **“Tile background”** for all their tiles, so text over the pattern stays easy to read (see [Sections and blocks](03-sections-and-blocks.md#the-principle)).
@@ -157,7 +157,7 @@ Tips:
 
 - **Legibility:** text sits directly on the image only with enough overlay (contrast at least 4.5:1). For busy images choose “Panel behind the text: Solid”.
 - **Order:** screen readers and keyboard follow the order in the sidebar, not the position in the window. Arrange the content in reading order.
-- **Reduce motion** (operating system or [accessibility panel](13-accessibility.md)): the background stays still in the window. Browsers without parallax support (Firefox, Safari before version 26) show parallax like “Fixed”. With “High contrast” and forced colors the background is hidden.
+- **Reduce motion** (operating system): the background stays still in the window. Browsers without parallax support (Firefox, Safari before version 26) show parallax like “Fixed”. With “Increase contrast” (operating system) and forced colors the background is hidden.
 - The effect needs no JavaScript and works on iPhone too. It does not depend on “Enable animations”; only the reveal of the content follows the theme settings.
 - In the theme editor, with “Free (x/y)” the selection outlines the whole window area – the content itself sits at its position.
 

@@ -22,7 +22,7 @@ Submenus, search and the country/language selector all open in the same area dir
 | “Fade in” (default) | The panel fades in softly. |
 | “Slide down” | The panel grows downward from the header. |
 
-Visitors who choose reduced motion in their operating system or in the [accessibility panel](13-accessibility.md) see no animation. Without JavaScript, submenus and the country/language selector open on click.
+Visitors who choose reduced motion in their operating system see no animation. Without JavaScript, submenus and the country/language selector open on click.
 
 Panel colors are set separately: **“Menu” block → “Menu panel color scheme”** for submenus and the mobile menu, **“Search, account, cart” block → “Panels” → “Search and country/language color scheme”** for the other two panels (shown while search or country/language is turned on).
 
@@ -96,7 +96,7 @@ Make individual items such as “Sale” or “New” stand out. “Menu” bloc
 
 On phones, the menu icon opens a list. The **text** of a menu item goes to its page; the **arrow** next to it opens the submenu as its own level. Each level starts with **“Back”** and the parent's title as a link; Escape also goes back one level. The third level works the same way. Without JavaScript, submenus expand inside the list.
 
-Below 990 px, the header shows the menu icon, the logo, **Search** and **Account** as icons and the cart with word and count (below 360 px with icon and count). With the “Shelf” mobile menu, the search field sits in the menu and the icon is dropped. The **account** also appears as a row in the mobile menu; both show only when customer accounts are on. Without a logo image, the store name shrinks on phones until it fits next to the icons; very long names wrap. “Search” opens the quick search with suggestions (without JavaScript, the search page).
+Below 990 px, the header shows the menu icon, the logo, **Search** and **Account** as icons and the cart with word and count (below 360 px with icon and count). With the “Shelf” mobile menu, the search field sits in the menu and the icon is dropped. The **account** also appears as a row in the mobile menu; both show only when customer accounts are on and **“Show account”** is turned on. Without a logo image, the store name shrinks on phones until it fits next to the icons; very long names wrap. “Search” opens the quick search with suggestions (without JavaScript, the search page).
 
 ### Images in the mobile menu
 
@@ -144,9 +144,9 @@ More settings in the same group:
 | Setting | Effect |
 |---|---|
 | “Show country/region selector”, “Show language selector” | Turn either part on or off. |
-| “Icon” | “Flag of the current country” (default), “Globe” or “No icon” (not with “Two buttons”, where “Flags in the country list” also controls the flag on the button). |
+| “Icon” | “Flag of the current country” (default), “Globe” or “No icon” (not with “Two buttons” or “In the announcement bar”, where “Flags in the country list” also controls the flag on the button). |
 | “Flags in the country list” | A flag before each country. |
-| “Also show in the header on phones” | Adds the icon to the mobile header as well (by default it's only in the mobile menu). |
+| “Also show in the header on phones” | Adds the icon to the mobile header as well (by default it's only in the mobile menu). Not with “In the announcement bar”, where the selector is always in the mobile menu on phones. |
 | “Countries in the selector” | “All countries in your markets”, “Only these countries” or “All except these countries”. |
 | “Country codes” | Appears with “Only these” or “All except”: two-letter ISO codes separated by commas or spaces, e.g. `DE, AT, CH`. With “Only these countries”, your order is kept. |
 
@@ -160,7 +160,7 @@ The footer's “Bottom bar” shows country and language as two subtle buttons, 
 
 ## Account, cart
 
-- **“Show account”**: Shopify's account component with sign-in (including “Sign in with Shop”) and the links of the **“Customer account main menu”**. Add a link to your subscription portal there, see [Subscriptions](10-subscriptions.md). Requires **Settings → Customer accounts** to be turned on.
+- **“Show account”**: Shopify's account component with sign-in (including “Sign in with Shop”) and the links of the **“Customer account main menu”**. Add a link to your subscription portal there, see [Subscriptions](10-subscriptions.md). Requires **Settings → Customer accounts** to be turned on. Turned off, the account disappears from the header and from the mobile menu.
   **“Load account on demand”** (off by default): signed-out visitors first see an identical link; Shopify’s component loads on the first hover, focus or tap. This saves Shopify’s sign-in scripts (Sign in with Shop) on page load. Signed-in customers always get the component right away. Shopify expects the component to be visible in the header – if in doubt, leave it off.
 - **Cart**: opens the cart drawer, see [Cart and checkout](07-cart-and-checkout.md).
 
@@ -191,3 +191,5 @@ Several announcements form a swipeable bar on phones; on desktop they wrap onto 
 **“Transition”** (“Announcement bar” section): **“Sideways (swipe)”** is the behavior described above. **“Vertical (fade upwards)”** shows one message at every width; the next one comes in from below while the old one leaves upwards. Small arrows to the left and right of the message go forward and back, and on phones a horizontal swipe does the same (vertical swiping still scrolls the page). With **“Change automatically”** (on by default) the message changes after **“Time per message”** (3–10 s, default 5 s); a button pauses it (required for accessibility), as do the pointer or keyboard focus on the bar. With “Reduce motion” nothing changes by itself, and arrows and swiping change without movement. Screen readers only announce changes someone triggers. The bar is as tall as the longest message, so nothing jumps.
 
 Adjust texts such as “Free shipping over €49” to your actual terms, or delete the block.
+
+Without an announcement that has a text or a discount code, the bar doesn't show in the store; if country and language sit in it, it shows only those from a window width of 990 px. In the theme editor it stays in place with a note, so you can find it again.

@@ -6,7 +6,7 @@ Product cards appear wherever products sit in a grid: collections, search, “Pr
 
 **Theme settings → “Product data” → “Product cards”** – applies to every grid in your store:
 
-**Card layout (“Etikett” style):** The card has a 1 px ink border. At the top the image sits on the media surface of the color scheme (aspect ratio 20 : 21, i.e. 1 : 1.05; cut-out packs stand at the bottom), with at most one badge in the lead color in the top-left corner. Below come the name (always in full; the cards in a row stay aligned even if one name is longer), the “Compare” checkbox, the supply bar and a line with the rating stars on the left and the price per day on the right. At the very bottom is the **foot**: the price large in the heading font (a compare-at price small above it, the unit price below) and “Add to cart +” on the right. The whole foot is the button – clicking the price also adds to the cart or opens the selection; on hover it fills with the lead color. With the keyboard it is a single tab stop. If price and label don't fit side by side (two columns on a phone, long labels), the label moves below, aligned right. The style switch **“Cards” → “Tile”** (Theme settings → “Style”) removes the border and rounds only the image.
+**Card layout (“Etikett” style):** The card has a 1 px ink border. At the top the image sits on the media surface of the color scheme (aspect ratio 20 : 21, i.e. 1 : 1.05; cut-out packs stand at the bottom), with a [badge](#badges) such as “Sale” in the top-left corner if the product has one. Below come the name (always in full; the cards in a row stay aligned even if one name is longer), the “Compare” checkbox, the supply bar and a line with the rating stars on the left and the price per day on the right. At the very bottom is the **foot**: the price large in the heading font (a compare-at price small above it, the unit price below) and “Add to cart +” on the right. The whole foot is the button – clicking the price also adds to the cart or opens the selection; on hover it fills with the lead color. With the keyboard it is a single tab stop. If price and label don't fit side by side (two columns on a phone, long labels), the label moves below, aligned right. The style switch **“Cards” → “Tile”** (Theme settings → “Style”) removes the border and rounds only the image.
 
 The card shows the price per day for products with several pack sizes too: it applies to the cheapest variant (its price shows as “From …” in the foot), using that variant's servings; if the servings are only stored on the product, only when the cheapest variant is the first one (that's how the import stores product-level servings).
 
@@ -17,6 +17,7 @@ The card shows the price per day for products with several pack sizes too: it ap
 |---|---|---|
 | “Rating stars” | Stars and number of reviews below the title, see [Product page](06-product-page.md#rating-stars). | on |
 | “Show color swatches” | Swatches on cards, in the variant picker and in filters. | on |
+| “Show linked products on cards” | Varieties that are separate products (scent, flavor) as swatches below the title, see [Linked products on cards](#linked-products-on-cards). | off (Pumice style: on) |
 | “Second image on hover” | With a mouse, the card crossfades to the second product image (only for products with at least two images). | off |
 | “Image motion on hover” | “No motion”, “Subtle zoom” or “Zoom that follows the mouse”. | Zoom that follows the mouse |
 | “Underline title on hover” | Underlines the product title as soon as the mouse is over the card. | on |
@@ -38,7 +39,7 @@ Custom badges and badge colors (see [Badges](#badges)) follow below.
 |---|---|
 | “As in theme settings” (default) | everything that is turned on under Theme settings → “Product data” |
 | “Compact (no profile scales or ‘Compare’)” | as above, without profile scales and without the “Compare” checkbox |
-| “Minimal (image, title and price only)” | additionally without supply bar, price per day, key figures and variant selection |
+| “Minimal (image, title and price only)” | additionally without supply bar, price per day, key figures, variant selection and linked products |
 
 The unit price (e.g. “€16.86/100 g”) stays visible at every level: in the EU it is usually required wherever a price is shown for goods sold by weight, volume or length. The field is available in “Products from collection”, “Collection: product list”, “Search: results” (also for the suggestions on an empty search), “Ingredient: products”, “Recently viewed”, “Product finder” (results on the page) and in the “Product recommendations” section. **“Variant selection on the card”** stays a separate switch next to it (default: on, see [Compact cards](#compact-cards-without-variant-selection)); it does not appear with “Minimal”.
 
@@ -96,15 +97,50 @@ Where the option rows take up too much room – say, in a narrow row on the home
 
 Cards show the product's main image and the price set under [“Price on the card”](#price-on-the-card). A “Refills” collection then shows nothing but bottles at the bottle price. In “Collection: product list” or “Products from collection”, use **“Variant shown on the card”** to choose which variant the cards show: enter parts of the variant title or SKU, separated by commas, e.g. `Refill pouch` or `-RP`. Upper and lower case don't matter.
 
-- The card shows the first matching variant that is available, in the product's order. Image, price (without “From”), unit price, supply bar, “Subscribe −10%” badge, link, option rows and quick view then belong to it, and “Add to cart” adds exactly that variant.
+- The card shows the first matching variant that is available, in the product's order. Image, price (without “From”), unit price, supply bar, subscription discount, link, option rows and quick view then belong to it, and “Add to cart” adds exactly that variant.
 - If all matching variants are sold out, the card shows the first of them with the “Sold out” button.
 - Products without a matching variant look as before. When someone filters the list, only variants that match the filter count.
 - Variant titles are translated: in multilingual stores, enter the words in every language (`Refill pouch, Nachfüllbeutel`) or part of the SKU, which is the same in every language.
 - The image is the variant image in Shopify. Without one, the card keeps the product's main image.
 
+### Linked products on cards
+
+If you list every variety (scent, flavor, color) as its own product, the card can show the others too: **Theme settings → “Product data” → “Product cards” → “Show linked products on cards”**. A metafield says which products belong together, see [Product data](09-product-data.md#setting-up-linked-products).
+
+- Up to four varieties appear as swatches below the title; the variety of the card has a ring around it. If there are more, “+2” follows. Without a color, the swatch shows the product image; without either, the name.
+- Each swatch leads to the page of that variety. The rest of the card opens the product of the card, as always.
+- The variant selection stays next to it: the variety (another product) at the top, the pack size below. Only if the product itself offers several colors with swatches do those stay instead – two rows of colors with different effects would be confusing.
+- With “Card detail” → “Minimal”, the row is left out.
+- With this setting, quick view shows the varieties too. There, a click switches the product in the same window.
+- To keep pages fast, cards only look at the first five entries of the metafield. Put the most important varieties first. If more than five are linked, “+2” may also count products that are currently unpublished.
+
 ### Badges
 
-Cards show “Sold out”, “Sale” and “Subscribe −10%” automatically, plus up to two custom badges from a `badge:…` product tag or a metafield (see [Product data](09-product-data.md#badges-on-product-cards)). Instead of “Subscribe −10%”, the card can show text from metafields, such as brewing details “90 °C · 3 min”: **Theme settings → “Product data” → “Card tag”** → “Metafield”. If a product's subscription plans have different discounts, the tag names the discount of the preselected plan – the one “Add to cart” uses; without a preselected subscription it reads “Subscribe up to −15%”.
+**On the photo** you see what only a few products have: “Sold out”, “Sale −12%” and up to two custom badges from a `badge:…` product tag or a metafield (see [Product data](09-product-data.md#badges-on-product-cards)). **Below, with the text**, you see what many products have: the subscription discount as a row above the price (“Subscription · −10%”) and details from metafields such as “90 °C · 3 min” to the left of the price per cup. This keeps the photos clear and makes a sale stand out.
+
+Wide cards show two badges, narrow ones (two columns on phones) the most important one: “Sold out” first, then “Sale”, then your own. Screen readers announce all of them.
+
+**Shape:** **Theme settings → “Style” → “Photo badges”**
+
+| Choice | Look |
+|---|---|
+| **“In a cutout”** (default) | The photo makes room for the badge. Without rounded corners this is a step that the card's frame follows too, with rounded corners a soft curve. |
+| **“Paper tag”** | A tag with clipped corners and an eyelet in the heading font, also in a cutout (default in the “Mortar” preset) |
+| **“Flush in the corner”** | A label on top of the photo, flush with the top-left corner. The right choice if there is a color gradient behind your cards: a cutout is always a single color. |
+
+**Content and position:** **Theme settings → “Product data”**
+
+| Setting | Effect |
+|---|---|
+| **“Card tag”** | “Subscription discount” or “Metafield”, for example for the brewing details of a tea |
+| **“Tag position”** | “Below, with the text” (default) or “On the photo”. On the photo it is the first badge. |
+| **“Also show the subscription discount above the price”** | Only with “Metafield”: shows the subscription row in addition to the metafield details. Cards become taller. |
+| **“Show discount in percent on the “Sale” badge”** | “Sale −12%” instead of “Sale”. The number is rounded down, so it never promises more than the price delivers. It follows the variant chosen on the card. If the card shows the subscription price, it only says “Sale”, because the crossed-out price is then the one-time price. |
+| **“Custom badge style”** | “Neutral”, “Accent color” or “Lead color” |
+
+If a product's subscription plans have different discounts, the card names the discount of the preselected plan – the one “Add to cart” uses; without a preselected subscription it reads “up to −15%”. In lists with the card detail “Minimal”, the subscription row and the metafield details are left out.
+
+To give specific badges their own colors: **Theme settings → “Product data” → “Badge colors”**. Enter the badge text under **“Badge 1: text”** (e.g. `New`; case doesn't matter) and **“Background”** and **“Text color”** appear. Without a text color, the theme picks black or white, whichever reads better. You can color four badges this way.
 
 ### Price on the card
 
@@ -113,8 +149,6 @@ Cards show “Sold out”, “Sale” and “Subscribe −10%” automatically, 
 ### Quick add on narrow cards
 
 If “Add to cart +” does not fit on one line in narrow cards (two columns on phones), a short form is shown in languages with a long label, e.g. German “Dazu +”. Screen readers hear the short form followed by the full label and the product name, so the visible text is part of the name. Short labels such as English “Add to cart” stay as they are.
-
-To give specific badges their own colors: **Theme settings → “Product data” → “Badge colors”**. Enter the badge text under **“Badge 1: text”** (e.g. `New`; case doesn't matter) and **“Background”** and **“Text color”** appear. Without a text color, the theme picks black or white, whichever reads better. You can color four badges this way.
 
 ## Collection page
 

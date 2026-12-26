@@ -22,7 +22,7 @@ Untermenüs, die Suche und die Auswahl von Land und Sprache öffnen sich in ders
 | „Einblenden“ (Standard) | Panel blendet weich ein. |
 | „Aufklappen“ | Panel wächst von der Kopfzeile nach unten. |
 
-Wer im Betriebssystem oder im [Bedienhilfen-Panel](13-accessibility.md) „Bewegung reduzieren“ wählt, sieht keine Animation. Ohne JavaScript öffnen Untermenüs und Land/Sprache per Klick.
+Wer im Betriebssystem „Bewegung reduzieren“ wählt, sieht keine Animation. Ohne JavaScript öffnen Untermenüs und Land/Sprache per Klick.
 
 Die Farben der Panels stellen Sie getrennt ein: **Block „Menü“ → „Farbschema des Menüs“** für Untermenüs und das mobile Menü, **Block „Suche, Konto, Warenkorb“ → „Panels“ → „Farbschema von Suche und Land/Sprache“** für die beiden anderen Panels (erscheint, solange Suche oder Land/Sprache eingeschaltet ist).
 
@@ -94,7 +94,7 @@ Block „Menü“ → **„Darstellung (Desktop)“** (direkt unter „Menü“)
 
 Auf dem Handy öffnet das Menü-Symbol eine Liste. Der **Text** eines Menüpunkts führt zu seiner Seite, der **Pfeil** daneben öffnet das Untermenü als eigene Ebene. Oben in der Ebene stehen **„Zurück“** und der Titel des Übermenüs als Link; Escape geht ebenfalls eine Ebene zurück. Die dritte Ebene funktioniert genauso. Ohne JavaScript klappen die Untermenüs in der Liste auf.
 
-Unter 990 px Breite zeigt die Kopfzeile Menü-Symbol, Logo, **Suche** und **Konto** als Symbole und den Warenkorb mit Wort und Anzahl (unter 360 px mit Symbol und Anzahl). Beim mobilen Menü „Regal“ steht das Suchfeld im Menü, das Symbol entfällt. Das **Konto** steht zusätzlich als Zeile im mobilen Menü; beides erscheint nur, wenn Kundenkonten aktiv sind. Ohne Logobild wird der Shopname am Handy so weit kleiner, dass er neben die Symbole passt; sehr lange Namen brechen um. „Suche“ öffnet die Schnellsuche mit Vorschlägen (ohne JavaScript die Suchseite).
+Unter 990 px Breite zeigt die Kopfzeile Menü-Symbol, Logo, **Suche** und **Konto** als Symbole und den Warenkorb mit Wort und Anzahl (unter 360 px mit Symbol und Anzahl). Beim mobilen Menü „Regal“ steht das Suchfeld im Menü, das Symbol entfällt. Das **Konto** steht zusätzlich als Zeile im mobilen Menü; beides erscheint nur, wenn Kundenkonten aktiv sind und **„Konto anzeigen“** eingeschaltet ist. Ohne Logobild wird der Shopname am Handy so weit kleiner, dass er neben die Symbole passt; sehr lange Namen brechen um. „Suche“ öffnet die Schnellsuche mit Vorschlägen (ohne JavaScript die Suchseite).
 
 ### Bilder im mobilen Menü
 
@@ -142,9 +142,9 @@ Block „Suche, Konto, Warenkorb“ → **„Land und Sprache“**:
 | Einstellung | Wirkung |
 |---|---|
 | „Auswahl Land/Region anzeigen“, „Sprachauswahl anzeigen“ | Teile der Auswahl ein- oder ausschalten. |
-| „Symbol“ | „Flagge des aktuellen Landes“ (Standard), „Globus“ oder „Kein Symbol“ (nicht bei „Zwei Buttons“; dort steuert „Flaggen in der Länderliste“ auch die Flagge im Knopf). |
+| „Symbol“ | „Flagge des aktuellen Landes“ (Standard), „Globus“ oder „Kein Symbol“ (nicht bei „Zwei Buttons“ und „In der Ankündigungsleiste“; dort steuert „Flaggen in der Länderliste“ auch die Flagge im Knopf). |
 | „Flaggen in der Länderliste“ | Flagge vor jedem Land. |
-| „Auch am Handy in der Kopfzeile zeigen“ | Symbol zusätzlich in der mobilen Kopfzeile (Standard: nur im mobilen Menü). |
+| „Auch am Handy in der Kopfzeile zeigen“ | Symbol zusätzlich in der mobilen Kopfzeile (Standard: nur im mobilen Menü). Nicht bei „In der Ankündigungsleiste“: Dort steht die Auswahl am Handy immer im mobilen Menü. |
 | „Länder in der Auswahl“ | „Alle Länder der Märkte“, „Nur diese Länder“ oder „Alle außer diesen Ländern“. |
 | „Ländercodes“ | erscheint bei „Nur diese“ bzw. „Alle außer“: zweistellige ISO-Codes, durch Komma oder Leerzeichen getrennt, z. B. `DE, AT, CH`. Bei „Nur diese Länder“ gilt Ihre Reihenfolge. |
 
@@ -158,7 +158,7 @@ In der „Unteren Leiste“ der Fußzeile stehen Land und Sprache als zwei dezen
 
 ## Konto, Warenkorb
 
-- **„Konto anzeigen“**: Shopifys Konto-Komponente mit Anmeldung (auch „Mit Shop anmelden“) und den Links des Menüs **„Customer account main menu“**. Einen Link zum Abo-Portal fügen Sie dort hinzu, siehe [Abo](10-subscriptions.md). Voraussetzung: **Einstellungen → Kundenkonten** aktiv.
+- **„Konto anzeigen“**: Shopifys Konto-Komponente mit Anmeldung (auch „Mit Shop anmelden“) und den Links des Menüs **„Customer account main menu“**. Einen Link zum Abo-Portal fügen Sie dort hinzu, siehe [Abo](10-subscriptions.md). Voraussetzung: **Einstellungen → Kundenkonten** aktiv. Ausgeschaltet verschwindet das Konto aus der Kopfzeile und aus dem mobilen Menü.
   **„Konto erst bei Bedarf laden“** (Standard aus): Für abgemeldete Besucher steht zunächst ein gleich aussehender Link; Shopifys Komponente kommt erst beim ersten Zeigen, Fokussieren oder Antippen. Das spart beim Seitenaufruf Shopifys Anmelde-Skripte (Anmeldung mit Shop). Angemeldete Kundinnen und Kunden sehen die Komponente immer sofort. Shopify erwartet die Komponente sichtbar in der Kopfzeile – im Zweifel ausgeschaltet lassen.
 - **Warenkorb**: öffnet den Warenkorb als seitliches Fenster, siehe [Warenkorb und Kasse](07-cart-and-checkout.md).
 
@@ -189,3 +189,5 @@ Mehrere Ankündigungen stehen am Handy in einer wischbaren Leiste; am Desktop br
 **„Übergang“** (Abschnitt „Ankündigungsleiste“): **„Seitlich (wischen)“** ist die Darstellung oben. **„Vertikal (überblenden nach oben)“** zeigt auf allen Breiten eine Meldung; die nächste kommt von unten, die alte geht nach oben. Kleine Pfeile links und rechts der Meldung wechseln vor und zurück, am Handy auch waagerechtes Wischen (senkrechtes Wischen scrollt weiter die Seite). Mit **„Automatisch wechseln“** (Standard an) wechselt die Meldung nach **„Zeit je Meldung“** (3–10 s, Standard 5 s); ein Knopf hält den Wechsel an (Pflicht für Barrierefreiheit), ebenso Mauszeiger oder Tastaturfokus auf der Leiste. Bei „Bewegung reduzieren“ wechselt nichts von selbst, Pfeile und Wischen wechseln ohne Bewegung. Screenreader lesen nur Wechsel vor, die jemand selbst auslöst. Die Höhe der Leiste richtet sich nach der längsten Meldung, damit nichts springt.
 
 Passen Sie Texte wie „Kostenloser Versand ab 49 €“ an Ihre tatsächlichen Bedingungen an oder löschen Sie den Block.
+
+Ohne Ankündigung mit Text oder Rabattcode ist die Leiste im Shop nicht zu sehen; stehen Land und Sprache darin, zeigt sie ab 990 px Fensterbreite nur diese. Im Theme-Editor bleibt sie mit einem Hinweis stehen, damit Sie sie wiederfinden.

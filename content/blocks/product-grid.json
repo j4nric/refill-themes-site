@@ -2,7 +2,7 @@
  "slug": "product-grid",
  "kind": "block",
  "source": "blocks/product-grid.liquid",
- "source_sha1": "2fcc1da36f53",
+ "source_sha1": "a372699194ad",
  "accepts_blocks": true,
  "en": {
   "name": "Products from collection",

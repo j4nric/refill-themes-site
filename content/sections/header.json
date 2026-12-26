@@ -2441,7 +2441,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "c015d3d81675",
+   "source_sha1": "1d9bf83ade31",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",
@@ -2713,6 +2713,13 @@
        },
        "and",
        {
+        "setting": "localization_style",
+        "label": "Style",
+        "op": "is_not",
+        "value": "In the announcement bar"
+       },
+       "and",
+       {
         "setting": "show_country",
         "label": "Show country/region selector",
         "op": "on"
@@ -2745,6 +2752,13 @@
       "info": "As an icon next to the cart. The selector in the mobile menu stays as well.",
       "default": false,
       "visible_if": [
+       {
+        "setting": "localization_style",
+        "label": "Style",
+        "op": "is_not",
+        "value": "In the announcement bar"
+       },
+       "and",
        {
         "setting": "show_country",
         "label": "Show country/region selector",
@@ -3116,6 +3130,13 @@
        },
        "and",
        {
+        "setting": "localization_style",
+        "label": "Darstellung",
+        "op": "is_not",
+        "value": "In der Ankündigungsleiste"
+       },
+       "and",
+       {
         "setting": "show_country",
         "label": "Auswahl Land/Region anzeigen",
         "op": "on"
@@ -3148,6 +3169,13 @@
       "info": "Als Symbol neben dem Warenkorb. Die Auswahl im mobilen Menü bleibt bestehen.",
       "default": false,
       "visible_if": [
+       {
+        "setting": "localization_style",
+        "label": "Darstellung",
+        "op": "is_not",
+        "value": "In der Ankündigungsleiste"
+       },
+       "and",
        {
         "setting": "show_country",
         "label": "Auswahl Land/Region anzeigen",

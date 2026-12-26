@@ -1,0 +1,123 @@
+{
+ "block": "product-siblings",
+ "shop": "ostra",
+ "template": "product.subscription.json",
+ "section": "main",
+ "id": "product-siblings",
+ "de": {
+  "desktop": {
+   "file": "de/product-siblings-desktop.webp",
+   "width": 630,
+   "height": 174,
+   "bytes": 6118,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/product-siblings-desktop-800.webp",
+   "width": 630,
+   "height": 174,
+   "bytes": 6118,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/product-siblings.webp",
+   "width": 630,
+   "height": 174,
+   "bytes": 6118,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 4.9,
+    "y": 13,
+    "box": [
+     1.8,
+     6.4,
+     96.8,
+     13.4
+    ],
+    "n": 1
+   },
+   {
+    "setting": "style",
+    "x": 4.9,
+    "y": 35.6,
+    "box": [
+     1.8,
+     25.5,
+     96.8,
+     69.1
+    ],
+    "n": 2
+   }
+  ],
+  "mobile": {
+   "file": "de/product-siblings-mobile.webp",
+   "width": 732,
+   "height": 278,
+   "bytes": 10926,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/product-siblings-desktop.webp",
+   "width": 630,
+   "height": 201,
+   "bytes": 6874,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/product-siblings-desktop-800.webp",
+   "width": 630,
+   "height": 201,
+   "bytes": 6874,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/product-siblings.webp",
+   "width": 630,
+   "height": 201,
+   "bytes": 6874,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 4.9,
+    "y": 11.3,
+    "box": [
+     1.8,
+     5.5,
+     96.8,
+     11.5
+    ],
+    "n": 1
+   },
+   {
+    "setting": "style",
+    "x": 4.9,
+    "y": 30.7,
+    "box": [
+     1.8,
+     22,
+     96.8,
+     73
+    ],
+    "n": 2
+   }
+  ],
+  "mobile": {
+   "file": "en/product-siblings-mobile.webp",
+   "width": 732,
+   "height": 278,
+   "bytes": 11708,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

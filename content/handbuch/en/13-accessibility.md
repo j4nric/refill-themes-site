@@ -12,7 +12,7 @@ Refill is designed to meet WCAG 2.2, level AA. The theme provides the technical 
 | Forms | After submitting, focus moves to the confirmation. Invalid fields get a colored border, the error message is connected to its field, and what was typed stays (contact, comment, newsletter, back-in-stock notification, password). |
 | Contrast | All color schemes of the three styles with at least 4.5 : 1 for text and 3 : 1 for controls. Status colors (success, notice, error) adapt to each color scheme and reach at least 4.5 : 1 on dark schemes too. |
 | Zoom | Layout down to 320 px width without horizontal scrolling, text scalable to 200 %, form fields at least 16 px on mobile. |
-| Motion | The reduced motion system setting (or the same option in the accessibility panel) turns off every effect from [Animation](08-animation.md), transitions, scrolling text and page transitions; the scroll story then shows as normal stacked sections. Everything that moves by itself has a pause button: scrolling text, logo bar, background video, video reels, the announcement bar with **“Change automatically”**, and the carousel if you set **“Advance automatically”** to “By time”. |
+| Motion | The reduced motion system setting turns off every effect from [Animation](08-animation.md), transitions, scrolling text and page transitions; the scroll story then shows as normal stacked sections. Everything that moves by itself has a pause button: scrolling text, logo bar, background video, video reels, the announcement bar with **“Change automatically”**, and the carousel if you set **“Advance automatically”** to “By time”. |
 | Timing | “Undo” after removing an item from the cart stays for 8 seconds; the clock stops while the pointer or focus is on it. The countdown is informational only. The popup appears no earlier than the configured delay and closes with Escape or a click outside. |
 | Target size | At least 24 × 24 px or enough distance to the next target; buttons, select fields and menu items are at least 36 px high. |
 | Language | Page language from the store language; all interface texts in 12 languages (English, German, French, Italian, Spanish, Dutch, Danish, Swedish, Finnish, Polish, Czech, Portuguese). |
@@ -29,18 +29,17 @@ Before every new version, automated checks with axe-core run on home, collection
 
 Check alt texts and contrast before launch using the list in [Check before launch](11-compliance.md#5-check-before-launch).
 
-## Accessibility panel (optional)
+## Device settings
 
-In **Theme settings → “Accessibility options”**, **“Show accessibility panel”** turns on a floating button (off by default). It opens a panel where visitors adjust the display for themselves:
+The theme follows what visitors have already set on their device or in their browser:
 
-- **Text size** in four steps (100 to 150 %),
-- **High contrast** (black on white, at least 7 : 1; selection and labels in yellow with black),
-- **Line and letter spacing**, **Easy-to-read font** (system font), **Underline links**,
-- **Highlight keyboard focus**, **Reading mask** and **Reduce motion** (animations, page transitions, scrolling text and autoplaying videos off).
+- **Zoom and larger text:** content wraps instead of running off the side of the screen.
+- **Reduce motion:** every effect from [Animation](08-animation.md), page transitions, scrolling text and autoplaying videos are off, as well as motion in the carousel, gallery, full screen view and header.
+- **Increase contrast** and forced colors (Windows): background videos, patterns and images behind text are hidden, translucent areas become solid.
 
-The choice is stored in the visitor’s browser and applies from the first paint of every page; nothing is sent, no third-party script is loaded and no content is changed. “Reduce motion” in the panel works like the system setting: it turns off every effect from [Animation](08-animation.md), as well as motion in the carousel, gallery, full screen view and header. **“Button position”** places it bottom left or bottom right, and **“Options offered”** lets you hide individual options. **“Accessibility statement”** selects the page linked in the panel; if empty, the theme uses the page with the handle `barrierefreiheit` or `accessibility`.
+The theme has no panel of its own where visitors change text size or contrast in the store. If you want to offer one, you find apps for it in the Shopify App Store.
 
-> The panel is a convenience feature. It does not replace accessible content and is no proof of compliance with accessibility law – the theme is designed for WCAG 2.2 AA without it.
+> Such a panel is a convenience feature. It does not replace accessible content and is no proof of compliance with accessibility law – the theme is designed for WCAG 2.2 AA without one.
 
 ## Creating an accessibility statement
 

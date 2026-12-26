@@ -30,6 +30,9 @@ Every data-driven block works in three steps:
 | Product delivery time (business days, `3` or `3-5`) | “Delivery date” block → “Metafield: product delivery time” | `custom.delivery_days` | Single line text |
 | Benefits (USPs) | “Benefit list (USPs)” block → “Metafield: benefits” | `custom.usps` | List of single line texts or multi-line text |
 | Parent collection in breadcrumbs | “Breadcrumbs” block → “Metafield: parent collection” | `custom.breadcrumb_collection` | Collection |
+| Linked products (varieties as separate products) | Theme settings → “Product data” → “Metafield: linked products” | `custom.siblings` | Product (list) or collection, see [below](#setting-up-linked-products) |
+| Name of the variety | “Metafield: variety name” | `custom.sibling_name` | Single line text |
+| Color of the variety | “Metafield: variety color” | `custom.sibling_swatch` | Color or file (image) |
 | Rating | “Rating stars” block (fixed key) | `reviews.rating`, `reviews.rating_count` | Rating, integer – filled by your reviews app |
 | Add-ons for “Often bought together” | “Often bought together” block → “Metafield” | your own key, e.g. `custom.bought_together` | Product (list) |
 | Free-form details (care, material, size chart …) | “Metafield content” and “Info pop-up” blocks → “Metafield” | your own key, e.g. `custom.care` | Depends on the content |
@@ -93,6 +96,7 @@ For products that are not used up by the day – tea, coffee, spices – supply 
 | Key figures | “Lasts · 30 days – until …” | “Makes · 50 cups” (no date) |
 | Purchase options (fill bar with a subscription) | Maximum = interval, fill = supply | Maximum = servings per interval (interval × servings per day), fill = servings of the pack, “50 cups per pack” |
 | Cart (subscription line) | “Lasts 60 days” | “Makes 100 cups” (servings × quantity) |
+| “Reorder” with remaining supply | “Lasts about 8 more days” | “About 16 cups left”, only with servings per day |
 
 **Servings per day:** Purchase options and cart need the `custom.servings_per_day` metafield for their bar (without a value the bar is hidden; the text stays). How many cups someone drinks a day is an assumption – enter a typical value (for tea e.g. 2). The same value also preselects the matching subscription interval. “Price per” is independent of this (e.g. “Price per cup”). The supply calculator and the product comparison keep counting days.
 
@@ -178,14 +182,18 @@ The same entries power the [Ingredient glossary](12-ingredient-glossary.md). The
 
 ## Badges on product cards
 
-Besides “Sold out”, “Sale” and “Subscribe −10 %”, cards show up to two custom badges:
+Besides “Sold out” and “Sale”, cards show up to two custom badges on the photo:
 
 - **Product tag** in the form `badge:New` – the tag `badge:New` creates the badge “New”.
 - **Metafield** from **“Metafield: custom badges”** (default `custom.badge`), single line text or a list of texts.
 
-**Card tag instead of the subscription discount:** Under **“Card tag”** you choose what the first tag in the top left corner shows: **“Subscription discount”** (default, “Subscribe −15%” on products with subscription plans) or **“Metafield”**. With “Metafield”, enter up to three product metafields separated by commas under **“Tag metafields”**, e.g. `custom.brew_temperature, custom.brew_time` – the card then shows “90 °C · 3 min”. Products without a value (e.g. spices without brewing details) get no tag; “Sold out” still takes precedence. The subscription discount then only appears in the purchase options.
+Badges work as long as they are rare: use them for new arrivals, seasonal goods or awards, not for every second product.
 
-**“Custom badge style”**: “Neutral (outline)” or “Accent color”. To give individual badges their own colors, use **“Badge colors”**, see [Collections and product cards](05-collections.md#badges).
+**Card tag:** Under **“Card tag”** you choose between the **“Subscription discount”** (default, on products with subscription plans) and a **“Metafield”**. With “Metafield”, enter up to three product metafields separated by commas under **“Tag metafields”**, e.g. `custom.brew_temperature, custom.brew_time` – the card then shows “90 °C · 3 min”. Products without a value (e.g. spices without brewing details) get no tag. The subscription discount then only appears in the purchase options, or on the card as well if you turn on **“Also show the subscription discount above the price”**.
+
+**“Tag position”:** “Below, with the text” (default) places the subscription discount as a row above the price and the metafield details to the left of the price per cup. “On the photo” shows either as the first badge on the photo; “Sold out” takes precedence there.
+
+**“Custom badge style”**: “Neutral”, “Accent color” or “Lead color”. So that only one thing per card carries the lead color, custom badges stay neutral when the subscription discount already uses it. To give individual badges their own colors, use **“Badge colors”**. Shape, order and all settings: [Collections and product cards](05-collections.md#badges).
 
 ## Profile scales
 
@@ -225,6 +233,37 @@ Scales describe properties, not effects. Do not put health or efficacy claims in
 - **“Metafield content”**: enter a heading, connect a metafield (**“Metafield”**) and choose the display; with **“Collapsible”** it becomes a collapsible area. Without a metafield value it shows the text in the block. Details in [Product page](06-product-page.md#metafield-content). (The older “Metafield collapsible” block keeps working in existing templates but is no longer in the picker.)
 - **“Info pop-up”**: content from a product metafield (rich text, text, page reference, image, metaobject) in a window – a size or dosage table per product, for example. See [Product page](06-product-page.md#info-pop-up-size-chart-and-dosage-table).
 - **“Tabs”**: connect a tab's **“Content”** to a metafield (rich text or multi-line text) with the dynamic source icon. Empty tabs are hidden.
+
+## Setting up linked products
+
+For varieties that are separate products, such as “Nettle Shampoo” and “Chamomile Shampoo”. One metafield connects them; after that they show each other on the [product page](06-product-page.md#linked-products-varieties-as-separate-products) and, if you like, on [product cards](05-collections.md#linked-products-on-cards). Two more metafields for name and color are optional.
+
+### Step 1: Connect the products
+
+Admin → **Settings → Metafields and metaobjects → Products → Add definition**, name “Linked products”, namespace and key `custom.siblings`. For the type, you have a choice:
+
+| Type | How you maintain it | Good for |
+|---|---|---|
+| **Product**, “List of products” | Enter all varieties in every variety, ideally including the product itself and in the same order everywhere. | few varieties |
+| **Collection**, “One collection” | Create a collection with all varieties and choose it in every variety. The order is that of the collection. | many varieties, frequent new arrivals |
+
+- **Only what is entered in the product itself counts.** If only “Rosemary” names the variety “Lavender”, the “Lavender” page shows nothing. Fill in the metafield for every variety.
+- The product of the page is always included. If it is missing from the list, it comes first; the order then changes from page to page.
+- Duplicate and unpublished products are left out.
+- The collection must be published to the Online Store sales channel. It does not need a place in the menu.
+- The product page shows up to 50 varieties, cards show four.
+
+### Step 2: Name of the variety (optional)
+
+Without an entry, the theme takes the product title and leaves out what all titles start or end with: “Nettle Shampoo” and “Chamomile Shampoo” become “Nettle” and “Chamomile”, “Shampoo Kamille” and “Shampoo Brennnessel” become “Kamille” and “Brennnessel”. If that does not fit, create `custom.sibling_name` (type **Single line text**) and enter the name, e.g. “Rosemary”. Translate it for other languages with Translate & Adapt.
+
+### Step 3: Color of the variety (optional)
+
+Create `custom.sibling_swatch`, type **Color** or **File** (an image, e.g. a detail of the ingredient), and fill it in for every variety. Without a color, cards show the product image. Swatches only appear with **“Show color swatches”** (Theme settings → “Product data” → “Product cards”).
+
+### Step 4: Check
+
+Open one of the product pages in the theme editor. If something is missing, a note with the name of the metafield appears in place of the block. If you chose other keys, enter them under **Theme settings → “Product data”** in **“Metafield: linked products”**, **“Metafield: variety name”** and **“Metafield: variety color”**.
 
 ## Locations
 

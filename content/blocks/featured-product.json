@@ -2,7 +2,7 @@
  "slug": "featured-product",
  "kind": "block",
  "source": "blocks/featured-product.liquid",
- "source_sha1": "20422693cd7e",
+ "source_sha1": "d6512d5541ab",
  "accepts_blocks": true,
  "en": {
   "name": "Featured product",
@@ -172,6 +172,13 @@
     "id": "show_price",
     "label": "Show price",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "show_siblings",
+    "label": "Show linked products",
+    "info": "Links to the other varieties above the variant picker, like the “Linked products” block on the product page.",
+    "default": false
    },
    {
     "type": "checkbox",
@@ -428,6 +435,13 @@
     "id": "show_price",
     "label": "Preis anzeigen",
     "default": true
+   },
+   {
+    "type": "checkbox",
+    "id": "show_siblings",
+    "label": "Verwandte Produkte anzeigen",
+    "info": "Links zu den anderen Sorten über der Variantenauswahl, wie der Block „Verwandte Produkte“ auf der Produktseite.",
+    "default": false
    },
    {
     "type": "checkbox",

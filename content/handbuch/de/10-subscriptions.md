@@ -7,7 +7,7 @@ Refill arbeitet mit jeder Abo-App, die Shopify **Selling Plans** nutzt, zum Beis
 1. Installieren Sie eine Abo-App, z. B. „Shopify Subscriptions“.
 2. Legen Sie in der App einen Plan an, z. B. „Spar-Abo“ mit Lieferung alle 30, 60 und 90 Tage und einem Rabatt.
 3. Ordnen Sie den Plan den gewünschten Produkten zu.
-4. Hinterlegen Sie unter **Einstellungen → Richtlinien** eine Kündigungsrichtlinie für Abos.
+4. Hinterlegen Sie unter **Einstellungen → Richtlinien** eine Kündigungsrichtlinie für Abos. Das Theme verlinkt sie dann als „Abo-Bedingungen“ unter den Kaufoptionen der Produktseite und in der Schnellansicht.
 
 **Benennung der Lieferintervalle:** Die Lieferzeitleiste liest das Intervall aus der ersten Option bzw. dem Namen des Plans. Erkannt werden eine Zahl plus Tag, Woche oder Monat, z. B. „30 Tage“, „Alle 2 Wochen“, „1 Monat“, „Every 2 weeks“. Monate zählen 30 Tage. Ohne erkennbares Intervall entfällt die Zeitleiste; das Abo funktioniert trotzdem.
 
@@ -18,6 +18,7 @@ Die Namen der Pläne kommen aus der Abo-App. „Shopify Subscriptions“ legt si
 **A. Im Theme benennen (Storefront):** **Theme-Einstellungen → „Produktdaten“ → „Abo-Pläne mit eigenem Text benennen“** (standardmäßig aus). Das Theme setzt den Namen dann aus Intervall und Rabatt des Plans in der Sprache der Seite zusammen, z. B. „Alle 3 Wochen · 15 % Rabatt“, auf Englisch „Every 3 weeks · 15% off“. Das gilt für Kaufoptionen, Schnellansicht, Produktkarten, fixierte Kaufleiste, „Häufig zusammen gekauft“, Rechner und Warenkorb.
 - Erkennt das Theme das Intervall nicht sicher (z. B. „Monatsabo“ ohne Zahl, „alle dreizehn Tage“) oder liefert der Plan nicht wiederkehrend (Vorbestellung, Testkauf), bleibt der Name aus der App.
 - Rabatt: Prozent oder fester Betrag. Bei einem Festpreis oder zwei Preisstufen („erste Lieferung −20 %, danach −10 %“) zeigt der Name nur das Intervall; den Preis zeigt die Zeile ohnehin.
+- Vorausbezahlte Abos bekommen in Listen ohne Preis den Zusatz „6 Lieferungen im Voraus bezahlt“, auch hinter dem Namen aus der App.
 - Zusätze im Plannamen wie „jederzeit kündbar“ entfallen dabei. Deshalb ist die Einstellung standardmäßig aus.
 - **Checkout, Bestellbestätigung, Kundenkonto und E-Mails zeigen immer den Namen aus der App.** Diese Seiten rendert Shopify, nicht das Theme.
 
@@ -38,6 +39,9 @@ Der Block **„Kaufoptionen“** ist in allen Produktvorlagen enthalten. Er ersc
 
 - Abo-Zeilen stehen zuerst, mit Ersparnis in Prozent und als Betrag („Du sparst 1,99 € pro Lieferung“), der Einmalkauf zuletzt.
 - Ein Wechsel aktualisiert Preis, Kennzahlen (Preis pro Tag mit Abo-Preis) und Zeitleiste ohne Neuladen der Seite.
+- Der Kaufknopf heißt mit gewähltem Abo „Abo in den Warenkorb“, beim Einmalkauf „In den Warenkorb“ – ebenso in der fixierten Kaufleiste und in der Schnellansicht.
+- Darunter steht der Link „Abo-Bedingungen“, sobald Sie unter **Einstellungen → Richtlinien** eine Abo-Richtlinie eingetragen haben. Eine Einstellung im Theme gibt es dafür nicht.
+
 Einstellungen im Block: **„Füllbalken mit Lieferterminen anzeigen“** und **„Intervall passend zur Reichweite empfehlen“**.
 
 ### Intervall passend zur Reichweite
@@ -50,13 +54,31 @@ Mit **„Intervall passend zur Reichweite empfehlen“** (standardmäßig an) ve
 
 Dafür braucht das Produkt Portionen-Angaben (Portionen pro Packung, optional Portionen pro Tag), siehe [Produktdaten](09-product-data.md). Ohne diese Angaben verhält sich der Block wie ohne die Einstellung.
 
+### Viele Intervalle, mehrere Abo-Gruppen
+
+- **Bis zu vier Pläne** in einer Gruppe stehen als einzelne Zeilen untereinander.
+- **Ab fünf Plänen** zeigt das Theme eine Zeile mit dem Namen der Gruppe (z. B. „Spar-Abo“) und darunter das Auswahlfeld „Lieferintervall“. Preis, Ersparnis und Grundpreis der Zeile gehören zum Intervall im Feld; der Vorschlag passend zur Reichweite ist schon eingestellt. Gezählt wird je Variante, denn nicht jede Größe muss jeden Plan anbieten. Ohne JavaScript steht jeder Plan als eigene Zeile da.
+- **Mehrere Gruppen** an einem Produkt, z. B. „Spar-Abo“ und „Vorauszahlung“: Der Name der Gruppe steht über ihren Zeilen. Wählen Sie in der Abo-App darum Gruppennamen, die Ihre Kunden verstehen. Bei nur einer Gruppe mit bis zu vier Plänen erscheint der Name nicht.
+
+### Vorausbezahlte Abos
+
+Mit manchen Abo-Apps bezahlen Kunden mehrere Lieferungen auf einmal, z. B. sechs Lieferungen für 48 €. Das Theme erkennt solche Pläne selbst:
+
+- **Verglichen wird immer eine Lieferung.** Kaufoptionen, Produktkarten, Vergleich, Grundpreis, Preis pro Tag und Ersparnis rechnen mit 8,00 € „pro Lieferung“, dazu steht „48,00 € für 6 Lieferungen im Voraus“.
+- **Was heute bezahlt wird,** steht im Kaufknopf, in der Kaufleiste und im Warenkorb: 48,00 €, dazu „6 Lieferungen im Voraus bezahlt“.
+- Vorausgewählt oder von den Rechnern empfohlen wird ein vorausbezahltes Abo nur, wenn das Produkt kein anderes hat.
+
+### Der Preis ändert sich nach den ersten Lieferungen
+
+Hat ein Plan zwei Preisstufen, z. B. 20 % auf die erste Lieferung und danach 10 %, steht in den Kaufoptionen „ab 8,00 €“ und darunter „Erste Lieferung 8,00 €, danach 9,00 €“. Das Etikett nennt den größten Rabatt mit „bis zu −20 %“. Denselben Satz zeigen Preisblock, Schnellansicht und die Position im Warenkorb (dort für die gewählte Menge). Es funktioniert auch umgekehrt, wenn der Rabatt mit der Zeit steigt.
+
 ### Vorbestellung und „Erst testen“ aus einer App
 
 Apps für Vorbestellungen oder „Erst testen, dann bezahlen“ legen ebenfalls Verkaufspläne an, aber ohne wiederkehrende Lieferung. Das Theme behandelt sie nicht als Abo:
 
 - Sie stehen als Zeile in den Kaufoptionen, sind aber nicht vorausgewählt. Ausnahme: Sie bieten das Produkt nur mit einem solchen Plan an.
 - Berechnet der Plan beim Kauf nur einen Teil, steht in den Kaufoptionen, in der Schnellansicht und im Warenkorb „Heute fällig: …“.
-- Etikett „Abo −x %“, Abo-Ersparnis, Füllbalken mit Lieferterminen und Rechner berücksichtigen sie nicht.
+- Abo-Rabatt auf der Karte, Abo-Ersparnis, Füllbalken mit Lieferterminen und Rechner berücksichtigen sie nicht.
 
 ### Vorlage „Produkt (Abo)“
 
@@ -64,14 +86,16 @@ Die Vorlage `product.subscription` stellt die Kaufoptionen direkt unter den Prei
 
 ## 3. Abo vorauswählen
 
-**Theme-Einstellungen → „Produktdaten“ → „Abo vorauswählen“** (standardmäßig an):
+**Theme-Einstellungen → „Produktdaten“ → „Abo vorauswählen“**. In neuen Shops ist die Einstellung in allen drei Stilen aus: Shopify empfiehlt, beim ersten Aufruf den Einmalkauf zu zeigen. Schalten Sie sie ein, wenn Ihr Shop vor allem vom Abo lebt (so im Demo-Shop Nordform). In Shops, die das Theme schon nutzen, ändert ein Update den gespeicherten Wert nicht; ein Wechsel des Stils übernimmt den Wert des Stils.
+
+Ist sie an, gilt:
 
 - Produkte mit Abo-Plänen öffnen mit einem Abo-Plan statt mit dem Einmalkauf.
 - Links im Theme (Produktkarten, Suche, Empfehlungen) führen direkt zum ersten Plan, damit Preis und Auswahl von Anfang an übereinstimmen.
 - Wird die Produktseite ohne Plan aufgerufen (z. B. aus einer Suchmaschine), wählt das Theme den zur Reichweite passenden Plan, sonst den ersten. Die Seite kommt so schon vom Server: Preis, Knopf und Kaufleiste zeigen gleich das Abo, ohne Nachladen – auch ohne JavaScript; dann landet das Abo im Warenkorb. Dasselbe gilt für den Block „Hervorgehobenes Produkt“.
 - Kunden können jederzeit „Einmalkauf“ wählen; diese Wahl bleibt erhalten.
 
-Wenn ein Produkt in der App als „nur im Abo erhältlich“ eingerichtet ist, ist der erste Plan immer gewählt.
+Wenn ein Produkt in der App als „nur im Abo erhältlich“ eingerichtet ist, ist der erste Plan immer gewählt. Ordnen Sie dann jeder Variante mindestens einen Plan zu: Eine Variante ohne Plan nimmt Shopify nicht in den Warenkorb; das Theme zeigt sie als „Nicht verfügbar“, Routine und „Häufig zusammen gekauft“ bieten sie nicht an.
 
 **Je Produkt abweichend:** Mit dem Produkt-Metafeld aus **„Metafeld: Abo vorauswählen“** (Standard `custom.subscription_default`, Typ **Wahr oder falsch**) legen Sie für einzelne Produkte fest, ob das Abo vorausgewählt ist – unabhängig von der Theme-Einstellung. Ohne Wert gilt die Theme-Einstellung. Beispiel Teeshop: „Abo vorauswählen“ an, bei den Gewürzen das Metafeld auf „falsch“ – Tee öffnet im Abo, Gewürze im Einmalkauf. Das Metafeld gilt überall, wo die Einstellung wirkt: Links, Schnellkauf auf der Karte, Schnellansicht und Produktseite.
 
@@ -89,7 +113,7 @@ Darunter steht „Danach alle 30 Tage. Ändern oder kündigen im Kundenkonto.“
 
 ## 5. Abo auf Produktkarten
 
-Produktkarten von Abo-Produkten zeigen das Badge „Abo −10 %“ mit der höchsten prozentualen Ersparnis der Pläne. Bei einem Plan mit Preisstufen („10 %, ab der 4. Lieferung 15 %“) zählt der Rabatt ab der ersten Lieferung (10 %) – so auch in den Kaufoptionen, im Warenkorb und im Produktvergleich.
+Produktkarten von Abo-Produkten zeigen über dem Preis die Zeile „Abo · −10 %“ mit der höchsten prozentualen Ersparnis der Pläne (Ort und Inhalt: [Badges](05-collections.md#badges)). Gilt sie nicht für jede Lieferung („10 %, ab der 4. Lieferung 15 %“), steht „bis zu“ davor: „bis zu −15 %“ – so auch in den Kaufoptionen, im Warenkorb und im Produktvergleich. Bei vorausbezahlten Abos zeigt die Karte den Preis je Lieferung und darunter „48,00 € für 6 Lieferungen im Voraus“.
 
 Ist **„Schnellkauf auf Produktkarten“** aktiv, gilt:
 
@@ -100,8 +124,9 @@ Ist **„Schnellkauf auf Produktkarten“** aktiv, gilt:
 
 - Abo-Positionen zeigen den Namen des Plans als kleines Etikett und darunter die Reichweite mit der nächsten Lieferung, z. B. „Reicht 30 Tage · Nächste: 28.12.“, mit einem schmalen Füllbalken: voll, wenn die gelieferte Menge bis zur nächsten Lieferung reicht. Die nächste Lieferung rechnet wie auf der Produktseite ab dem Bestelltag plus Intervall (ohne erkennbares Intervall entfällt sie, ohne Portionen pro Packung entfallen Reichweite und Balken).
 - Der Preis ohne Abo steht durchgestrichen neben dem Abo-Preis, damit die Ersparnis sichtbar bleibt.
+- **Vorausbezahltes Abo:** Der Preis gilt für alle Lieferungen, darüber steht „6 Lieferungen im Voraus bezahlt“; durchgestrichen ist der Einzelpreis derselben Zahl von Lieferungen. **Zwei Preisstufen:** „Erste Lieferung 16,00 €, danach 18,00 €“ für die Menge der Position; mit einem Rabatt auf die Position entfällt der Satz.
 - **Abo ändern:** Neben dem Plannamen einer Abo-Position öffnet „Abo ändern“ darunter dieselbe Liste wie beim Wechsel zum Abo (Zeilen mit Kästchen), mit allen Plänen der Variante und „Einmalkauf“ (nicht bei Produkten, die es nur im Abo gibt); der aktuelle Plan ist gewählt, „Übernehmen“ stellt um. Danach steht der Tastaturfokus wieder auf „Abo ändern“. Ohne JavaScript führt „Abo ändern“ zur Produktseite.
-- Positionen **ohne** Abo, deren Produkt einen Plan hat, bieten einen Wechsel an: als Textlink „Im Abo 1,99 € sparen“ (die Ersparnis für die Menge der Position; wo Shopify den Abo-Preis nicht nennt, „Im Abo 10 % sparen“) bzw. „Als Abo bestellen“. Hat die Variante einen Plan, stellt ein Klick die Position darauf um (den Plannamen hören nur Screenreader). Bei mehreren Plänen öffnet der Hinweis eine Liste der Pläne mit Planname und Ersparnis (der erste ist gewählt, lange Namen brechen um und bleiben am Handy ganz lesbar), „Übernehmen“ stellt um; unterscheiden sich die Ersparnisse, heißt der Hinweis „Im Abo bis zu 2,98 € sparen“. Ohne JavaScript führt er zur Produktseite.
+- Positionen **ohne** Abo, deren Produkt einen Plan hat, bieten einen Wechsel an: als Textlink „Im Abo 1,99 € sparen“ (die Ersparnis für die Menge der Position; wo Shopify den Abo-Preis nicht nennt, „Im Abo 10 % sparen“) bzw. „Als Abo bestellen“. Hat die Variante einen Plan, stellt ein Klick die Position darauf um (den Plannamen hören nur Screenreader); ist dieser Plan vorausbezahlt, öffnet sich erst die Liste. Bei mehreren Plänen öffnet der Hinweis eine Liste der Pläne mit Planname und Ersparnis (der erste ist gewählt, lange Namen brechen um und bleiben am Handy ganz lesbar), „Übernehmen“ stellt um; unterscheiden sich die Ersparnisse, heißt der Hinweis „Im Abo bis zu 2,98 € sparen“. Ohne JavaScript führt er zur Produktseite.
 - Dynamische Checkout-Buttons (PayPal, Apple Pay, Shop Pay) sind auf Produktseiten mit Abo ausgeblendet, weil sie Abos nicht abbilden.
 
 ## 7. Kundenportal verlinken
@@ -117,6 +142,8 @@ Voraussetzung: Kundenkonten sind unter **Einstellungen → Kundenkonten** aktivi
 ## 8. Nachkaufen ohne Abo
 
 Für Kunden ohne Abo gibt es den Block **„Erneut bestellen“** (auf der Startseite enthalten): Angemeldete Kunden sehen ihre letzte Bestellung und legen alle verfügbaren Positionen mit einem Klick erneut in den Warenkorb. Abo-Positionen werden dabei als Einmalkauf übernommen. Für Gäste blendet sich der Abschnitt aus.
+
+Auf Wunsch schätzt der Block, wie lange die Artikel noch reichen („Reicht noch etwa 8 Tage“), oder zeigt nur einen kurzen Hinweis mit Knopf, sobald etwas ausgeht, siehe [Restreichweite](07-cart-and-checkout.md#restreichweite).
 
 ## 9. Reichweiten- und Ersparnisrechner
 
@@ -144,7 +171,7 @@ Vergleicht Abo und Einzelkauf, hochgerechnet auf ein Jahr:
 
 - **Packungen** im Jahr: 365 Tage ÷ Reichweite, gerundet.
 - **Einzelkauf:** Packungen × Preis der gewählten Variante.
-- **Im Abo:** dieselben Packungen; so viele davon zum Preis des passenden Plans, wie der Plan im Jahr liefert (365 Tage ÷ Lieferintervall, gerundet), den Rest zum Einzelpreis. Beispiel: Packung reicht 22 Tage, Plan liefert alle 30 Tage – 17 Packungen im Jahr, davon 12 im Abo und 5 einzeln. Staffelt die Abo-App den Rabatt (z. B. „erste 3 Lieferungen −20 %, danach −10 %“), rechnet der Block jede Stufe mit.
+- **Im Abo:** dieselben Packungen; so viele davon zum Preis des passenden Plans, wie der Plan im Jahr liefert (365 Tage ÷ Lieferintervall, gerundet), den Rest zum Einzelpreis. Beispiel: Packung reicht 22 Tage, Plan liefert alle 30 Tage – 17 Packungen im Jahr, davon 12 im Abo und 5 einzeln. Staffelt die Abo-App den Rabatt (z. B. „erste 3 Lieferungen −20 %, danach −10 %“), rechnet der Block jede Stufe mit, bei vorausbezahlten Abos mit dem Preis je Lieferung.
 - **Ersparnis:** die Differenz, als Ergebnis in einer Zelle in der Leitfarbe. Ohne Preisvorteil entfallen die drei Beträge.
 - **Weniger Verpackung** (optional): Gramm Verpackung, die eine Packung gegenüber dem Neukauf spart, × Packungen. Quelle: ein Zahlen-Metafeld (Einstellung **„Metafeld: gesparte Verpackung je Packung (g)“**, z. B. `custom.packaging_saved`; Varianten-Metafeld vor Produkt-Metafeld, so gilt der Wert nur für den Nachfüllbeutel) oder ein fester Wert.
 
@@ -160,6 +187,10 @@ Einstellungen: **Überschrift** (leer: „Abo oder Einzelkauf?“), **Text**, **
 | Tee und Gewürze (Mortar) | „Wie lange reicht der Tee?“ – Tassen pro Tag | Lieblingstee im Abo |
 | Naturkosmetik (Pumice) | „Wie lange reicht eine Nachfüllung?“ – Anwendungen pro Woche | Nachfüllen im Abo, dazu weniger Verpackung |
 
+## 10. Set im Abo
+
+Der Block **„Set zusammenstellen“** verkauft auf Wunsch auch Abos: Kunden wählen ihre Produkte und dazu einen Plan für das ganze Set. Das geht, wenn alle Produkte und Varianten im Set denselben Plan haben, siehe [Set im Abo](07-cart-and-checkout.md#set-im-abo).
+
 ## Häufige Probleme
 
 | Problem | Lösung |
@@ -168,6 +199,9 @@ Einstellungen: **Überschrift** (leer: „Abo oder Einzelkauf?“), **Text**, **
 | Kein „Passendes Abo-Intervall“ | Intervall im Plan-Namen bzw. der ersten Option als Zahl plus Tag/Woche/Monat benennen (Abschnitt 1). |
 | „Dieses Intervall wählen“ fehlt | Der Block „Kaufoptionen“ muss auf derselben Seite (bzw. im selben „Hervorgehobenen Produkt“) stehen. |
 | Kaufoptionen erscheinen nicht | Plan in der Abo-App dem Produkt zuordnen; Block „Kaufoptionen“ in der Produktvorlage prüfen. |
+| Im Set fehlt die Abo-Wahl | „Set im Abo anbieten“ einschalten und allen Produkten und Varianten im Set denselben Plan zuordnen; der Hinweis im Editor nennt das Produkt, dem er fehlt (Abschnitt 10). |
+| Statt der Zeilen steht ein Auswahlfeld | Ab fünf Plänen in einer Gruppe zeigt das Theme das Feld „Lieferintervall“ (Abschnitt 2). Mit höchstens vier Plänen je Gruppe bleiben es Zeilen. |
+| Link „Abo-Bedingungen“ fehlt | Abo-Richtlinie unter **Einstellungen → Richtlinien** eintragen. |
 | Kein Füllbalken | „Füllbalken mit Lieferterminen anzeigen“ aktivieren; Intervall im Plan-Namen bzw. der ersten Option als Zahl plus Tag/Woche/Monat benennen. |
 | Preis pro Tag fehlt im Abo | Portionen-Metafelder befüllen, siehe [Produktdaten](09-product-data.md). |
 | Plannamen englisch auf der deutschen Seite | Plan in der Abo-App ohne Änderung speichern (erzeugt die Übersetzungen) oder „Abo-Pläne mit eigenem Text benennen“ einschalten, siehe [Plannamen in der Sprache des Shops](#plannamen-in-der-sprache-des-shops). Checkout und Bestellbestätigung ändert nur der erste Weg. |

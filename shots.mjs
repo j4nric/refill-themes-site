@@ -352,7 +352,8 @@ async function locate(page, theme, sectionId, blocks, blockId) {
   // zählen mit: Position unter allen Blöcken des Abschnitts, deren Selektoren sich überschneiden.
   // Ein Selektor eines anderen Typs trifft auch, wenn er alle Klassen eines unserer Selektoren enthält (.disclosure.legal ⊇ .disclosure).
   const parts = (x) => x.match(/[.#]?[\w-]+|\[[^\]]+\]/g) || [];
-  const covers = (other, mine) => parts(mine).every((p) => parts(other).includes(p));
+  // Selektoren mit :has() oder :not() aus shots.config.json sind schon eindeutig und zählen nur für ihren Typ.
+  const covers = (other, mine) => (/:(has|not)\(/.test(mine) ? other === mine : parts(mine).every((p) => parts(other).includes(p)));
   const same = blocks.filter((b) => b.type === block.type
     || rootSelectors(theme, b.type).some((x) => sels.some((m) => covers(x, m))));
   const nth = same.indexOf(block);

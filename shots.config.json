@@ -183,6 +183,18 @@
    "section": "main",
    "block": "events",
    "scope": "block"
+  },
+  "product-siblings": {
+   "shop": "ostra",
+   "template": "product.subscription.json",
+   "section": "main",
+   "block": "product-siblings"
+  },
+  "guarantee-notice": {
+   "shop": "ostra",
+   "template": "product.json",
+   "section": "main",
+   "block": "guarantee-notice"
   }
  },
  "prefer": [
@@ -364,6 +376,16 @@
     "setting": "min_items",
     "sel": ".bundle__progress"
    }
+  ],
+  "product-siblings": [
+   {
+    "setting": "heading",
+    "sel": ".picker__legend"
+   },
+   {
+    "setting": "style",
+    "sel": ".picker__values"
+   }
   ]
  },
  "selectors": {
@@ -376,6 +398,18 @@
   ],
   "group": [
    ".group"
+  ],
+  "product-siblings": [
+   ".picker:has(.siblings__item)"
+  ],
+  "variant-picker": [
+   ".picker:not(:has(.siblings__item))"
+  ],
+  "guarantee-notice": [
+   ".info-popup:has(.guarantee)"
+  ],
+  "info-popup": [
+   ".info-popup:not(:has(.guarantee))"
   ]
  },
  "sections": {

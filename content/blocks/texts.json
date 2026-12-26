@@ -121,7 +121,8 @@
    "tips": [
     "Den Rabatt legen Sie in Shopify als automatischen Rabatt an. Der „Angebotstext“ beschreibt ihn nur.",
     "„Sichtbar“ legt fest, wie viele Produkte sofort zu sehen sind. Die übrigen stehen unter „Weitere anzeigen“.",
-    "„Davon mindestens verschiedene Produkte“ verhindert, dass jemand nur ein Produkt mehrfach nimmt."
+    "„Davon mindestens verschiedene Produkte“ verhindert, dass jemand nur ein Produkt mehrfach nimmt.",
+    "„Set im Abo anbieten“ ergänzt die Wahl zwischen Einmalkauf und Ihren Abo-Plänen."
    ],
    "more": [
     "cart-and-checkout",
@@ -134,7 +135,8 @@
    "tips": [
     "Create the discount in Shopify as an automatic discount. The “Offer text” only describes it.",
     "“Visible” sets how many products show at once. The rest are under “Show more”.",
-    "“Minimum number of different products” stops customers from reaching the minimum with one product."
+    "“Minimum number of different products” stops customers from reaching the minimum with one product.",
+    "“Offer set on subscription” adds the choice between one-time purchase and your subscription plans."
    ],
    "more": [
     "cart-and-checkout",
@@ -451,12 +453,28 @@
  },
  "contact-form": {
   "de": {
-   "lead": "Das Kontaktformular von Shopify, auf Wunsch mit Telefonfeld.",
-   "tips": []
+   "lead": "Das Kontaktformular von Shopify, auf Wunsch mit eigenen Feldern.",
+   "tips": [
+    "Eigene Felder sind Unterblöcke „Formularfeld“: Text, Auswahlliste, Ankreuzfeld, Datum und mehr.",
+    "Seiten für Widerruf und Kündigung sind als Vorlagen schon dabei."
+   ],
+   "more": [
+    "compliance",
+    "9-widerruf-vertrag-widerrufen",
+    "Widerruf und Kündigung"
+   ]
   },
   "en": {
-   "lead": "Shopify’s contact form, optionally with a phone field.",
-   "tips": []
+   "lead": "Shopify’s contact form, optionally with your own fields.",
+   "tips": [
+    "Your own fields are “Form field” blocks inside the form: text, dropdown, checkbox, date and more.",
+    "Pages for withdrawal and cancellation are included as templates."
+   ],
+   "more": [
+    "compliance",
+    "9-withdrawal-withdraw-from-contract-here",
+    "Withdrawal and cancellation"
+   ]
   }
  },
  "countdown": {
@@ -806,6 +824,34 @@
     "sections-and-blocks",
     "group-and-columns",
     "Group and columns"
+   ]
+  }
+ },
+ "guarantee-notice": {
+  "de": {
+   "lead": "Die amtliche EU-Mitteilung zur gesetzlichen Gewährleistung, als Link mit Fenster oder direkt auf der Seite.",
+   "tips": [
+    "Seit dem 27. September 2026 Pflicht für Shops, die Waren an Verbraucher in der EU verkaufen.",
+    "Die Mitteilung erscheint in der Sprache der Seite. Das Theme bringt alle 24 EU-Sprachen mit.",
+    "Soll sie auf jeder Seite erreichbar sein, setzen Sie den Block in die Fußzeile."
+   ],
+   "more": [
+    "compliance",
+    "11-gesetzliche-gewaehrleistung-die-eu-mitteilung",
+    "Die EU-Mitteilung"
+   ]
+  },
+  "en": {
+   "lead": "The official EU notice on the legal guarantee, as a link with a window or directly on the page.",
+   "tips": [
+    "Required since September 27, 2026 for stores that sell goods to consumers in the EU.",
+    "The notice appears in the language of the page. The theme includes all 24 EU languages.",
+    "To make it available on every page, put the block in the footer."
+   ],
+   "more": [
+    "compliance",
+    "11-legal-guarantee-the-eu-notice",
+    "The EU notice"
    ]
   }
  },
@@ -1589,6 +1635,32 @@
    ]
   }
  },
+ "product-siblings": {
+  "de": {
+   "lead": "Sorten, die eigene Produkte sind, nebeneinander zur Auswahl, z. B. Düfte oder Geschmacksrichtungen.",
+   "tips": [
+    "Die Sorten verbinden Sie über das Metafeld unter Theme-Einstellungen › „Produktdaten“. Ohne Eintrag bleibt der Block unsichtbar.",
+    "Ein Klick öffnet die Produktseite der Sorte. Ausverkaufte Sorten sind durchgestrichen und bleiben anklickbar."
+   ],
+   "more": [
+    "product-page",
+    "verwandte-produkte-sorten-als-eigene-produkte",
+    "Verwandte Produkte"
+   ]
+  },
+  "en": {
+   "lead": "Varieties that are separate products, side by side to choose from, e.g. scents or flavors.",
+   "tips": [
+    "Connect the varieties through the metafield under Theme settings › “Product data”. Without an entry, the block stays hidden.",
+    "A click opens the product page of the variety. Sold-out varieties are crossed out and can still be clicked."
+   ],
+   "more": [
+    "product-page",
+    "linked-products-varieties-as-separate-products",
+    "Linked products"
+   ]
+  }
+ },
  "product-title": {
   "de": {
    "lead": "Der Name des Produkts, auf Wunsch mit Marke und Unterzeile.",
@@ -1760,7 +1832,8 @@
    "lead": "Die letzte Bestellung mit einem Klick erneut in den Warenkorb. Nur für angemeldete Kundschaft.",
    "tips": [
     "Gäste sehen den Block nicht. Der leere Abschnitt klappt dann ein.",
-    "Produkte, die es nur im Abo gibt, werden nicht übernommen."
+    "Produkte, die es nur im Abo gibt, werden nicht übernommen.",
+    "„Restreichweite zeigen“ schätzt je Artikel, wie lange er noch reicht."
    ],
    "more": [
     "cart-and-checkout",
@@ -1772,7 +1845,8 @@
    "lead": "The last order back in the cart with one click. Only for signed-in customers.",
    "tips": [
     "Guests don’t see the block. The empty section then collapses.",
-    "Products that are only available as a subscription are left out."
+    "Products that are only available as a subscription are left out.",
+    "“Show remaining supply” estimates how long each item will still last."
    ],
    "more": [
     "cart-and-checkout",

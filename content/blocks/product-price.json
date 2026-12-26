@@ -2,7 +2,7 @@
  "slug": "product-price",
  "kind": "block",
  "source": "blocks/product-price.liquid",
- "source_sha1": "242edb41075e",
+ "source_sha1": "429db575116b",
  "accepts_blocks": false,
  "en": {
   "name": "Price",
@@ -12,6 +12,7 @@
     "type": "checkbox",
     "id": "show_tax_note",
     "label": "Show tax and shipping note",
+    "info": "Applies to this block only. Quick view, cart and “Featured product”: Theme settings › Product data › Buying.",
     "default": true
    },
    {
@@ -89,6 +90,7 @@
     "type": "checkbox",
     "id": "show_tax_note",
     "label": "Hinweis zu Steuern und Versand anzeigen",
+    "info": "Gilt nur für diesen Block. Schnellansicht, Warenkorb und „Hervorgehobenes Produkt“: Theme-Einstellungen › Produktdaten › Kaufen.",
     "default": true
    },
    {

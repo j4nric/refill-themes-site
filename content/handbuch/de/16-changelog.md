@@ -6,6 +6,66 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 25. Dezember 2026 – Badges, Abo, verwandte Produkte, EU-Pflichten
+
+**Bitte prüfen**
+- **Badges auf Produktkarten:** Der Abo-Rabatt und Angaben aus Metafeldern stehen jetzt unten beim Preis statt am Foto. Für „Angebot“, „Ausverkauft“ und
+  eigene Badges macht das Foto Platz. So sah es vorher aus: **„Badges am Foto“** (unter „Stil“) auf „Bündig in der Ecke“ und **„Ort des Etiketts“**
+  (unter „Produktdaten“) auf „Am Foto“. Siehe [Badges](05-collections.md#badges).
+- **„Abo vorauswählen“** ist in neuen Shops und beim Wechsel des Stils aus; Shopify empfiehlt, beim ersten Aufruf den Einmalkauf zu zeigen. Ihr
+  gespeicherter Wert ändert sich nicht. Zurück: Theme-Einstellungen → „Produktdaten“ → **„Abo vorauswählen“**.
+- **Bedienhilfen-Panel entfällt:** Shopify erlaubt in Themes keine Funktionen mehr, die eine App nachbilden. War das Panel bei Ihnen eingeschaltet,
+  verschwindet der Knopf; eine App aus dem Shopify App Store kann ihn ersetzen. Unabhängig davon folgt das Theme den Einstellungen des Geräts, siehe
+  [Barrierefreiheit](13-accessibility.md).
+
+**Neu**
+- **Verwandte Produkte:** Legen Sie jede Sorte (Duft, Geschmack, Farbe) als eigenes Produkt an, verbindet ein Metafeld die Sorten wieder: auf der
+  Produktseite als Auswahl vor der Packungsgröße, auf Wunsch auch als Farbfelder auf Produktkarten und in der Schnellansicht. Ohne Eintrag ändert sich
+  nichts. Einrichtung: [Produktdaten](09-product-data.md#verwandte-produkte-einrichten).
+- **„Erneut bestellen“ weiß, was bald ausgeht:** Mit **„Restreichweite zeigen“** steht an jedem Artikel der letzten Bestellung „Reicht noch etwa 8 Tage“
+  mit Füllbalken, auf Wunsch das Dringendste zuerst. **„Kurzer Hinweis“** zeigt nur den Artikel, der als Nächstes ausgeht, mit einem Knopf zum
+  Nachbestellen. Dafür brauchen Ihre Produkte „Portionen pro Packung“. Siehe [Restreichweite](07-cart-and-checkout.md#restreichweite).
+- **„Set zusammenstellen“ auch im Abo:** Schalten Sie im Block **„Set im Abo anbieten“** ein, wählen Kunden für das ganze Set zwischen Einmalkauf und
+  Ihren Abo-Plänen. Voraussetzung: Alle Produkte und Varianten im Set haben denselben Plan. Siehe [Set im Abo](07-cart-and-checkout.md#set-im-abo).
+- **Vorausbezahlte Abos und Einstiegspreise:** Bezahlen Ihre Kunden mehrere Lieferungen auf einmal oder ändert sich der Preis nach den ersten
+  Lieferungen, steht das jetzt überall da: „48,00 € für 6 Lieferungen im Voraus“, „Erste Lieferung 8,00 €, danach 9,00 €“. Verglichen wird immer der
+  Preis einer Lieferung. Siehe [Vorausbezahlte Abos](10-subscriptions.md#vorausbezahlte-abos).
+- **Viele Lieferintervalle:** Ab fünf Plänen in einer Gruppe steht ein Auswahlfeld statt einer langen Liste. Haben Sie mehrere Abo-Gruppen, steht ihr
+  Name darüber.
+- **Link „Abo-Bedingungen“** unter den Kaufoptionen, sobald unter Einstellungen → Richtlinien eine Abo-Richtlinie steht.
+- **Kontaktformular mit eigenen Feldern:** Fügen Sie dem Block „Kontaktformular“ Blöcke **„Formularfeld“** hinzu: Text, Auswahlliste, Ankreuzfeld,
+  Datum, Zahl oder Telefonnummer. Name, Telefon und Nachricht lassen sich einzeln zeigen und zur Pflicht machen. Einleitung, Knopf und Text nach dem
+  Absenden sind frei wählbar, die Bestätigung zeigt auf Wunsch Datum, Uhrzeit und eine Kopie der Angaben. Nach einem Fehler bleiben alle Eingaben
+  stehen.
+- **Zwei Seitenvorlagen:** `withdrawal` („Vertrag widerrufen“) und `cancellation` („Verträge hier kündigen“).
+- **Fußzeile:** zwei hervorgehobene Links und ein Knopf **„Cookie-Einstellungen“**, der Shopifys Cookie-Banner wieder öffnet. Beides stellen Sie in der
+  **„Unteren Leiste“** ein.
+- **Gewährleistung (EU):** Der neue Block zeigt die amtliche EU-Mitteilung zur gesetzlichen Gewährleistung in 24 Sprachen. Neue Shops haben ihn auf der
+  Produktseite schon, in bestehenden fügen Sie ihn selbst hinzu.
+- **Handbuch:** Was seit wann gilt, was das Theme beiträgt und was es nicht kann, steht unter
+  [Pflichtangaben](11-compliance.md#9-widerruf-vertrag-widerrufen). Es ist keine Rechtsberatung.
+- **Badges:** Drei Formen, Rabatt in Prozent am Badge „Angebot“ (abschaltbar) und **„Leitfarbe“** für eigene Badges.
+- **Steuerhinweis abschaltbar:** Theme-Einstellungen → „Produktdaten“ → **„Hinweis zu Steuern und Versand anzeigen“** gilt für Schnellansicht, Warenkorb
+  und „Hervorgehobenes Produkt“. Für die Produktseite bleibt der Schalter im Block „Preis“. In Deutschland ist der Hinweis Pflicht: Lassen Sie dort
+  beide an.
+
+**Geändert**
+- **Kaufknopf:** Mit gewähltem Abo heißt er „Abo in den Warenkorb“, auch in der fixierten Kaufleiste und in der Schnellansicht.
+- **Kontrast erhöhen:** Wer das am Gerät einschaltet, sieht Texte über Videos und Akzentflächen auf ruhigem Grund.
+- **Schnellbestellliste:** Bei Produkten mit nur einer Variante erscheint sie nicht mehr.
+
+**Behoben**
+- **Mindestmengen (B2B):** Reicht der Bestand nicht für die Mindestmenge, bietet das Theme den Kauf auch auf Karten, in Schnellansicht, Vergleich,
+  Reels, „Bild mit Markierungen“ und „Passt dazu“ nicht mehr an.
+- **Nur im Abo erhältlich:** Varianten ohne Abo-Plan zeigen keinen Preis 0 mehr und stehen nicht zur Wahl. Ordnen Sie jeder Variante einen Plan zu.
+- **Kaufen bei schlechter Verbindung:** Ein Klick auf „In den Warenkorb“ geht nicht mehr verloren, wenn ein Skript nicht lädt.
+- **„Konto anzeigen“:** Ausgeschaltet verschwindet das Konto auch aus dem mobilen Menü.
+- **Ankündigungsleiste:** Ohne Ankündigung bleibt kein leerer Streifen mehr stehen. Im Editor finden Sie die Leiste weiter, mit einem Hinweis.
+- **Land und Sprache in der Ankündigungsleiste:** Der Editor zeigt nur noch Einstellungen, die dort wirken.
+- **Karussell:** Texte und Formulare nutzen die ganze Folie, die Seitenzahl stimmt.
+- **Links:** Strg- oder Cmd-Klick auf ein Video oder „Karte laden“ öffnet einen neuen Tab.
+- Nach dem Absenden des Kontaktformulars liegen Bestätigung und Fehlermeldung nicht mehr unter der Kopfzeile, die beim Scrollen stehen bleibt.
+
 ### 25. Dezember 2026 – Durchsicht des ganzen Themes
 
 **Bitte prüfen**
