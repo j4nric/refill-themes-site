@@ -2,7 +2,7 @@
  "slug": "shipping-progress",
  "kind": "block",
  "source": "blocks/shipping-progress.liquid",
- "source_sha1": "1875113f8418",
+ "source_sha1": "df5de0eb99ce",
  "accepts_blocks": false,
  "en": {
   "name": "Free shipping progress",

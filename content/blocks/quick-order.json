@@ -2,7 +2,7 @@
  "slug": "quick-order",
  "kind": "block",
  "source": "blocks/quick-order.liquid",
- "source_sha1": "53c7f31bf807",
+ "source_sha1": "a913ae3fdad5",
  "accepts_blocks": false,
  "en": {
   "name": "Quick order list",

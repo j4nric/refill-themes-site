@@ -2,7 +2,7 @@
  "slug": "routine",
  "kind": "block",
  "source": "blocks/routine.liquid",
- "source_sha1": "10bf5d5b37cf",
+ "source_sha1": "8609ea818b66",
  "accepts_blocks": true,
  "en": {
   "name": "Routine with products",
