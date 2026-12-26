@@ -182,7 +182,9 @@ function rootSelectors(theme, type) {
     const sel = selectorOfTag(tagAt(src, i), src);
     if (sel) sels.add(sel);
   }
-  selCache[type] = CONFIG.selectors?.[type] || [...sels];
+  // Editor-Hinweise (.editor-note, .editor-note-off) stehen in vielen Blöcken und nie im Shop: Mit ihnen zählten
+  // Überschrift und Text als „gleichartig“, und die Herkunftskarte war scheinbar der dritte Block (Fund 26.12.)
+  selCache[type] = CONFIG.selectors?.[type] || [...sels].filter((s) => !s.startsWith('.editor-note'));
   return selCache[type];
 }
 
