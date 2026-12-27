@@ -2,7 +2,7 @@
  "slug": "announcement-bar",
  "kind": "section",
  "source": "sections/announcement-bar.liquid",
- "source_sha1": "7e919cd6cb68",
+ "source_sha1": "2f519ae8cd1b",
  "accepts_blocks": true,
  "en": {
   "name": "Announcement bar",
@@ -115,7 +115,7 @@
    "slug": "_announcement",
    "kind": "block",
    "source": "blocks/_announcement.liquid",
-   "source_sha1": "15cf79399806",
+   "source_sha1": "46f8cb718ec0",
    "accepts_blocks": false,
    "en": {
     "name": "Announcement",
@@ -138,6 +138,22 @@
       "id": "code",
       "label": "Discount code",
       "info": "Shown with a “Copy” button. Create the discount under Discounts; customers redeem it at checkout."
+     },
+     {
+      "type": "header",
+      "content": "Schedule"
+     },
+     {
+      "type": "text",
+      "id": "show_from",
+      "label": "Visible from",
+      "info": "Format: YYYY-MM-DD HH:MM in the store’s time zone, e.g. 2027-04-01. Empty: right away."
+     },
+     {
+      "type": "text",
+      "id": "show_until",
+      "label": "Visible until",
+      "info": "Same format. Without a time, the whole day counts. For the time after, add a second version that is visible from this date."
      }
     ]
    },
@@ -162,6 +178,22 @@
       "id": "code",
       "label": "Rabattcode",
       "info": "Erscheint mit Button „Kopieren“. Den Rabatt legen Sie unter Rabatte an; eingelöst wird er im Checkout."
+     },
+     {
+      "type": "header",
+      "content": "Zeitraum"
+     },
+     {
+      "type": "text",
+      "id": "show_from",
+      "label": "Sichtbar ab",
+      "info": "Format: JJJJ-MM-TT HH:MM in der Zeitzone des Shops, z. B. 2027-04-01. Leer: ab sofort."
+     },
+     {
+      "type": "text",
+      "id": "show_until",
+      "label": "Sichtbar bis",
+      "info": "Gleiches Format. Ohne Uhrzeit zählt der ganze Tag. Für die Zeit danach legen Sie eine zweite Fassung an, sichtbar ab diesem Zeitpunkt."
      }
     ]
    },

@@ -344,6 +344,15 @@ Admin → **Content → Metaobjects → Event** → add entries. Date and time u
 
 Theme editor → Add section → **“Events”**. In the block you choose the **“Initial view”**, how many **“Events in the list”** are shown and whether only one type appears. When a visitor picks a type or browses the calendar, the first matching event is the large one.
 
+**No event coming up:** The last one then stays as a look back, with photo, title and location but no date. Next to it, visitors sign up for the next one. Under “Without upcoming events” you set:
+
+- **“Heading”** and **“Text”**, e.g. “Nothing on the calendar”. Left empty, short texts of the theme appear.
+- **“Show sign-up for the next event”**: Shopify saves the address as a customer with the **“Customer tags”** (default `newsletter, events`). That’s how you find these people and write to them once the next event is set; the theme doesn’t send anything.
+- **“Show last event as a look back”**, plus **“Link below it”** and **“Link text”**. Without a link of your own it leads to the linked product, followed by its name, e.g. “Taste it at home: Green Tea Tasting Set”.
+- Turn off **“Message without upcoming events”**: the block disappears completely.
+
+So don’t delete the very last past event.
+
 - **No booking:** the block displays events. Registrations run through your link or a ticket product in the cart; you update free places yourself.
 - **At most 250 entries, including past ones:** delete past events regularly, otherwise new ones may be missing. From 250 entries on, the editor shows a note.
 - **Search engines:** “Structured data (Event)” describes every upcoming event for search engines. Google requires a location: fill in `location` or `store_location`, or use the type `online`. Events without a location are left out.

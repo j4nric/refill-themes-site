@@ -2,7 +2,7 @@
  "slug": "cart-items",
  "kind": "block",
  "source": "blocks/cart-items.liquid",
- "source_sha1": "1b8db7a31522",
+ "source_sha1": "51ce767dbd3d",
  "accepts_blocks": false,
  "en": {
   "name": "Cart: items",
@@ -30,7 +30,7 @@
     "type": "collection",
     "id": "empty_collection",
     "label": "Suggestions when empty",
-    "info": "Shows up to three products from this collection on a shelf with price tags when the cart is empty."
+    "info": "Up to five products from this collection stand on the shelf in the empty cart, two of them in the drawer. Recently viewed products come first."
    }
   ]
  },
@@ -60,7 +60,7 @@
     "type": "collection",
     "id": "empty_collection",
     "label": "Vorschläge, wenn leer",
-    "info": "Zeigt im leeren Warenkorb bis zu drei Produkte dieser Kollektion auf einem Regal mit Preisschild."
+    "info": "Bis zu fünf Produkte dieser Kollektion stehen im leeren Warenkorb auf dem Regal, in der Seitenleiste zwei. Zuletzt angesehene stehen davor."
    }
   ]
  }

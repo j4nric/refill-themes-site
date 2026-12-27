@@ -18,6 +18,7 @@ Go through these points in order:
 | Subscription choice in “Build a set” | “Offer set on subscription” is on and all products and variants in the set share the same subscription plan |
 | “Recently viewed” | the visitor has viewed products in the last 30 days and, where required, agreed in the cookie banner |
 | “Countdown” | the end is in the future, or a “Text after the end” is set |
+| Section, announcement, “Image with text” or promo tile with “Visible from” or “Visible until” | it is within its schedule; the editor shows a note, see [Offers with an end](03-sections-and-blocks.md#offers-with-an-end) |
 | “Sticky buy bar” | the “Buy buttons” block is on the page and its button is out of view; on large screens only with “Also on large screens” and from the first scroll |
 | “Set contents (bundle)” | the variant has bundle metafields |
 | “Rating stars” | a reviews app fills `reviews.rating` and there is at least one review |

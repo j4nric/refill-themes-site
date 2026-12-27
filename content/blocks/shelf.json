@@ -2,7 +2,7 @@
  "slug": "shelf",
  "kind": "block",
  "source": "blocks/shelf.liquid",
- "source_sha1": "fdc33cdb0371",
+ "source_sha1": "964597d9eec6",
  "accepts_blocks": true,
  "en": {
   "name": "Shelf",
@@ -95,7 +95,7 @@
     "type": "collection",
     "id": "collection",
     "label": "Collection",
-    "info": "Only without packs of its own in this shelf: the first products of this collection then stand on the board, without a gap (e.g. on the 404 page)."
+    "info": "Only without packs of its own in this shelf: the first products of this collection then stand on the board."
    },
    {
     "type": "range",
@@ -127,6 +127,61 @@
     "label": "Note above the shelf",
     "info": "Only appears when the shelf contains a gap. The gap is a fixed example, not a statement about a customer’s supply.",
     "default": "Example"
+   },
+   {
+    "type": "header",
+    "content": "404 page"
+   },
+   {
+    "type": "checkbox",
+    "id": "guess_address",
+    "label": "Match the missing address",
+    "info": "On the 404 page, the shelf shows products whose names contain words from the missing address, for example lavender. Without a match, the products chosen here stay.",
+    "default": false
+   },
+   {
+    "type": "text",
+    "id": "guess_text",
+    "label": "Text with a match",
+    "info": "Replaces the text above the shelf. [word] stands for the words from the address.",
+    "default": "This page doesn’t exist (anymore). Its address mentions [word], so this might be it.",
+    "visible_if": [
+     {
+      "setting": "guess_address",
+      "label": "Match the missing address",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "guess_address",
+      "label": "Match the missing address",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "guess_link",
+    "label": "Link to all matches",
+    "info": "[word] stands for the words from the address. Without a match, the link leads to the collection.",
+    "default": "Everything with [word]",
+    "visible_if": [
+     {
+      "setting": "guess_address",
+      "label": "Match the missing address",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "guess_address",
+      "label": "Match the missing address",
+      "op": "on"
+     }
+    ]
    }
   ]
  },
@@ -221,7 +276,7 @@
     "type": "collection",
     "id": "collection",
     "label": "Kollektion",
-    "info": "Nur ohne eigene Packungen in diesem Regal: Dann stehen die ersten Produkte dieser Kollektion auf dem Brett, ohne Lücke (z. B. auf der 404-Seite)."
+    "info": "Nur ohne eigene Packungen in diesem Regal: Dann stehen die ersten Produkte dieser Kollektion auf dem Brett."
    },
    {
     "type": "range",
@@ -253,6 +308,61 @@
     "label": "Hinweis über dem Regal",
     "info": "Erscheint nur, wenn eine Lücke im Regal steht. Die Lücke ist ein festes Beispiel, keine Angabe über den Vorrat eines Kunden.",
     "default": "Beispiel"
+   },
+   {
+    "type": "header",
+    "content": "404-Seite"
+   },
+   {
+    "type": "checkbox",
+    "id": "guess_address",
+    "label": "Nach der Adresse suchen",
+    "info": "Auf der 404-Seite zeigt das Regal Produkte, deren Namen Wörter aus der fehlenden Adresse enthalten, zum Beispiel lavendel. Passt nichts, bleiben die hier gewählten Produkte.",
+    "default": false
+   },
+   {
+    "type": "text",
+    "id": "guess_text",
+    "label": "Text bei einem Treffer",
+    "info": "Ersetzt den Text über dem Regal. [word] steht für die Wörter aus der Adresse.",
+    "default": "Diese Seite gibt es nicht (mehr). In ihrer Adresse steht [word], vielleicht ist es das hier.",
+    "visible_if": [
+     {
+      "setting": "guess_address",
+      "label": "Nach der Adresse suchen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "guess_address",
+      "label": "Nach der Adresse suchen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "guess_link",
+    "label": "Link zu allen Treffern",
+    "info": "[word] steht für die Wörter aus der Adresse. Ohne Treffer führt der Link zur Kollektion.",
+    "default": "Alles mit [word]",
+    "visible_if": [
+     {
+      "setting": "guess_address",
+      "label": "Nach der Adresse suchen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "guess_address",
+      "label": "Nach der Adresse suchen",
+      "op": "on"
+     }
+    ]
    }
   ]
  }

@@ -2,7 +2,7 @@
  "slug": "events",
  "kind": "block",
  "source": "blocks/events.liquid",
- "source_sha1": "f4eec971393d",
+ "source_sha1": "128ef72d237a",
  "accepts_blocks": false,
  "en": {
   "name": "Events",
@@ -135,13 +135,6 @@
    },
    {
     "type": "checkbox",
-    "id": "show_empty",
-    "label": "Message without upcoming events",
-    "info": "Shows “No events right now”. When turned off, the block is hidden.",
-    "default": true
-   },
-   {
-    "type": "checkbox",
     "id": "structured_data",
     "label": "Structured data (Event)",
     "info": "Helps search engines recognize the date, location and tickets of each event. Events without a location are left out.",
@@ -168,6 +161,128 @@
      {
       "value": "p",
       "label": "Normal text"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Without upcoming events"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_empty",
+    "label": "Message without upcoming events",
+    "info": "The last event stays as a look back, with a sign-up for the next one next to it. When turned off, the block is hidden.",
+    "default": true
+   },
+   {
+    "type": "text",
+    "id": "empty_heading",
+    "label": "Heading",
+    "info": "Empty: “No events right now”.",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Message without upcoming events",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "textarea",
+    "id": "empty_text",
+    "label": "Text",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Message without upcoming events",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_signup",
+    "label": "Show sign-up for the next event",
+    "info": "Email field like the newsletter sign-up. Shopify saves the address as a customer with the tags below; you send the message yourself.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Message without upcoming events",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "tags",
+    "label": "Customer tags",
+    "info": "Added to the customer on signup, comma-separated.",
+    "default": "newsletter, events",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Message without upcoming events",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "show_signup",
+      "label": "Show sign-up for the next event",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_last",
+    "label": "Show last event as a look back",
+    "info": "Photo, title and location, without the date.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Message without upcoming events",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "url",
+    "id": "last_link",
+    "label": "Link below it",
+    "info": "Empty: the product linked to the event, with its name after the link text.",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Message without upcoming events",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "show_last",
+      "label": "Show last event as a look back",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "last_link_label",
+    "label": "Link text",
+    "info": "E.g. “Taste it at home”.",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Message without upcoming events",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "show_last",
+      "label": "Show last event as a look back",
+      "op": "on"
      }
     ]
    }
@@ -304,13 +419,6 @@
    },
    {
     "type": "checkbox",
-    "id": "show_empty",
-    "label": "Hinweis ohne kommende Termine",
-    "info": "Zeigt „Gerade keine Termine“. Ausgeschaltet verschwindet der Block.",
-    "default": true
-   },
-   {
-    "type": "checkbox",
     "id": "structured_data",
     "label": "Strukturierte Daten (Event)",
     "info": "Hilft Suchmaschinen, Datum, Ort und Tickets jedes Termins zu erkennen. Termine ohne Ort bleiben außen vor.",
@@ -337,6 +445,128 @@
      {
       "value": "p",
       "label": "Normaler Text"
+     }
+    ]
+   },
+   {
+    "type": "header",
+    "content": "Ohne kommende Termine"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_empty",
+    "label": "Hinweis ohne kommende Termine",
+    "info": "Der letzte Termin bleibt als Rückblick stehen, daneben die Anmeldung für den nächsten. Ausgeschaltet verschwindet der Block.",
+    "default": true
+   },
+   {
+    "type": "text",
+    "id": "empty_heading",
+    "label": "Überschrift",
+    "info": "Leer: „Gerade keine Termine“.",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Hinweis ohne kommende Termine",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "textarea",
+    "id": "empty_text",
+    "label": "Text",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Hinweis ohne kommende Termine",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_signup",
+    "label": "Anmeldung für den nächsten Termin zeigen",
+    "info": "Feld für die E-Mail-Adresse wie beim Newsletter. Shopify speichert die Adresse als Kunden mit den Tags darunter; die Nachricht verschicken Sie selbst.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Hinweis ohne kommende Termine",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "tags",
+    "label": "Kunden-Tags",
+    "info": "Werden dem Kunden bei der Anmeldung zugewiesen, kommagetrennt.",
+    "default": "newsletter, events",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Hinweis ohne kommende Termine",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "show_signup",
+      "label": "Anmeldung für den nächsten Termin zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_last",
+    "label": "Letzten Termin als Rückblick zeigen",
+    "info": "Foto, Titel und Ort, ohne Datum.",
+    "default": true,
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Hinweis ohne kommende Termine",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "url",
+    "id": "last_link",
+    "label": "Link darunter",
+    "info": "Leer: das verknüpfte Produkt des Termins, mit seinem Namen hinter dem Linktext.",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Hinweis ohne kommende Termine",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "show_last",
+      "label": "Letzten Termin als Rückblick zeigen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "id": "last_link_label",
+    "label": "Linktext",
+    "info": "Z. B. „Zu Hause probieren“.",
+    "visible_if": [
+     {
+      "setting": "show_empty",
+      "label": "Hinweis ohne kommende Termine",
+      "op": "on"
+     },
+     "and",
+     {
+      "setting": "show_last",
+      "label": "Letzten Termin als Rückblick zeigen",
+      "op": "on"
      }
     ]
    }

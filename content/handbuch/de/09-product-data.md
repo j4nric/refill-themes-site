@@ -344,6 +344,15 @@ Admin → **Inhalt → Metaobjekte → Termin** → Einträge anlegen. Datum und
 
 Theme-Editor → Abschnitt hinzufügen → **„Termine“**. Am Block wählen Sie die **„Startansicht“**, wie viele **„Termine in der Liste“** stehen und ob nur eine Art erscheint. Wählt ein Besucher eine Art oder blättert er im Kalender, steht der erste passende Termin groß.
 
+**Kein Termin steht an:** Dann bleibt der letzte als Rückblick stehen, mit Foto, Titel und Ort, ohne Datum. Daneben trägt man sich für den nächsten ein. Unter „Ohne kommende Termine“ stellen Sie ein:
+
+- **„Überschrift“** und **„Text“**, z. B. „Gerade ist nichts geplant“. Leer stehen dort kurze Texte des Themes.
+- **„Anmeldung für den nächsten Termin zeigen“**: Shopify speichert die Adresse als Kunden mit den **„Kunden-Tags“** (Standard `newsletter, events`). So finden Sie diese Personen und schreiben ihnen, sobald der nächste Termin steht; das Theme verschickt nichts.
+- **„Letzten Termin als Rückblick zeigen“**, dazu **„Link darunter“** und **„Linktext“**. Ohne eigenen Link führt er zum verknüpften Produkt, mit dessen Namen dahinter, z. B. „Zu Hause probieren: Grüntee-Probierset“.
+- **„Hinweis ohne kommende Termine“** ausschalten: Der Block verschwindet ganz.
+
+Löschen Sie deshalb nicht den allerletzten vergangenen Termin.
+
 - **Keine Buchung:** Der Block zeigt Termine an. Anmeldungen laufen über Ihren Link oder über ein Ticket-Produkt im Warenkorb; freie Plätze tragen Sie selbst nach.
 - **Höchstens 250 Einträge, vergangene zählen mit:** Löschen Sie vergangene Termine regelmäßig, sonst können neue fehlen. Ab 250 Einträgen weist der Editor darauf hin.
 - **Suchmaschinen:** „Strukturierte Daten (Event)“ beschreibt jeden kommenden Termin für Suchmaschinen. Google verlangt dafür einen Ort: Füllen Sie `location` oder `store_location`, oder wählen Sie die Art `online`. Termine ohne Ort bleiben außen vor.

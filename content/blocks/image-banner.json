@@ -2,7 +2,7 @@
  "slug": "image-banner",
  "kind": "block",
  "source": "blocks/image-banner.liquid",
- "source_sha1": "0cf456ae3040",
+ "source_sha1": "1bf106eb3507",
  "accepts_blocks": true,
  "en": {
   "name": "Image with text",
@@ -425,6 +425,22 @@
       "label": "Show right away"
      }
     ]
+   },
+   {
+    "type": "header",
+    "content": "Schedule"
+   },
+   {
+    "type": "text",
+    "id": "show_from",
+    "label": "Visible from",
+    "info": "Format: YYYY-MM-DD HH:MM in the store’s time zone, e.g. 2027-04-01. Empty: right away."
+   },
+   {
+    "type": "text",
+    "id": "show_until",
+    "label": "Visible until",
+    "info": "Same format. Without a time, the whole day counts. For the time after, add a second version that is visible from this date."
    }
   ]
  },
@@ -849,6 +865,22 @@
       "label": "Sofort zeigen"
      }
     ]
+   },
+   {
+    "type": "header",
+    "content": "Zeitraum"
+   },
+   {
+    "type": "text",
+    "id": "show_from",
+    "label": "Sichtbar ab",
+    "info": "Format: JJJJ-MM-TT HH:MM in der Zeitzone des Shops, z. B. 2027-04-01. Leer: ab sofort."
+   },
+   {
+    "type": "text",
+    "id": "show_until",
+    "label": "Sichtbar bis",
+    "info": "Gleiches Format. Ohne Uhrzeit zählt der ganze Tag. Für die Zeit danach legen Sie eine zweite Fassung an, sichtbar ab diesem Zeitpunkt."
    }
   ]
  }

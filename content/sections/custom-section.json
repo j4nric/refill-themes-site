@@ -2,7 +2,7 @@
  "slug": "custom-section",
  "kind": "section",
  "source": "sections/custom-section.liquid",
- "source_sha1": "7652cf90d40c",
+ "source_sha1": "7c843bc64b94",
  "accepts_blocks": true,
  "en": {
   "name": "Section",
@@ -90,6 +90,22 @@
       "label": "Mobile only (below 750 px)"
      }
     ]
+   },
+   {
+    "type": "header",
+    "content": "Schedule"
+   },
+   {
+    "type": "text",
+    "id": "show_from",
+    "label": "Visible from",
+    "info": "Format: YYYY-MM-DD HH:MM in the store’s time zone, e.g. 2027-04-01. Empty: right away."
+   },
+   {
+    "type": "text",
+    "id": "show_until",
+    "label": "Visible until",
+    "info": "Same format. Without a time, the whole day counts. For the time after, add a second version that is visible from this date."
    },
    {
     "type": "header",
@@ -571,6 +587,22 @@
       "label": "Nur Handy (unter 750 px)"
      }
     ]
+   },
+   {
+    "type": "header",
+    "content": "Zeitraum"
+   },
+   {
+    "type": "text",
+    "id": "show_from",
+    "label": "Sichtbar ab",
+    "info": "Format: JJJJ-MM-TT HH:MM in der Zeitzone des Shops, z. B. 2027-04-01. Leer: ab sofort."
+   },
+   {
+    "type": "text",
+    "id": "show_until",
+    "label": "Sichtbar bis",
+    "info": "Gleiches Format. Ohne Uhrzeit zählt der ganze Tag. Für die Zeit danach legen Sie eine zweite Fassung an, sichtbar ab diesem Zeitpunkt."
    },
    {
     "type": "header",

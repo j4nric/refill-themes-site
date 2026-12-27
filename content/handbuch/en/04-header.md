@@ -192,6 +192,7 @@ The **“Announcement bar”** section sits above the header. Each **“Announce
 | “Text” | The notice, e.g. “Free shipping over €49”. |
 | “Link” | Turns the line into a link, with an arrow. |
 | “Discount code” | Shows the code as a tag with a copy icon (screen readers: “Copy discount code …”). After a click a check mark appears; shoppers paste the code at checkout. |
+| “Visible from”, “Visible until” | Only shows the announcement during this time. When your offer ends, notice and code disappear on their own, see [Offers with an end](03-sections-and-blocks.md#offers-with-an-end). |
 
 **Set up a discount code:**
 

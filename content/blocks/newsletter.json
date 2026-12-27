@@ -2,7 +2,7 @@
  "slug": "newsletter",
  "kind": "block",
  "source": "blocks/newsletter.liquid",
- "source_sha1": "c97765af0f4f",
+ "source_sha1": "1b3daf03d7e5",
  "accepts_blocks": false,
  "en": {
   "name": "Newsletter signup",
@@ -24,6 +24,12 @@
       "label": "Line"
      }
     ]
+   },
+   {
+    "type": "text",
+    "id": "button_label",
+    "label": "Button label",
+    "info": "Empty: “Subscribe”."
    },
    {
     "type": "text",
@@ -54,6 +60,12 @@
       "label": "Linie"
      }
     ]
+   },
+   {
+    "type": "text",
+    "id": "button_label",
+    "label": "Beschriftung des Buttons",
+    "info": "Leer: „Anmelden“."
    },
    {
     "type": "text",

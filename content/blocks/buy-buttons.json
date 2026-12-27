@@ -2,7 +2,7 @@
  "slug": "buy-buttons",
  "kind": "block",
  "source": "blocks/buy-buttons.liquid",
- "source_sha1": "d37e4ed218ec",
+ "source_sha1": "2c35dce2271a",
  "accepts_blocks": false,
  "en": {
   "name": "Buy buttons",
@@ -74,6 +74,13 @@
       "op": "on"
      }
     ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_substitute",
+    "label": "Offer a substitute when sold out",
+    "info": "Shows what is in stock instead: the same amount in smaller packs, another variety, or a product with the same active ingredient.",
+    "default": true
    },
    {
     "type": "checkbox",
@@ -154,6 +161,13 @@
       "op": "on"
      }
     ]
+   },
+   {
+    "type": "checkbox",
+    "id": "show_substitute",
+    "label": "Ersatz anbieten, wenn ausverkauft",
+    "info": "Zeigt, was stattdessen auf Lager ist: dieselbe Menge in kleineren Packungen, eine andere Sorte oder ein Produkt mit demselben Wirkstoff.",
+    "default": true
    },
    {
     "type": "checkbox",

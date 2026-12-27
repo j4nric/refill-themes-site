@@ -40,6 +40,17 @@ The **Follow on Shop** button (footer, “Social media” block) also loads Shop
 - **Alt texts** for all images, see [Accessibility](13-accessibility.md).
 - **Breadcrumbs** on collection, product and article pages – visible and as structured data.
 
+## Shared links
+
+When someone passes on a product page, chat apps and social networks build a preview from it. Refill gives them:
+
+- **Picture:** the whole pack in the preview format (1200 × 630 pixels) on the **“Image background”** color of your page scheme. It is the picture of the size shown, even when the link opens a particular variant.
+- **Line below:** first how long the pack lasts and the price per unit, e.g. “Makes 50 cups · €0.14 per cup”, then your description. The product needs servings for this, see [Key figures](09-product-data.md#key-figures-serving-price-per-day-supply-duration). Your description in search results stays as it is.
+
+Landscape photos (JPEG) stay unchanged, and so do all product images if **“Image fit”** under “Product data” is set to “Fill frame (crop)” and **“Blend product photos on white into the background”** is off. Pages without a picture of their own use the social sharing image from **Online Store → Preferences**.
+
+Every app shows previews a little differently. Links that were already sent often keep their old picture until the app reads the page again.
+
 ## Structured data for Google and AI assistants
 
 Refill describes products for search engines and AI shopping assistants (e.g. ChatGPT, Perplexity) as structured data following schema.org. This information is not visible in the store.

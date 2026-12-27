@@ -138,7 +138,25 @@ Bei **„Zeilen“** zeigt jede Packungsgröße, wie lange sie reicht („reicht
 
 Die Packungsgröße steht als gleich breite Felder (zwei je Zeile am Handy), die gewählte in Tinte; Farbfelder sind 36 px groß und eckig. Kaufoptionen (Abo oder Einmalkauf als Reiter oder Zeilen, mit Füllbalken) beschreibt [Abo](10-subscriptions.md#2-kaufoptionen-auf-der-produktseite).
 
-**Kaufknopf:** Menge links, darunter ihre Reichweite („90 Tage“ bzw. „100 Tassen“; sie zählt mit, wenn sich die Menge ändert, und fehlt ohne Portionsangabe), Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 19,90 €“, mit gewähltem Abo „Abo in den Warenkorb · 17,91 €“); ab zwei Stück steht dort die Summe, auch mit Mengenpreisen aus Ihrem B2B-Katalog; in schmalen Spalten steht der Preis unter dem Text, auf sehr schmalen Handys der Knopf unter der Menge. Dynamische Checkout-Buttons stehen darunter in voller Breite. Ausverkaufte Varianten zeigen einen gesperrten Rahmen-Knopf und darunter die Benachrichtigung. Liegt der Bestand unter der Mindestmenge (B2B), heißt der gesperrte Knopf „Nicht verfügbar“, darunter steht der Grund. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**) und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
+**Kaufknopf:** Menge links, darunter ihre Reichweite („90 Tage“ bzw. „100 Tassen“; sie zählt mit, wenn sich die Menge ändert, und fehlt ohne Portionsangabe), Knopf rechts mit dem Preis der gewählten Kaufart („In den Warenkorb · 19,90 €“, mit gewähltem Abo „Abo in den Warenkorb · 17,91 €“); ab zwei Stück steht dort die Summe, auch mit Mengenpreisen aus Ihrem B2B-Katalog; in schmalen Spalten steht der Preis unter dem Text, auf sehr schmalen Handys der Knopf unter der Menge. Dynamische Checkout-Buttons stehen darunter in voller Breite. Was bei ausverkauften Varianten dort steht, beschreibt [Ausverkaufte Varianten](#ausverkaufte-varianten-ersatz-und-benachrichtigung). Liegt der Bestand unter der Mindestmenge (B2B), heißt der gesperrte Knopf „Nicht verfügbar“, darunter steht der Grund. Der Bestand steht als Zeile in der Daten-Schrift unter den Knöpfen. Im Block **„Kauf-Buttons“** stellen Sie Menge, dynamische Checkout-Buttons, Bestandsanzeige (**„Geringer Bestand unter“**), **„Ersatz anbieten, wenn ausverkauft“** und **„Benachrichtigung bei Verfügbarkeit anbieten“** ein. Das Metafeld für den Vorbestell-Termin steht unter Theme-Einstellungen → „Produktdaten“ → **„Metafeld: voraussichtlicher Versand (Vorbestellung)“**.
+
+**Kauf ohne Verbindung:** Reißt das Internet ab (im Keller, im Zug), geht ein Kauf nicht verloren. Der Knopf heißt dann „Wartet auf Verbindung“, darunter steht, welches Produkt wartet, mit „Abbrechen“. Ist die Verbindung zurück, legt das Theme es von selbst in den Warenkorb, genau einmal. Eine andere Größe, Kaufart oder Menge nimmt den wartenden Kauf zurück, ebenso das Verlassen der Seite. Das gilt auf der Produktseite, auf Produktkarten und in der Schnellansicht; einzustellen gibt es nichts. Bei einem ganzen Set, einer Routine und der Schnellbestellliste erscheint weiter eine Meldung.
+
+## Ausverkaufte Varianten: Ersatz und Benachrichtigung
+
+Ist die gewählte Variante ausverkauft, steht an der Stelle des Kaufknopfs eine Karte: was ausverkauft ist, was es stattdessen gibt und darunter das Feld „Benachrichtigen“. Kaufart, Menge, Lieferdatum und Versandkosten-Fortschritt entfallen, solange diese Variante gewählt ist. Ersatz und Benachrichtigung schalten Sie im Block **„Kauf-Buttons“** ein und aus.
+
+**„Ersatz anbieten, wenn ausverkauft“** (Standard an): Das Theme sucht in dieser Reihenfolge und zeigt den ersten Treffer mit Bild, Reichweite, Preis und eigenem Knopf („2 × 200 g in den Warenkorb“):
+
+1. **Dieselbe Menge in kleineren Packungen** desselben Produkts, höchstens vier. Grundlage ist der Grundpreis der Varianten (im Admin an der Variante unter „Preise“); ohne ihn zählt die Portionsangabe je Variante.
+2. **Dieselbe Größe in einer anderen Sorte:** eine andere Variante des Produkts oder [verwandte Produkte](#verwandte-produkte-sorten-als-eigene-produkte), davon bis zu zwei.
+3. **Derselbe Hauptinhaltsstoff:** ein Produkt desselben Produkttyps aus den Kollektionen des Produkts, bei dem im Metafeld `custom.key_ingredients` derselbe Eintrag an erster Stelle steht, siehe [Produktdaten](09-product-data.md).
+
+Vorgeschlagen wird nur, was wirklich da ist: genug Bestand, passende Mindest- und Höchstmengen, keine Vorbestellung. Der Preis steht da, wie er ist, auch wenn er höher ist als der der ausverkauften Packung. Findet das Theme nichts, steht dort nur „Benachrichtigen“. Die fixierte Kaufleiste bietet denselben Ersatz an.
+
+**„Benachrichtigung bei Verfügbarkeit anbieten“:** ein Feld für die E-Mail-Adresse. Nach dem Absenden steht die Packung blass in ihrer Lücke, daneben „Wir melden uns.“ und darunter weiter der Ersatz. Die Anfrage kommt über das Kontaktformular zu Ihnen, siehe [Häufige Fragen](15-faq.md#benachrichtigungen-bei-verfügbarkeit-wo-kommen-sie-an). Der Text verspricht genau eine E-Mail: Schreiben Sie sie, sobald die Ware wieder da ist. Verschickt eine App diese E-Mails, schalten Sie das Feld aus und setzen Sie ihren Block ein.
+
+Gibt es weder Ersatz noch Benachrichtigung, steht dort der gesperrte Knopf „Ausverkauft“. Die Sätze der Karte passen Sie an Ihr Sortiment an (etwa „in kleineren Beuteln“, „in einem anderen Duft“): Onlineshop → Themes → … → **Standard-Theme-Inhalte bearbeiten**, nach dem Satz suchen. Der Block „Hervorgehobenes Produkt“ zeigt den Ersatz immer.
 
 ## Verwandte Produkte (Sorten als eigene Produkte)
 
@@ -178,7 +196,7 @@ Der Block **„Lieferdatum“** ist die erste Zeile der Liste zur Lieferung: lin
 
 Direkt darunter schließen weitere Blöcke als Zeilen an:
 
-- **„Versandkosten-Fortschritt“:** ein Balken bis zur Schwelle aus Theme-Einstellungen → „Warenkorb“. Auf Produktseiten zählt die gewählte Packung schon mit („Diese Packung · 30,10 € bis Gratisversand“), mit Größe, Kaufart und Menge. Was schon im Warenkorb liegt, steht als eigenes Stück davor. Auf anderen Seiten zeigt er nur den Warenkorb.
+- **„Versandkosten-Fortschritt“:** ein Balken bis zur Schwelle aus Theme-Einstellungen → „Warenkorb“. Auf Produktseiten zählt die gewählte Packung schon mit („Diese Packung · 30,10 € bis Gratisversand“), mit Größe, Kaufart und Menge. Was schon im Warenkorb liegt, steht als eigenes Stück davor. Auf anderen Seiten zeigt er nur den Warenkorb. Ist die Variante ausverkauft, entfällt die Zeile.
 - **„Abholung im Geschäft“:** Bei einem Standort steht er mit der Abholzeit in der Zeile. Ab zwei Standorten steht dort ihre Zahl, die Liste mit Zeiten und Adressen klappt auf.
 - **„Vergleichen“:** das Häkchen für den Produktvergleich.
 
@@ -186,7 +204,7 @@ Bei ausverkauften Varianten und bei Vorbestellungen blendet sich die Zeile aus. 
 
 ## Fixierte Kaufleiste
 
-Der Block **„Fixierte Kaufleiste“** steht am Handy von Anfang an am unteren Rand. Kommt der eigentliche Kaufknopf ins Bild, macht die Leiste Platz, danach ist sie wieder da. Links stehen Kaufart (Variante und Abo-Plan bzw. „Einmalkauf“) und Preis, rechts der Knopf. Sie hält Abstand zur Home-Leiste des iPhones. Steht eine Schnellbestellliste auf der Seite, verschwindet die Kaufleiste, solange deren eigene Leiste zu sehen ist. **„Auch auf großen Bildschirmen“** zeigt sie zusätzlich am Desktop, dort ab dem ersten Scrollen und mit Bild der Variante, Produktname, Kaufart, Preis und Grundpreis. Ohne JavaScript bleibt sie aus.
+Der Block **„Fixierte Kaufleiste“** steht am Handy von Anfang an am unteren Rand. Kommt der eigentliche Kaufknopf ins Bild, macht die Leiste Platz, danach ist sie wieder da. Links stehen Kaufart (Variante und Abo-Plan bzw. „Einmalkauf“) und Preis, rechts der Knopf. Ist die Variante ausverkauft, nennt sie den [Ersatz](#ausverkaufte-varianten-ersatz-und-benachrichtigung) („Stattdessen: 2 × 200 g“); ohne Ersatz führt der Knopf zu „Benachrichtigen“. Sie hält Abstand zur Home-Leiste des iPhones. Steht eine Schnellbestellliste auf der Seite, verschwindet die Kaufleiste, solange deren eigene Leiste zu sehen ist. **„Auch auf großen Bildschirmen“** zeigt sie zusätzlich am Desktop, dort ab dem ersten Scrollen und mit Bild der Variante, Produktname, Kaufart, Preis und Grundpreis. Ohne JavaScript bleibt sie aus.
 
 ## Häufig zusammen gekauft
 

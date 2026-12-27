@@ -6,6 +6,28 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 27, 2026 – Special moments
+
+**Please check**
+- **Sold-out size:** in place of the disabled button it says what is available instead, with price, supply and its own button. Only what is in stock is suggested: the same amount in smaller packs, another variety or a product with the same key ingredient. Purchase options, quantity, delivery date and free shipping progress no longer appear there. To turn it off: “Buy buttons” block → **“Offer a substitute when sold out”**. See [Product page](06-product-page.md#sold-out-variants-substitute-and-back-in-stock-request).
+- **After a form is sent,** a receipt replaces the empty form: what was sent when, and when to expect a reply. Fill in **“Heading after sending”** and **“When the reply comes”** in the “Contact form” block. Printing the page only prints the receipt. See [Sections and blocks](03-sections-and-blocks.md#forms).
+- **Search without results:** tabs, filters and “0 results” are gone. The search term is a gap in a shelf, next to your suggestions. See [Search page](05-collections.md#search-page).
+- **Empty cart:** the drawer and the cart page show a shelf with a gap (“Lasts 0 days”), next to it the products viewed last and your suggestions, each with a plus to add it. See [Empty cart](07-cart-and-checkout.md#empty-cart-and-search-without-results).
+
+**New**
+- **No match in the filters:** if nothing fits several filters at once, the list shows for each filter what would be on the shelf without it. One tap removes it. See [Product list](05-collections.md#product-list).
+- **End of the list:** after the last product of a collection there can be a shelf with what someone opened there, and room for wishes. Turn it on with **“Close with a shelf”** in the “Collection: product list” block. See [End of the list](05-collections.md#end-of-the-list).
+- **Page for wishes:** below the end of the list and below a search without results, a link leads to your contact form; the search term is already in the message.
+- **Page not found:** on the 404 page, the “Shelf” block can guess: it shows products whose name contains words from the address. Turn it on with **“Match the missing address”**. See [Sections and blocks](03-sections-and-blocks.md#products-and-collections).
+- **“Notify me” gives a clear answer:** after sending, the pack appears faded in its gap, next to it what happens now, and below what is in stock until then. The request reaches you by email as before.
+- **Gift card:** the page shows the personal message, what is left as a bar and, if you like, how far the amount goes, e.g. 350 cups. Choose the collection under Theme settings → **“Gift card”**. See [Gift card](07-cart-and-checkout.md#gift-card).
+- **Shared links:** when someone passes on a product, the preview shows the whole pack on your store’s color, with how long it lasts and the price per day or cup below. Links that were already sent often keep their old picture. See [Shared links](14-performance-and-seo.md#shared-links).
+- **Offers with an end:** sections, announcements, “Image with text” and promo tiles have **“Visible from”** and **“Visible until”**. Set up the version for afterwards right away; the page then switches on its own. See [Offers with an end](03-sections-and-blocks.md#offers-with-an-end).
+- **Countdown with a “Start date”:** after the end the bar stays there empty, with start and end below it.
+- **Events:** if none is coming up, the last one stays as a look back, next to a sign-up for the next. Set the heading, text, link and customer tags in the block. See [Events](09-product-data.md#events).
+- **Buying without a connection:** if the internet drops, the pack waits at the button and is in the cart once the connection is back, exactly once. There is nothing to set up.
+- **Newsletter signup:** the button has its own label.
+
 ### December 27, 2026 – Phones, full rows, centered logo
 
 **Please check**

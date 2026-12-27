@@ -94,12 +94,15 @@ Auf der Warenkorbseite erscheint dann ein Schalter „Als Geschenk verpacken (+2
 
 ### Leerer Warenkorb und Suche ohne Treffer
 
-Im Block **Warenkorb: Positionen** (Warenkorbseite) und im Block **Suche: Ergebnisse** (Suchseite) gibt es die Einstellung **Vorschläge, wenn leer**. Wählen Sie eine Kollektion, zum Beispiel „Bestseller“:
+Im Block **Warenkorb: Positionen** (Warenkorbseite) und im Block **Suche: Ergebnisse** (Suchseite) gibt es die Einstellung **Vorschläge, wenn leer**. Wählen Sie eine Kollektion mit mindestens fünf Produkten, zum Beispiel „Bestseller“. Statt einer leeren Seite steht dann ein Regal da: vorn eine gestrichelte Lücke, daneben Packungen mit Namen und dem Preis pro Tag, Tasse oder Anwendung. Freigestellte Produktbilder wirken hier am besten, wie im Block [Regal](03-sections-and-blocks.md).
 
-- **Leerer Warenkorb:** groß „DEIN WARENKORB IST LEER.“, darunter die ersten drei Produkte der Kollektion als Regal (Packungen auf einem Brett, darunter je ein Preisschild mit dem Preis pro Tag bzw. dem Preis) und der Button „Alle Produkte ansehen“. Freigestellte Produktbilder wirken hier am besten, wie im Block [Regal](03-sections-and-blocks.md).
-- **Suche ohne Treffer:** bis zu vier Produkte als Karten unter der Überschrift „Beliebt bei anderen“.
+- **Warenkorbseite:** Die Lücke sagt „Reicht 0 Tage“, mit **„Reichweite zählen in“** „Portionen“ zum Beispiel „Ergibt 0 Tassen“. Daneben stehen die zwei Produkte, die der Besucher zuletzt angesehen hat, dahinter Ihre Vorschläge, zusammen fünf. Am Handy verteilen sie sich auf zwei Bretter. „+ Dazu“ legt die gezeigte Packung in den Warenkorb. Ist erst etwas zu entscheiden (mehrere Varianten ohne Portionen, nur im Abo, Vorbestellung, Geschenkgutschein), führt der Knopf zum Produkt. Ausverkauftes hat keinen.
+- **Seitenleiste:** dasselbe Regal mit zwei Packungen, darüber der leere Balken bis zum Gratisversand mit seinen Stufen. Sie nutzt die Kollektion der Warenkorbseite, eine eigene Einstellung gibt es nicht. Das Regal lädt erst, wenn jemand den leeren Warenkorb öffnet, und erscheint auch, sobald der letzte Artikel entfernt ist.
+- **Suche ohne Treffer:** Das Suchwort steht als Lücke im Regal, daneben fünf Produkte der Kollektion, siehe [Suchseite](05-collections.md#suchseite).
 
-Ohne Kollektion bleibt es beim Hinweis mit dem Button zum Sortiment.
+Über Ihren Vorschlägen steht „Bestseller“, wenn die Kollektion in Shopify nach Verkäufen sortiert ist, sonst ihr Name. Zuletzt angesehene Produkte merkt sich nur der Browser des Besuchers, und nur mit Einwilligung (siehe [Pflichtangaben](11-compliance.md)).
+
+Ohne Kollektion bleibt es beim Hinweis mit dem Button zum Sortiment; im Warenkorb erscheint das Regal trotzdem, sobald es zuletzt angesehene Produkte gibt.
 
 ## Wunschliefertermin
 
@@ -151,6 +154,19 @@ Das Häkchen speichert nur den Wunsch als Attribut. Den Lieferschein erzeugt Sho
 ```
 
 Verwenden Sie den Attributnamen, den Sie eingestellt haben. Die Geschenknachricht drucken Sie dort mit `{{ order.attributes["Gift message"] }}`. Der Lieferschein liest die Attribute der Bestellung (mit einer Testbestellung geprüft). Shopifys Standard-Lieferschein zeigt keine Preise; die Bedingung brauchen Sie nur, wenn Ihre Vorlage Preise druckt. Prüfen Sie Ihre Vorlage mit einer Testbestellung: Bestellung öffnen → „Drucken“ → „Lieferscheine drucken“.
+
+## Geschenkgutschein
+
+Wer einen Gutschein bekommt, öffnet ihn aus der E-Mail von Shopify. Auf der Karte stehen die persönliche Nachricht aus „An jemand anderen senden“, der Betrag, der Code mit Knopf zum Kopieren, der QR-Code und, falls im Shop eingerichtet, der Knopf für Apple Wallet. Ist schon etwas ausgegeben, zeigt ein Balken den Rest: „32,10 € übrig · von 50,00 €“. Bei abgelaufenen, gesperrten und aufgebrauchten Gutscheinen steht das in einem Satz da; der Code bleibt lesbar, QR-Code und Knöpfe entfallen. Ausgedruckt passt die Karte mit dem Regal auf ein Blatt.
+
+Unter der Karte kann ein Regal zeigen, wofür der Betrag reicht, z. B. „50,00 € reichen für: Earl Grey, 350 Tassen (7 × 100 g)“. Sie richten es unter **Theme-Einstellungen → „Geschenkgutschein“** ein:
+
+- **„Regal unter dem Gutschein“:** Wählen Sie eine Kollektion. Die ersten fünf passenden Produkte erscheinen, am Tablet vier, am Handy drei, das mit der größten Reichweite vorn. Leer = kein Regal.
+- **„Größe, mit der gerechnet wird“:** Ohne Eintrag zählt je Produkt die erste verfügbare Größe, die der Betrag bezahlt. Soll es eine andere sein, tragen Sie einen Teil des Variantentitels oder der Artikelnummer ein, z. B. „Nachfüllbeutel“.
+
+Gerechnet wird mit ganzen Packungen zum Einmalpreis, ohne Versand. Die Einheit (Tage, Tassen, Anwendungen) folgt **„Preis pro“** unter „Produktdaten“, siehe [Kennzahlen](09-product-data.md#kennzahlen-portion-preis-pro-tag-reichweite). Produkte ohne Portionen, ausverkaufte Produkte und solche, die mehr kosten als der Betrag, fehlen.
+
+Zum Prüfen stellen Sie in Shopify einen Gutschein an Ihre eigene Adresse aus und öffnen den Link in der E-Mail.
 
 ## Fortschrittsbalken mit Stufen
 

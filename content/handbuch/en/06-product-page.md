@@ -138,7 +138,25 @@ With **“Rows”**, each pack size shows how long it lasts (“lasts 100 days�
 
 Pack sizes appear as fields of equal width (two per row on phones), the selected one in ink; swatches are 36 px and square. Purchase options (subscription or one-time purchase as tabs or rows, with fill bar) are covered in [Subscriptions](10-subscriptions.md#2-purchase-options-on-the-product-page).
 
-**Buy button:** quantity on the left with its supply below (“90 days” or “100 cups”; it follows the quantity and is left out without serving data), button on the right with the price of the selected purchase option (“Add to cart · €19.90”, with a subscription “Add subscription to cart · €17.91”); from two items on it shows the total, including volume prices from your B2B catalog; in narrow columns the price is below the text, on very narrow phones the button is below the quantity. Dynamic checkout buttons follow below at full width. Sold-out variants show a disabled outline button with the back-in-stock request below. If stock is below the minimum quantity (B2B), the disabled button says “Unavailable” and the reason is shown below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**) and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
+**Buy button:** quantity on the left with its supply below (“90 days” or “100 cups”; it follows the quantity and is left out without serving data), button on the right with the price of the selected purchase option (“Add to cart · €19.90”, with a subscription “Add subscription to cart · €17.91”); from two items on it shows the total, including volume prices from your B2B catalog; in narrow columns the price is below the text, on very narrow phones the button is below the quantity. Dynamic checkout buttons follow below at full width. What sold-out variants show there is covered in [Sold-out variants](#sold-out-variants-substitute-and-back-in-stock-request). If stock is below the minimum quantity (B2B), the disabled button says “Unavailable” and the reason is shown below. The stock level is a line in the data font below the buttons. In the **“Buy buttons”** block you set quantity, dynamic checkout buttons, stock status (**“Low stock below”**), **“Offer a substitute when sold out”** and **“Show back-in-stock request”**. The metafield for the pre-order date is under Theme settings → “Product data” → **“Metafield: expected ship date (pre-order)”**.
+
+**Buying without a connection:** if the internet drops (in a basement, on a train), a purchase is not lost. The button then says “Waiting for a connection”, and below it you see which product is waiting, with “Cancel”. Once the connection is back, the theme adds it to the cart on its own, exactly once. Choosing another size, purchase option or quantity withdraws the waiting purchase, and so does leaving the page. This works on the product page, on product cards and in the quick view; there is nothing to set up. A whole bundle, a routine and the quick order list still show a message.
+
+## Sold-out variants: substitute and back-in-stock request
+
+If the selected variant is sold out, a card takes the place of the buy button: what is sold out, what is available instead and, below that, the “Notify me” field. Purchase options, quantity, delivery date and free shipping progress are left out as long as this variant is selected. You switch the substitute and the request on or off in the **“Buy buttons”** block.
+
+**“Offer a substitute when sold out”** (on by default): the theme searches in this order and shows the first match with image, supply, price and its own button (“Add 2 × 200 g to cart”):
+
+1. **The same amount in smaller packs** of the same product, four at most. This uses the unit price of the variants (in the admin on the variant under “Price”); without it, the serving data of each variant counts.
+2. **The same size in another variety:** another variant of the product or [linked products](#linked-products-varieties-as-separate-products), up to two of them.
+3. **The same key ingredient:** a product of the same product type from the product's collections whose `custom.key_ingredients` metafield has the same entry in first place, see [Product data](09-product-data.md).
+
+Only what is really available is suggested: enough stock, matching minimum and maximum quantities, no pre-orders. The price is shown as it is, even if it is higher than that of the sold-out pack. If the theme finds nothing, only “Notify me” appears. The sticky buy bar offers the same substitute.
+
+**“Show back-in-stock request”:** a field for the email address. After sending, the pack appears faded in its gap with “We’ll let you know.” next to it and the substitute below. The request reaches you through the contact form, see [FAQ](15-faq.md#back-in-stock-requests-where-do-they-arrive). The text promises exactly one email: send it once the product is back. If an app sends these emails, turn the field off and use its block instead.
+
+If there is neither a substitute nor a request field, the disabled “Sold out” button appears. You can adapt the sentences on the card to your range (such as “in smaller bags”, “in another scent”): Online Store → Themes → … → **Edit default theme content**, then search for the sentence. The “Featured product” block always shows the substitute.
 
 ## Linked products (varieties as separate products)
 
@@ -178,7 +196,7 @@ The **“Delivery date”** block is the first row of the delivery list: “Deli
 
 More blocks follow right below as rows:
 
-- **“Free shipping progress”:** a bar up to the threshold from Theme settings → “Cart”. On product pages, the selected pack already counts (“This pack · €30.10 to free shipping”), with size, purchase option and quantity. What is already in the cart appears as its own part in front. On other pages it shows the cart only.
+- **“Free shipping progress”:** a bar up to the threshold from Theme settings → “Cart”. On product pages, the selected pack already counts (“This pack · €30.10 to free shipping”), with size, purchase option and quantity. What is already in the cart appears as its own part in front. On other pages it shows the cart only. If the variant is sold out, the row is left out.
 - **“Pickup availability”:** a single location sits in the row with its pickup time. From two locations, the row shows their number and opens the list with times and addresses.
 - **“Compare”:** the checkbox for the product comparison.
 
@@ -186,7 +204,7 @@ The line uses the data font and has no icon. It is hidden for sold-out variants 
 
 ## Sticky buy bar
 
-The **“Sticky buy bar”** block sits at the bottom of the screen on phones from the start. When the actual buy button comes into view, the bar makes way, and afterwards it is back. On the left it shows the purchase option (variant and subscription plan, or “One-time purchase”) and the price, on the right the button. It keeps clear of the iPhone home indicator. If the page has a quick order list, the buy bar disappears while the list's own bar is visible. **“Also on large screens”** shows it on desktop too, there from the first scroll and with variant image, product name, purchase option, price and unit price. Without JavaScript it stays hidden.
+The **“Sticky buy bar”** block sits at the bottom of the screen on phones from the start. When the actual buy button comes into view, the bar makes way, and afterwards it is back. On the left it shows the purchase option (variant and subscription plan, or “One-time purchase”) and the price, on the right the button. If the variant is sold out, it names the [substitute](#sold-out-variants-substitute-and-back-in-stock-request) (“Instead: 2 × 200 g”); without one, the button leads to “Notify me”. It keeps clear of the iPhone home indicator. If the page has a quick order list, the buy bar disappears while the list's own bar is visible. **“Also on large screens”** shows it on desktop too, there from the first scroll and with variant image, product name, purchase option, price and unit price. Without JavaScript it stays hidden.
 
 ## Often bought together
 

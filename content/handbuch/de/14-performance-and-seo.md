@@ -40,6 +40,17 @@ Auch der Knopf **„Follow on Shop“** (Fußzeile, Block „Social Media“) l�
 - **Alt-Texte** für alle Bilder, siehe [Barrierefreiheit](13-accessibility.md).
 - **Brotkrumen** auf Kollektion, Produkt und Beitrag – sichtbar und als strukturierte Daten.
 
+## Geteilte Links
+
+Schickt jemand eine Produktseite weiter, bauen Chat und soziale Netzwerke eine Vorschau daraus. Refill liefert ihnen dafür:
+
+- **Bild:** die ganze Packung im Format der Vorschau (1200 × 630 Pixel) auf der Farbe **„Bildhintergrund“** Ihres Seitenschemas. Es ist das Bild der gezeigten Größe, auch wenn der Link eine bestimmte Variante öffnet.
+- **Zeile darunter:** zuerst Reichweite und Preis pro Einheit, z. B. „Ergibt 50 Tassen · 0,14 € pro Tasse“, dann Ihre Beschreibung. Dafür braucht das Produkt Portionen, siehe [Kennzahlen](09-product-data.md#kennzahlen-portion-preis-pro-tag-reichweite). In den Suchergebnissen bleibt Ihre Beschreibung, wie sie ist.
+
+Unverändert bleiben Fotos im Querformat (JPEG) und alle Produktbilder, wenn die **„Bildanpassung“** unter „Produktdaten“ auf „Feld füllen (zuschneiden)“ steht und **„Produktfotos auf weißem Grund freistellen“** aus ist. Seiten ohne eigenes Bild nehmen das Bild für soziale Netzwerke aus **Onlineshop → Einstellungen**.
+
+Jedes Programm zeigt Vorschauen etwas anders. Schon verschickte Links behalten oft ihr altes Bild, bis das Programm die Seite neu liest.
+
 ## Strukturierte Daten für Google und KI-Assistenten
 
 Refill beschreibt Produkte für Suchmaschinen und KI-Einkaufsassistenten (z. B. ChatGPT, Perplexity) als strukturierte Daten nach schema.org. Diese Angaben sind im Shop nicht sichtbar.

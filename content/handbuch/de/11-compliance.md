@@ -166,7 +166,7 @@ Welche Einträge ohne Einwilligung zulässig sind, klären Sie mit Ihrer Rechtsb
 
 Fehlt die Funktion, kann sich die Widerrufsfrist auf zwölf Monate und 14 Tage verlängern.
 
-**Was das Theme beiträgt:** die Seitenvorlage **`withdrawal`** mit einem anpassbaren Kontaktformular für genau diese Angaben und einen hervorgehobenen Link in der Fußzeile, der auf jeder Seite steht. Nach dem Absenden zeigt die Seite Datum, Uhrzeit und eine Kopie der Angaben, die sich drucken oder als PDF speichern lässt.
+**Was das Theme beiträgt:** die Seitenvorlage **`withdrawal`** mit einem anpassbaren Kontaktformular für genau diese Angaben und einen hervorgehobenen Link in der Fußzeile, der auf jeder Seite steht. Nach dem Absenden steht an der Stelle des Formulars eine Quittung mit Datum, Uhrzeit und einer vollständigen Kopie der Angaben, die sich drucken oder als PDF speichern lässt.
 
 **Was das Theme nicht kann:**
 
@@ -176,7 +176,7 @@ Fehlt die Funktion, kann sich die Widerrufsfrist auf zwölf Monate und 14 Tage v
 **Einrichten:**
 
 1. Admin → **Onlineshop → Seiten → Seite hinzufügen**. Titel „Vertrag widerrufen“, kein Inhalt. Rechts unter **„Theme-Vorlage“** **`withdrawal`** wählen, speichern.
-2. Theme-Editor → oben die neue Seite öffnen und die englischen Texte in die Sprache Ihres Shops übertragen: im Block **„Kontaktformular“** die **„Einleitung“**, die **„Beschriftung des Buttons“** („Widerruf bestätigen“) und den **„Text nach dem Absenden“**, darunter die Blöcke **„Formularfeld“**. Weitere Felder, etwa für Telefon oder Grund, gehören hier nicht hinein. Hat Ihr Shop mehrere Sprachen, übersetzen Sie die Texte dazu, z. B. mit Shopifys App Translate & Adapt.
+2. Theme-Editor → oben die neue Seite öffnen und die englischen Texte in die Sprache Ihres Shops übertragen: im Block **„Kontaktformular“** die **„Einleitung“**, die **„Beschriftung des Buttons“** („Widerruf bestätigen“), die **„Überschrift nach dem Absenden“** („Widerruf gesendet“) und den **„Text nach dem Absenden“**, darunter die Blöcke **„Formularfeld“**. Weitere Felder, etwa für Telefon oder Grund, gehören hier nicht hinein. Hat Ihr Shop mehrere Sprachen, übersetzen Sie die Texte dazu, z. B. mit Shopifys App Translate & Adapt.
 3. Theme-Editor → **„Fußzeile“ → „Untere Leiste“ → „Hervorgehobene Links“**: **„Erster Link: Beschriftung“** „Vertrag widerrufen“, **„Erster Link: Ziel“** die neue Seite.
 4. Das Formular einmal selbst abschicken und prüfen, ob die E-Mail bei Ihnen ankommt (auch im Spam-Ordner). Legen Sie fest, wer die Eingangsbestätigung schickt, auch am Wochenende.
 5. Widerrufsbelehrung und Datenschutzerklärung ergänzen. Laut IHK nennt die Belehrung jetzt auch, wo die Widerrufsfunktion zu finden ist.

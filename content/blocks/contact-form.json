@@ -2,7 +2,7 @@
  "slug": "contact-form",
  "kind": "block",
  "source": "blocks/contact-form.liquid",
- "source_sha1": "f66fc0b93af9",
+ "source_sha1": "f7433183ac40",
  "accepts_blocks": true,
  "en": {
   "name": "Contact form",
@@ -125,16 +125,28 @@
     "info": "Appears as “Subject” in the email to your store, for example to filter messages. Shopify does not allow changing the subject line of the email itself."
    },
    {
+    "type": "text",
+    "id": "success_heading",
+    "label": "Heading after sending",
+    "info": "Empty = “Message sent” in the store language, without a message field “Form sent”."
+   },
+   {
     "type": "inline_richtext",
     "id": "success_text",
     "label": "Text after sending",
-    "info": "Empty = a short thank-you in the store language."
+    "info": "Empty = a short thank-you in the store language, unless “When the reply comes” says it already."
+   },
+   {
+    "type": "text",
+    "id": "reply_text",
+    "label": "When the reply comes",
+    "info": "Short, for example “Within 24 hours, Mon to Fri”. Empty = no line."
    },
    {
     "type": "select",
     "id": "confirmation",
     "label": "Confirmation shows",
-    "info": "With date and time, the confirmation takes the place of the form. The copy can be printed or saved as a PDF. Shopify sends no email to the person who filled in the form.",
+    "info": "The confirmation takes the place of the form. The copy can be printed or saved as a PDF. Shopify sends no email to the person who filled in the form.",
     "default": "text",
     "options": [
      {
@@ -274,16 +286,28 @@
     "info": "Steht als „Subject“ in der E-Mail an Ihren Shop, z. B. zum Filtern. Die Betreffzeile der E-Mail selbst lässt Shopify nicht ändern."
    },
    {
+    "type": "text",
+    "id": "success_heading",
+    "label": "Überschrift nach dem Absenden",
+    "info": "Leer = „Nachricht gesendet“ in der Sprache des Shops, ohne Nachrichtenfeld „Formular gesendet“."
+   },
+   {
     "type": "inline_richtext",
     "id": "success_text",
     "label": "Text nach dem Absenden",
-    "info": "Leer = ein kurzer Dank in der Sprache des Shops."
+    "info": "Leer = ein kurzer Dank in der Sprache des Shops, sofern es nicht schon „Wann die Antwort kommt“ sagt."
+   },
+   {
+    "type": "text",
+    "id": "reply_text",
+    "label": "Wann die Antwort kommt",
+    "info": "Kurz, z. B. „Innerhalb von 24 Stunden, Mo bis Fr“. Leer = keine Zeile."
    },
    {
     "type": "select",
     "id": "confirmation",
     "label": "Bestätigung zeigt",
-    "info": "Mit Datum und Uhrzeit steht die Bestätigung an der Stelle des Formulars. Die Kopie lässt sich drucken oder als PDF speichern. Eine E-Mail an den Absender verschickt Shopify nicht.",
+    "info": "Die Bestätigung steht an der Stelle des Formulars. Die Kopie lässt sich drucken oder als PDF speichern. Eine E-Mail an den Absender verschickt Shopify nicht.",
     "default": "text",
     "options": [
      {

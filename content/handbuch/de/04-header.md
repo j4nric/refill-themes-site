@@ -190,6 +190,7 @@ Abschnitt **„Ankündigungsleiste“** über der Kopfzeile. Jeder Block **„An
 | „Text“ | Hinweis, z. B. „Kostenloser Versand ab 49 €“. |
 | „Link“ | macht die Zeile zum Link, mit Pfeil. |
 | „Rabattcode“ | zeigt den Code als Marke mit einem Kopieren-Symbol (Screenreader: „Gutscheincode … kopieren“). Nach dem Klick erscheint ein Haken; Kundinnen und Kunden fügen den Code an der Kasse ein. |
+| „Sichtbar ab“, „Sichtbar bis“ | zeigt die Ankündigung nur in dieser Zeit. Endet Ihre Aktion, verschwinden Hinweis und Code von selbst, siehe [Aktionen mit Ende](03-sections-and-blocks.md#aktionen-mit-ende). |
 
 **Gutscheincode einrichten:**
 

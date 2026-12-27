@@ -2,7 +2,7 @@
  "slug": "search-header",
  "kind": "block",
  "source": "blocks/search-header.liquid",
- "source_sha1": "b5cbf821bcf8",
+ "source_sha1": "fbc8edcafc61",
  "accepts_blocks": false,
  "en": {
   "name": "Search: header",

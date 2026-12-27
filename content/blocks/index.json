@@ -33,7 +33,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 7
+  "demo_uses": 8
  },
  {
   "slug": "blog-posts",
@@ -93,7 +93,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 61
+  "demo_uses": 64
  },
  {
   "slug": "buy-buttons",
@@ -201,7 +201,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 36
+  "demo_uses": 38
  },
  {
   "slug": "comparison-table",
@@ -237,7 +237,7 @@
    "en": "Buttons and promotions",
    "de": "Buttons & Aktionen"
   },
-  "demo_uses": 4
+  "demo_uses": 5
  },
  {
   "slug": "counter-bar",
@@ -273,7 +273,7 @@
    "en": "Product: facts",
    "de": "Produkt: Angaben"
   },
-  "demo_uses": 16
+  "demo_uses": 17
  },
  {
   "slug": "delivery-estimate",
@@ -297,7 +297,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 6
+  "demo_uses": 8
  },
  {
   "slug": "events",
@@ -381,7 +381,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 117
+  "demo_uses": 125
  },
  {
   "slug": "guarantee-notice",
@@ -429,7 +429,7 @@
    "en": "Media",
    "de": "Medien"
   },
-  "demo_uses": 17
+  "demo_uses": 18
  },
  {
   "slug": "image-banner",
@@ -585,7 +585,7 @@
    "en": "Forms",
    "de": "Formulare"
   },
-  "demo_uses": 4
+  "demo_uses": 5
  },
  {
   "slug": "origin-map",
@@ -870,7 +870,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 7
+  "demo_uses": 8
  },
  {
   "slug": "recently-viewed",
@@ -954,7 +954,7 @@
    "en": "Products and collections",
    "de": "Produkte & Kollektionen"
   },
-  "demo_uses": 3
+  "demo_uses": 6
  },
  {
   "slug": "shipping-progress",
@@ -978,7 +978,7 @@
    "en": "Layout",
    "de": "Layout"
   },
-  "demo_uses": 1
+  "demo_uses": 2
  },
  {
   "slug": "sticky-buy-bar",
@@ -1074,7 +1074,7 @@
    "en": "Text",
    "de": "Text"
   },
-  "demo_uses": 77
+  "demo_uses": 81
  },
  {
   "slug": "timeline",

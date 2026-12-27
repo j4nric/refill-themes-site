@@ -2,7 +2,7 @@
  "slug": "countdown",
  "kind": "block",
  "source": "blocks/countdown.liquid",
- "source_sha1": "be404ff0febe",
+ "source_sha1": "04ee939380a3",
  "accepts_blocks": false,
  "en": {
   "name": "Countdown",
@@ -91,7 +91,7 @@
     "type": "text",
     "id": "start",
     "label": "Start date",
-    "info": "With a start date, a bar shows how much of the time is left instead of number boxes. Same format as the end date. Enter the real start of your offer.",
+    "info": "With a start date, a bar shows how much of the time is left instead of number boxes; after the end it stays there empty. Same format as the end date. Enter the real start of your offer.",
     "visible_if": [
      {
       "setting": "style",
@@ -386,7 +386,7 @@
     "type": "text",
     "id": "start",
     "label": "Beginn",
-    "info": "Mit einem Beginn zeigt ein Balken statt der Zahlenfelder, wie viel von der Laufzeit noch übrig ist. Format wie beim Enddatum. Tragen Sie den wirklichen Beginn Ihrer Aktion ein.",
+    "info": "Mit einem Beginn zeigt ein Balken statt der Zahlenfelder, wie viel von der Laufzeit noch übrig ist; nach dem Ende bleibt er leer stehen. Format wie beim Enddatum. Tragen Sie den wirklichen Beginn Ihrer Aktion ein.",
     "visible_if": [
      {
       "setting": "style",

@@ -2,7 +2,7 @@
  "slug": "featured-product",
  "kind": "block",
  "source": "blocks/featured-product.liquid",
- "source_sha1": "67c2f9e04c9c",
+ "source_sha1": "57bef90b14b2",
  "accepts_blocks": true,
  "en": {
   "name": "Featured product",

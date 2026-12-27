@@ -166,7 +166,7 @@ Clarify with your legal counsel which entries are allowed without consent.
 
 Without the function, the withdrawal period may be extended to twelve months and 14 days.
 
-**What the theme contributes:** the **`withdrawal`** page template with a customizable contact form for exactly these details, and a highlighted link in the footer that appears on every page. After sending, the page shows the date, the time and a copy of the answers that can be printed or saved as a PDF.
+**What the theme contributes:** the **`withdrawal`** page template with a customizable contact form for exactly these details, and a highlighted link in the footer that appears on every page. After sending, a receipt takes the place of the form, with the date, the time and a complete copy of the answers that can be printed or saved as a PDF.
 
 **What the theme cannot do:**
 
@@ -176,7 +176,7 @@ Without the function, the withdrawal period may be extended to twelve months and
 **Setting it up:**
 
 1. Admin → **Online Store → Pages → Add page**. Title “Withdraw from contract here”, no content. On the right under **“Theme template”**, choose **`withdrawal`** and save.
-2. Theme editor → open the new page at the top and check the texts: in the **“Contact form”** block **“Introduction”**, **“Button label”** (“Confirm withdrawal”) and **“Text after sending”**, below it the **“Form field”** blocks. Translate them if your store uses another language; for several languages, use for example Shopify's Translate & Adapt app. Do not add further fields such as phone number or reason here.
+2. Theme editor → open the new page at the top and check the texts: in the **“Contact form”** block **“Introduction”**, **“Button label”** (“Confirm withdrawal”), **“Heading after sending”** (“Withdrawal sent”) and **“Text after sending”**, below it the **“Form field”** blocks. Translate them if your store uses another language; for several languages, use for example Shopify's Translate & Adapt app. Do not add further fields such as phone number or reason here.
 3. Theme editor → **“Footer” → “Bottom bar” → “Highlighted links”**: **“First link: label”** “Withdraw from contract here”, **“First link: destination”** the new page.
 4. Send the form once yourself and check that the email reaches you (look in the spam folder, too). Decide who sends the confirmation of receipt, also on weekends.
 5. Update your withdrawal policy and privacy policy. According to the chamber of commerce, the policy now also has to say where the withdrawal function can be found.

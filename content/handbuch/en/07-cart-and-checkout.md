@@ -95,12 +95,15 @@ The cart page then shows a toggle “Gift wrap (+€2.50)” that adds or remove
 
 ### Empty cart and search without results
 
-The **Cart: items** block (cart page) and the **Search: results** block (search page) have a setting **Suggestions when empty**. Pick a collection, for example “Bestsellers”:
+The **Cart: items** block (cart page) and the **Search: results** block (search page) have a setting **Suggestions when empty**. Pick a collection with at least five products, for example “Bestsellers”. Instead of an empty page, visitors then see a shelf: a dashed gap first, next to it packs with their name and the price per day, cup or use. Cut-out product images look best here, as in the [Shelf](03-sections-and-blocks.md) block.
 
-- **Empty cart:** a large “YOUR CART IS EMPTY.”, below it the first three products of the collection as a shelf (packs on a board, each with a price tag showing the price per day or the price) and the button “Browse all products”. Cut-out product images look best here, as in the [Shelf](03-sections-and-blocks.md) block.
-- **Search without results:** up to four products as cards under “Popular right now”.
+- **Cart page:** the gap says “Lasts 0 days”, or, with **“Count reach in”** set to “Servings”, for example “Makes 0 cups”. Next to it stand the two products the visitor viewed last, then your suggestions, five in total. On phones they are spread over two boards. “+ Add” puts the pack shown into the cart. Where something has to be decided first (several variants without servings, subscription only, pre-order, gift card), the button leads to the product. Sold-out products have none.
+- **Drawer:** the same shelf with two packs, above it the empty bar towards free shipping with its tiers. It uses the collection of the cart page; there is no separate setting. The shelf only loads when someone opens the empty cart, and it also appears as soon as the last item is removed.
+- **Search without results:** the search term fills the gap on the shelf, next to it stand five products from the collection, see [Search page](05-collections.md#search-page).
 
-Without a collection, only the message and the button to all products appear.
+Above your suggestions it says “Bestsellers” if the collection is sorted by best selling in Shopify, otherwise the name of the collection. Recently viewed products are stored in the visitor's browser only, and only with consent (see [Mandatory information](11-compliance.md)).
+
+Without a collection, only the message and the button to all products appear; in the cart, the shelf still shows as soon as there are recently viewed products.
 
 ## Preferred delivery date
 
@@ -152,6 +155,19 @@ The checkbox only saves the request as an attribute. Shopify creates the packing
 ```
 
 Use the attribute name you have set. You can print the gift message there with `{{ order.attributes["Gift message"] }}`. The packing slip can read the order’s attributes (verified with a test order). Shopify’s default packing slip shows no prices; you only need the condition if your template prints them. Check your template with a test order: open the order → “Print” → “Print packing slips”.
+
+## Gift card
+
+Recipients open their gift card from Shopify’s email. The card shows the personal message from “Send to someone else”, the amount, the code with a copy button, the QR code and, if set up in your store, the Apple Wallet button. Once part of it is spent, a bar shows what is left: “€32.10 left · of €50.00”. Expired, disabled and used-up gift cards say so in one sentence; the code stays readable, the QR code and buttons are gone. Printed, the card and the shelf fit on one sheet.
+
+Below the card, a shelf can show how far the amount goes, e.g. “€50.00 makes: Earl Grey, 350 cups (7 × 100 g)”. Set it up under **Theme settings → “Gift card”**:
+
+- **“Shelf below the gift card”:** Choose a collection. The first five suitable products appear, four on tablets and three on phones, the one that goes furthest first. Empty = no shelf.
+- **“Size to count with”:** Without an entry, the first available size the amount pays for counts for each product. For a different one, enter part of the variant title or SKU, e.g. “Refill pouch”.
+
+The math uses whole packs at the one-time price, without shipping. The unit (days, cups, uses) follows **“Price per”** under “Product data”, see [Key figures](09-product-data.md#key-figures-serving-price-per-day-supply-duration). Products without servings, sold-out products and products that cost more than the amount are left out.
+
+To check it, issue a gift card to your own address in Shopify and open the link in the email.
 
 ## Progress bar with tiers
 

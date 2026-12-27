@@ -196,6 +196,7 @@ Block **“Collection: header”** (default as before: text left, image right):
 | “Appearance” | “Columns on large screens” (2–5, default 4), “Columns on small screens” (1–2), “Image aspect ratio” (20 : 21 = 1 : 1.05 by default, 1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), “Card detail”, “Show price per day or serving”, “Variant selection on the card”, “Variant shown on the card” (see [Show a specific variant](#show-a-specific-variant)), “Tiles or list on phones” |
 | “Filtering and sorting” | “Show filters”, “Filters on desktop”, “Show sorting”, “Default sorting” |
 | “Pagination” | “Products per page”, “Pagination” |
+| “End of the list” | “Close with a shelf”, “Heading”, “Page for wishes” |
 
 Next to a filter sidebar, cards never get narrower than about 200 px; if space is tight, the grid shows one column fewer than you set. The gap between cards is 12 px on phones and 24 px from 750 px (style switch “Spacing” → “Airy”: a little more).
 
@@ -204,6 +205,8 @@ On phones, **“Filter”** and **“Sort by”** sit side by side in one bar, w
 **Tiles or list on phones:** with **“Tiles or list on phones”** (off by default), a small switch sits next to the count. As a list, each product takes one row: small image, name, size, supply, price and buy button. That helps with many products that shoppers know by name. The store remembers the choice for the visit, and with consent to preferences for the next one too. On desktop, the tiles stay.
 
 **Filters on desktop:** with **“Bar above products”** (instead of “Column beside products”), every filter is a button in one line above the grid, next to the count and sorting, and the products use the full width. A click opens the filter's panel; a click elsewhere or Escape closes it, and only one is open at a time. Filters that don't fit on the line are behind **“All filters”**: the button opens all filters in a panel at the edge. Nothing changes on phones. The **“Search: results”** block has the same setting.
+
+**No match:** if no product fits several filters at once, the list shows one row per filter: what would be on the shelf without it, with packs and count. Tapping a row removes that filter, so shoppers see right away which one was in the way. This also works in search and needs no setting. The packs arrive a moment after the text, because the store checks once per filter.
 
 **Filters** are set up in the **Search & Discovery** app (availability, price, product type, options, metafields). Color values with swatches appear as swatches.
 
@@ -225,6 +228,14 @@ Shopify sorts a collection the way it's set in the admin (Products → Collectio
 
 Above the “Load more” button you see the count (“24 of 58”) and a slim fill bar. With “Load more” and “Automatically”, the address stays shareable (it reflects the last loaded page), and screen readers hear “Showing 36 of 60 products”. Without JavaScript, a link to the next page is shown. The **“Search: results”** block offers the same choice.
 
+### End of the list
+
+With **“Close with a shelf”** (off by default), a collection doesn't just stop. Once the last product has loaded, a shelf follows with what the visitor opened in this list: up to four packs, two on phones. Next to them, a gap leaves room for ideas. Its link leads to the **“Page for wishes”**, for example your contact form. Without a page, the gap is left out. Below, a link leads back to the top.
+
+- **“Heading”:** if you leave it empty, it says “That's everything in …” with the name of the collection.
+- The shelf appears in collections with more than eight products.
+- Only the visitor's browser knows what they opened, and only with consent to preferences. It's the same list as in “Recently viewed”. Without it, the gap stands alone.
+
 ## Promo tile
 
 A tile inside the product grid – for a promotion, a guide or a sample set. It's available in the **“Collection: product list”** block and the **“Products from collection”** block.
@@ -240,6 +251,7 @@ Good to know:
 - You can add several tiles, each with its own position – **at most one per twelve products**: a tile placed fewer than twelve products after the previous one (the same position counts) is hidden in the store. In the theme editor it stays visible and selectable, with a hint.
 - In collections, tiles only appear on the first page. “Load more” and infinite scroll append products without tiles; after filtering or sorting, the tile is back in its place.
 - If the position is higher than the number of products, the tile goes at the end.
+- **“Visible from”** and **“Visible until”** only show the tile during this time. For the time after, add a second one at the same position, see [Offers with an end](03-sections-and-blocks.md#offers-with-an-end).
 - With a link, the whole tile is clickable. Without heading, text and image it stays hidden in the store; the editor shows a hint.
 - Like the foot of the product cards, the button sits below the tile area, in line with the card feet in the same row.
 - Keep button labels short: in one column on a phone (390 px) about 18 characters fit on one line, e.g. “About subscriptions”. Longer labels wrap.
@@ -284,11 +296,21 @@ For “In the heading” and “Tabs”, place the block **directly above “Col
 
 ## Search page
 
-The “Search” template contains **“Search: header”** and **“Search: results”** with filters, columns, “Card detail” and the same **“Pagination”** as collections (page numbers, “Load more”, “Automatically on scroll”). Image ratio and key figures of the cards come from the theme settings (see [Product cards](#product-cards)). On the “Search” section, **“Width”** switches the grid to “Full width”, as for collections. Under **“No results”** → **“Suggestions when empty”**, choose a collection; up to four of its products appear when a search finds nothing. Quick search in the header is covered in [Header and navigation](04-header.md#search).
+The “Search” template contains **“Search: header”** and **“Search: results”** with filters, columns, “Card detail” and the same **“Pagination”** as collections (page numbers, “Load more”, “Automatically on scroll”). Image ratio and key figures of the cards come from the theme settings (see [Product cards](#product-cards)). On the “Search” section, **“Width”** switches the grid to “Full width”, as for collections. Quick search in the header is covered in [Header and navigation](04-header.md#search).
 
 **The search term is the heading:** after a search with results, the term sits large on a line and is the search field at the same time – click it, change it, press Enter. Next to it are the number of results, a cross to clear the field and the search button; below are the tabs “All”, “Products”, “Pages” and “Articles” and, on desktop, sorting on the same line. With no results and on the 404 page, the usual field stays.
 
 **Matching article:** when a search only shows products, the best blog post for the term appears as a wide card after the first row. There is nothing to set up; the post needs an **image** (Blog posts → post → “Image”). Without a matching post, or with fewer products than one row, the list stays as it is.
+
+**No results:** if you don't carry what someone is looking for, tabs, filters and the count disappear. A shelf takes their place: the search term is the dashed gap (“not on the shelf”), next to it stand your suggestions, below them categories and the button to all products. Under **“No results”** you can set:
+
+| Setting | Effect |
+| --- | --- |
+| “Suggestions when empty” | The collection for the shelf, five products on desktop, two on phones. Empty: a hint about the spelling instead of the shelf. |
+| “Suggestions without results (menu)” | The categories below, eight at most. Empty: the collections in your main menu, otherwise those of your store. |
+| “Page for wishes” | Pick your contact page. The search then asks, for example, “Should we stock guarana?”, and the link takes the word along: it is already in the message of the contact form. This is how you learn what your customers are missing. Empty: no question. |
+
+If your store only searches products by default and there is a page or blog post for the term, the search switches to the “All” tab. If only the selected filters leave nothing, tabs and filters stay.
 
 ## Product comparison
 

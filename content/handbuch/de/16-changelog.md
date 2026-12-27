@@ -6,6 +6,28 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 27. Dezember 2026 – Besondere Momente
+
+**Bitte prüfen**
+- **Ausverkaufte Größe:** Statt des gesperrten Knopfs steht dort, was es stattdessen gibt, mit Preis, Reichweite und eigenem Knopf. Vorgeschlagen wird nur, was auf Lager ist: dieselbe Menge in kleineren Packungen, eine andere Sorte oder ein Produkt mit demselben Hauptinhaltsstoff. Kaufart, Menge, Lieferdatum und Versandkosten-Fortschritt entfallen dort. Ausschalten: Block „Kauf-Buttons“ → **„Ersatz anbieten, wenn ausverkauft“**. Siehe [Produktseite](06-product-page.md#ausverkaufte-varianten-ersatz-und-benachrichtigung).
+- **Nach dem Absenden eines Formulars** steht eine Quittung statt des leeren Formulars: was wann gesendet wurde und wann die Antwort kommt. Tragen Sie dafür am Block „Kontaktformular“ **„Überschrift nach dem Absenden“** und **„Wann die Antwort kommt“** ein. Beim Drucken kommt nur die Quittung aufs Blatt. Siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#formulare).
+- **Suche ohne Treffer:** Reiter, Filter und „0 Treffer“ entfallen. Das Suchwort steht als Lücke in einem Regal, daneben Ihre Vorschläge. Siehe [Suchseite](05-collections.md#suchseite).
+- **Leerer Warenkorb:** In der Seitenleiste und auf der Warenkorbseite steht ein Regal mit einer Lücke („Reicht 0 Tage“), daneben die zuletzt angesehenen Produkte und Ihre Vorschläge, jedes mit einem Plus zum Hineinlegen. Siehe [Leerer Warenkorb](07-cart-and-checkout.md#leerer-warenkorb-und-suche-ohne-treffer).
+
+**Neu**
+- **Kein Treffer im Filter:** Passt zu mehreren Filtern zusammen nichts, zeigt die Liste je Filter, was ohne ihn im Regal stünde. Ein Tipp nimmt ihn heraus. Siehe [Produktliste](05-collections.md#produktliste).
+- **Ende der Liste:** Nach dem letzten Produkt einer Kollektion steht auf Wunsch ein Regal mit dem, was jemand dort geöffnet hat, und Platz für Wünsche. Einzuschalten mit **„Mit einem Regal abschließen“** im Block „Kollektion: Produktliste“. Siehe [Ende der Liste](05-collections.md#ende-der-liste).
+- **Seite für Wünsche:** Unter dem Ende der Liste und unter einer Suche ohne Treffer führt ein Link zu Ihrem Kontaktformular, das Suchwort steht dort schon im Text.
+- **Seite nicht gefunden:** Der Block „Regal“ kann auf der 404-Seite mitraten: Er zeigt Produkte, deren Name Wörter aus der Adresse enthält. Einzuschalten mit **„Nach der Adresse suchen“**. Siehe [Abschnitte und Blöcke](03-sections-and-blocks.md#produkte-kollektionen).
+- **„Benachrichtigen“ antwortet deutlich:** Nach dem Absenden steht die Packung blass in ihrer Lücke, daneben, was jetzt passiert, darunter, was bis dahin auf Lager ist. Die Anfrage kommt wie bisher per E-Mail zu Ihnen.
+- **Geschenkgutschein:** Die Seite zeigt die persönliche Nachricht, den Rest mit einem Balken und auf Wunsch, wofür der Betrag reicht, z. B. 350 Tassen. Die Kollektion wählen Sie unter Theme-Einstellungen → **„Geschenkgutschein“**. Siehe [Geschenkgutschein](07-cart-and-checkout.md#geschenkgutschein).
+- **Geteilte Links:** Schickt jemand ein Produkt weiter, zeigt die Vorschau die ganze Packung auf der Farbe Ihres Shops, darunter Reichweite und Preis pro Tag oder Tasse. Schon verschickte Links behalten oft ihr altes Bild. Siehe [Geteilte Links](14-performance-and-seo.md#geteilte-links).
+- **Aktionen mit Ende:** Abschnitte, Ankündigungen, „Bild mit Text“ und Brecher-Kacheln haben **„Sichtbar ab“** und **„Sichtbar bis“**. Legen Sie die Fassung für danach gleich mit an; die Seite wechselt dann von selbst. Siehe [Aktionen mit Ende](03-sections-and-blocks.md#aktionen-mit-ende).
+- **Countdown mit „Beginn“:** Nach dem Ende bleibt der Balken leer stehen, mit Beginn und Ende darunter.
+- **Termine:** Steht keiner an, bleibt der letzte als Rückblick stehen, daneben trägt man sich für den nächsten ein. Überschrift, Text, Link und Kunden-Tags stellen Sie am Block ein. Siehe [Termine](09-product-data.md#termine).
+- **Kauf ohne Verbindung:** Reißt das Internet ab, wartet die Packung am Knopf und liegt im Warenkorb, sobald die Verbindung wieder steht, genau einmal. Einzustellen gibt es nichts.
+- **Newsletter-Anmeldung:** Der Button hat eine eigene Beschriftung.
+
 ### 27. Dezember 2026 – Handy, volle Reihen, Logo in der Mitte
 
 **Bitte prüfen**

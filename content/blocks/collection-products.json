@@ -2,7 +2,7 @@
  "slug": "collection-products",
  "kind": "block",
  "source": "blocks/collection-products.liquid",
- "source_sha1": "d8327ff74373",
+ "source_sha1": "2c5bc5113648",
  "accepts_blocks": true,
  "en": {
   "name": "Collection: product list",
@@ -306,6 +306,44 @@
    {
     "type": "paragraph",
     "content": "“Automatically” loads up to five pages in a row, then the “Load more” button appears again so the footer stays reachable. Without JavaScript, links to the next page are shown."
+   },
+   {
+    "type": "header",
+    "content": "End of the list"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_end",
+    "label": "Close with a shelf",
+    "info": "After the last product: what this visitor opened in the list, and a gap for ideas. Only in collections with more than eight products.",
+    "default": false
+   },
+   {
+    "type": "text",
+    "id": "end_heading",
+    "label": "Heading",
+    "info": "Empty: “That’s everything in …” with the name of the collection.",
+    "visible_if": [
+     {
+      "setting": "show_end",
+      "label": "Close with a shelf",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_end",
+      "label": "Close with a shelf",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "page",
+    "id": "wish_page",
+    "label": "Page for wishes",
+    "info": "The link leads here, for example to your contact form. Empty: no link."
    }
   ]
  },
@@ -611,6 +649,44 @@
    {
     "type": "paragraph",
     "content": "„Automatisch“ lädt bis zu fünf Seiten nacheinander, danach erscheint wieder der Button „Mehr laden“, damit die Fußzeile erreichbar bleibt. Ohne JavaScript gibt es Links auf die nächste Seite."
+   },
+   {
+    "type": "header",
+    "content": "Ende der Liste"
+   },
+   {
+    "type": "checkbox",
+    "id": "show_end",
+    "label": "Mit einem Regal abschließen",
+    "info": "Nach dem letzten Produkt: was dieser Besucher in der Liste geöffnet hat, und eine Lücke für Ideen. Nur in Kollektionen mit mehr als acht Produkten.",
+    "default": false
+   },
+   {
+    "type": "text",
+    "id": "end_heading",
+    "label": "Überschrift",
+    "info": "Leer: „Das war alles in …“ mit dem Namen der Kollektion.",
+    "visible_if": [
+     {
+      "setting": "show_end",
+      "label": "Mit einem Regal abschließen",
+      "op": "on"
+     }
+    ],
+    "hidden_by_default": true,
+    "hidden_by": [
+     {
+      "setting": "show_end",
+      "label": "Mit einem Regal abschließen",
+      "op": "on"
+     }
+    ]
+   },
+   {
+    "type": "page",
+    "id": "wish_page",
+    "label": "Seite für Wünsche",
+    "info": "Hierhin führt der Link, zum Beispiel zum Kontaktformular. Leer: kein Link."
    }
   ]
  }

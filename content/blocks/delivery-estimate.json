@@ -2,7 +2,7 @@
  "slug": "delivery-estimate",
  "kind": "block",
  "source": "blocks/delivery-estimate.liquid",
- "source_sha1": "67aedf79eab1",
+ "source_sha1": "ba922df5c4e2",
  "accepts_blocks": false,
  "en": {
   "name": "Delivery date",

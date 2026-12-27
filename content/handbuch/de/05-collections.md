@@ -196,6 +196,7 @@ Block **„Kollektion: Produktliste“**:
 | „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5, Standard 4), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (20 : 21 = 1 : 1,05 als Standard, 1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), „Karten-Detail“, „Preis pro Tag bzw. Portion anzeigen“, „Variantenwahl auf der Karte“, „Gezeigte Variante auf der Karte“ (siehe [Bestimmte Variante zeigen](#bestimmte-variante-zeigen)), „Kacheln oder Liste am Handy“ |
 | „Filter & Sortierung“ | „Filter anzeigen“, „Filter am Computer“, „Sortierung anzeigen“, „Standard-Sortierung“ |
 | „Seitennavigation“ | „Produkte pro Seite“, „Seitennavigation“ |
+| „Ende der Liste“ | „Mit einem Regal abschließen“, „Überschrift“, „Seite für Wünsche“ |
 
 Neben einer Filterleiste werden Karten nie schmaler als etwa 200 px; bei wenig Platz zeigt das Raster dann eine Spalte weniger als eingestellt. Der Abstand zwischen den Karten ist 12 px am Handy und 24 px ab 750 px (Stil-Schalter „Luft“ → „Luftig“: etwas mehr).
 
@@ -204,6 +205,8 @@ Am Handy stehen **„Filter“** und **„Sortieren nach“** in einer Leiste ne
 **Kacheln oder Liste am Handy:** Mit **„Kacheln oder Liste am Handy“** (Standard aus) steht neben der Anzahl ein kleiner Schalter. Als Liste nimmt jedes Produkt eine Zeile ein: kleines Bild, Name, Größe, Reichweite, Preis und Kaufknopf. Das hilft bei vielen Produkten, deren Namen man kennt. Der Shop merkt sich die Wahl für den Besuch, mit Einwilligung in Präferenzen auch für den nächsten. Am Computer bleiben es Kacheln.
 
 **Filter am Computer:** Mit **„Leiste über den Produkten“** (statt „Spalte neben den Produkten“) steht jeder Filter als Knopf in einer Zeile über dem Raster, daneben Anzahl und Sortierung; die Produkte nutzen die ganze Breite. Ein Klick klappt das Feld des Filters auf, ein Klick daneben oder Escape schließt es, und es ist immer nur eins offen. Was nicht in die Zeile passt, steht hinter **„Alle Filter“**: Der Knopf öffnet alle Filter in einem Fenster am Rand. Am Handy ändert sich nichts. Dieselbe Einstellung hat der Block **„Suche: Ergebnisse“**.
+
+**Kein Treffer:** Passt zu mehreren Filtern zusammen kein Produkt, zeigt die Liste je Filter eine Zeile: was ohne ihn im Regal stünde, mit Packungen und Anzahl. Ein Tipp darauf nimmt den Filter heraus. So sieht man sofort, welcher im Weg war. Das gilt auch in der Suche und braucht keine Einstellung. Die Packungen kommen einen Augenblick nach dem Text, weil der Shop je Filter einmal nachsieht.
 
 **Filter** richten Sie in der App **Search & Discovery** ein (Verfügbarkeit, Preis, Produkttyp, Optionen, Metafelder). Farbwerte mit Swatches erscheinen als Farbfelder.
 
@@ -225,6 +228,14 @@ Shopify sortiert eine Kollektion so, wie es in der Verwaltung eingestellt ist (P
 
 Über dem Button „Mehr laden“ stehen die Zahl („24 von 58“) und ein schmaler Füllbalken. Bei „Mehr laden“ und „Automatisch“ bleibt die Adresse teilbar (sie zeigt die zuletzt geladene Seite), Screenreader hören „36 von 60 Produkten angezeigt“. Ohne JavaScript erscheint ein Link zur nächsten Seite. Dieselbe Auswahl gibt es im Block **„Suche: Ergebnisse“**.
 
+### Ende der Liste
+
+Mit **„Mit einem Regal abschließen“** (Standard aus) endet eine Kollektion nicht einfach. Ist das letzte Produkt geladen, folgt ein Regal: Darauf steht, was der Besucher in dieser Liste geöffnet hat, bis zu vier Packungen, am Handy zwei. Daneben bleibt eine Lücke für Ideen. Ihr Link führt zur **„Seite für Wünsche“**, zum Beispiel zu Ihrem Kontaktformular. Ohne gewählte Seite entfällt die Lücke. Darunter führt ein Link zurück nach oben.
+
+- **„Überschrift“:** Bleibt das Feld leer, steht dort „Das war alles in …“ mit dem Namen der Kollektion.
+- Das Regal erscheint in Kollektionen mit mehr als acht Produkten.
+- Was jemand geöffnet hat, weiß nur sein Browser, und nur mit Einwilligung in Präferenzen. Es ist dieselbe Liste wie bei „Zuletzt angesehen“. Ohne sie bleibt die Lücke allein stehen.
+
 ## Brecher-Kachel
 
 Eine Kachel mitten im Produktraster – für eine Aktion, einen Ratgeber oder ein Probierset. Sie steht im Block **„Kollektion: Produktliste“** und im Block **„Produkte aus Kollektion“**.
@@ -240,6 +251,7 @@ Gut zu wissen:
 - Mehrere Kacheln sind möglich, jede mit eigener Position – **höchstens eine je zwölf Produkte**: Steht eine Kachel weniger als zwölf Produkte nach der vorigen (gleiche Position zählt mit), ist sie im Shop ausgeblendet. Im Theme-Editor bleibt sie sichtbar und auswählbar und trägt einen Hinweis.
 - In der Kollektion stehen die Kacheln nur auf der ersten Seite. „Mehr laden“ und Endlos-Scrollen hängen weitere Produkte ohne Kacheln an; nach Filtern oder Sortieren steht die Kachel wieder an ihrer Stelle.
 - Ist die Position größer als die Zahl der Produkte, steht die Kachel am Ende.
+- **„Sichtbar ab“** und **„Sichtbar bis“** zeigen die Kachel nur in dieser Zeit. Für danach legen Sie eine zweite an derselben Stelle an, siehe [Aktionen mit Ende](03-sections-and-blocks.md#aktionen-mit-ende).
 - Mit Link ist die ganze Kachel klickbar. Ohne Überschrift, Text und Bild bleibt sie im Shop unsichtbar; im Editor erscheint ein Hinweis.
 - Der Knopf steht wie der Fuß der Produktkarten unter der Fläche, auf einer Linie mit den Füßen der Karten in derselben Reihe.
 - Kurze Knopftexte wählen: In einer Spalte am Handy (390 px) passen rund 18 Zeichen in eine Zeile, z. B. „Mehr zum Abo“. Längere Texte brechen um.
@@ -284,11 +296,21 @@ Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle K
 
 ## Suchseite
 
-Die Vorlage „Suche“ enthält **„Suche: Kopfbereich“** und **„Suche: Ergebnisse“** mit Filtern, Spalten, „Karten-Detail“ und derselben **„Seitennavigation“** wie die Kollektion (Seitenzahlen, „Mehr laden“, „Automatisch beim Scrollen“). Bildformat und Kennzahlen der Karten kommen aus den Theme-Einstellungen (siehe [Produktkarten](#produktkarten)). Am Abschnitt „Suche“ stellt **„Breite“** das Raster auf „Volle Breite“, wie bei der Kollektion. Unter **„Keine Treffer“** → **„Vorschläge, wenn leer“** wählen Sie eine Kollektion, aus der bei leerer Suche bis zu vier Produkte erscheinen. Die Schnellsuche in der Kopfzeile beschreibt [Kopfzeile und Navigation](04-header.md#suche).
+Die Vorlage „Suche“ enthält **„Suche: Kopfbereich“** und **„Suche: Ergebnisse“** mit Filtern, Spalten, „Karten-Detail“ und derselben **„Seitennavigation“** wie die Kollektion (Seitenzahlen, „Mehr laden“, „Automatisch beim Scrollen“). Bildformat und Kennzahlen der Karten kommen aus den Theme-Einstellungen (siehe [Produktkarten](#produktkarten)). Am Abschnitt „Suche“ stellt **„Breite“** das Raster auf „Volle Breite“, wie bei der Kollektion. Die Schnellsuche in der Kopfzeile beschreibt [Kopfzeile und Navigation](04-header.md#suche).
 
 **Das Suchwort ist die Überschrift:** Nach einer Suche mit Treffern steht das Suchwort groß auf einer Linie und ist zugleich das Suchfeld – anklicken, ändern, Enter. Daneben stehen die Zahl der Ergebnisse, ein Kreuz zum Leeren und die Lupe; darunter die Reiter „Alle“, „Produkte“, „Seiten“, „Beiträge“ und am Computer in derselben Zeile die Sortierung. Ohne Treffer und auf der 404-Seite bleibt das gewohnte Feld.
 
 **Passender Beitrag:** Zeigt die Suche nur Produkte, erscheint hinter der ersten Reihe der beste Blogbeitrag zum Suchwort als breite Karte. Sie brauchen dafür nichts einzustellen; der Beitrag braucht ein **Bild** (Blogbeiträge → Beitrag → „Bild“). Ohne passenden Beitrag oder bei weniger als einer Reihe Produkte bleibt die Liste, wie sie ist.
+
+**Kein Treffer:** Gibt es das Gesuchte nicht, entfallen Reiter, Filter und Anzahl. Stattdessen steht ein Regal da: Das Suchwort ist die gestrichelte Lücke („nicht im Regal“), daneben stehen Ihre Vorschläge, darunter die Rubriken und der Knopf zu allen Produkten. Unter **„Keine Treffer“** stellen Sie ein:
+
+| Einstellung | Wirkung |
+| --- | --- |
+| „Vorschläge, wenn leer“ | Die Kollektion für das Regal, am Computer fünf Produkte, am Handy zwei. Leer: statt des Regals ein Hinweis zur Schreibweise. |
+| „Vorschläge ohne Treffer (Menü)“ | Die Rubriken darunter, höchstens acht. Leer: die Kollektionen aus Ihrem Hauptmenü, sonst die Ihres Shops. |
+| „Seite für Wünsche“ | Wählen Sie Ihre Kontaktseite. Die Suche fragt dann zum Beispiel „Soll „Guarana“ ins Regal?“, und der Link nimmt das Wort mit: Im Kontaktformular steht es schon in der Nachricht. So erfahren Sie, was Ihren Kunden fehlt. Leer: keine Frage. |
+
+Durchsucht Ihr Shop von sich aus nur Produkte und gibt es zum Wort eine Seite oder einen Blogbeitrag, wechselt die Suche zum Reiter „Alle“. Lassen nur die gewählten Filter nichts übrig, bleiben Reiter und Filter stehen.
 
 ## Produktvergleich
 
