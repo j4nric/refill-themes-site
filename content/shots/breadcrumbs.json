@@ -31,8 +31,8 @@
   "mobile": {
    "file": "de/breadcrumbs-mobile.webp",
    "width": 780,
-   "height": 156,
-   "bytes": 7464,
+   "height": 128,
+   "bytes": 4888,
    "quality": 80,
    "how": "context"
   }
@@ -64,8 +64,8 @@
   "mobile": {
    "file": "en/breadcrumbs-mobile.webp",
    "width": 780,
-   "height": 156,
-   "bytes": 7866,
+   "height": 128,
+   "bytes": 6156,
    "quality": 80,
    "how": "context"
   }

@@ -52,8 +52,8 @@
   "text": {
    "shop": "nordform",
    "template": "index.json",
-   "section": "quick-order",
-   "block": "quick-order-text",
+   "section": "facts",
+   "block": "facts-t",
    "scope": "section",
    "highlight": true
   },
@@ -132,8 +132,8 @@
   "group": {
    "shop": "nordform",
    "template": "index.json",
-   "section": "quick-order",
-   "block": "quick-order-row",
+   "section": "shelf",
+   "block": "shelf-head",
    "scope": "block"
   },
   "accordion": {
@@ -151,10 +151,10 @@
    "scope": "block"
   },
   "image-hotspots": {
-   "shop": "nordform",
-   "template": "page.about.json",
-   "section": "label",
-   "block": "label-hotspots",
+   "shop": "ostra",
+   "template": "index.json",
+   "section": "look",
+   "block": "look-image",
    "scope": "block"
   },
   "profile-scales": {
@@ -195,6 +195,34 @@
    "template": "product.json",
    "section": "main",
    "block": "guarantee-notice"
+  },
+  "video": {
+   "shop": "kessel-und-blatt",
+   "template": "page.zubereitung.json",
+   "section": "leaf",
+   "block": "leaf-video",
+   "poster": "content/shots-media/teeblatt.jpg"
+  },
+  "collection-list": {
+   "shop": "kessel-und-blatt",
+   "template": "index.json",
+   "section": "collections",
+   "block": "collections-list"
+  },
+  "savings-calculator": {
+   "open": true
+  },
+  "supply-calculator": {
+   "open": true
+  },
+  "mandatory-info": {
+   "open": true
+  },
+  "product-details": {
+   "open": true
+  },
+  "metafield-content": {
+   "open": true
   }
  },
  "prefer": [
@@ -300,7 +328,7 @@
   "featured-product": [
    {
     "setting": "show_media",
-    "sel": ".gallery"
+    "sel": ".gallery, .featured-card__media"
    },
    {
     "setting": "show_title",
@@ -386,6 +414,12 @@
     "setting": "style",
     "sel": ".picker__values"
    }
+  ],
+  "profile-scales": [
+   {
+    "setting": "heading",
+    "sel": ".disclosure__summary, .profile__heading"
+   }
   ]
  },
  "selectors": {
@@ -410,6 +444,12 @@
   ],
   "info-popup": [
    ".info-popup:not(:has(.guarantee))"
+  ],
+  "timeline": [
+   ".journey"
+  ],
+  "product-description": [
+   ".disclosure:not([class*=\" \"]):has(> .disclosure__body.prose)"
   ]
  },
  "sections": {
@@ -627,7 +667,7 @@
     },
     {
      "block": "search-header",
-     "sel": ".search-header__title"
+     "sel": ".search-header__title, .search-header__word, .search-header__form"
     },
     {
      "block": "search-results",
@@ -707,7 +747,19 @@
    ]
   },
   "window": {
-   "unavailable": "nodemo_section"
+   "shop": "kessel-und-blatt",
+   "template": "page.herkunft.json",
+   "section": "harvest-window",
+   "markers": [
+    {
+     "setting": "image",
+     "sel": ".window__backdrop"
+    },
+    {
+     "block": "_window-item",
+     "sel": ".window__stage > :not(link):not(style):not(script)"
+    }
+   ]
   }
  }
 }

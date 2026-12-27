@@ -9,7 +9,7 @@
    "file": "de/facts-label-desktop.webp",
    "width": 701,
    "height": 565,
-   "bytes": 22236,
+   "bytes": 22256,
    "quality": 80,
    "how": "block"
   },
@@ -17,24 +17,24 @@
    "file": "de/facts-label-desktop-800.webp",
    "width": 701,
    "height": 565,
-   "bytes": 22236,
+   "bytes": 22256,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/facts-label.webp",
    "width": 640,
    "height": 480,
-   "bytes": 19482,
+   "bytes": 19436,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 7.6,
-    "y": 9.1,
+    "y": 8.9,
     "box": [
      4.7,
-     6,
+     5.8,
      90.6,
      14
     ],
@@ -43,10 +43,10 @@
    {
     "setting": "caption",
     "x": 7.6,
-    "y": 23.1,
+    "y": 22.9,
     "box": [
      4.7,
-     20,
+     19.8,
      90.6,
      7.4
     ],
@@ -57,7 +57,7 @@
    "file": "de/facts-label-mobile.webp",
    "width": 732,
    "height": 900,
-   "bytes": 33102,
+   "bytes": 33092,
    "quality": 80,
    "how": "block"
   }
@@ -67,7 +67,7 @@
    "file": "en/facts-label-desktop.webp",
    "width": 701,
    "height": 565,
-   "bytes": 22418,
+   "bytes": 22742,
    "quality": 80,
    "how": "block"
   },
@@ -75,14 +75,14 @@
    "file": "en/facts-label-desktop-800.webp",
    "width": 701,
    "height": 565,
-   "bytes": 22418,
+   "bytes": 22742,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/facts-label.webp",
    "width": 640,
    "height": 480,
-   "bytes": 19432,
+   "bytes": 19782,
    "quality": 80
   },
   "markers": [
@@ -115,7 +115,7 @@
    "file": "en/facts-label-mobile.webp",
    "width": 732,
    "height": 900,
-   "bytes": 34350,
+   "bytes": 34164,
    "quality": 80,
    "how": "block"
   }

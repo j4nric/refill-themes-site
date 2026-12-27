@@ -2,37 +2,37 @@
  "block": "custom-liquid",
  "shop": "nordform",
  "template": "page.aktion.json",
- "section": "terms",
- "id": "terms-liquid",
+ "section": "live",
+ "id": "live-abo-count",
  "de": {
   "desktop": {
    "file": "de/custom-liquid-desktop.webp",
    "width": 1600,
-   "height": 226,
-   "bytes": 18042,
+   "height": 196,
+   "bytes": 6072,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/custom-liquid-desktop-800.webp",
    "width": 800,
-   "height": 113,
-   "bytes": 7040,
+   "height": 98,
+   "bytes": 2816,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/custom-liquid.webp",
    "width": 640,
-   "height": 90,
-   "bytes": 4804,
+   "height": 78,
+   "bytes": 1986,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/custom-liquid-mobile.webp",
    "width": 732,
-   "height": 492,
-   "bytes": 29924,
+   "height": 478,
+   "bytes": 8838,
    "quality": 80,
    "how": "context"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/custom-liquid-desktop.webp",
    "width": 1600,
-   "height": 226,
-   "bytes": 18328,
+   "height": 196,
+   "bytes": 6874,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/custom-liquid-desktop-800.webp",
    "width": 800,
-   "height": 113,
-   "bytes": 7066,
+   "height": 98,
+   "bytes": 2996,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/custom-liquid.webp",
    "width": 640,
-   "height": 90,
-   "bytes": 4652,
+   "height": 78,
+   "bytes": 2150,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/custom-liquid-mobile.webp",
    "width": 732,
-   "height": 492,
-   "bytes": 29506,
+   "height": 478,
+   "bytes": 8910,
    "quality": 80,
    "how": "context"
   }

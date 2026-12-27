@@ -9,7 +9,7 @@
    "file": "de/quick-order-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 56294,
+   "bytes": 56560,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/quick-order-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 23314,
+   "bytes": 23968,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/quick-order.webp",
    "width": 640,
    "height": 480,
-   "bytes": 16110,
+   "bytes": 16098,
    "quality": 80
   },
   "markers": [
@@ -45,7 +45,7 @@
    "file": "de/quick-order-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 84554,
+   "bytes": 89104,
    "quality": 80,
    "how": "block"
   }
@@ -55,7 +55,7 @@
    "file": "en/quick-order-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 53764,
+   "bytes": 53938,
    "quality": 80,
    "how": "block"
   },
@@ -63,14 +63,14 @@
    "file": "en/quick-order-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 21868,
+   "bytes": 22870,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/quick-order.webp",
    "width": 640,
    "height": 480,
-   "bytes": 14762,
+   "bytes": 15698,
    "quality": 80
   },
   "markers": [
@@ -91,7 +91,7 @@
    "file": "en/quick-order-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 80060,
+   "bytes": 88908,
    "quality": 80,
    "how": "block"
   }

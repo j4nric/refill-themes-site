@@ -8,35 +8,35 @@
   "desktop": {
    "file": "de/subscription-steps-desktop.webp",
    "width": 1441,
-   "height": 573,
-   "bytes": 37178,
+   "height": 699,
+   "bytes": 49584,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/subscription-steps-desktop-800.webp",
    "width": 800,
-   "height": 318,
-   "bytes": 19594,
+   "height": 388,
+   "bytes": 25672,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/subscription-steps.webp",
    "width": 640,
-   "height": 254,
-   "bytes": 14316,
+   "height": 310,
+   "bytes": 19118,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 2.1,
-    "y": 10.7,
+    "y": 8.7,
     "box": [
      0.7,
-     7.7,
+     6.2,
      98.6,
-     20.4
+     16.8
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/subscription-steps-mobile.webp",
    "width": 732,
-   "height": 1744,
-   "bytes": 53944,
+   "height": 2004,
+   "bytes": 71894,
    "quality": 80,
    "how": "block"
   }
@@ -54,35 +54,35 @@
   "desktop": {
    "file": "en/subscription-steps-desktop.webp",
    "width": 1441,
-   "height": 573,
-   "bytes": 36210,
+   "height": 668,
+   "bytes": 46948,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/subscription-steps-desktop-800.webp",
    "width": 800,
-   "height": 318,
-   "bytes": 19488,
+   "height": 371,
+   "bytes": 25850,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/subscription-steps.webp",
    "width": 640,
-   "height": 254,
-   "bytes": 14204,
+   "height": 297,
+   "bytes": 19624,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 2.1,
-    "y": 10.7,
+    "y": 9.2,
     "box": [
      0.7,
-     7.6,
+     6.6,
      98.6,
-     20.4
+     17.5
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/subscription-steps-mobile.webp",
    "width": 732,
-   "height": 1858,
-   "bytes": 52072,
+   "height": 2018,
+   "bytes": 68810,
    "quality": 80,
    "how": "block"
   }

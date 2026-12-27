@@ -9,7 +9,7 @@
    "file": "de/press-desktop.webp",
    "width": 1441,
    "height": 391,
-   "bytes": 28710,
+   "bytes": 28714,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,60 @@
    "file": "de/press-desktop-800.webp",
    "width": 800,
    "height": 217,
-   "bytes": 15316,
+   "bytes": 15380,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/press.webp",
    "width": 640,
    "height": 174,
-   "bytes": 11348,
+   "bytes": 11362,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "heading",
+    "x": 2.1,
+    "y": 15.6,
+    "box": [
+     0.7,
+     11.2,
+     98.6,
+     29.9
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "de/press-mobile.webp",
+   "width": 732,
+   "height": 1232,
+   "bytes": 43996,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/press-desktop.webp",
+   "width": 1441,
+   "height": 391,
+   "bytes": 26780,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/press-desktop-800.webp",
+   "width": 800,
+   "height": 217,
+   "bytes": 14280,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/press.webp",
+   "width": 640,
+   "height": 174,
+   "bytes": 10210,
    "quality": 80
   },
   "markers": [
@@ -42,56 +88,10 @@
    }
   ],
   "mobile": {
-   "file": "de/press-mobile.webp",
-   "width": 732,
-   "height": 1232,
-   "bytes": 44422,
-   "quality": 80,
-   "how": "block"
-  }
- },
- "en": {
-  "desktop": {
-   "file": "en/press-desktop.webp",
-   "width": 1441,
-   "height": 391,
-   "bytes": 26586,
-   "quality": 80,
-   "how": "block"
-  },
-  "desktop_small": {
-   "file": "en/press-desktop-800.webp",
-   "width": 800,
-   "height": 217,
-   "bytes": 13990,
-   "quality": 80
-  },
-  "thumb": {
-   "file": "en/thumbs/press.webp",
-   "width": 640,
-   "height": 174,
-   "bytes": 10242,
-   "quality": 80
-  },
-  "markers": [
-   {
-    "setting": "heading",
-    "x": 2.1,
-    "y": 15.8,
-    "box": [
-     0.7,
-     11.3,
-     98.6,
-     29.9
-    ],
-    "n": 1
-   }
-  ],
-  "mobile": {
    "file": "en/press-mobile.webp",
    "width": 732,
    "height": 1232,
-   "bytes": 39528,
+   "bytes": 40636,
    "quality": 80,
    "how": "block"
   }

@@ -9,7 +9,7 @@
    "file": "de/store-locator-desktop.webp",
    "width": 1360,
    "height": 1250,
-   "bytes": 76992,
+   "bytes": 71662,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/store-locator-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 32480,
+   "bytes": 27694,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/store-locator.webp",
    "width": 640,
    "height": 480,
-   "bytes": 23000,
+   "bytes": 19984,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/store-locator-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 86746,
+   "bytes": 99526,
    "quality": 80,
    "how": "block"
   }
@@ -42,7 +42,7 @@
    "file": "en/store-locator-desktop.webp",
    "width": 1360,
    "height": 1250,
-   "bytes": 70320,
+   "bytes": 71308,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/store-locator-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 29564,
+   "bytes": 27176,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/store-locator.webp",
    "width": 640,
    "height": 480,
-   "bytes": 20568,
+   "bytes": 18238,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/store-locator-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 76130,
+   "bytes": 86668,
    "quality": 80,
    "how": "block"
   }

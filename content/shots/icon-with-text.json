@@ -8,47 +8,47 @@
   "desktop": {
    "file": "de/icon-with-text-desktop.webp",
    "width": 1581,
-   "height": 523,
-   "bytes": 28800,
+   "height": 605,
+   "bytes": 33524,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "de/icon-with-text-desktop-800.webp",
    "width": 800,
-   "height": 265,
-   "bytes": 12418,
+   "height": 306,
+   "bytes": 14744,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/icon-with-text.webp",
    "width": 640,
-   "height": 212,
-   "bytes": 8902,
+   "height": 245,
+   "bytes": 10992,
    "quality": 80
   },
   "markers": [
    {
     "setting": "icon_source",
-    "x": 3.8,
-    "y": 46.9,
+    "x": 5.7,
+    "y": 57.7,
     "box": [
-     5.1,
-     44.1,
-     1.9,
-     5.7
+     7,
+     54.9,
+     2.4,
+     6.2
     ],
     "n": 1
    },
    {
     "setting": "text",
-    "x": 3.8,
-    "y": 55.7,
+    "x": 11.5,
+    "y": 44.1,
     "box": [
-     5.1,
-     52.7,
-     21,
-     5.9
+     12.7,
+     41.6,
+     13.1,
+     5.1
     ],
     "n": 2
    }
@@ -56,8 +56,8 @@
   "mobile": {
    "file": "de/icon-with-text-mobile.webp",
    "width": 780,
-   "height": 1208,
-   "bytes": 43342,
+   "height": 1558,
+   "bytes": 52430,
    "quality": 80,
    "how": "section"
   }
@@ -66,47 +66,47 @@
   "desktop": {
    "file": "en/icon-with-text-desktop.webp",
    "width": 1581,
-   "height": 523,
-   "bytes": 30456,
+   "height": 605,
+   "bytes": 34808,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "en/icon-with-text-desktop-800.webp",
    "width": 800,
-   "height": 265,
-   "bytes": 12326,
+   "height": 306,
+   "bytes": 14356,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/icon-with-text.webp",
    "width": 640,
-   "height": 212,
-   "bytes": 8924,
+   "height": 245,
+   "bytes": 10874,
    "quality": 80
   },
   "markers": [
    {
     "setting": "icon_source",
-    "x": 3.8,
-    "y": 47.1,
+    "x": 5.7,
+    "y": 57.9,
     "box": [
-     5.1,
-     44.3,
-     1.9,
-     5.7
+     7,
+     55,
+     2.4,
+     6.2
     ],
     "n": 1
    },
    {
     "setting": "text",
-    "x": 3.8,
-    "y": 55.8,
+    "x": 11.5,
+    "y": 44.3,
     "box": [
-     5.1,
-     52.9,
-     21,
-     5.9
+     12.7,
+     41.7,
+     13.1,
+     5.1
     ],
     "n": 2
    }
@@ -114,8 +114,8 @@
   "mobile": {
    "file": "en/icon-with-text-mobile.webp",
    "width": 780,
-   "height": 1252,
-   "bytes": 46350,
+   "height": 1558,
+   "bytes": 53518,
    "quality": 80,
    "how": "section"
   }

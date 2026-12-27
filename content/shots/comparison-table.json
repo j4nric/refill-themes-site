@@ -1,38 +1,38 @@
 {
  "block": "comparison-table",
- "shop": "nordform",
+ "shop": "ostra",
  "template": "index.json",
  "section": "compare",
  "id": "compare-table",
  "de": {
   "desktop": {
    "file": "de/comparison-table-desktop.webp",
-   "width": 701,
-   "height": 486,
-   "bytes": 14226,
+   "width": 660,
+   "height": 603,
+   "bytes": 12700,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/comparison-table-desktop-800.webp",
-   "width": 701,
-   "height": 486,
-   "bytes": 14226,
+   "width": 660,
+   "height": 603,
+   "bytes": 12700,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/comparison-table.webp",
    "width": 640,
-   "height": 444,
-   "bytes": 12684,
+   "height": 480,
+   "bytes": 12448,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/comparison-table-mobile.webp",
    "width": 732,
-   "height": 940,
-   "bytes": 23180,
+   "height": 874,
+   "bytes": 21252,
    "quality": 80,
    "how": "block"
   }
@@ -40,32 +40,32 @@
  "en": {
   "desktop": {
    "file": "en/comparison-table-desktop.webp",
-   "width": 701,
-   "height": 486,
-   "bytes": 14512,
+   "width": 660,
+   "height": 589,
+   "bytes": 12180,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/comparison-table-desktop-800.webp",
-   "width": 701,
-   "height": 486,
-   "bytes": 14512,
+   "width": 660,
+   "height": 589,
+   "bytes": 12180,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/comparison-table.webp",
    "width": 640,
-   "height": 444,
-   "bytes": 12978,
+   "height": 480,
+   "bytes": 11820,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/comparison-table-mobile.webp",
    "width": 732,
-   "height": 928,
-   "bytes": 24336,
+   "height": 874,
+   "bytes": 20192,
    "quality": 80,
    "how": "block"
   }

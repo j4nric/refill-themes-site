@@ -8,7 +8,7 @@
    "file": "de/sections/collection-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 51532,
+   "bytes": 58426,
    "quality": 80,
    "how": "section"
   },
@@ -16,14 +16,14 @@
    "file": "de/sections/collection-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 23712,
+   "bytes": 26876,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/collection.webp",
    "width": 640,
    "height": 480,
-   "bytes": 16734,
+   "bytes": 19864,
    "quality": 80
   },
   "markers": [
@@ -42,10 +42,10 @@
    {
     "block": "collection-header",
     "x": 3.8,
-    "y": 52.8,
+    "y": 43.9,
     "box": [
      5.1,
-     51.4,
+     42.5,
      89.9,
      3.1
     ],
@@ -59,19 +59,19 @@
      5.1,
      9.1,
      89.9,
-     39
+     30.2
     ],
     "n": 3
    },
    {
     "block": "collection-products",
     "x": 25.3,
-    "y": 70.1,
+    "y": 61.3,
     "box": [
      26.6,
-     68.7,
+     59.9,
      68.4,
-     379
+     348.3
     ],
     "n": 4
    }
@@ -80,7 +80,7 @@
    "file": "de/sections/collection-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 97278,
+   "bytes": 101184,
    "quality": 80,
    "how": "section"
   }
@@ -90,7 +90,7 @@
    "file": "en/sections/collection-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 38420,
+   "bytes": 58102,
    "quality": 80,
    "how": "section"
   },
@@ -98,14 +98,14 @@
    "file": "en/sections/collection-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 18272,
+   "bytes": 27498,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/collection.webp",
    "width": 640,
    "height": 480,
-   "bytes": 13178,
+   "bytes": 20794,
    "quality": 80
   },
   "markers": [
@@ -124,10 +124,10 @@
    {
     "block": "collection-header",
     "x": 3.8,
-    "y": 67.5,
+    "y": 43.9,
     "box": [
      5.1,
-     66.1,
+     42.5,
      89.9,
      3.1
     ],
@@ -141,19 +141,19 @@
      5.1,
      9.1,
      89.9,
-     53.8
+     30.2
     ],
     "n": 3
    },
    {
     "block": "collection-products",
     "x": 25.3,
-    "y": 84.9,
+    "y": 61.3,
     "box": [
      26.6,
-     83.5,
+     59.9,
      68.4,
-     374.4
+     343.6
     ],
     "n": 4
    }
@@ -162,7 +162,7 @@
    "file": "en/sections/collection-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 98778,
+   "bytes": 98516,
    "quality": 80,
    "how": "section"
   }

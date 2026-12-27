@@ -1,4 +1,122 @@
 {
  "section": "window",
- "unavailable": "nodemo_section"
+ "shop": "kessel-und-blatt",
+ "template": "page.herkunft.json",
+ "id": "harvest-window",
+ "de": {
+  "desktop": {
+   "file": "de/sections/window-desktop.webp",
+   "width": 1581,
+   "height": 1100,
+   "bytes": 133054,
+   "quality": 80,
+   "how": "section"
+  },
+  "desktop_small": {
+   "file": "de/sections/window-desktop-800.webp",
+   "width": 800,
+   "height": 557,
+   "bytes": 55518,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/sections/thumbs/window.webp",
+   "width": 640,
+   "height": 445,
+   "bytes": 39918,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "image",
+    "x": 3.8,
+    "y": 8.9,
+    "box": [
+     5.1,
+     7.3,
+     89.9,
+     85.4
+    ],
+    "n": 1
+   },
+   {
+    "block": "_window-item",
+    "x": 7.6,
+    "y": 14.4,
+    "box": [
+     8.9,
+     12.8,
+     32.9,
+     74.5
+    ],
+    "n": 2
+   }
+  ],
+  "mobile": {
+   "file": "de/sections/window-mobile.webp",
+   "width": 780,
+   "height": 1232,
+   "bytes": 52250,
+   "quality": 80,
+   "how": "section"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/sections/window-desktop.webp",
+   "width": 1581,
+   "height": 961,
+   "bytes": 119358,
+   "quality": 80,
+   "how": "section"
+  },
+  "desktop_small": {
+   "file": "en/sections/window-desktop-800.webp",
+   "width": 800,
+   "height": 486,
+   "bytes": 49042,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/sections/thumbs/window.webp",
+   "width": 640,
+   "height": 389,
+   "bytes": 36454,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "image",
+    "x": 3.8,
+    "y": 10.2,
+    "box": [
+     5.1,
+     8.4,
+     89.9,
+     83.3
+    ],
+    "n": 1
+   },
+   {
+    "block": "_window-item",
+    "x": 7.6,
+    "y": 16.4,
+    "box": [
+     8.9,
+     14.6,
+     32.9,
+     70.8
+    ],
+    "n": 2
+   }
+  ],
+  "mobile": {
+   "file": "en/sections/window-mobile.webp",
+   "width": 780,
+   "height": 1178,
+   "bytes": 49134,
+   "quality": 80,
+   "how": "section"
+  }
+ }
 }

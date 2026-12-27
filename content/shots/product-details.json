@@ -1,42 +1,42 @@
 {
  "block": "product-details",
- "shop": "kessel-und-blatt",
+ "shop": "nordform",
  "template": "product.bundle.json",
  "section": "main",
- "id": "set-details",
+ "id": "product-details",
  "de": {
   "desktop": {
    "file": "de/product-details-desktop.webp",
-   "width": 630,
-   "height": 575,
-   "bytes": 29170,
+   "width": 669,
+   "height": 215,
+   "bytes": 11116,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "de/product-details-desktop-800.webp",
-   "width": 630,
-   "height": 575,
-   "bytes": 29170,
+   "width": 669,
+   "height": 215,
+   "bytes": 11116,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-details.webp",
-   "width": 630,
-   "height": 480,
-   "bytes": 24414,
+   "width": 640,
+   "height": 206,
+   "bytes": 11038,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 33.5,
-    "y": 90.4,
+    "x": 4.6,
+    "y": 48.1,
     "box": [
-     36.7,
-     87.4,
-     61.8,
-     14.9
+     1.6,
+     40,
+     96.9,
+     54.9
     ],
     "n": 1
    }
@@ -44,45 +44,45 @@
   "mobile": {
    "file": "de/product-details-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 41312,
+   "height": 394,
+   "bytes": 19406,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  },
  "en": {
   "desktop": {
    "file": "en/product-details-desktop.webp",
-   "width": 630,
-   "height": 575,
-   "bytes": 29432,
+   "width": 669,
+   "height": 215,
+   "bytes": 9366,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "en/product-details-desktop-800.webp",
-   "width": 630,
-   "height": 575,
-   "bytes": 29432,
+   "width": 669,
+   "height": 215,
+   "bytes": 9366,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-details.webp",
-   "width": 630,
-   "height": 480,
-   "bytes": 25886,
+   "width": 640,
+   "height": 206,
+   "bytes": 9292,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 33.5,
-    "y": 90.2,
+    "x": 4.6,
+    "y": 48.1,
     "box": [
-     36.7,
-     87.2,
-     61.8,
-     14.9
+     1.6,
+     40,
+     96.9,
+     54.9
     ],
     "n": 1
    }
@@ -90,10 +90,10 @@
   "mobile": {
    "file": "en/product-details-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 38818,
+   "height": 394,
+   "bytes": 16710,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  }
 }

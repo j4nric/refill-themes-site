@@ -1,42 +1,42 @@
 {
  "block": "bundle-builder",
  "shop": "nordform",
- "template": "index.json",
- "section": "bundle",
+ "template": "product.bundle.json",
+ "section": "builder",
  "id": "bundle-builder",
  "de": {
   "desktop": {
    "file": "de/bundle-builder-desktop.webp",
-   "width": 701,
+   "width": 1441,
    "height": 1250,
-   "bytes": 38820,
+   "bytes": 65844,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/bundle-builder-desktop-800.webp",
-   "width": 701,
+   "width": 800,
    "height": 625,
-   "bytes": 17680,
+   "bytes": 29802,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/bundle-builder.webp",
    "width": 640,
    "height": 480,
-   "bytes": 14070,
+   "bytes": 20814,
    "quality": 80
   },
   "markers": [
    {
     "setting": "list_style",
-    "x": 4.4,
+    "x": 2.1,
     "y": 8,
     "box": [
-     1.5,
+     0.7,
      6.6,
-     97.1,
-     114.7
+     98.6,
+     84.7
     ],
     "n": 1
    }
@@ -45,7 +45,7 @@
    "file": "de/bundle-builder-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 79390,
+   "bytes": 63504,
    "quality": 80,
    "how": "block"
   }
@@ -53,36 +53,36 @@
  "en": {
   "desktop": {
    "file": "en/bundle-builder-desktop.webp",
-   "width": 701,
+   "width": 1441,
    "height": 1250,
-   "bytes": 38912,
+   "bytes": 64372,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/bundle-builder-desktop-800.webp",
-   "width": 701,
+   "width": 800,
    "height": 625,
-   "bytes": 17372,
+   "bytes": 29334,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/bundle-builder.webp",
    "width": 640,
    "height": 480,
-   "bytes": 13752,
+   "bytes": 20500,
    "quality": 80
   },
   "markers": [
    {
     "setting": "list_style",
-    "x": 4.4,
-    "y": 8.1,
+    "x": 2.1,
+    "y": 8,
     "box": [
-     1.5,
-     6.7,
-     97.1,
-     114.7
+     0.7,
+     6.6,
+     98.6,
+     84.7
     ],
     "n": 1
    }
@@ -91,7 +91,7 @@
    "file": "en/bundle-builder-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 80672,
+   "bytes": 65250,
    "quality": 80,
    "how": "block"
   }

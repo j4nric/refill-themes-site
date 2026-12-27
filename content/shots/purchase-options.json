@@ -8,47 +8,47 @@
   "desktop": {
    "file": "de/purchase-options-desktop.webp",
    "width": 669,
-   "height": 599,
-   "bytes": 29674,
+   "height": 518,
+   "bytes": 21650,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/purchase-options-desktop-800.webp",
    "width": 669,
-   "height": 599,
-   "bytes": 29674,
+   "height": 518,
+   "bytes": 21650,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/purchase-options.webp",
    "width": 640,
    "height": 480,
-   "bytes": 23374,
+   "bytes": 20832,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_timeline",
-    "x": 4.6,
-    "y": 81.7,
+    "x": 7.7,
+    "y": 55.5,
     "box": [
-     1.6,
-     78.8,
-     96.9,
-     19.7
+     4.8,
+     52.1,
+     90.6,
+     32.1
     ],
     "n": 1
    },
    {
     "setting": "match_supply",
     "x": 4.6,
-    "y": 9.5,
+    "y": 10.9,
     "box": [
      1.6,
-     6.5,
-     96.9,
-     20
+     7.5,
+     48.5,
+     25
     ],
     "n": 2
    }
@@ -56,8 +56,8 @@
   "mobile": {
    "file": "de/purchase-options-mobile.webp",
    "width": 732,
-   "height": 1302,
-   "bytes": 48652,
+   "height": 848,
+   "bytes": 34810,
    "quality": 80,
    "how": "block"
   }
@@ -66,47 +66,47 @@
   "desktop": {
    "file": "en/purchase-options-desktop.webp",
    "width": 669,
-   "height": 599,
-   "bytes": 29124,
+   "height": 518,
+   "bytes": 23952,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/purchase-options-desktop-800.webp",
    "width": 669,
-   "height": 599,
-   "bytes": 29124,
+   "height": 518,
+   "bytes": 23952,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/purchase-options.webp",
    "width": 640,
    "height": 480,
-   "bytes": 22902,
+   "bytes": 22420,
    "quality": 80
   },
   "markers": [
    {
     "setting": "show_timeline",
-    "x": 4.6,
-    "y": 81.7,
+    "x": 7.7,
+    "y": 55.3,
     "box": [
-     1.6,
-     78.8,
-     96.9,
-     19.7
+     4.8,
+     51.9,
+     90.6,
+     32.1
     ],
     "n": 1
    },
    {
     "setting": "match_supply",
     "x": 4.6,
-    "y": 9.5,
+    "y": 10.7,
     "box": [
      1.6,
-     6.5,
-     96.9,
-     20
+     7.3,
+     48.5,
+     25
     ],
     "n": 2
    }
@@ -114,8 +114,8 @@
   "mobile": {
    "file": "en/purchase-options-mobile.webp",
    "width": 732,
-   "height": 1152,
-   "bytes": 47716,
+   "height": 816,
+   "bytes": 33296,
    "quality": 80,
    "how": "block"
   }

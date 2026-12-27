@@ -8,35 +8,35 @@
   "desktop": {
    "file": "de/carousel-desktop.webp",
    "width": 1360,
-   "height": 301,
-   "bytes": 28114,
+   "height": 394,
+   "bytes": 23374,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/carousel-desktop-800.webp",
    "width": 800,
-   "height": 177,
-   "bytes": 15582,
+   "height": 232,
+   "bytes": 13212,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/carousel.webp",
    "width": 640,
-   "height": 142,
-   "bytes": 11756,
+   "height": 185,
+   "bytes": 10002,
    "quality": 80
   },
   "markers": [
    {
     "block": "quote",
     "x": 2.3,
-    "y": 9.2,
+    "y": 7.1,
     "box": [
      0.8,
-     3.3,
+     2.6,
      48.2,
-     68.2
+     94.9
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/carousel-mobile.webp",
    "width": 732,
-   "height": 490,
-   "bytes": 20182,
+   "height": 570,
+   "bytes": 17390,
    "quality": 80,
    "how": "block"
   }
@@ -54,35 +54,35 @@
   "desktop": {
    "file": "en/carousel-desktop.webp",
    "width": 1360,
-   "height": 301,
-   "bytes": 27230,
+   "height": 341,
+   "bytes": 22322,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/carousel-desktop-800.webp",
    "width": 800,
-   "height": 177,
-   "bytes": 15026,
+   "height": 201,
+   "bytes": 12758,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/carousel.webp",
    "width": 640,
-   "height": 142,
-   "bytes": 11394,
+   "height": 160,
+   "bytes": 9588,
    "quality": 80
   },
   "markers": [
    {
     "block": "quote",
     "x": 2.3,
-    "y": 9.2,
+    "y": 8.3,
     "box": [
      0.8,
-     3.4,
+     3.2,
      48.2,
-     68.2
+     93.8
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/carousel-mobile.webp",
    "width": 732,
-   "height": 490,
-   "bytes": 18076,
+   "height": 502,
+   "bytes": 15788,
    "quality": 80,
    "how": "block"
   }

@@ -9,7 +9,7 @@
    "file": "de/collection-products-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 87992,
+   "bytes": 80082,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/collection-products-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 37578,
+   "bytes": 33416,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/collection-products.webp",
    "width": 640,
    "height": 480,
-   "bytes": 26324,
+   "bytes": 24358,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/collection-products-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 96758,
+   "bytes": 86316,
    "quality": 80,
    "how": "block"
   }
@@ -42,7 +42,7 @@
    "file": "en/collection-products-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 84682,
+   "bytes": 75946,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/collection-products-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 36936,
+   "bytes": 31508,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/collection-products.webp",
    "width": 640,
    "height": 480,
-   "bytes": 25924,
+   "bytes": 23496,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/collection-products-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 95062,
+   "bytes": 83648,
    "quality": 80,
    "how": "block"
   }

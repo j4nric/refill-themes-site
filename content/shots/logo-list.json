@@ -1,0 +1,73 @@
+{
+ "block": "logo-list",
+ "shop": "kessel-und-blatt",
+ "template": "page.standorte.json",
+ "section": "partner",
+ "id": "partner-logos",
+ "de": {
+  "desktop": {
+   "file": "de/logo-list-desktop.webp",
+   "width": 1360,
+   "height": 398,
+   "bytes": 21118,
+   "quality": 80,
+   "how": "context"
+  },
+  "desktop_small": {
+   "file": "de/logo-list-desktop-800.webp",
+   "width": 800,
+   "height": 234,
+   "bytes": 11476,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/logo-list.webp",
+   "width": 640,
+   "height": 187,
+   "bytes": 8918,
+   "quality": 80
+  },
+  "markers": [],
+  "mobile": {
+   "file": "de/logo-list-mobile.webp",
+   "width": 732,
+   "height": 524,
+   "bytes": 16526,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/logo-list-desktop.webp",
+   "width": 1360,
+   "height": 398,
+   "bytes": 20122,
+   "quality": 80,
+   "how": "context"
+  },
+  "desktop_small": {
+   "file": "en/logo-list-desktop-800.webp",
+   "width": 800,
+   "height": 234,
+   "bytes": 13280,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/logo-list.webp",
+   "width": 640,
+   "height": 187,
+   "bytes": 9662,
+   "quality": 80
+  },
+  "markers": [],
+  "mobile": {
+   "file": "en/logo-list-mobile.webp",
+   "width": 732,
+   "height": 524,
+   "bytes": 16270,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

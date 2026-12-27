@@ -9,7 +9,7 @@
    "file": "de/product-price-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 19868,
+   "bytes": 18930,
    "quality": 80,
    "how": "context"
   },
@@ -17,14 +17,14 @@
    "file": "de/product-price-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 19868,
+   "bytes": 18930,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-price.webp",
    "width": 640,
    "height": 480,
-   "bytes": 19116,
+   "bytes": 17384,
    "quality": 80
   },
   "markers": [
@@ -46,7 +46,7 @@
     "y": 49.7,
     "box": [
      26.4,
-     48.1,
+     48.2,
      9.4,
      3.2
     ],
@@ -57,7 +57,7 @@
    "file": "de/product-price-mobile.webp",
    "width": 732,
    "height": 920,
-   "bytes": 27376,
+   "bytes": 25320,
    "quality": 80,
    "how": "context"
   }
@@ -67,7 +67,7 @@
    "file": "en/product-price-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 20636,
+   "bytes": 18854,
    "quality": 80,
    "how": "context"
   },
@@ -75,14 +75,14 @@
    "file": "en/product-price-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 20636,
+   "bytes": 18854,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-price.webp",
    "width": 640,
    "height": 480,
-   "bytes": 19858,
+   "bytes": 18218,
    "quality": 80
   },
   "markers": [
@@ -104,7 +104,7 @@
     "y": 49.7,
     "box": [
      26.4,
-     48.1,
+     48.2,
      9.4,
      3.2
     ],
@@ -115,7 +115,7 @@
    "file": "en/product-price-mobile.webp",
    "width": 732,
    "height": 920,
-   "bytes": 28260,
+   "bytes": 25674,
    "quality": 80,
    "how": "context"
   }

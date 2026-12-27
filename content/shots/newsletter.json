@@ -1,38 +1,38 @@
 {
  "block": "newsletter",
  "shop": "kessel-und-blatt",
- "template": "index.json",
- "section": "journal",
- "id": "journal-newsletter-form",
+ "template": "article.json",
+ "section": "erntebrief",
+ "id": "brief-newsletter",
  "de": {
   "desktop": {
    "file": "de/newsletter-desktop.webp",
    "width": 1360,
-   "height": 575,
-   "bytes": 27576,
+   "height": 416,
+   "bytes": 20920,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/newsletter-desktop-800.webp",
    "width": 800,
-   "height": 338,
-   "bytes": 13752,
+   "height": 245,
+   "bytes": 11538,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/newsletter.webp",
    "width": 640,
-   "height": 271,
-   "bytes": 10166,
+   "height": 196,
+   "bytes": 8614,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/newsletter-mobile.webp",
    "width": 732,
-   "height": 258,
-   "bytes": 3750,
+   "height": 272,
+   "bytes": 5582,
    "quality": 80,
    "how": "block"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/newsletter-desktop.webp",
    "width": 1360,
-   "height": 575,
-   "bytes": 25512,
+   "height": 416,
+   "bytes": 19614,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/newsletter-desktop-800.webp",
    "width": 800,
-   "height": 338,
-   "bytes": 12618,
+   "height": 245,
+   "bytes": 10702,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/newsletter.webp",
    "width": 640,
-   "height": 271,
-   "bytes": 9540,
+   "height": 196,
+   "bytes": 8228,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/newsletter-mobile.webp",
    "width": 732,
-   "height": 258,
-   "bytes": 3622,
+   "height": 272,
+   "bytes": 4678,
    "quality": 80,
    "how": "block"
   }

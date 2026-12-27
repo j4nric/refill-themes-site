@@ -8,35 +8,35 @@
   "desktop": {
    "file": "de/profile-scales-desktop.webp",
    "width": 630,
-   "height": 508,
-   "bytes": 10412,
+   "height": 386,
+   "bytes": 10536,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/profile-scales-desktop-800.webp",
    "width": 630,
-   "height": 508,
-   "bytes": 10412,
+   "height": 386,
+   "bytes": 10536,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/profile-scales.webp",
    "width": 630,
-   "height": 480,
-   "bytes": 8816,
+   "height": 386,
+   "bytes": 10536,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 4.9,
-    "y": 4.6,
+    "y": 7.2,
     "box": [
      1.8,
-     2,
+     2.7,
      96.8,
-     5.1
+     19.4
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/profile-scales-mobile.webp",
    "width": 732,
-   "height": 806,
-   "bytes": 16238,
+   "height": 618,
+   "bytes": 17402,
    "quality": 80,
    "how": "block"
   }
@@ -54,35 +54,35 @@
   "desktop": {
    "file": "en/profile-scales-desktop.webp",
    "width": 630,
-   "height": 508,
-   "bytes": 9696,
+   "height": 386,
+   "bytes": 9644,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/profile-scales-desktop-800.webp",
    "width": 630,
-   "height": 508,
-   "bytes": 9696,
+   "height": 386,
+   "bytes": 9644,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/profile-scales.webp",
    "width": 630,
-   "height": 480,
-   "bytes": 8544,
+   "height": 386,
+   "bytes": 9644,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 4.9,
-    "y": 4.7,
+    "y": 7.3,
     "box": [
      1.8,
-     2.1,
+     2.7,
      96.8,
-     5.1
+     19.4
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/profile-scales-mobile.webp",
    "width": 732,
-   "height": 806,
-   "bytes": 15308,
+   "height": 618,
+   "bytes": 16076,
    "quality": 80,
    "how": "block"
   }

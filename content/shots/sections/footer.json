@@ -7,119 +7,131 @@
   "desktop": {
    "file": "de/sections/footer-desktop.webp",
    "width": 1581,
-   "height": 864,
-   "bytes": 37808,
+   "height": 1209,
+   "bytes": 49240,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "de/sections/footer-desktop-800.webp",
    "width": 800,
-   "height": 437,
-   "bytes": 17390,
+   "height": 612,
+   "bytes": 21434,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/footer.webp",
    "width": 640,
-   "height": 350,
-   "bytes": 12434,
+   "height": 480,
+   "bytes": 16084,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading_uppercase",
     "x": 3.8,
-    "y": 38,
+    "y": 7.4,
     "box": [
      5.1,
-     37,
-     17.1,
-     2.1
+     6.7,
+     22,
+     1.5
     ],
     "n": 1
    },
    {
     "block": "_footer-text",
     "x": 7.8,
-    "y": 39,
+    "y": 8.1,
     "box": [
      5.1,
-     37,
-     17.1,
-     36.8
+     6.7,
+     22,
+     26.3
     ],
     "n": 2
    },
    {
     "block": "_footer-menu",
-    "x": 23.4,
-    "y": 39,
+    "x": 28.3,
+    "y": 8.1,
     "box": [
-     24.7,
-     37,
-     17.1,
-     36.8
+     29.6,
+     6.7,
+     22,
+     26.3
     ],
     "n": 3
    },
    {
     "block": "_footer-newsletter",
-    "x": 62.7,
-    "y": 39,
+    "x": 52.8,
+    "y": 8.1,
     "box": [
-     63.9,
-     37,
-     31,
-     36.8
+     54.1,
+     6.7,
+     40.8,
+     26.3
     ],
     "n": 4
    },
    {
-    "block": "_footer-bottom",
-    "setting": "show_country",
-    "x": 85.5,
-    "y": 85.2,
+    "block": "_footer-social",
+    "x": 3.8,
+    "y": 38.6,
     "box": [
-     86.8,
-     83.2,
-     8.1,
-     6.4
+     5.1,
+     37.1,
+     89.9,
+     3.3
     ],
     "n": 5
    },
    {
     "block": "_footer-bottom",
-    "setting": "show_payment_icons",
-    "x": 3.8,
-    "y": 85.4,
+    "setting": "show_country",
+    "x": 87.4,
+    "y": 55.6,
     "box": [
-     5.1,
-     83.3,
-     30,
-     6.1
+     88.7,
+     54.2,
+     6.2,
+     4.6
     ],
     "n": 6
    },
    {
     "block": "_footer-bottom",
-    "setting": "show_policies",
-    "x": 23.5,
-    "y": 94.8,
+    "setting": "show_payment_icons",
+    "x": 71.7,
+    "y": 49.4,
     "box": [
-     24.7,
-     93,
-     63.5,
-     3.5
+     73,
+     48.2,
+     22,
+     2.5
     ],
     "n": 7
+   },
+   {
+    "block": "_footer-bottom",
+    "setting": "show_policies",
+    "x": 3.8,
+    "y": 56.5,
+    "box": [
+     5.1,
+     55.2,
+     68.8,
+     2.5
+    ],
+    "n": 8
    }
   ],
   "mobile": {
    "file": "de/sections/footer-mobile.webp",
    "width": 780,
-   "height": 2482,
-   "bytes": 56692,
+   "height": 2506,
+   "bytes": 62894,
    "quality": 80,
    "how": "section"
   }
@@ -128,119 +140,131 @@
   "desktop": {
    "file": "en/sections/footer-desktop.webp",
    "width": 1581,
-   "height": 889,
-   "bytes": 37714,
+   "height": 1209,
+   "bytes": 49266,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "en/sections/footer-desktop-800.webp",
    "width": 800,
-   "height": 450,
-   "bytes": 16494,
+   "height": 612,
+   "bytes": 21176,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/footer.webp",
    "width": 640,
-   "height": 360,
-   "bytes": 11798,
+   "height": 480,
+   "bytes": 15978,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading_uppercase",
     "x": 3.8,
-    "y": 37,
+    "y": 7.5,
     "box": [
      5.1,
-     36,
-     17.1,
-     2
+     6.7,
+     22,
+     1.5
     ],
     "n": 1
    },
    {
     "block": "_footer-text",
     "x": 7.8,
-    "y": 37.9,
+    "y": 8.2,
     "box": [
      5.1,
-     36,
-     17.1,
-     35.8
+     6.7,
+     22,
+     26.3
     ],
     "n": 2
    },
    {
     "block": "_footer-menu",
-    "x": 23.4,
-    "y": 37.9,
+    "x": 28.3,
+    "y": 8.2,
     "box": [
-     24.7,
-     36,
-     17.1,
-     35.8
+     29.6,
+     6.7,
+     22,
+     26.3
     ],
     "n": 3
    },
    {
     "block": "_footer-newsletter",
-    "x": 62.7,
-    "y": 37.9,
+    "x": 52.8,
+    "y": 8.2,
     "box": [
-     63.9,
-     36,
-     31,
-     35.8
+     54.1,
+     6.7,
+     40.8,
+     26.3
     ],
     "n": 4
    },
    {
-    "block": "_footer-bottom",
-    "setting": "show_country",
-    "x": 85.5,
-    "y": 82.9,
+    "block": "_footer-social",
+    "x": 3.8,
+    "y": 38.6,
     "box": [
-     86.8,
-     80.9,
-     8.1,
-     6.2
+     5.1,
+     37.2,
+     89.9,
+     3.3
     ],
     "n": 5
    },
    {
     "block": "_footer-bottom",
-    "setting": "show_payment_icons",
-    "x": 3.8,
-    "y": 83,
+    "setting": "show_country",
+    "x": 87.4,
+    "y": 55.7,
     "box": [
-     5.1,
-     81,
-     30,
-     5.9
+     88.7,
+     54.2,
+     6.2,
+     4.6
     ],
     "n": 6
    },
    {
     "block": "_footer-bottom",
-    "setting": "show_policies",
-    "x": 3.8,
-    "y": 95,
+    "setting": "show_payment_icons",
+    "x": 71.7,
+    "y": 49.5,
     "box": [
-     5.1,
-     93.3,
-     71.1,
-     3.4
+     73,
+     48.2,
+     22,
+     2.5
     ],
     "n": 7
+   },
+   {
+    "block": "_footer-bottom",
+    "setting": "show_policies",
+    "x": 3.8,
+    "y": 56.5,
+    "box": [
+     5.1,
+     55.3,
+     69,
+     2.5
+    ],
+    "n": 8
    }
   ],
   "mobile": {
    "file": "en/sections/footer-mobile.webp",
    "width": 780,
-   "height": 2538,
-   "bytes": 55796,
+   "height": 2508,
+   "bytes": 62904,
    "quality": 80,
    "how": "section"
   }

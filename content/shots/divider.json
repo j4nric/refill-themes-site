@@ -8,31 +8,31 @@
   "desktop": {
    "file": "de/divider-desktop.webp",
    "width": 1600,
-   "height": 226,
-   "bytes": 25322,
+   "height": 239,
+   "bytes": 26612,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/divider-desktop-800.webp",
    "width": 800,
-   "height": 113,
-   "bytes": 10538,
+   "height": 120,
+   "bytes": 10968,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/divider.webp",
    "width": 640,
-   "height": 90,
-   "bytes": 6700,
+   "height": 96,
+   "bytes": 7238,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/divider-mobile.webp",
    "width": 732,
-   "height": 492,
-   "bytes": 28850,
+   "height": 506,
+   "bytes": 30152,
    "quality": 80,
    "how": "context"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/divider-desktop.webp",
    "width": 1600,
-   "height": 226,
-   "bytes": 26846,
+   "height": 239,
+   "bytes": 27784,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/divider-desktop-800.webp",
    "width": 800,
-   "height": 113,
-   "bytes": 10620,
+   "height": 120,
+   "bytes": 11156,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/divider.webp",
    "width": 640,
-   "height": 90,
-   "bytes": 6644,
+   "height": 96,
+   "bytes": 7140,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/divider-mobile.webp",
    "width": 732,
-   "height": 492,
-   "bytes": 28730,
+   "height": 506,
+   "bytes": 28414,
    "quality": 80,
    "how": "context"
   }

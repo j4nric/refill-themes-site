@@ -9,7 +9,7 @@
    "file": "de/events-desktop.webp",
    "width": 1360,
    "height": 1250,
-   "bytes": 91392,
+   "bytes": 117204,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/events-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 36818,
+   "bytes": 52494,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/events.webp",
    "width": 640,
    "height": 480,
-   "bytes": 25416,
+   "bytes": 36920,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/events-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 104808,
+   "bytes": 123764,
    "quality": 80,
    "how": "block"
   }
@@ -42,7 +42,7 @@
    "file": "en/events-desktop.webp",
    "width": 1360,
    "height": 1250,
-   "bytes": 90620,
+   "bytes": 113780,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/events-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 36402,
+   "bytes": 50834,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/events.webp",
    "width": 640,
    "height": 480,
-   "bytes": 24928,
+   "bytes": 35546,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/events-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 104140,
+   "bytes": 123712,
    "quality": 80,
    "how": "block"
   }

@@ -341,12 +341,13 @@ async function preparePage(page, url) {
 }
 
 // Findet den Block: Abschnitt, dann n-ter gleichartiger Block im Abschnitt.
-async function locate(page, theme, sectionId, blocks, blockId) {
+async function locate(page, theme, sectionId, blocks, blockId, type) {
   const sectionSel = `[id^="shopify-section-template--"][id$="__${sectionId}"]`;
   const section = await page.$(sectionSel);
   if (!section) return { error: `Abschnitt ${sectionId} nicht auf der Seite` };
   if (!blockId) return { handle: section, how: 'section', section };
-  const block = blocks.find((b) => b.id === blockId);
+  // Eine Gruppe und ein Block darin können dieselbe ID haben („product-details“ in product.bundle.json): der gesuchte Typ zuerst
+  const block = blocks.find((b) => b.id === blockId && b.type === type) || blocks.find((b) => b.id === blockId);
   if (!block) return { error: `Block ${blockId} nicht in der Vorlage`, section };
   const sels = rootSelectors(theme, block.type);
   if (!sels.length) return { error: `kein Selektor für ${block.type}`, section };
@@ -663,7 +664,7 @@ class Shooter {
     await unsettle(page);
     const tpl = this.templates[job.shop][job.template];
     const blocks = sectionBlocks(tpl.sections[job.section]);
-    let found = await locate(page, this.theme, job.section, blocks, job.block);
+    let found = await locate(page, this.theme, job.section, blocks, job.block, job.name);
     if (!found.handle) return { error: found.error };
     const blockEl = found.handle;
     let target = blockEl;
@@ -672,6 +673,12 @@ class Shooter {
     const marks = [];
     if (job.open) await blockEl.evaluate((n) => (n.matches('details') ? n : n.querySelector('details'))?.setAttribute('open', ''));
     if (job.addClass?.[variant]) await blockEl.evaluate((n, c) => n.classList.add(c), job.addClass[variant]);
+    if (job.poster) {
+      // Ein späteres Bild aus dem Video als Startbild: Der Browser hier spielt kein H.264 ab und zeigte sonst immer den Anfang
+      const data = `data:image/jpeg;base64,${fs.readFileSync(path.join(ROOT, job.poster)).toString('base64')}`;
+      await blockEl.evaluate((n, src) => { const v = n.matches('video') ? n : n.querySelector('video'); if (v) v.poster = src; }, data);
+      await page.waitForTimeout(600);
+    }
     if (job.scroll) {
       await page.evaluate((y) => window.scrollTo(0, y), job.scroll);
       await page.waitForTimeout(1200);
@@ -919,6 +926,18 @@ async function shootSection(sh, slug, args) {
 
 // ----------------------------------------------------------------------------- Start
 
+// Feste Fundstellen, die es in den Demo-Vorlagen nicht mehr gibt (umgebaute Seite): melden und die nächste Fundstelle nehmen. Vorher brach der
+// ganze Lauf ab (27.12.2026)
+function dropMissingPlaces(templates) {
+  for (const [slug, cfg] of Object.entries(CONFIG.blocks || {})) {
+    if (!cfg.template) continue;
+    const section = templates[cfg.shop]?.[cfg.template]?.sections?.[cfg.section];
+    if (section && (!cfg.block || sectionBlocks(section).some((b) => b.id === cfg.block))) continue;
+    console.warn(`${slug}: feste Fundstelle ${cfg.shop}/${cfg.template}#${cfg.section}/${cfg.block} gibt es nicht mehr, bitte in shots.config.json ändern`);
+    for (const key of ['shop', 'template', 'section', 'block']) delete cfg[key];
+  }
+}
+
 function jobFor(slug, cand) {
   const cfg = CONFIG.blocks?.[slug] || {};
   return { scope: 'block', ...cand, ...cfg, name: slug };
@@ -1028,6 +1047,7 @@ async function main() {
       await sh.closeAll();
       return;
     }
+    dropMissingPlaces(templates);
     const slugs = index.map((b) => b.slug).filter((s) => !args.only || args.only.includes(s));
     // Nach erster Fundstelle sortieren: gleiche Seiten nacheinander (Seite wird wiederverwendet)
     const plan = slugs.map((s) => ({ slug: s, cands: occurrences(templates, s, pages) }));

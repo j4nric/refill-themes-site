@@ -9,7 +9,7 @@
    "file": "de/faq-desktop.webp",
    "width": 701,
    "height": 351,
-   "bytes": 13498,
+   "bytes": 13488,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/faq-desktop-800.webp",
    "width": 701,
    "height": 351,
-   "bytes": 13498,
+   "bytes": 13488,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/faq.webp",
    "width": 640,
    "height": 320,
-   "bytes": 12482,
+   "bytes": 12444,
    "quality": 80
   },
   "markers": [],
@@ -42,7 +42,7 @@
    "file": "en/faq-desktop.webp",
    "width": 701,
    "height": 351,
-   "bytes": 12912,
+   "bytes": 13154,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/faq-desktop-800.webp",
    "width": 701,
    "height": 351,
-   "bytes": 12912,
+   "bytes": 13154,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/faq.webp",
    "width": 640,
    "height": 320,
-   "bytes": 12064,
+   "bytes": 12010,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/faq-mobile.webp",
    "width": 732,
    "height": 594,
-   "bytes": 15390,
+   "bytes": 15776,
    "quality": 80,
    "how": "block"
   }

@@ -1,0 +1,99 @@
+{
+ "block": "topic-list",
+ "shop": "nordform",
+ "template": "page.faq.json",
+ "section": "groups",
+ "id": "groups-columns",
+ "de": {
+  "desktop": {
+   "file": "de/topic-list-desktop.webp",
+   "width": 1441,
+   "height": 1250,
+   "bytes": 51738,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/topic-list-desktop-800.webp",
+   "width": 800,
+   "height": 625,
+   "bytes": 25280,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/topic-list.webp",
+   "width": 640,
+   "height": 480,
+   "bytes": 17786,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "block": "faq",
+    "x": 35.9,
+    "y": 3,
+    "box": [
+     37.3,
+     0.9,
+     62,
+     27.4
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "de/topic-list-mobile.webp",
+   "width": 732,
+   "height": 2800,
+   "bytes": 72556,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/topic-list-desktop.webp",
+   "width": 1441,
+   "height": 1250,
+   "bytes": 54960,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/topic-list-desktop-800.webp",
+   "width": 800,
+   "height": 625,
+   "bytes": 26984,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/topic-list.webp",
+   "width": 640,
+   "height": 480,
+   "bytes": 18818,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "block": "faq",
+    "x": 35.9,
+    "y": 3,
+    "box": [
+     37.3,
+     0.9,
+     62,
+     27.4
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "en/topic-list-mobile.webp",
+   "width": 732,
+   "height": 2800,
+   "bytes": 78056,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

@@ -2,50 +2,62 @@
  "block": "group",
  "shop": "nordform",
  "template": "index.json",
- "section": "quick-order",
- "id": "quick-order-row",
+ "section": "shelf",
+ "id": "shelf-head",
  "de": {
   "desktop": {
    "file": "de/group-desktop.webp",
    "width": 1441,
-   "height": 486,
-   "bytes": 34224,
+   "height": 171,
+   "bytes": 4968,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/group-desktop-800.webp",
    "width": 800,
-   "height": 270,
-   "bytes": 18984,
+   "height": 95,
+   "bytes": 2906,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/group.webp",
    "width": 640,
-   "height": 216,
-   "bytes": 14646,
+   "height": 76,
+   "bytes": 2362,
    "quality": 80
   },
   "markers": [
    {
-    "block": "button",
-    "x": 77,
-    "y": 87.9,
+    "block": "heading",
+    "x": 2.1,
+    "y": 16.8,
     "box": [
-     78.4,
-     84.3,
-     20.9,
-     13.7
+     0.7,
+     6.6,
+     84.9,
+     87.6
     ],
     "n": 1
+   },
+   {
+    "block": "button",
+    "x": 85.6,
+    "y": 65.4,
+    "box": [
+     87,
+     55.1,
+     12.3,
+     39
+    ],
+    "n": 2
    }
   ],
   "mobile": {
    "file": "de/group-mobile.webp",
    "width": 732,
-   "height": 888,
-   "bytes": 44302,
+   "height": 336,
+   "bytes": 5320,
    "quality": 80,
    "how": "block"
   }
@@ -54,46 +66,58 @@
   "desktop": {
    "file": "en/group-desktop.webp",
    "width": 1441,
-   "height": 370,
-   "bytes": 27032,
+   "height": 171,
+   "bytes": 5002,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/group-desktop-800.webp",
    "width": 800,
-   "height": 205,
-   "bytes": 15380,
+   "height": 95,
+   "bytes": 2904,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/group.webp",
    "width": 640,
-   "height": 164,
-   "bytes": 11472,
+   "height": 76,
+   "bytes": 2242,
    "quality": 80
   },
   "markers": [
    {
-    "block": "button",
-    "x": 80.6,
-    "y": 83.9,
+    "block": "heading",
+    "x": 2.1,
+    "y": 16.2,
     "box": [
-     82,
-     79.1,
-     17.3,
-     18.1
+     0.7,
+     5.9,
+     86,
+     87.6
     ],
     "n": 1
+   },
+   {
+    "block": "button",
+    "x": 86.7,
+    "y": 64.7,
+    "box": [
+     88.1,
+     54.5,
+     11.2,
+     39
+    ],
+    "n": 2
    }
   ],
   "mobile": {
    "file": "en/group-mobile.webp",
    "width": 732,
-   "height": 774,
-   "bytes": 35676,
+   "height": 926,
+   "bytes": 30566,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   }
  }
 }

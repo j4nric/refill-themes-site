@@ -2,40 +2,40 @@
  "block": "data-table",
  "shop": "nordform",
  "template": "product.json",
- "section": "facts",
+ "section": "main",
  "id": "data-table",
  "de": {
   "desktop": {
    "file": "de/data-table-desktop.webp",
-   "width": 701,
+   "width": 669,
    "height": 326,
-   "bytes": 14936,
+   "bytes": 15614,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/data-table-desktop-800.webp",
-   "width": 701,
+   "width": 669,
    "height": 326,
-   "bytes": 14936,
+   "bytes": 15614,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/data-table.webp",
    "width": 640,
-   "height": 298,
-   "bytes": 14160,
+   "height": 312,
+   "bytes": 14586,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 7.1,
+    "x": 7.6,
     "y": 14.8,
     "box": [
-     4.3,
+     4.6,
      9.4,
-     91.4,
+     90.9,
      24.4
     ],
     "n": 1
@@ -45,7 +45,7 @@
    "file": "de/data-table-mobile.webp",
    "width": 732,
    "height": 534,
-   "bytes": 24476,
+   "bytes": 24524,
    "quality": 80,
    "how": "block"
   }
@@ -53,35 +53,35 @@
  "en": {
   "desktop": {
    "file": "en/data-table-desktop.webp",
-   "width": 701,
+   "width": 669,
    "height": 326,
-   "bytes": 17214,
+   "bytes": 16578,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/data-table-desktop-800.webp",
-   "width": 701,
+   "width": 669,
    "height": 326,
-   "bytes": 17214,
+   "bytes": 16578,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/data-table.webp",
    "width": 640,
-   "height": 298,
-   "bytes": 14652,
+   "height": 312,
+   "bytes": 15560,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 7.1,
-    "y": 14.9,
+    "x": 7.6,
+    "y": 14.6,
     "box": [
-     4.3,
-     9.5,
-     91.4,
+     4.6,
+     9.2,
+     90.9,
      24.4
     ],
     "n": 1

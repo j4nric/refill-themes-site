@@ -8,66 +8,66 @@
   "desktop": {
    "file": "de/product-metrics-desktop.webp",
    "width": 669,
-   "height": 579,
-   "bytes": 30124,
+   "height": 592,
+   "bytes": 29554,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/product-metrics-desktop-800.webp",
    "width": 669,
-   "height": 579,
-   "bytes": 30124,
+   "height": 592,
+   "bytes": 29554,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-metrics.webp",
    "width": 640,
    "height": 480,
-   "bytes": 23246,
+   "bytes": 25478,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/product-metrics-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 36278,
+   "height": 224,
+   "bytes": 7056,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  },
  "en": {
   "desktop": {
    "file": "en/product-metrics-desktop.webp",
    "width": 669,
-   "height": 579,
-   "bytes": 29942,
+   "height": 592,
+   "bytes": 28190,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/product-metrics-desktop-800.webp",
    "width": 669,
-   "height": 579,
-   "bytes": 29942,
+   "height": 592,
+   "bytes": 28190,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-metrics.webp",
    "width": 640,
    "height": 480,
-   "bytes": 23254,
+   "bytes": 23446,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/product-metrics-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 37850,
+   "height": 224,
+   "bytes": 7366,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  }
 }

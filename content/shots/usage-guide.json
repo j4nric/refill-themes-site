@@ -7,45 +7,45 @@
  "de": {
   "desktop": {
    "file": "de/usage-guide-desktop.webp",
-   "width": 1360,
-   "height": 451,
-   "bytes": 25676,
+   "width": 1290,
+   "height": 429,
+   "bytes": 21176,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/usage-guide-desktop-800.webp",
    "width": 800,
-   "height": 265,
-   "bytes": 13400,
+   "height": 266,
+   "bytes": 11810,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/usage-guide.webp",
    "width": 640,
-   "height": 212,
-   "bytes": 10316,
+   "height": 213,
+   "bytes": 8440,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2.3,
-    "y": 6.2,
+    "x": 2.4,
+    "y": 6.6,
     "box": [
      0.8,
-     2.4,
-     98.5,
-     8.1
+     2.5,
+     98.4,
+     8.5
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "de/usage-guide-mobile.webp",
-   "width": 732,
-   "height": 1362,
-   "bytes": 34676,
+   "width": 668,
+   "height": 852,
+   "bytes": 30458,
    "quality": 80,
    "how": "block"
   }
@@ -53,45 +53,45 @@
  "en": {
   "desktop": {
    "file": "en/usage-guide-desktop.webp",
-   "width": 1360,
-   "height": 419,
-   "bytes": 25050,
+   "width": 1290,
+   "height": 429,
+   "bytes": 20912,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/usage-guide-desktop-800.webp",
    "width": 800,
-   "height": 246,
-   "bytes": 13852,
+   "height": 266,
+   "bytes": 11218,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/usage-guide.webp",
    "width": 640,
-   "height": 197,
-   "bytes": 10168,
+   "height": 213,
+   "bytes": 8470,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2.3,
-    "y": 6.6,
+    "x": 2.4,
+    "y": 6.4,
     "box": [
      0.8,
      2.4,
-     98.5,
-     8.7
+     98.4,
+     8.5
     ],
     "n": 1
    }
   ],
   "mobile": {
    "file": "en/usage-guide-mobile.webp",
-   "width": 732,
-   "height": 1362,
-   "bytes": 32848,
+   "width": 668,
+   "height": 852,
+   "bytes": 28100,
    "quality": 80,
    "how": "block"
   }

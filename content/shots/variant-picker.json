@@ -9,7 +9,7 @@
    "file": "de/variant-picker-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 32768,
+   "bytes": 28248,
    "quality": 80,
    "how": "context"
   },
@@ -17,24 +17,24 @@
    "file": "de/variant-picker-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 32768,
+   "bytes": 28248,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/variant-picker.webp",
    "width": 640,
    "height": 480,
-   "bytes": 28412,
+   "bytes": 25260,
    "quality": 80
   },
   "markers": [
    {
     "setting": "style",
     "x": 4.6,
-    "y": 45.5,
+    "y": 45.4,
     "box": [
      1.6,
-     42.5,
+     42.4,
      96.9,
      15.3
     ],
@@ -45,7 +45,7 @@
    "file": "de/variant-picker-mobile.webp",
    "width": 732,
    "height": 920,
-   "bytes": 40296,
+   "bytes": 36472,
    "quality": 80,
    "how": "context"
   }
@@ -55,7 +55,7 @@
    "file": "en/variant-picker-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 32004,
+   "bytes": 28618,
    "quality": 80,
    "how": "context"
   },
@@ -63,14 +63,14 @@
    "file": "en/variant-picker-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 32004,
+   "bytes": 28618,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/variant-picker.webp",
    "width": 640,
    "height": 480,
-   "bytes": 27832,
+   "bytes": 26354,
    "quality": 80
   },
   "markers": [
@@ -91,7 +91,7 @@
    "file": "en/variant-picker-mobile.webp",
    "width": 732,
    "height": 920,
-   "bytes": 39102,
+   "bytes": 33644,
    "quality": 80,
    "how": "context"
   }

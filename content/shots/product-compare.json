@@ -9,7 +9,7 @@
    "file": "de/product-compare-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 55452,
+   "bytes": 57596,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/product-compare-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 24030,
+   "bytes": 25290,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-compare.webp",
    "width": 640,
    "height": 480,
-   "bytes": 17452,
+   "bytes": 19212,
    "quality": 80
   },
   "markers": [
@@ -36,7 +36,7 @@
      0.7,
      0.8,
      98.6,
-     3.4
+     9.4
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/product-compare-mobile.webp",
    "width": 732,
-   "height": 1666,
-   "bytes": 53900,
+   "height": 1768,
+   "bytes": 50250,
    "quality": 80,
    "how": "block"
   }
@@ -55,7 +55,7 @@
    "file": "en/product-compare-desktop.webp",
    "width": 1441,
    "height": 1250,
-   "bytes": 53124,
+   "bytes": 56588,
    "quality": 80,
    "how": "block"
   },
@@ -63,14 +63,14 @@
    "file": "en/product-compare-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 23136,
+   "bytes": 24800,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-compare.webp",
    "width": 640,
    "height": 480,
-   "bytes": 16780,
+   "bytes": 18690,
    "quality": 80
   },
   "markers": [
@@ -82,7 +82,7 @@
      0.7,
      0.8,
      98.6,
-     3.4
+     9.4
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/product-compare-mobile.webp",
    "width": 732,
-   "height": 1672,
-   "bytes": 51432,
+   "height": 1734,
+   "bytes": 50904,
    "quality": 80,
    "how": "block"
   }

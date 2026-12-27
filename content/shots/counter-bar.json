@@ -9,7 +9,7 @@
    "file": "de/counter-bar-desktop.webp",
    "width": 711,
    "height": 235,
-   "bytes": 7596,
+   "bytes": 7704,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/counter-bar-desktop-800.webp",
    "width": 711,
    "height": 235,
-   "bytes": 7596,
+   "bytes": 7704,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/counter-bar.webp",
    "width": 640,
    "height": 212,
-   "bytes": 7048,
+   "bytes": 6932,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/counter-bar-mobile.webp",
    "width": 732,
    "height": 376,
-   "bytes": 10968,
+   "bytes": 10720,
    "quality": 80,
    "how": "block"
   }
@@ -42,7 +42,7 @@
    "file": "en/counter-bar-desktop.webp",
    "width": 711,
    "height": 216,
-   "bytes": 7612,
+   "bytes": 8018,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/counter-bar-desktop-800.webp",
    "width": 711,
    "height": 216,
-   "bytes": 7612,
+   "bytes": 8018,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/counter-bar.webp",
    "width": 640,
    "height": 194,
-   "bytes": 7126,
+   "bytes": 7192,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/counter-bar-mobile.webp",
    "width": 732,
    "height": 376,
-   "bytes": 10974,
+   "bytes": 11194,
    "quality": 80,
    "how": "block"
   }

@@ -1,0 +1,99 @@
+{
+ "block": "product-rating",
+ "shop": "nordform",
+ "template": "product.bundle.json",
+ "section": "main",
+ "id": "product-rating",
+ "de": {
+  "desktop": {
+   "file": "de/product-rating-desktop.webp",
+   "width": 669,
+   "height": 575,
+   "bytes": 18590,
+   "quality": 80,
+   "how": "context"
+  },
+  "desktop_small": {
+   "file": "de/product-rating-desktop-800.webp",
+   "width": 669,
+   "height": 575,
+   "bytes": 18590,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/product-rating.webp",
+   "width": 640,
+   "height": 480,
+   "bytes": 16276,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "show_value",
+    "x": 4.6,
+    "y": 50.2,
+    "box": [
+     1.6,
+     47.5,
+     96.9,
+     5.4
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "de/product-rating-mobile.webp",
+   "width": 732,
+   "height": 920,
+   "bytes": 24900,
+   "quality": 80,
+   "how": "context"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/product-rating-desktop.webp",
+   "width": 669,
+   "height": 575,
+   "bytes": 18446,
+   "quality": 80,
+   "how": "context"
+  },
+  "desktop_small": {
+   "file": "en/product-rating-desktop-800.webp",
+   "width": 669,
+   "height": 575,
+   "bytes": 18446,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/product-rating.webp",
+   "width": 640,
+   "height": 480,
+   "bytes": 15990,
+   "quality": 80
+  },
+  "markers": [
+   {
+    "setting": "show_value",
+    "x": 4.6,
+    "y": 50.2,
+    "box": [
+     1.6,
+     47.5,
+     96.9,
+     5.4
+    ],
+    "n": 1
+   }
+  ],
+  "mobile": {
+   "file": "en/product-rating-mobile.webp",
+   "width": 732,
+   "height": 920,
+   "bytes": 25022,
+   "quality": 80,
+   "how": "context"
+  }
+ }
+}

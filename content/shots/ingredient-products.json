@@ -8,35 +8,35 @@
   "desktop": {
    "file": "de/ingredient-products-desktop.webp",
    "width": 1441,
-   "height": 755,
-   "bytes": 28812,
+   "height": 314,
+   "bytes": 16784,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/ingredient-products-desktop-800.webp",
    "width": 800,
-   "height": 419,
-   "bytes": 13150,
+   "height": 174,
+   "bytes": 8732,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/ingredient-products.webp",
    "width": 640,
-   "height": 335,
-   "bytes": 10118,
+   "height": 139,
+   "bytes": 6756,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 2.1,
-    "y": 3.8,
+    "y": 9,
     "box": [
      0.7,
-     1.5,
+     3.4,
      98.6,
-     5.7
+     13.7
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/ingredient-products-mobile.webp",
    "width": 732,
-   "height": 986,
-   "bytes": 34530,
+   "height": 764,
+   "bytes": 22394,
    "quality": 80,
    "how": "block"
   }
@@ -54,35 +54,35 @@
   "desktop": {
    "file": "en/ingredient-products-desktop.webp",
    "width": 1441,
-   "height": 755,
-   "bytes": 29122,
+   "height": 314,
+   "bytes": 17194,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/ingredient-products-desktop-800.webp",
    "width": 800,
-   "height": 419,
-   "bytes": 13262,
+   "height": 174,
+   "bytes": 8722,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/ingredient-products.webp",
    "width": 640,
-   "height": 335,
-   "bytes": 10240,
+   "height": 139,
+   "bytes": 6830,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 2.1,
-    "y": 3.8,
+    "y": 9,
     "box": [
      0.7,
-     1.5,
+     3.4,
      98.6,
-     5.7
+     13.7
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/ingredient-products-mobile.webp",
    "width": 732,
-   "height": 986,
-   "bytes": 35672,
+   "height": 764,
+   "bytes": 22734,
    "quality": 80,
    "how": "block"
   }

@@ -7,35 +7,35 @@
   "desktop": {
    "file": "de/sections/custom-code-desktop.webp",
    "width": 1581,
-   "height": 123,
-   "bytes": 4632,
+   "height": 176,
+   "bytes": 5210,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "de/sections/custom-code-desktop-800.webp",
    "width": 800,
-   "height": 62,
-   "bytes": 1870,
+   "height": 89,
+   "bytes": 2194,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/custom-code.webp",
    "width": 640,
-   "height": 50,
-   "bytes": 1492,
+   "height": 71,
+   "bytes": 1696,
    "quality": 80
   },
   "markers": [
    {
     "setting": "custom_liquid",
     "x": 3.8,
-    "y": 47.6,
+    "y": 68.7,
     "box": [
      5.1,
-     33.3,
-     57,
-     34.3
+     59.9,
+     28.3,
+     17.6
     ],
     "n": 1
    }
@@ -43,8 +43,8 @@
   "mobile": {
    "file": "de/sections/custom-code-mobile.webp",
    "width": 780,
-   "height": 234,
-   "bytes": 6886,
+   "height": 574,
+   "bytes": 7982,
    "quality": 80,
    "how": "section"
   }
@@ -53,35 +53,35 @@
   "desktop": {
    "file": "en/sections/custom-code-desktop.webp",
    "width": 1581,
-   "height": 123,
-   "bytes": 4540,
+   "height": 176,
+   "bytes": 4814,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "en/sections/custom-code-desktop-800.webp",
    "width": 800,
-   "height": 62,
-   "bytes": 1836,
+   "height": 89,
+   "bytes": 2434,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/custom-code.webp",
    "width": 640,
-   "height": 50,
-   "bytes": 1406,
+   "height": 71,
+   "bytes": 1732,
    "quality": 80
   },
   "markers": [
    {
     "setting": "custom_liquid",
     "x": 3.8,
-    "y": 47.6,
+    "y": 69.1,
     "box": [
      5.1,
-     33.4,
-     57,
-     34.3
+     60.3,
+     28.3,
+     17.6
     ],
     "n": 1
    }
@@ -89,8 +89,8 @@
   "mobile": {
    "file": "en/sections/custom-code-mobile.webp",
    "width": 780,
-   "height": 234,
-   "bytes": 7044,
+   "height": 574,
+   "bytes": 8110,
    "quality": 80,
    "how": "section"
   }

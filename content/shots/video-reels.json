@@ -9,7 +9,7 @@
    "file": "de/video-reels-desktop.webp",
    "width": 1360,
    "height": 1030,
-   "bytes": 55466,
+   "bytes": 55530,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/video-reels-desktop-800.webp",
    "width": 800,
    "height": 606,
-   "bytes": 27074,
+   "bytes": 27160,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/video-reels.webp",
    "width": 640,
    "height": 480,
-   "bytes": 19604,
+   "bytes": 19652,
    "quality": 80
   },
   "markers": [
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/video-reels-mobile.webp",
    "width": 732,
-   "height": 1794,
-   "bytes": 27666,
+   "height": 1576,
+   "bytes": 33128,
    "quality": 80,
    "how": "block"
   }
@@ -55,7 +55,7 @@
    "file": "en/video-reels-desktop.webp",
    "width": 1360,
    "height": 1030,
-   "bytes": 52190,
+   "bytes": 53446,
    "quality": 80,
    "how": "block"
   },
@@ -63,14 +63,14 @@
    "file": "en/video-reels-desktop-800.webp",
    "width": 800,
    "height": 606,
-   "bytes": 25906,
+   "bytes": 26038,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/video-reels.webp",
    "width": 640,
    "height": 480,
-   "bytes": 19382,
+   "bytes": 19560,
    "quality": 80
   },
   "markers": [
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/video-reels-mobile.webp",
    "width": 732,
-   "height": 1794,
-   "bytes": 25730,
+   "height": 1534,
+   "bytes": 31198,
    "quality": 80,
    "how": "block"
   }

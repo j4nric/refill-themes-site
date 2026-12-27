@@ -9,7 +9,7 @@
    "file": "de/routine-desktop.webp",
    "width": 691,
    "height": 361,
-   "bytes": 18312,
+   "bytes": 18864,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/routine-desktop-800.webp",
    "width": 691,
    "height": 361,
-   "bytes": 18312,
+   "bytes": 18864,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/routine.webp",
    "width": 640,
    "height": 334,
-   "bytes": 16762,
+   "bytes": 17380,
    "quality": 80
   },
   "markers": [
@@ -34,7 +34,7 @@
     "y": 7.7,
     "box": [
      1.4,
-     2.8,
+     2.9,
      97,
      26.6
     ],
@@ -68,8 +68,8 @@
   "mobile": {
    "file": "de/routine-mobile.webp",
    "width": 732,
-   "height": 712,
-   "bytes": 30530,
+   "height": 772,
+   "bytes": 30758,
    "quality": 80,
    "how": "block"
   }
@@ -79,7 +79,7 @@
    "file": "en/routine-desktop.webp",
    "width": 691,
    "height": 361,
-   "bytes": 15192,
+   "bytes": 15994,
    "quality": 80,
    "how": "block"
   },
@@ -87,14 +87,14 @@
    "file": "en/routine-desktop-800.webp",
    "width": 691,
    "height": 361,
-   "bytes": 15192,
+   "bytes": 15994,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/routine.webp",
    "width": 640,
    "height": 334,
-   "bytes": 13916,
+   "bytes": 14924,
    "quality": 80
   },
   "markers": [
@@ -104,7 +104,7 @@
     "y": 7.7,
     "box": [
      1.4,
-     2.8,
+     2.9,
      97,
      26.6
     ],
@@ -138,8 +138,8 @@
   "mobile": {
    "file": "en/routine-mobile.webp",
    "width": 732,
-   "height": 576,
-   "bytes": 24662,
+   "height": 730,
+   "bytes": 26736,
    "quality": 80,
    "how": "block"
   }

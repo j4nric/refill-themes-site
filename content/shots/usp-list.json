@@ -1,41 +1,41 @@
 {
  "block": "usp-list",
- "shop": "nordform",
+ "shop": "kessel-und-blatt",
  "template": "product.json",
  "section": "main",
  "id": "usps",
  "de": {
   "desktop": {
    "file": "de/usp-list-desktop.webp",
-   "width": 669,
-   "height": 576,
-   "bytes": 25956,
+   "width": 630,
+   "height": 575,
+   "bytes": 28974,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/usp-list-desktop-800.webp",
-   "width": 669,
-   "height": 576,
-   "bytes": 25956,
+   "width": 630,
+   "height": 575,
+   "bytes": 28974,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/usp-list.webp",
-   "width": 640,
+   "width": 630,
    "height": 480,
-   "bytes": 19876,
+   "bytes": 23586,
    "quality": 80
   },
   "markers": [
    {
     "setting": "icon",
-    "x": 3.4,
-    "y": 43.4,
+    "x": 3.7,
+    "y": 47.3,
     "box": [
-     1.6,
-     41.2,
-     3.7,
+     1.8,
+     45.1,
+     4,
      4.3
     ],
     "n": 1
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/usp-list-mobile.webp",
    "width": 732,
-   "height": 922,
-   "bytes": 35428,
+   "height": 920,
+   "bytes": 41272,
    "quality": 80,
    "how": "context"
   }
@@ -53,35 +53,35 @@
  "en": {
   "desktop": {
    "file": "en/usp-list-desktop.webp",
-   "width": 669,
-   "height": 576,
-   "bytes": 27972,
+   "width": 630,
+   "height": 575,
+   "bytes": 31162,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/usp-list-desktop-800.webp",
-   "width": 669,
-   "height": 576,
-   "bytes": 27972,
+   "width": 630,
+   "height": 575,
+   "bytes": 31162,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/usp-list.webp",
-   "width": 640,
+   "width": 630,
    "height": 480,
-   "bytes": 20674,
+   "bytes": 24024,
    "quality": 80
   },
   "markers": [
    {
     "setting": "icon",
-    "x": 3.4,
-    "y": 43.6,
+    "x": 3.7,
+    "y": 47.3,
     "box": [
-     1.6,
-     41.4,
-     3.7,
+     1.8,
+     45.2,
+     4,
      4.3
     ],
     "n": 1
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/usp-list-mobile.webp",
    "width": 732,
-   "height": 922,
-   "bytes": 35908,
+   "height": 920,
+   "bytes": 40506,
    "quality": 80,
    "how": "context"
   }

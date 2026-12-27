@@ -7,23 +7,23 @@
   "desktop": {
    "file": "de/sections/custom-section-desktop.webp",
    "width": 1581,
-   "height": 890,
-   "bytes": 38226,
+   "height": 846,
+   "bytes": 37066,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "de/sections/custom-section-desktop-800.webp",
    "width": 800,
-   "height": 450,
-   "bytes": 18084,
+   "height": 428,
+   "bytes": 17278,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/custom-section.webp",
    "width": 640,
-   "height": 360,
-   "bytes": 13990,
+   "height": 342,
+   "bytes": 13386,
    "quality": 80
   },
   "markers": [
@@ -35,7 +35,7 @@
      0,
      0,
      100,
-     100
+     99.9
     ],
     "n": 1
    },
@@ -47,7 +47,7 @@
      5.1,
      0,
      89.9,
-     100
+     99.9
     ],
     "n": 2
    }
@@ -55,8 +55,8 @@
   "mobile": {
    "file": "de/sections/custom-section-mobile.webp",
    "width": 780,
-   "height": 1864,
-   "bytes": 51682,
+   "height": 1812,
+   "bytes": 51354,
    "quality": 80,
    "how": "section"
   }
@@ -65,23 +65,23 @@
   "desktop": {
    "file": "en/sections/custom-section-desktop.webp",
    "width": 1581,
-   "height": 890,
-   "bytes": 37156,
+   "height": 858,
+   "bytes": 35538,
    "quality": 80,
    "how": "section"
   },
   "desktop_small": {
    "file": "en/sections/custom-section-desktop-800.webp",
    "width": 800,
-   "height": 450,
-   "bytes": 16756,
+   "height": 434,
+   "bytes": 17088,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/custom-section.webp",
    "width": 640,
-   "height": 360,
-   "bytes": 12862,
+   "height": 347,
+   "bytes": 13090,
    "quality": 80
   },
   "markers": [
@@ -93,7 +93,7 @@
      0,
      0.1,
      100,
-     100
+     99.9
     ],
     "n": 1
    },
@@ -105,7 +105,7 @@
      5.1,
      0.1,
      89.9,
-     100
+     99.9
     ],
     "n": 2
    }
@@ -113,8 +113,8 @@
   "mobile": {
    "file": "en/sections/custom-section-mobile.webp",
    "width": 780,
-   "height": 1716,
-   "bytes": 47976,
+   "height": 1662,
+   "bytes": 46358,
    "quality": 80,
    "how": "section"
   }

@@ -1,42 +1,42 @@
 {
  "block": "image-hotspots",
- "shop": "nordform",
- "template": "page.about.json",
- "section": "label",
- "id": "label-hotspots",
+ "shop": "ostra",
+ "template": "index.json",
+ "section": "look",
+ "id": "look-image",
  "de": {
   "desktop": {
    "file": "de/image-hotspots-desktop.webp",
-   "width": 701,
-   "height": 1185,
-   "bytes": 29106,
+   "width": 1360,
+   "height": 639,
+   "bytes": 40498,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/image-hotspots-desktop-800.webp",
-   "width": 701,
-   "height": 625,
-   "bytes": 10528,
+   "width": 800,
+   "height": 376,
+   "bytes": 20216,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/image-hotspots.webp",
    "width": 640,
-   "height": 480,
-   "bytes": 6972,
+   "height": 301,
+   "bytes": 14860,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image",
-    "x": 4.4,
-    "y": 3,
+    "x": 2.3,
+    "y": 4.5,
     "box": [
-     1.5,
-     0.9,
-     97.1,
-     57.4
+     0.8,
+     1.7,
+     50.5,
+     96.7
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/image-hotspots-mobile.webp",
    "width": 732,
-   "height": 1654,
-   "bytes": 40740,
+   "height": 1590,
+   "bytes": 49686,
    "quality": 80,
    "how": "block"
   }
@@ -53,36 +53,36 @@
  "en": {
   "desktop": {
    "file": "en/image-hotspots-desktop.webp",
-   "width": 701,
-   "height": 1216,
-   "bytes": 28640,
+   "width": 1360,
+   "height": 639,
+   "bytes": 40018,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/image-hotspots-desktop-800.webp",
-   "width": 701,
-   "height": 625,
-   "bytes": 10466,
+   "width": 800,
+   "height": 376,
+   "bytes": 20096,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/image-hotspots.webp",
    "width": 640,
-   "height": 480,
-   "bytes": 6876,
+   "height": 301,
+   "bytes": 14862,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image",
-    "x": 4.4,
-    "y": 3,
+    "x": 2.3,
+    "y": 4.4,
     "box": [
-     1.5,
-     0.9,
-     97.1,
-     56
+     0.8,
+     1.6,
+     50.5,
+     96.7
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/image-hotspots-mobile.webp",
    "width": 732,
-   "height": 1702,
-   "bytes": 40794,
+   "height": 1560,
+   "bytes": 46794,
    "quality": 80,
    "how": "block"
   }

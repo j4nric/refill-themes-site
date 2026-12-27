@@ -8,7 +8,7 @@
    "file": "de/sections/announcement-bar-desktop.webp",
    "width": 1581,
    "height": 148,
-   "bytes": 10690,
+   "bytes": 10566,
    "quality": 80,
    "how": "section"
   },
@@ -16,14 +16,14 @@
    "file": "de/sections/announcement-bar-desktop-800.webp",
    "width": 800,
    "height": 75,
-   "bytes": 4574,
+   "bytes": 4536,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/announcement-bar.webp",
    "width": 640,
    "height": 60,
-   "bytes": 3106,
+   "bytes": 3092,
    "quality": 80
   },
   "markers": [
@@ -34,9 +34,9 @@
     "y": 15.7,
     "box": [
      34.5,
-     8.9,
+     3.8,
      24.6,
-     13.6
+     23.7
     ],
     "n": 1
    },
@@ -58,7 +58,7 @@
    "file": "de/sections/announcement-bar-mobile.webp",
    "width": 780,
    "height": 238,
-   "bytes": 8050,
+   "bytes": 8356,
    "quality": 80,
    "how": "section"
   }
@@ -68,7 +68,7 @@
    "file": "en/sections/announcement-bar-desktop.webp",
    "width": 1581,
    "height": 148,
-   "bytes": 10880,
+   "bytes": 10926,
    "quality": 80,
    "how": "section"
   },
@@ -76,14 +76,14 @@
    "file": "en/sections/announcement-bar-desktop-800.webp",
    "width": 800,
    "height": 75,
-   "bytes": 4618,
+   "bytes": 4678,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/announcement-bar.webp",
    "width": 640,
    "height": 60,
-   "bytes": 3142,
+   "bytes": 3190,
    "quality": 80
   },
   "markers": [
@@ -94,9 +94,9 @@
     "y": 15.7,
     "box": [
      35.7,
-     8.9,
+     3.8,
      22.1,
-     13.6
+     23.7
     ],
     "n": 1
    },
@@ -118,7 +118,7 @@
    "file": "en/sections/announcement-bar-mobile.webp",
    "width": 780,
    "height": 238,
-   "bytes": 7148,
+   "bytes": 7432,
    "quality": 80,
    "how": "section"
   }

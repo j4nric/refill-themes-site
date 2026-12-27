@@ -1,54 +1,54 @@
 {
  "block": "blog-posts",
- "shop": "kessel-und-blatt",
- "template": "index.json",
- "section": "journal",
+ "shop": "nordform",
+ "template": "article.json",
+ "section": "more",
  "id": "posts",
  "de": {
   "desktop": {
    "file": "de/blog-posts-desktop.webp",
-   "width": 1360,
-   "height": 1219,
-   "bytes": 128870,
+   "width": 1441,
+   "height": 635,
+   "bytes": 44270,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/blog-posts-desktop-800.webp",
    "width": 800,
-   "height": 625,
-   "bytes": 55692,
+   "height": 353,
+   "bytes": 21514,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/blog-posts.webp",
    "width": 640,
-   "height": 480,
-   "bytes": 41234,
+   "height": 282,
+   "bytes": 15834,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2.3,
-    "y": 3.3,
+    "x": 2.1,
+    "y": 4.9,
     "box": [
-     0.8,
-     1.8,
-     19.9,
-     3
+     0.7,
+     2.1,
+     19.1,
+     6.8
     ],
     "n": 1
    },
    {
     "setting": "all_link_label",
-    "x": 83.4,
-    "y": 3,
+    "x": 83.8,
+    "y": 4.5,
     "box": [
-     84.9,
-     0.9,
-     14.4,
-     5.5
+     85.2,
+     1.7,
+     14.1,
+     10.5
     ],
     "n": 2
    }
@@ -56,8 +56,8 @@
   "mobile": {
    "file": "de/blog-posts-mobile.webp",
    "width": 732,
-   "height": 2800,
-   "bytes": 151832,
+   "height": 1788,
+   "bytes": 72014,
    "quality": 80,
    "how": "block"
   }
@@ -65,48 +65,48 @@
  "en": {
   "desktop": {
    "file": "en/blog-posts-desktop.webp",
-   "width": 1360,
-   "height": 1219,
-   "bytes": 124324,
+   "width": 1441,
+   "height": 635,
+   "bytes": 41472,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/blog-posts-desktop-800.webp",
    "width": 800,
-   "height": 625,
-   "bytes": 53930,
+   "height": 353,
+   "bytes": 20346,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/blog-posts.webp",
    "width": 640,
-   "height": 480,
-   "bytes": 39008,
+   "height": 282,
+   "bytes": 15028,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
-    "x": 2.3,
-    "y": 3.2,
+    "x": 2.1,
+    "y": 4.7,
     "box": [
-     0.8,
-     1.8,
-     20.3,
-     3
+     0.7,
+     2,
+     16.3,
+     6.8
     ],
     "n": 1
    },
    {
     "setting": "all_link_label",
-    "x": 79.9,
-    "y": 3,
+    "x": 86.9,
+    "y": 4.3,
     "box": [
-     81.4,
-     0.9,
-     17.9,
-     5.5
+     88.3,
+     1.6,
+     11,
+     10.5
     ],
     "n": 2
    }
@@ -114,8 +114,8 @@
   "mobile": {
    "file": "en/blog-posts-mobile.webp",
    "width": 732,
-   "height": 2772,
-   "bytes": 148184,
+   "height": 1788,
+   "bytes": 69480,
    "quality": 80,
    "how": "block"
   }

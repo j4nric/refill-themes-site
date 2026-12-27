@@ -8,8 +8,8 @@
   "desktop": {
    "file": "de/cart-items-desktop.webp",
    "width": 935,
-   "height": 1154,
-   "bytes": 32236,
+   "height": 966,
+   "bytes": 39626,
    "quality": 80,
    "how": "block"
   },
@@ -17,22 +17,22 @@
    "file": "de/cart-items-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 19468,
+   "bytes": 27102,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/cart-items.webp",
    "width": 640,
    "height": 480,
-   "bytes": 14540,
+   "bytes": 21234,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/cart-items-mobile.webp",
    "width": 732,
-   "height": 2090,
-   "bytes": 54094,
+   "height": 2190,
+   "bytes": 61610,
    "quality": 80,
    "how": "block"
   }
@@ -41,8 +41,8 @@
   "desktop": {
    "file": "en/cart-items-desktop.webp",
    "width": 935,
-   "height": 1154,
-   "bytes": 28728,
+   "height": 966,
+   "bytes": 37270,
    "quality": 80,
    "how": "block"
   },
@@ -50,22 +50,22 @@
    "file": "en/cart-items-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 16716,
+   "bytes": 25308,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/cart-items.webp",
    "width": 640,
    "height": 480,
-   "bytes": 12126,
+   "bytes": 19464,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/cart-items-mobile.webp",
    "width": 732,
-   "height": 2090,
-   "bytes": 49788,
+   "height": 2190,
+   "bytes": 59096,
    "quality": 80,
    "how": "block"
   }

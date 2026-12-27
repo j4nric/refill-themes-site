@@ -1,38 +1,38 @@
 {
  "block": "video",
- "shop": "ostra",
- "template": "page.nachfuellen.json",
- "section": "steps",
- "id": "steps-video",
+ "shop": "kessel-und-blatt",
+ "template": "page.zubereitung.json",
+ "section": "leaf",
+ "id": "leaf-video",
  "de": {
   "desktop": {
    "file": "de/video-desktop.webp",
    "width": 660,
-   "height": 660,
-   "bytes": 5086,
+   "height": 380,
+   "bytes": 5176,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/video-desktop-800.webp",
    "width": 660,
-   "height": 625,
-   "bytes": 4766,
+   "height": 380,
+   "bytes": 5176,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/video.webp",
    "width": 640,
-   "height": 480,
-   "bytes": 2786,
+   "height": 368,
+   "bytes": 4824,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/video-mobile.webp",
    "width": 732,
-   "height": 732,
-   "bytes": 6408,
+   "height": 426,
+   "bytes": 6608,
    "quality": 80,
    "how": "block"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/video-desktop.webp",
    "width": 660,
-   "height": 660,
-   "bytes": 5156,
+   "height": 380,
+   "bytes": 5148,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/video-desktop-800.webp",
    "width": 660,
-   "height": 625,
-   "bytes": 4838,
+   "height": 380,
+   "bytes": 5148,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/video.webp",
    "width": 640,
-   "height": 480,
-   "bytes": 2778,
+   "height": 368,
+   "bytes": 4814,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/video-mobile.webp",
    "width": 732,
-   "height": 732,
-   "bytes": 6238,
+   "height": 426,
+   "bytes": 6594,
    "quality": 80,
    "how": "block"
   }

@@ -9,7 +9,7 @@
    "file": "de/portion-band-desktop.webp",
    "width": 1600,
    "height": 456,
-   "bytes": 32180,
+   "bytes": 32178,
    "quality": 80,
    "how": "block"
   },
@@ -17,26 +17,26 @@
    "file": "de/portion-band-desktop-800.webp",
    "width": 800,
    "height": 228,
-   "bytes": 14222,
+   "bytes": 14224,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/portion-band.webp",
    "width": 640,
    "height": 182,
-   "bytes": 10832,
+   "bytes": 10930,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image_empty",
     "x": 74.3,
-    "y": 20.8,
+    "y": 20.7,
     "box": [
      75.5,
-     17,
+     16.9,
      18.3,
-     65.2
+     65.3
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/portion-band-mobile.webp",
    "width": 780,
-   "height": 814,
-   "bytes": 31122,
+   "height": 812,
+   "bytes": 31090,
    "quality": 80,
    "how": "block"
   }
@@ -55,7 +55,7 @@
    "file": "en/portion-band-desktop.webp",
    "width": 1600,
    "height": 456,
-   "bytes": 31102,
+   "bytes": 30982,
    "quality": 80,
    "how": "block"
   },
@@ -63,26 +63,26 @@
    "file": "en/portion-band-desktop-800.webp",
    "width": 800,
    "height": 228,
-   "bytes": 13974,
+   "bytes": 13852,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/portion-band.webp",
    "width": 640,
    "height": 182,
-   "bytes": 10488,
+   "bytes": 10524,
    "quality": 80
   },
   "markers": [
    {
     "setting": "image_empty",
     "x": 74.3,
-    "y": 20.9,
+    "y": 20.8,
     "box": [
      75.5,
-     17.1,
+     16.9,
      18.3,
-     65.2
+     65.3
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/portion-band-mobile.webp",
    "width": 780,
-   "height": 814,
-   "bytes": 29232,
+   "height": 812,
+   "bytes": 28954,
    "quality": 80,
    "how": "block"
   }

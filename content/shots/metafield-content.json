@@ -2,41 +2,41 @@
  "block": "metafield-content",
  "shop": "ostra",
  "template": "product.json",
- "section": "details",
+ "section": "main",
  "id": "usage",
  "de": {
   "desktop": {
    "file": "de/metafield-content-desktop.webp",
-   "width": 660,
-   "height": 575,
-   "bytes": 25946,
+   "width": 630,
+   "height": 215,
+   "bytes": 7734,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "de/metafield-content-desktop-800.webp",
-   "width": 660,
-   "height": 575,
-   "bytes": 25946,
+   "width": 630,
+   "height": 215,
+   "bytes": 7734,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/metafield-content.webp",
-   "width": 640,
-   "height": 480,
-   "bytes": 20708,
+   "width": 630,
+   "height": 215,
+   "bytes": 7734,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 4.6,
-    "y": 57.3,
+    "x": 4.9,
+    "y": 48.1,
     "box": [
-     1.6,
-     54.3,
-     97,
-     20.5
+     1.8,
+     40,
+     96.8,
+     54.9
     ],
     "n": 1
    }
@@ -44,45 +44,45 @@
   "mobile": {
    "file": "de/metafield-content-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 33600,
+   "height": 394,
+   "bytes": 13314,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  },
  "en": {
   "desktop": {
    "file": "en/metafield-content-desktop.webp",
-   "width": 660,
-   "height": 575,
-   "bytes": 25556,
+   "width": 630,
+   "height": 215,
+   "bytes": 6632,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "en/metafield-content-desktop-800.webp",
-   "width": 660,
-   "height": 575,
-   "bytes": 25556,
+   "width": 630,
+   "height": 215,
+   "bytes": 6632,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/metafield-content.webp",
-   "width": 640,
-   "height": 480,
-   "bytes": 18238,
+   "width": 630,
+   "height": 215,
+   "bytes": 6632,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
-    "x": 4.6,
-    "y": 57.3,
+    "x": 4.9,
+    "y": 47.7,
     "box": [
-     1.6,
-     54.3,
-     97,
-     20.5
+     1.8,
+     39.6,
+     96.8,
+     54.9
     ],
     "n": 1
    }
@@ -90,10 +90,10 @@
   "mobile": {
    "file": "en/metafield-content-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 31656,
+   "height": 344,
+   "bytes": 10884,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  }
 }

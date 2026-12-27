@@ -8,47 +8,47 @@
   "desktop": {
    "file": "de/product-siblings-desktop.webp",
    "width": 630,
-   "height": 174,
-   "bytes": 6118,
+   "height": 575,
+   "bytes": 27760,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   },
   "desktop_small": {
    "file": "de/product-siblings-desktop-800.webp",
    "width": 630,
-   "height": 174,
-   "bytes": 6118,
+   "height": 575,
+   "bytes": 27760,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-siblings.webp",
    "width": 630,
-   "height": 174,
-   "bytes": 6118,
+   "height": 480,
+   "bytes": 23582,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 4.9,
-    "y": 13,
+    "y": 44.4,
     "box": [
      1.8,
-     6.4,
+     42.4,
      96.8,
-     13.4
+     4
     ],
     "n": 1
    },
    {
     "setting": "style",
     "x": 4.9,
-    "y": 35.6,
+    "y": 51.2,
     "box": [
      1.8,
-     25.5,
+     48.1,
      96.8,
-     69.1
+     9.6
     ],
     "n": 2
    }
@@ -56,57 +56,57 @@
   "mobile": {
    "file": "de/product-siblings-mobile.webp",
    "width": 732,
-   "height": 278,
-   "bytes": 10926,
+   "height": 920,
+   "bytes": 34148,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   }
  },
  "en": {
   "desktop": {
    "file": "en/product-siblings-desktop.webp",
    "width": 630,
-   "height": 201,
-   "bytes": 6874,
+   "height": 575,
+   "bytes": 26246,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   },
   "desktop_small": {
    "file": "en/product-siblings-desktop-800.webp",
    "width": 630,
-   "height": 201,
-   "bytes": 6874,
+   "height": 575,
+   "bytes": 26246,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-siblings.webp",
    "width": 630,
-   "height": 201,
-   "bytes": 6874,
+   "height": 480,
+   "bytes": 22844,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 4.9,
-    "y": 11.3,
+    "y": 44.5,
     "box": [
      1.8,
-     5.5,
+     42.4,
      96.8,
-     11.5
+     4
     ],
     "n": 1
    },
    {
     "setting": "style",
     "x": 4.9,
-    "y": 30.7,
+    "y": 51.3,
     "box": [
      1.8,
-     22,
+     48.2,
      96.8,
-     73
+     9.6
     ],
     "n": 2
    }
@@ -114,10 +114,10 @@
   "mobile": {
    "file": "en/product-siblings-mobile.webp",
    "width": 732,
-   "height": 278,
-   "bytes": 11708,
+   "height": 920,
+   "bytes": 32850,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   }
  }
 }

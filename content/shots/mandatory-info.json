@@ -8,66 +8,66 @@
   "desktop": {
    "file": "de/mandatory-info-desktop.webp",
    "width": 669,
-   "height": 575,
-   "bytes": 30020,
+   "height": 715,
+   "bytes": 38072,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "de/mandatory-info-desktop-800.webp",
    "width": 669,
-   "height": 575,
-   "bytes": 30020,
+   "height": 625,
+   "bytes": 35370,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/mandatory-info.webp",
    "width": 640,
    "height": 480,
-   "bytes": 25480,
+   "bytes": 24018,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/mandatory-info-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 40606,
+   "height": 1364,
+   "bytes": 63802,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  },
  "en": {
   "desktop": {
    "file": "en/mandatory-info-desktop.webp",
    "width": 669,
-   "height": 575,
-   "bytes": 30212,
+   "height": 661,
+   "bytes": 32698,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   },
   "desktop_small": {
    "file": "en/mandatory-info-desktop-800.webp",
    "width": 669,
-   "height": 575,
-   "bytes": 30212,
+   "height": 625,
+   "bytes": 32648,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/mandatory-info.webp",
    "width": 640,
    "height": 480,
-   "bytes": 24344,
+   "bytes": 24878,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/mandatory-info-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 40126,
+   "height": 1278,
+   "bytes": 56042,
    "quality": 80,
-   "how": "context"
+   "how": "block"
   }
  }
 }

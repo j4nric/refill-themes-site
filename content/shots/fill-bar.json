@@ -8,31 +8,31 @@
   "desktop": {
    "file": "de/fill-bar-desktop.webp",
    "width": 701,
-   "height": 575,
-   "bytes": 28042,
+   "height": 578,
+   "bytes": 32386,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "de/fill-bar-desktop-800.webp",
    "width": 701,
-   "height": 575,
-   "bytes": 28042,
+   "height": 578,
+   "bytes": 32386,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/fill-bar.webp",
    "width": 640,
    "height": 480,
-   "bytes": 21220,
+   "bytes": 25336,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/fill-bar-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 38872,
+   "height": 925,
+   "bytes": 40680,
    "quality": 80,
    "how": "context"
   }
@@ -41,31 +41,31 @@
   "desktop": {
    "file": "en/fill-bar-desktop.webp",
    "width": 701,
-   "height": 575,
-   "bytes": 28958,
+   "height": 578,
+   "bytes": 31760,
    "quality": 80,
    "how": "context"
   },
   "desktop_small": {
    "file": "en/fill-bar-desktop-800.webp",
    "width": 701,
-   "height": 575,
-   "bytes": 28958,
+   "height": 578,
+   "bytes": 31760,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/fill-bar.webp",
    "width": 640,
    "height": 480,
-   "bytes": 22536,
+   "bytes": 24662,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/fill-bar-mobile.webp",
    "width": 732,
-   "height": 920,
-   "bytes": 41162,
+   "height": 925,
+   "bytes": 42398,
    "quality": 80,
    "how": "context"
   }

@@ -45,7 +45,7 @@
    "file": "de/image-mobile.webp",
    "width": 732,
    "height": 426,
-   "bytes": 16026,
+   "bytes": 15890,
    "quality": 80,
    "how": "block"
   }
@@ -91,7 +91,7 @@
    "file": "en/image-mobile.webp",
    "width": 732,
    "height": 426,
-   "bytes": 15790,
+   "bytes": 16026,
    "quality": 80,
    "how": "block"
   }

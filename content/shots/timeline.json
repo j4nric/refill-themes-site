@@ -8,23 +8,23 @@
   "desktop": {
    "file": "de/timeline-desktop.webp",
    "width": 1441,
-   "height": 480,
-   "bytes": 33924,
+   "height": 469,
+   "bytes": 33052,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/timeline-desktop-800.webp",
    "width": 800,
-   "height": 266,
-   "bytes": 17920,
+   "height": 260,
+   "bytes": 17594,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/timeline.webp",
    "width": 640,
-   "height": 213,
-   "bytes": 13386,
+   "height": 208,
+   "bytes": 13558,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/timeline-mobile.webp",
    "width": 732,
    "height": 1442,
-   "bytes": 47914,
+   "bytes": 47892,
    "quality": 80,
    "how": "block"
   }
@@ -42,7 +42,7 @@
    "file": "en/timeline-desktop.webp",
    "width": 1441,
    "height": 480,
-   "bytes": 31018,
+   "bytes": 31934,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/timeline-desktop-800.webp",
    "width": 800,
    "height": 266,
-   "bytes": 16540,
+   "bytes": 16634,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/timeline.webp",
    "width": 640,
    "height": 213,
-   "bytes": 12700,
+   "bytes": 12528,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/timeline-mobile.webp",
    "width": 732,
    "height": 1292,
-   "bytes": 43026,
+   "bytes": 43512,
    "quality": 80,
    "how": "block"
   }

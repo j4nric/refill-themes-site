@@ -8,31 +8,31 @@
   "desktop": {
    "file": "de/trust-badges-desktop.webp",
    "width": 669,
-   "height": 214,
-   "bytes": 4370,
+   "height": 575,
+   "bytes": 28604,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   },
   "desktop_small": {
    "file": "de/trust-badges-desktop-800.webp",
    "width": 669,
-   "height": 214,
-   "bytes": 4370,
+   "height": 575,
+   "bytes": 28604,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/trust-badges.webp",
    "width": 640,
-   "height": 205,
-   "bytes": 4600,
+   "height": 480,
+   "bytes": 25044,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "de/trust-badges-mobile.webp",
    "width": 732,
-   "height": 342,
-   "bytes": 7000,
+   "height": 268,
+   "bytes": 6328,
    "quality": 80,
    "how": "block"
   }
@@ -41,33 +41,33 @@
   "desktop": {
    "file": "en/trust-badges-desktop.webp",
    "width": 669,
-   "height": 191,
-   "bytes": 3624,
+   "height": 575,
+   "bytes": 27026,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   },
   "desktop_small": {
    "file": "en/trust-badges-desktop-800.webp",
    "width": 669,
-   "height": 191,
-   "bytes": 3624,
+   "height": 575,
+   "bytes": 27026,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/trust-badges.webp",
    "width": 640,
-   "height": 183,
-   "bytes": 3296,
+   "height": 480,
+   "bytes": 24132,
    "quality": 80
   },
   "markers": [],
   "mobile": {
    "file": "en/trust-badges-mobile.webp",
    "width": 732,
-   "height": 306,
-   "bytes": 5430,
+   "height": 920,
+   "bytes": 35834,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   }
  }
 }

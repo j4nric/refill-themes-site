@@ -8,47 +8,47 @@
   "desktop": {
    "file": "de/impact-desktop.webp",
    "width": 1441,
-   "height": 565,
-   "bytes": 22964,
+   "height": 840,
+   "bytes": 41694,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/impact-desktop-800.webp",
    "width": 800,
-   "height": 314,
-   "bytes": 12642,
+   "height": 466,
+   "bytes": 23026,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/impact.webp",
    "width": 640,
-   "height": 251,
-   "bytes": 9766,
+   "height": 373,
+   "bytes": 18814,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 2.1,
-    "y": 10.7,
+    "y": 7.2,
     "box": [
      0.7,
-     7.6,
+     5.1,
      98.6,
-     20.7
+     27.9
     ],
     "n": 1
    },
    {
     "setting": "text",
-    "x": 2.1,
-    "y": 3.4,
+    "x": 6.1,
+    "y": 3,
     "box": [
      0.7,
-     1.8,
+     1.2,
      98.6,
-     3.2
+     2.1
     ],
     "n": 2
    }
@@ -56,8 +56,8 @@
   "mobile": {
    "file": "de/impact-mobile.webp",
    "width": 732,
-   "height": 1462,
-   "bytes": 31576,
+   "height": 1420,
+   "bytes": 37634,
    "quality": 80,
    "how": "block"
   }
@@ -66,47 +66,47 @@
   "desktop": {
    "file": "en/impact-desktop.webp",
    "width": 1441,
-   "height": 565,
-   "bytes": 21326,
+   "height": 724,
+   "bytes": 38342,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/impact-desktop-800.webp",
    "width": 800,
-   "height": 314,
-   "bytes": 11882,
+   "height": 402,
+   "bytes": 21824,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/impact.webp",
    "width": 640,
-   "height": 251,
-   "bytes": 9096,
+   "height": 322,
+   "bytes": 17164,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 2.1,
-    "y": 10.7,
+    "y": 8.5,
     "box": [
      0.7,
-     7.6,
+     6.1,
      98.6,
-     20.7
+     16.2
     ],
     "n": 1
    },
    {
     "setting": "text",
     "x": 2.1,
-    "y": 3.4,
+    "y": 3,
     "box": [
      0.7,
-     1.8,
+     1.5,
      98.6,
-     3.2
+     2.5
     ],
     "n": 2
    }
@@ -114,8 +114,8 @@
   "mobile": {
    "file": "en/impact-mobile.webp",
    "width": 732,
-   "height": 1462,
-   "bytes": 29650,
+   "height": 1306,
+   "bytes": 34852,
    "quality": 80,
    "how": "block"
   }

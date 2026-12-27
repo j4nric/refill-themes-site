@@ -1,0 +1,73 @@
+{
+ "block": "marquee",
+ "shop": "nordform",
+ "template": "page.aktion.json",
+ "section": "band",
+ "id": "marquee",
+ "de": {
+  "desktop": {
+   "file": "de/marquee-desktop.webp",
+   "width": 1600,
+   "height": 409,
+   "bytes": 25570,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "de/marquee-desktop-800.webp",
+   "width": 800,
+   "height": 204,
+   "bytes": 16214,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "de/thumbs/marquee.webp",
+   "width": 640,
+   "height": 164,
+   "bytes": 12948,
+   "quality": 80
+  },
+  "markers": [],
+  "mobile": {
+   "file": "de/marquee-mobile.webp",
+   "width": 780,
+   "height": 632,
+   "bytes": 22558,
+   "quality": 80,
+   "how": "block"
+  }
+ },
+ "en": {
+  "desktop": {
+   "file": "en/marquee-desktop.webp",
+   "width": 1600,
+   "height": 409,
+   "bytes": 28306,
+   "quality": 80,
+   "how": "block"
+  },
+  "desktop_small": {
+   "file": "en/marquee-desktop-800.webp",
+   "width": 800,
+   "height": 204,
+   "bytes": 17518,
+   "quality": 80
+  },
+  "thumb": {
+   "file": "en/thumbs/marquee.webp",
+   "width": 640,
+   "height": 164,
+   "bytes": 13938,
+   "quality": 80
+  },
+  "markers": [],
+  "mobile": {
+   "file": "en/marquee-mobile.webp",
+   "width": 780,
+   "height": 632,
+   "bytes": 24582,
+   "quality": 80,
+   "how": "block"
+  }
+ }
+}

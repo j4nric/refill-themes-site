@@ -9,7 +9,7 @@
    "file": "de/badge-desktop.webp",
    "width": 670,
    "height": 575,
-   "bytes": 16718,
+   "bytes": 16900,
    "quality": 80,
    "how": "context"
   },
@@ -17,24 +17,24 @@
    "file": "de/badge-desktop-800.webp",
    "width": 670,
    "height": 575,
-   "bytes": 16718,
+   "bytes": 16900,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/badge.webp",
    "width": 640,
    "height": 480,
-   "bytes": 14426,
+   "bytes": 13918,
    "quality": 80
   },
   "markers": [
    {
     "setting": "text",
     "x": 4.6,
-    "y": 5,
+    "y": 4.9,
     "box": [
      1.6,
-     1.9,
+     1.8,
      29.1,
      7
     ],
@@ -45,7 +45,7 @@
    "file": "de/badge-mobile.webp",
    "width": 732,
    "height": 772,
-   "bytes": 32346,
+   "bytes": 32020,
    "quality": 80,
    "how": "context"
   }
@@ -55,7 +55,7 @@
    "file": "en/badge-desktop.webp",
    "width": 670,
    "height": 519,
-   "bytes": 21194,
+   "bytes": 21250,
    "quality": 80,
    "how": "context"
   },
@@ -63,14 +63,14 @@
    "file": "en/badge-desktop-800.webp",
    "width": 670,
    "height": 519,
-   "bytes": 21194,
+   "bytes": 21250,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/badge.webp",
    "width": 640,
    "height": 480,
-   "bytes": 20256,
+   "bytes": 20320,
    "quality": 80
   },
   "markers": [
@@ -91,7 +91,7 @@
    "file": "en/badge-mobile.webp",
    "width": 732,
    "height": 638,
-   "bytes": 28244,
+   "bytes": 28064,
    "quality": 80,
    "how": "context"
   }

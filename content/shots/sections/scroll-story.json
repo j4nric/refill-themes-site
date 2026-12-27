@@ -8,7 +8,7 @@
    "file": "de/sections/scroll-story-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 67800,
+   "bytes": 73254,
    "quality": 80,
    "how": "section"
   },
@@ -16,14 +16,14 @@
    "file": "de/sections/scroll-story-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 30690,
+   "bytes": 31220,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/scroll-story.webp",
    "width": 640,
    "height": 480,
-   "bytes": 22450,
+   "bytes": 23352,
    "quality": 80
   },
   "markers": [
@@ -34,7 +34,7 @@
     "y": 7.2,
     "box": [
      6.1,
-     6.5,
+     6.4,
      5,
      1.4
     ],
@@ -60,7 +60,7 @@
     "y": 3,
     "box": [
      50,
-     0.1,
+     0,
      50,
      50.5
     ],
@@ -71,7 +71,7 @@
    "file": "de/sections/scroll-story-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 87946,
+   "bytes": 86692,
    "quality": 80,
    "how": "section"
   }
@@ -81,7 +81,7 @@
    "file": "en/sections/scroll-story-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 74914,
+   "bytes": 74784,
    "quality": 80,
    "how": "section"
   },
@@ -89,14 +89,14 @@
    "file": "en/sections/scroll-story-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 33390,
+   "bytes": 33438,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/scroll-story.webp",
    "width": 640,
    "height": 480,
-   "bytes": 24456,
+   "bytes": 24350,
    "quality": 80
   },
   "markers": [
@@ -144,7 +144,7 @@
    "file": "en/sections/scroll-story-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 90350,
+   "bytes": 90146,
    "quality": 80,
    "how": "section"
   }
