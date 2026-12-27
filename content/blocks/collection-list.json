@@ -2,7 +2,7 @@
  "slug": "collection-list",
  "kind": "block",
  "source": "blocks/collection-list.liquid",
- "source_sha1": "a40f34219db5",
+ "source_sha1": "91527fe228e1",
  "accepts_blocks": false,
  "en": {
   "name": "Collection list",
@@ -162,6 +162,31 @@
    },
    {
     "type": "select",
+    "id": "mobile_layout",
+    "label": "Layout on phones",
+    "info": "“Swipe row”: below 750 px, one row you swipe sideways, with the next tile peeking in. From 750 px up and on pages with page navigation it is always the grid.",
+    "default": "grid",
+    "options": [
+     {
+      "value": "grid",
+      "label": "Grid"
+     },
+     {
+      "value": "scroll",
+      "label": "Swipe row"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Display",
+      "op": "is_not",
+      "value": "Shelf"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "columns_mobile",
     "label": "Columns on small screens",
     "default": "2",
@@ -181,6 +206,13 @@
       "label": "Display",
       "op": "is_not",
       "value": "Shelf"
+     },
+     "and",
+     {
+      "setting": "mobile_layout",
+      "label": "Layout on phones",
+      "op": "is",
+      "value": "Grid"
      }
     ]
    },
@@ -434,6 +466,31 @@
    },
    {
     "type": "select",
+    "id": "mobile_layout",
+    "label": "Darstellung am Handy",
+    "info": "„Wischreihe“: unter 750 px eine Zeile zum seitlichen Wischen, die nächste Kachel ist angeschnitten. Ab 750 px und auf Seiten mit Seitennavigation immer das Raster.",
+    "default": "grid",
+    "options": [
+     {
+      "value": "grid",
+      "label": "Raster"
+     },
+     {
+      "value": "scroll",
+      "label": "Wischreihe"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "list_style",
+      "label": "Darstellung",
+      "op": "is_not",
+      "value": "Regal"
+     }
+    ]
+   },
+   {
+    "type": "select",
     "id": "columns_mobile",
     "label": "Spalten auf kleinen Bildschirmen",
     "default": "2",
@@ -453,6 +510,13 @@
       "label": "Darstellung",
       "op": "is_not",
       "value": "Regal"
+     },
+     "and",
+     {
+      "setting": "mobile_layout",
+      "label": "Darstellung am Handy",
+      "op": "is",
+      "value": "Raster"
      }
     ]
    },

@@ -18,7 +18,7 @@ Gehen Sie diese Punkte der Reihe nach durch:
 | Abo-Wahl in „Set zusammenstellen“ | „Set im Abo anbieten“ an ist und alle Produkte und Varianten im Set denselben Abo-Plan haben |
 | „Zuletzt angesehen“ | der Besucher in den letzten 30 Tagen Produkte angesehen hat und, wo nötig, im Cookie-Banner zugestimmt hat |
 | „Countdown“ | das Ende in der Zukunft liegt oder ein „Text nach Ablauf“ eingetragen ist |
-| „Fixierte Kaufleiste“ | der Block „Kauf-Buttons“ auf der Seite steht und beim Scrollen verschwindet; auf großen Bildschirmen nur mit „Auch auf großen Bildschirmen“ |
+| „Fixierte Kaufleiste“ | der Block „Kauf-Buttons“ auf der Seite steht und sein Knopf gerade nicht zu sehen ist; auf großen Bildschirmen nur mit „Auch auf großen Bildschirmen“ und ab dem ersten Scrollen |
 | „Set-Inhalt (Bundle)“ | die Variante Bundle-Metafelder hat |
 | „Bewertungssterne“ | eine Bewertungs-App `reviews.rating` befüllt und es mindestens eine Bewertung gibt |
 | „Häufig zusammen gekauft“ | die gewählte Variante verfügbar ist und die Quelle mindestens eine Ergänzung liefert |
@@ -42,7 +42,7 @@ Abschnitt „Kopfzeile“ → **„Anordnung“** → „Menü links, Logo mitti
 
 ## Wie mache ich Produktreihen am Handy wischbar?
 
-In „Produkte aus Kollektion“, „Zuletzt angesehen“ und „Produktempfehlungen“: **„Darstellung am Handy“** → „Wischreihe“. Siehe [Kollektionen und Produktkarten](05-collections.md#produktkarten).
+In „Produkte aus Kollektion“, „Kollektionsliste“, „Zuletzt angesehen“ und „Produktempfehlungen“: **„Darstellung am Handy“** → „Wischreihe“. Siehe [Kollektionen und Produktkarten](05-collections.md#produktkarten).
 
 ## Bilder fehlen
 

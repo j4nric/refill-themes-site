@@ -2,7 +2,7 @@
  "slug": "collection-nav",
  "kind": "block",
  "source": "blocks/collection-nav.liquid",
- "source_sha1": "db9e894b71d8",
+ "source_sha1": "caa43249a232",
  "accepts_blocks": false,
  "en": {
   "name": "Subcollections",

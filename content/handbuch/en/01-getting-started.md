@@ -130,7 +130,7 @@ Wherever a block offers a color, choose between **“Scheme color”**, a **bran
 | **“Spacing”** | Normal or airy (more space between sections and cards) |
 | **“Price tag”** | Plate or hang tag |
 | **“Photo badges”** | “Sale”, “Sold out” and custom badges on product cards and on the product image: in a cutout (the photo makes room), as a paper tag or flush in the corner. All corners on images share this shape (collection name, caption, videos, carousel, scroll story, video reels), and so do certificates, menu and popups |
-| **“Disclosure icon”** | Plus / minus (default) or chevron – accordion, FAQ, collapsible blocks on the product page, filters and the extra fields in the cart (note, delivery date, gift) |
+| **“Disclosure icon”** | Plus / minus (default) or chevron – accordion, FAQ, collapsible blocks on the product page, filters, the extra fields in the cart (note, delivery date, gift) and, on phones, the footer menus |
 
 ### Buttons
 
@@ -147,6 +147,10 @@ Set how the tertiary button looks under **Theme settings → “Buttons”**: **
 > Check this step carefully with the Refill style: the template refers to menus from the demo store. If those menus do not exist in your store, the menu stays empty until you select yours.
 
 The arrangement of logo and menu (logo left or centered), images and featured content in the mega menu, image tiles in the mobile menu, search, country and language, and how the header behaves on scroll are covered in [Header and navigation](04-header.md).
+
+### Bar at the bottom on phones
+
+**Theme settings → “Layout” → “Bar at the bottom on phones”** puts menu, search, account, and cart at the bottom edge of the screen on phones, where they stay in place while scrolling; the header only keeps the logo. See [Header and navigation](04-header.md#bar-at-the-bottom-on-phones) for details.
 
 ### “Back to top” button
 
@@ -171,7 +175,7 @@ Add new sections with **“Add section”**. Ready-made section templates such a
 
 ### Footer
 
-The **“Footer”** section holds **“Text”**, **“Menu”**, **“Newsletter”** and **“Social media”** blocks (up to eight blocks in total). If you leave a menu's **“Heading”** empty, the menu name is used; new menu blocks start with the Shopify menu **“Footer”**. A menu with eight or more links runs in two columns; on phones every menu does. The **“Bottom bar”** optionally shows **“Show country/region selector”**, **“Show language selector”**, **“Show payment icons”** and **“Show policy links”**, plus **“Show flags”** for the country selector. Country and language appear as compact buttons with a list (see [Header and navigation](04-header.md#country-and-language-in-the-footer)) and only appear once more than one country or language is active under **Settings → Markets**.
+The **“Footer”** section holds **“Text”**, **“Menu”**, **“Newsletter”** and **“Social media”** blocks (up to eight blocks in total). If you leave a menu's **“Heading”** empty, the menu name is used; new menu blocks start with the Shopify menu **“Footer”**. A menu with eight or more links runs in two columns; on phones every menu does. Below a window width of 750 px, each menu only shows its heading as a row and opens when tapped; several can stay open. The icon (plus or chevron) follows the theme setting **“Disclosure icon”**. From 750 px up, all links are always shown. The **“Bottom bar”** optionally shows **“Show country/region selector”**, **“Show language selector”**, **“Show payment icons”** and **“Show policy links”**, plus **“Show flags”** for the country selector. Country and language appear as compact buttons with a list (see [Header and navigation](04-header.md#country-and-language-in-the-footer)) and only appear once more than one country or language is active under **Settings → Markets**.
 
 Above the policies, the **“Bottom bar”** has room for two **“Highlighted links”**, outlined and in normal text size, for example “Withdraw from contract here” and “Cancel contracts here”; the payment icons sit to their right. **Show “Cookie settings”** adds a button at the end of the policies that reopens the preferences of Shopify's cookie banner. What both are for is explained under [Mandatory information](11-compliance.md#9-withdrawal-withdraw-from-contract-here).
 

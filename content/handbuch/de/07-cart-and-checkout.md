@@ -11,6 +11,7 @@ Refill hat einen Warenkorb als seitliches Fenster (Drawer) und eine Warenkorbsei
 - Am Handy füllt der Drawer den Bildschirm, am Computer ist er 480 px breit.
 - Legt jemand etwas in den Warenkorb, öffnet der Drawer mit dem Klick und zeigt den Artikel mit Foto und Name; Preise und Summe folgen mit der Antwort des Shops. Lehnt der Shop ab, verschwindet der Artikel wieder und die Meldung steht da.
 - Entfernt jemand einen Artikel, steht acht Sekunden lang **„Rückgängig“** da. Mit Maus oder Tastatur darauf bleibt es stehen.
+- Am Handy lässt sich ein Artikel auch wegwischen, siehe [Artikel wegwischen](#artikel-am-handy-wegwischen).
 - Gehören Positionen aus einer App zusammen (Garantie, Gravur, Bundle), nennen sie ihr Produkt bzw. ihre Bestandteile. Sperrt die App Menge oder Entfernen, fehlen die Knöpfe dafür.
 - Schließt mit Escape, Klick daneben oder dem Schließen-Button; der Fokus kehrt zum Auslöser zurück.
 - Ohne JavaScript führt das Warenkorb-Symbol auf die Warenkorbseite.
@@ -66,7 +67,7 @@ Am Computer stehen die Positionen links und die Übersicht rechts als Karte mit 
 | Abo-Plan mit der Ersparnis in der Leitfarbe; ein Klick öffnet die Auswahl | „Alle 30 Tage · −10 %“ (siehe [Abo](10-subscriptions.md#6-abo-im-warenkorb)) |
 | Reichweite und nächste Lieferung bei Abo-Positionen, dazwischen ein schmaler Füllbalken (nur auf der Warenkorbseite) | „REICHT 30 TAGE · NÄCHSTE: 28.12.“ |
 | Ohne Abo, wenn die Variante einen Plan hat | „IM ABO 1,99 € SPAREN“ |
-| Entfernen | Kreuz am Ende der Zeile; am Handy bei Menge 1 der Papierkorb im Mengenfeld; in der Seitenleiste am Computer der Textlink „Entfernen“ |
+| Entfernen | Kreuz am Ende der Zeile; am Handy bei Menge 1 der Papierkorb im Mengenfeld, oder die Zeile [wegwischen](#artikel-am-handy-wegwischen); in der Seitenleiste am Computer der Textlink „Entfernen“ |
 
 Der Füllbalken zeigt, wie weit die gelieferte Menge bis zur nächsten Lieferung reicht: voll, wenn sie mindestens bis dahin reicht (Menge 2 reicht doppelt so lange). Dafür braucht das Produkt **Portionen pro Packung** (optional Portionen pro Tag, siehe [Produktdaten](09-product-data.md)); ohne diese Angaben entfallen Balken und „Reicht …“, „Nächste: …“ bleibt.
 
@@ -75,6 +76,10 @@ Der Füllbalken zeigt, wie weit die gelieferte Menge bis zur nächsten Lieferung
 **Mengenregeln (B2B):** Haben Varianten in einem Katalog Mindestmenge, Schrittweite oder Höchstmenge (Shopify B2B, „Mengenregeln“), zeigt die Position „Mindestmenge: 6 · Schrittweite: 6“. „+“ und „−“ zählen in dieser Schrittweite, „−“ an der Mindestmenge entfernt die Position, eine Eingabe wie 7 wird auf 6 gesetzt (mit Hinweis). Auf der Produktseite gilt dasselbe am Mengenfeld; ohne Mengenfeld legt „In den Warenkorb“ die Mindestmenge hinein. Ebenso machen es Schnellkauf, Routine, „Häufig zusammen gekauft“, Set und Geschenkverpackung. Reicht der Bestand nicht für die Mindestmenge, bietet das Theme den Kauf nicht an: Produktseite, Karten, Schnellansicht und Produktvergleich zeigen „Nicht verfügbar“, Video-Reels und „Bild mit Markierungen“ nur den Link zum Produkt, „Passt dazu“ lässt es weg, die Schnellbestellliste nennt statt des Mengenfelds die Regel. Gibt es Mengenpreise, steht unter dem Kaufknopf die Liste „Mengenpreise: ab 1 je 9,90 € · ab 10 je 8,90 €“.
 
 Rabatte, Bestands- und Fehlermeldungen erscheinen in den Statusfarben, die sich dem Farbschema anpassen – auch im dunklen Drawer gut lesbar (siehe [Erste Schritte](01-getting-started.md#farben)).
+
+### Artikel am Handy wegwischen
+
+Unter 750 px Fensterbreite lässt sich jede Zeile im Drawer und auf der Warenkorbseite nach links ziehen (in Sprachen, die von rechts nach links laufen, nach rechts). Darunter erscheint die Fläche **„Entfernen“**. Ab rund einem Drittel der Breite oder mit einem schnellen Wisch ist der Artikel entfernt, sonst gleitet die Zeile zurück. Danach steht acht Sekunden lang **„Rückgängig“** da, am Handy auch auf der Warenkorbseite, dort unter dem Titel; es bringt Menge und Abo zurück. Der Papierkorb im Mengenfeld bleibt, damit es auch ohne Wischen geht. Sperrt eine App das Entfernen, bewegt sich die Zeile nicht. Eine Einstellung gibt es dafür nicht.
 
 ### Kasse-Leiste am Handy
 

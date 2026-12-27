@@ -130,7 +130,7 @@ Tipp: Ändern Sie zuerst „Akzent“ und „Text auf Akzent“ – das sind die
 | **„Luft“** | Normal oder luftig (mehr Abstand zwischen Abschnitten und Karten) |
 | **„Preisschild“** | Schild oder Anhänger |
 | **„Badges am Foto“** | „Angebot“, „Ausverkauft“ und eigene Badges auf Produktkarten und am Produktbild: in einer Aussparung (das Foto macht Platz), als Papieranhänger oder bündig in der Ecke. Dieselbe Form haben alle Ecken am Bild (Name der Kollektion, Bildunterschrift, Videos, Karussell, Scroll-Story, Video-Reels), Siegel, Menü und Popups |
-| **„Aufklapper-Symbol“** | Plus / Minus (Standard) oder Pfeil – Akkordeon, FAQ, Aufklapper der Produktseite, Filter und die Zusatzfelder im Warenkorb (Notiz, Wunschtermin, Geschenk) |
+| **„Aufklapper-Symbol“** | Plus / Minus (Standard) oder Pfeil – Akkordeon, FAQ, Aufklapper der Produktseite, Filter, die Zusatzfelder im Warenkorb (Notiz, Wunschtermin, Geschenk) und am Handy die Menüs der Fußzeile |
 
 ### Buttons
 
@@ -147,6 +147,10 @@ Wie der Tertiär-Button aussieht, legen Sie unter **Theme-Einstellungen → „B
 > Prüfen Sie diesen Schritt beim Stil Refill besonders: Die Vorlage nennt Menüs aus dem Demo-Shop. Gibt es diese Menüs in Ihrem Shop nicht, bleibt das Menü leer, bis Sie Ihres auswählen.
 
 Die Anordnung von Logo und Menü (Logo links oder mittig), Bilder und Hervorhebungen im Mega-Menü, Bildkacheln im mobilen Menü, die Suche, Land und Sprache sowie das Verhalten der Kopfzeile beim Scrollen beschreibt [Kopfzeile und Navigation](04-header.md).
+
+### Leiste unten am Handy
+
+**Theme-Einstellungen → „Layout“ → „Leiste unten am Handy“** legt Menü, Suche, Konto und Warenkorb am Handy an den unteren Bildschirmrand, wo sie beim Scrollen stehen bleiben; oben steht nur noch das Logo. Einzelheiten in [Kopfzeile und Navigation](04-header.md#leiste-unten-am-handy).
 
 ### Button „Nach oben“
 
@@ -171,7 +175,7 @@ Neue Abschnitte fügen Sie über **„Abschnitt hinzufügen“** ein. Fertige Vo
 
 ### Fußzeile
 
-Abschnitt **„Fußzeile“** mit Blöcken **„Text“**, **„Menü“**, **„Newsletter“** und **„Social Media“** (zusammen bis zu acht Blöcke). Lassen Sie die **„Überschrift“** eines Menüs leer, erscheint der Name des Menüs; neue Menü-Blöcke sind mit dem Shopify-Menü **„Footer“** vorbelegt. Ein Menü ab acht Links steht in zwei Spalten, am Handy jedes Menü. Die **„Untere Leiste“** zeigt optional **„Auswahl Land/Region anzeigen“**, **„Sprachauswahl anzeigen“**, **„Zahlungssymbole anzeigen“**, **„Links zu Rechtstexten anzeigen“**, dazu **„Flaggen anzeigen“** für die Länderauswahl. Land und Sprache erscheinen als kompakte Knöpfe mit Liste (siehe [Kopfzeile und Navigation](04-header.md#land-und-sprache-in-der-fu%C3%9Fzeile)), erst, wenn unter **Einstellungen → Märkte** mehr als ein Land bzw. eine Sprache aktiv ist.
+Abschnitt **„Fußzeile“** mit Blöcken **„Text“**, **„Menü“**, **„Newsletter“** und **„Social Media“** (zusammen bis zu acht Blöcke). Lassen Sie die **„Überschrift“** eines Menüs leer, erscheint der Name des Menüs; neue Menü-Blöcke sind mit dem Shopify-Menü **„Footer“** vorbelegt. Ein Menü ab acht Links steht in zwei Spalten, am Handy jedes Menü. Unter 750 px Fensterbreite zeigt jedes Menü nur seine Überschrift als Zeile und klappt beim Antippen auf; mehrere können offen bleiben. Das Symbol (Plus oder Pfeil) folgt der Theme-Einstellung **„Aufklapper-Symbol“**. Ab 750 px stehen immer alle Links da. Die **„Untere Leiste“** zeigt optional **„Auswahl Land/Region anzeigen“**, **„Sprachauswahl anzeigen“**, **„Zahlungssymbole anzeigen“**, **„Links zu Rechtstexten anzeigen“**, dazu **„Flaggen anzeigen“** für die Länderauswahl. Land und Sprache erscheinen als kompakte Knöpfe mit Liste (siehe [Kopfzeile und Navigation](04-header.md#land-und-sprache-in-der-fu%C3%9Fzeile)), erst, wenn unter **Einstellungen → Märkte** mehr als ein Land bzw. eine Sprache aktiv ist.
 
 Über den Rechtstexten hat die **„Untere Leiste“** Platz für zwei **„Hervorgehobene Links“**, umrandet und in normaler Schriftgröße, z. B. „Vertrag widerrufen“ und „Verträge hier kündigen“; rechts daneben stehen die Zahlungssymbole. **„Cookie-Einstellungen“ anzeigen** ergänzt am Ende der Rechtstexte einen Knopf, der die Auswahl von Shopifys Cookie-Banner wieder öffnet. Wofür beides gut ist, steht unter [Pflichtangaben](11-compliance.md#9-widerruf-vertrag-widerrufen).
 

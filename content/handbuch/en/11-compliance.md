@@ -148,6 +148,7 @@ The theme itself sets no cookies; your store's cookies come from Shopify and you
 | Cart | `refill:cart-last-added`, `refill:cart-drawer` | the product added last, the last state of the cart drawer | until the tab is closed |
 | Product page | `refill:buy-missed` | the address of a product page where “Add to cart” did not work | until the tab is closed |
 | Contact form | `refill:contact:…` | the answers and the time of sending, so nothing is lost after an error and the confirmation can show both; deleted after sending | until the tab is closed |
+| “Tiles or list on phones” (collection) | `refill-view` | the chosen view | with consent, until the browser storage is cleared; otherwise until the tab is closed |
 | Animation | `refill:hero-greeted` | that the greeting in the hero has already run | until the tab is closed |
 
 **Consent for “Recently viewed”:** the theme first asks Shopify whether the store may remember preferences. If your store requires consent in a country (Shopify admin → **Settings → Customer privacy**), the history there only starts once the visitor agrees in the cookie banner. If someone declines, the theme deletes an existing history. If you use an app instead of Shopify's banner, it has to pass the answer on to Shopify (Customer Privacy API); otherwise “Recently viewed” stays empty in those countries.

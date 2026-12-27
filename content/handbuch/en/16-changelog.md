@@ -6,9 +6,12 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
-### December 27, 2026 – Full rows, centered logo, reorganized pages
+### December 27, 2026 – Phones, full rows, centered logo
 
 **Please check**
+- **Collections on phones:** long descriptions take one line with “More”, the product count sits in the “Filter” field, and with “In the heading” the other collections are a row to swipe. Your products start higher up as a result. **“Description on phones”** → “Full text” keeps showing the whole text. See [Designing the header](05-collections.md#designing-the-header).
+- **Sticky buy bar on phones:** price and buy button sit at the bottom of the screen from the start, not only after the first scroll. When the page’s own buy button comes into view, the bar makes way.
+- **Footer on phones:** each menu with a heading shows only its heading and opens when tapped; several can stay open. The icon (plus or chevron) follows “Disclosure icon”.
 - **Collapsibles are plain again:** each row shows only its title and icon. Results, designation and manufacturer are inside; the “Short answer” on FAQ entries and collapsible entries is gone.
 - **Quantity field:** how long the quantity lasts now only shows with **“Reach in the quantity field”** (Theme settings → “Product data”). In the Pumice style it is off.
 - **“Menu left, logo centered”:** the logo is centered only once the menu fits beside it on one line. On narrower windows it sits on the left. Before, longer menus wrapped to two lines there and the header got taller. See [Header and navigation](04-header.md#desktop-appearance).
@@ -19,10 +22,21 @@ First version for the Theme Store. From now on settings and block types are only
 - **Page titles** of the blog, “All collections”, product comparison and policies are as large as on your other pages and sit on the left.
 
 **New**
+- **Filter and sorting stay within reach on phones:** once the bar is out of view, “Filter” and “Sort” float at the bottom edge until the end of the list. After a choice, the new list starts from the top.
+- **Bar at the bottom on phones:** menu, search, account and cart sit at the bottom edge of the screen, within reach of the thumb, and stay there while scrolling. Only the logo remains at the top. Turn it on under Theme settings → “Layout”. See [Bar at the bottom on phones](04-header.md#bar-at-the-bottom-on-phones).
+- **Mobile menu “Shelf”:** with **“Open the first tab right away”** in the “Menu” block, the categories are already there when the menu opens.
+- **Tiles or list on phones:** a small switch above the products, turned on with **“Tiles or list on phones”** in the “Collection: product list” block.
+- **Shorter cards on phones** and **Second image on phones by swiping:** two new settings under Theme settings → “Product data” → “Product cards”. See [Shorter cards on phones](05-collections.md#shorter-cards-on-phones).
+- **Product media on phones:** the “Product media” block has a new **“Layout on phones”** setting. “Next image peeks in” shows the start of the next image at the right edge; “Edge to edge” fills the full width right below the header, and the back arrow sits in the corner of the image.
+- **Collection list on phones:** **“Layout on phones”** → “Swipe row” puts the tiles in one row to swipe sideways. Swipe rows placed directly in a section run to both edges of the screen.
+- **Cart on phones:** items can be swiped away to the side, a “Remove” area appears underneath. “Undo” is now also available on the cart page on phones.
 - **Templates of all three styles:** home pages, product pages, “About” and subscription pages are shorter and lead to products sooner. [Theme styles](02-presets.md#overview) lists how the styles differ in header, cards, cart and footer. Existing stores don’t change.
 - **Data table:** new setting **“Heading level”**.
 
 **Fixed**
+- **Page past the end of a collection:** an old link shows the way to the first page. It used to say “No products match these filters”.
+- **Gift card page and password page:** with large rounded corners, the QR code no longer sticks out of a circle, and the colored area of the password page fills the whole window.
+- **“Compare” on the card** no longer pushes the content past the card’s border on very narrow phones.
 - **Cart count:** as a bubble or dot it is now visible on the filled button, in your store’s lead color. It used to have the color of the button.
 - **Profile scales on product cards:** long names such as “Intensity” no longer break in the middle of the word on phones, and the number no longer touches the card next to it.
 - **Social networks** with icon and name sit side by side.

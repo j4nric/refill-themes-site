@@ -2,7 +2,7 @@
  "slug": "collection-header",
  "kind": "block",
  "source": "blocks/collection-header.liquid",
- "source_sha1": "8a9e7e406de6",
+ "source_sha1": "d345827ba780",
  "accepts_blocks": false,
  "en": {
   "name": "Collection: header",
@@ -13,6 +13,33 @@
     "id": "show_description",
     "label": "Show description",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "description_mobile",
+    "label": "Description on phones",
+    "default": "line",
+    "options": [
+     {
+      "value": "line",
+      "label": "One line with “More”"
+     },
+     {
+      "value": "full",
+      "label": "Full text"
+     },
+     {
+      "value": "none",
+      "label": "Don’t show"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_description",
+      "label": "Show description",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "checkbox",
@@ -242,6 +269,33 @@
     "id": "show_description",
     "label": "Beschreibung anzeigen",
     "default": true
+   },
+   {
+    "type": "select",
+    "id": "description_mobile",
+    "label": "Beschreibung am Handy",
+    "default": "line",
+    "options": [
+     {
+      "value": "line",
+      "label": "Eine Zeile mit „Mehr“"
+     },
+     {
+      "value": "full",
+      "label": "Ganzer Text"
+     },
+     {
+      "value": "none",
+      "label": "Nicht zeigen"
+     }
+    ],
+    "visible_if": [
+     {
+      "setting": "show_description",
+      "label": "Beschreibung anzeigen",
+      "op": "on"
+     }
+    ]
    },
    {
     "type": "checkbox",

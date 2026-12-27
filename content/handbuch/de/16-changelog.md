@@ -6,9 +6,12 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
-### 27. Dezember 2026 – Volle Reihen, Logo in der Mitte, neu geordnete Seiten
+### 27. Dezember 2026 – Handy, volle Reihen, Logo in der Mitte
 
 **Bitte prüfen**
+- **Kollektion am Handy:** Lange Beschreibungen stehen in einer Zeile mit „Mehr“, die Zahl der Produkte steht im Feld „Filter“, und mit „In der Überschrift“ sind die anderen Kollektionen eine Reihe zum Wischen. Ihre Produkte beginnen dadurch höher. Den ganzen Text zeigt weiter **„Beschreibung am Handy“** → „Ganzer Text“. Siehe [Kopfbereich gestalten](05-collections.md#kopfbereich-gestalten).
+- **Fixierte Kaufleiste am Handy:** Preis und Kaufknopf stehen von Anfang an am unteren Rand, nicht erst nach dem ersten Scrollen. Kommt der Kaufknopf der Seite ins Bild, macht die Leiste Platz.
+- **Fußzeile am Handy:** Jedes Menü mit Überschrift zeigt nur seine Überschrift und klappt beim Antippen auf; mehrere können offen bleiben. Das Symbol (Plus oder Pfeil) folgt „Aufklapper-Symbol“.
 - **„Menü links, Logo mittig“:** Das Logo steht erst in der Mitte, wenn das Menü links daneben in eine Zeile passt. Auf schmaleren Fenstern steht es links. Vorher brachen längere Menüs dort in zwei Zeilen um, und die Kopfzeile wurde höher. Siehe [Kopfzeile und Navigation](04-header.md#darstellung-am-desktop).
 - **Kollektionen mit Aktionskachel:** Am Ende steht keine Reihe mit einem einzelnen Produkt mehr. Es erscheint mit „Mehr laden“, die Anzeige zählt mit.
 - **Aufklapper sind wieder schlicht:** Jede Zeile zeigt nur Titel und Symbol. Ergebnisse, Bezeichnung und Hersteller stehen im Inhalt; die „Kurzantwort“ an FAQ und aufklappbaren Einträgen entfällt.
@@ -19,10 +22,21 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Seitentitel** von Blog, „Alle Kollektionen“, Produktvergleich und Rechtstexten sind so groß wie auf Ihren anderen Seiten und stehen links.
 
 **Neu**
+- **Filter und Sortierung kommen am Handy mit:** Ist die Leiste aus dem Bild, schweben „Filter“ und „Sortieren“ am unteren Rand, bis das Ende der Liste erreicht ist. Nach einer Wahl steht die neue Liste von oben da.
+- **Leiste unten am Handy:** Menü, Suche, Konto und Warenkorb stehen am unteren Bildschirmrand, in Reichweite des Daumens, und bleiben beim Scrollen da. Oben steht nur noch das Logo. Einzuschalten unter Theme-Einstellungen → „Layout“. Siehe [Leiste unten am Handy](04-header.md#leiste-unten-am-handy).
+- **Mobiles Menü „Regal“:** Mit **„Ersten Reiter gleich öffnen“** im Block „Menü“ stehen die Kategorien schon da, wenn das Menü aufgeht.
+- **Kacheln oder Liste am Handy:** ein kleiner Schalter über den Produkten, einzuschalten mit **„Kacheln oder Liste am Handy“** im Block „Kollektion: Produktliste“.
+- **Kürzere Karten am Handy** und **Zweites Bild am Handy durch Wischen:** zwei neue Einstellungen unter Theme-Einstellungen → „Produktdaten“ → „Produktkarten“. Siehe [Kürzere Karten am Handy](05-collections.md#kürzere-karten-am-handy).
+- **Produktbilder am Handy:** Der Block „Produktbilder“ hat die neue Einstellung **„Darstellung am Handy“**. „Nächstes Bild schaut hervor“ zeigt am rechten Rand schon den Anfang des nächsten Bilds; „Bis an den Rand“ füllt die ganze Breite direkt unter der Kopfzeile, der Pfeil zurück sitzt dann in der Ecke des Bilds.
+- **Kollektionsliste am Handy:** **„Darstellung am Handy“** → „Wischreihe“ stellt die Kacheln in eine Zeile zum seitlichen Wischen. Wischreihen, die direkt in einem Abschnitt liegen, laufen bis an beide Bildschirmränder.
+- **Warenkorb am Handy:** Ein Artikel lässt sich zur Seite wegwischen, darunter erscheint „Entfernen“. „Rückgängig“ gibt es am Handy jetzt auch auf der Warenkorbseite.
 - **Vorlagen aller drei Stile:** Startseiten, Produktseiten, „Über uns“ und Abo-Seiten sind kürzer und führen früher zu Produkten. Die Unterschiede der Stile bei Kopfzeile, Karten, Warenkorb und Fuß stehen unter [Stile](02-presets.md#überblick). In bestehenden Shops ändert sich nichts.
 - **Datentabelle:** neue Einstellung **„Ebene der Überschrift“**.
 
 **Behoben**
+- **Seite hinter dem Ende einer Kollektion:** Ein alter Link zeigt den Weg zur ersten Seite. Vorher stand dort „Keine Produkte passen zu diesen Filtern“.
+- **Gutscheinseite und Passwortseite:** Mit großer Eckenrundung ragt der QR-Code nicht mehr aus einem Kreis, und die farbige Fläche der Passwortseite füllt das ganze Fenster.
+- **„Vergleichen“ auf der Karte** schiebt auf sehr schmalen Handys den Inhalt nicht mehr über den Rahmen der Karte.
 - **Zahl am Warenkorb:** Als Blase oder Punkt ist sie auf dem gefüllten Knopf zu sehen, in der Leitfarbe Ihres Shops. Vorher hatte sie die Farbe des Knopfs.
 - **Profil-Skalen auf Produktkarten:** Lange Namen wie „Intensität“ brechen am Handy nicht mehr mitten im Wort, und die Zahl stößt nicht mehr an die Karte daneben.
 - **Soziale Netzwerke** mit Symbol und Namen stehen nebeneinander.

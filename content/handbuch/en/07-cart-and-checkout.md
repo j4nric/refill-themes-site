@@ -11,6 +11,7 @@ Refill has a slide-out cart (drawer) and a cart page. Both show the same content
 - On phones the drawer fills the screen; on computers it is 480 px wide.
 - When someone adds an item, the drawer opens with the click and shows it with photo and name; prices and the total follow with the store’s answer. If the store declines, the item disappears again and the message is shown.
 - When someone removes an item, **“Undo”** stays there for eight seconds. With the mouse or keyboard on it, it stays.
+- On phones, items can also be swiped away, see [Swiping items away](#swiping-items-away-on-phones).
 - Items from an app that belong together (warranty, engraving, bundle) name their product or their components. If the app locks quantity or removal, the buttons for it are left out.
 - Closes with Escape, a click outside or the close button; focus returns to where it came from.
 - Without JavaScript, the cart icon leads to the cart page.
@@ -67,7 +68,7 @@ On computers the items sit on the left and the summary on the right as a card wi
 | Subscription plan with the savings in the lead color; a click opens the selection | “Every 30 days · −10%” (see [Subscriptions](10-subscriptions.md#6-subscriptions-in-the-cart)) |
 | Supply and next delivery for subscription items, with a narrow fill bar between them (cart page only) | “LASTS 30 DAYS · NEXT: 12/28” |
 | Without a subscription, if the variant has a plan | “SUBSCRIBE AND SAVE €1.99” |
-| Remove | Cross at the end of the row; on phones, at quantity 1, the trash can in the quantity field; in the drawer on computers the text link “Remove” |
+| Remove | Cross at the end of the row; on phones, at quantity 1, the trash can in the quantity field, or [swipe the row away](#swiping-items-away-on-phones); in the drawer on computers the text link “Remove” |
 
 The fill bar shows how far the delivered quantity lasts until the next delivery: full if it lasts at least that long (quantity 2 lasts twice as long). This needs **servings per pack** on the product (optionally servings per day, see [Product data](09-product-data.md)); without them the bar and “Lasts …” are left out, “Next: …” stays.
 
@@ -76,6 +77,10 @@ The fill bar shows how far the delivered quantity lasts until the next delivery:
 **Quantity rules (B2B):** If variants in a catalog have a minimum, increment or maximum (Shopify B2B “quantity rules”), the line shows “Minimum: 6 · Increments of 6”. “+” and “−” count in that increment, “−” at the minimum removes the line, and an entry like 7 is set to 6 (with a notice). The quantity field on the product page works the same way; without a quantity field, “Add to cart” adds the minimum. Quick add, routine, “Often bought together”, set and gift wrap do the same. If stock doesn't cover the minimum, the theme doesn't offer the purchase: product page, cards, quick view and product comparison show “Unavailable”, video reels and “Shoppable image” show only the link to the product, “Goes well with” leaves it out, and the quick order list shows the rule instead of the quantity field. With volume pricing, a “Volume pricing” list appears below the buy button (“1+ €9.90 each · 10+ €8.90 each”).
 
 Discounts, stock and error messages use the status colors, which adapt to the color scheme – readable in a dark drawer too (see [Getting started](01-getting-started.md#colors)).
+
+### Swiping items away on phones
+
+Below a window width of 750 px, every row in the drawer and on the cart page can be dragged to the left (to the right in right-to-left languages). A **“Remove”** area appears underneath. From about a third of the width, or with a quick swipe, the item is removed; otherwise the row slides back. **“Undo”** then stays for eight seconds, on phones on the cart page too, below the title; it brings back quantity and subscription. The trash can in the quantity field stays, so nobody has to swipe. If an app locks removal, the row does not move. There is no setting for this.
 
 ### Checkout bar on phones
 

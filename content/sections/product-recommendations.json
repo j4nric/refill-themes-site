@@ -58,7 +58,7 @@
     "type": "select",
     "id": "mobile_layout",
     "label": "Layout on phones",
-    "info": "“Grid” (default): on phones the cards stay in the grid, with “Columns on small screens”. “Swipe row”: below a window width of 750 px all cards sit in one row you swipe sideways; each card snaps at its start and the next one peeks in. This saves height on home pages with several product rows. The cards are wider than in the two-column grid; there are no arrows and no counter, and the row works without JavaScript. From 750 px up it is always the grid. “Columns on small screens” is hidden with “Swipe row”. The setting is available in “Products from collection”, “Product recommendations” and “Recently viewed”.",
+    "info": "“Grid” (default): on phones the cards stay in the grid, with “Columns on small screens”. “Swipe row”: below a window width of 750 px all cards sit in one row you swipe sideways; each card snaps at its start and the next one peeks in. This saves height on home pages with several product rows. The cards are wider than in the two-column grid; there are no arrows and no counter, and the row works without JavaScript. From 750 px up it is always the grid. “Columns on small screens” is hidden with “Swipe row”. The setting is available in “Products from collection”, “Collection list”, “Product recommendations” and “Recently viewed”.",
     "default": "grid",
     "options": [
      {
@@ -225,7 +225,7 @@
     "type": "select",
     "id": "mobile_layout",
     "label": "Darstellung am Handy",
-    "info": "„Raster“ (Standard): Die Karten stehen auch am Handy im Raster, mit „Spalten auf kleinen Bildschirmen“. „Wischreihe“: Unter 750 px Fensterbreite stehen alle Karten in einer Zeile zum seitlichen Wischen; jede Karte rastet am Anfang ein, die nächste ist angeschnitten. Das spart Höhe auf Startseiten mit mehreren Produktreihen. Die Karten sind dabei breiter als im zweispaltigen Raster; es gibt keine Pfeile und keinen Zähler, und die Reihe funktioniert ohne JavaScript. Ab 750 px gilt immer das Raster. „Spalten auf kleinen Bildschirmen“ ist bei „Wischreihe“ ausgeblendet. Die Einstellung gibt es in „Produkte aus Kollektion“, „Produktempfehlungen“ und „Zuletzt angesehen“.",
+    "info": "„Raster“ (Standard): Die Karten stehen auch am Handy im Raster, mit „Spalten auf kleinen Bildschirmen“. „Wischreihe“: Unter 750 px Fensterbreite stehen alle Karten in einer Zeile zum seitlichen Wischen; jede Karte rastet am Anfang ein, die nächste ist angeschnitten. Das spart Höhe auf Startseiten mit mehreren Produktreihen. Die Karten sind dabei breiter als im zweispaltigen Raster; es gibt keine Pfeile und keinen Zähler, und die Reihe funktioniert ohne JavaScript. Ab 750 px gilt immer das Raster. „Spalten auf kleinen Bildschirmen“ ist bei „Wischreihe“ ausgeblendet. Die Einstellung gibt es in „Produkte aus Kollektion“, „Kollektionsliste“, „Produktempfehlungen“ und „Zuletzt angesehen“.",
     "default": "grid",
     "options": [
      {

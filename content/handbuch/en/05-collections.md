@@ -19,12 +19,14 @@ The card shows the price per day for products with several pack sizes too: it ap
 | “Show color swatches” | Swatches on cards, in the variant picker and in filters. | on |
 | “Show linked products on cards” | Varieties that are separate products (scent, flavor) as swatches below the title, see [Linked products on cards](#linked-products-on-cards). | off (Pumice style: on) |
 | “Second image on hover” | With a mouse, the card crossfades to the second product image (only for products with at least two images). | off |
+| “Second image on phones by swiping” | Swiping on the card image shows the second product image; two dots point to it. A tap still opens the product. Not in rows that scroll sideways. Needs “Second image on hover”. | off (Mortar style: on) |
 | “Image motion on hover” | “No motion”, “Subtle zoom” or “Zoom that follows the mouse”. | Zoom that follows the mouse |
 | “Underline title on hover” | Underlines the product title as soon as the mouse is over the card. | on |
 | “Title color on hover” | “Accent”, “Text” (no color change) or “Secondary text” from the card's color scheme, or a brand color. | Accent |
 | **Buying from product cards** | | |
 | “Choose variants on the card” | Pick flavor, color or pack size right on the card. Off: compact cards, “Add to cart” opens a selection dialog (see [Compact cards](#compact-cards-without-variant-selection)). | on |
 | “Quick add on product cards” | “Add to cart” or “Choose options” button on the card; sold-out products show a grey, disabled “Sold out” button in the same place. If the variant can only be pre-ordered, it says “Pre-order”. | on |
+| “Shorter cards on phones” | See [Shorter cards on phones](#shorter-cards-on-phones). | off (Mortar style: on) |
 | “Preferred option for cards”, “Pack size options” | Order and display of the option rows, see below. | – |
 
 Custom badges and badge colors (see [Badges](#badges)) follow below.
@@ -43,7 +45,7 @@ Custom badges and badge colors (see [Badges](#badges)) follow below.
 
 The unit price (e.g. “€16.86/100 g”) stays visible at every level: in the EU it is usually required wherever a price is shown for goods sold by weight, volume or length. The field is available in “Products from collection”, “Collection: product list”, “Search: results” (also for the suggestions on an empty search), “Ingredient: products”, “Recently viewed”, “Product finder” (results on the page) and in the “Product recommendations” section. **“Variant selection on the card”** stays a separate switch next to it (default: on, see [Compact cards](#compact-cards-without-variant-selection)); it does not appear with “Minimal”.
 
-**Swipe row on phones:** “Products from collection”, “Recently viewed” and “Product recommendations” have **“Layout on phones”**: “Grid” (default) or “Swipe row”. Below a window width of 750 px the cards then sit in one row you swipe sideways, with the next card peeking in; from 750 px up the grid stays. This saves height on home pages with several product rows. Cards in the swipe row are wider than in the two-column grid; “Columns on small screens” is hidden with “Swipe row”. “Recently viewed” has this setting only in the “Cards” display; the “Strip” can always be swiped on phones.
+**Swipe row on phones:** “Products from collection”, “Collection list”, “Recently viewed” and “Product recommendations” have **“Layout on phones”**: “Grid” (default) or “Swipe row”. Below a window width of 750 px the cards then sit in one row you swipe sideways, with the next card peeking in; if the block sits directly in the section, the row runs to both edges of the screen. From 750 px up the grid stays. This saves height on home pages with several product rows. Cards in the swipe row are wider than in the two-column grid; “Columns on small screens” is hidden with “Swipe row”. “Recently viewed” has this setting only in the “Cards” display; the “Strip” can always be swiped on phones.
 
 Product titles always show in full on cards, even long ones. Prices and buttons in a row stay aligned. In the cart drawer and in cart recommendations, very long titles end in “…”. Headings and titles only hyphenate a word when it doesn't fit on a line by itself.
 
@@ -81,6 +83,16 @@ How to control the rows (applies to all four places):
 | “Pack size options” | The values of these options appear as text choices, even if they have swatches. All other options show the swatch next to the name if “Show color swatches” is on and the value has one. Prefilled with common names in five languages. | `Size, Pack size, Weight` |
 
 Without JavaScript, the rows on the card are hidden and the button links to the product page.
+
+### Shorter cards on phones
+
+With **“Shorter cards on phones”** (Theme settings → “Product data” → “Product cards”) more products fit on one screen, and nothing goes missing:
+
+- Pack size and price per day, serving or cup share one row: “100 g … €0.22 / cup”.
+- The buy button becomes a plus next to the price. It adds the size shown above it to the cart and then shows a check mark. Screen readers still hear “Add to cart: product name”.
+- Buttons that say something else (“Subscribe”, “Pre-order”, “Choose options”, “Sold out”) keep their text and their own row. The same goes for very long amounts (nine characters or more, such as “€1,194.00”).
+
+From a window width of 750 px, nothing changes.
 
 ### Compact cards without variant selection
 
@@ -173,6 +185,7 @@ Block **“Collection: header”** (default as before: text left, image right):
 | “Text alignment” | Left, center or right. |
 | “Height” | “Fit content” (default) or Small / Medium / Large – minimum height of the image or header, based on screen height. |
 | “Use own color scheme” | Header as a panel in the chosen scheme; with the background image it also sets the overlay and text color. |
+| “Description on phones” | **“One line with ‘More’”** (default): long texts take one line, and a tap on “More” shows them in full. Products start higher up as a result. “Full text” shows everything, “Don’t show” hides the description on phones. Search engines and screen readers always find the full text. |
 
 ### Product list
 
@@ -180,13 +193,15 @@ Block **“Collection: header”** (default as before: text left, image right):
 
 | Group | Settings |
 |---|---|
-| “Appearance” | “Columns on large screens” (2–5, default 4), “Columns on small screens” (1–2), “Image aspect ratio” (20 : 21 = 1 : 1.05 by default, 1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), “Card detail”, “Show price per day or serving”, “Variant selection on the card”, “Variant shown on the card” (see [Show a specific variant](#show-a-specific-variant)) |
+| “Appearance” | “Columns on large screens” (2–5, default 4), “Columns on small screens” (1–2), “Image aspect ratio” (20 : 21 = 1 : 1.05 by default, 1 : 1, 4 : 5, 9 : 16), “Image fit” (“Fill frame (crop)” or “Show whole image” for cut-out products), “Card detail”, “Show price per day or serving”, “Variant selection on the card”, “Variant shown on the card” (see [Show a specific variant](#show-a-specific-variant)), “Tiles or list on phones” |
 | “Filtering and sorting” | “Show filters”, “Filters on desktop”, “Show sorting”, “Default sorting” |
 | “Pagination” | “Products per page”, “Pagination” |
 
 Next to a filter sidebar, cards never get narrower than about 200 px; if space is tight, the grid shows one column fewer than you set. The gap between cards is 12 px on phones and 24 px from 750 px (style switch “Spacing” → “Airy”: a little more).
 
-On phones (list narrower than 900 px) the **“Filter”** and **“Sort by”** buttons sit side by side in one row between two lines, with the product count centered below; the number of active filters shows as a small label in the button. “Filter” opens the filters in a full-width panel. From 900 px the filters are a sidebar on the left, the count on the left and sorting on the right above the list. Filter groups open with plus/minus; each value is a row with a checkbox, selected values get the selection surface and a filled box. Active filters appear as chips with a cross above the grid.
+On phones, **“Filter”** and **“Sort by”** sit side by side in one bar, with the product count in the “Filter” field (“All 32”, or “14 of 32” with filters). Both open a sheet from the bottom. Shoppers keep them while scrolling: once the bar is out of view, “Filter” and “Sort” float along at the bottom edge and leave again at the end of the list. After a choice, the new list starts from the top. From 900 px the filters are a sidebar on the left, the count on the left and sorting on the right above the list. Filter groups open with plus/minus; each value is a row with a checkbox, selected values get the selection surface and a filled box. Active filters appear as chips with a cross above the grid.
+
+**Tiles or list on phones:** with **“Tiles or list on phones”** (off by default), a small switch sits next to the count. As a list, each product takes one row: small image, name, size, supply, price and buy button. That helps with many products that shoppers know by name. The store remembers the choice for the visit, and with consent to preferences for the next one too. On desktop, the tiles stay.
 
 **Filters on desktop:** with **“Bar above products”** (instead of “Column beside products”), every filter is a button in one line above the grid, next to the count and sorting, and the products use the full width. A click opens the filter's panel; a click elsewhere or Escape closes it, and only one is open at a time. Filters that don't fit on the line are behind **“All filters”**: the button opens all filters in a panel at the edge. Nothing changes on phones. The **“Search: results”** block has the same setting.
 
@@ -252,7 +267,7 @@ The chips sit in one row that scrolls sideways when there are many (on desktop t
 | Value | Effect |
 |---|---|
 | “Chips” (default) | A bar of chips, as described above. |
-| “In the heading” | The collections form the page heading: the current one large, the others as a list. On desktop the list sits to the right of the title, on phones and tablets below it. The title in the collection header is then only there for screen readers. |
+| “In the heading” | The collections form the page heading: the current one large, the others as a list. On desktop the list sits to the right of the title, on tablets below it; on phones it is a single row of chips to swipe. The title in the collection header is then only there for screen readers. |
 | “Tabs” | Index-card tabs: the current collection opens seamlessly into the area with title and description, the others sit next to it. If the current collection isn't in the list, it comes first; instead of “All”, the first tab shows the name of the parent collection. Works with the large and the compact header. |
 
 For “In the heading” and “Tabs”, place the block **directly above “Collection: header”**.
@@ -263,9 +278,9 @@ For “In the heading” and “Tabs”, place the block **directly above “Col
 
 ## Collection list
 
-**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Number of collections”** per page). **“Columns on small screens”**: 2 (default) or 1 for large stacked tiles on phones. **“Image aspect ratio”** (1 : 1, 20 : 21, 4 : 5, 4 : 3, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). The name sits in the free corner at the bottom left of the photo, long names on two lines and smaller, very long ones below the photo. With the style switch “Photo badges” → “Flush in the corner”, all names sit below the photo. The number of products is only read out by screen readers. Like product cards, the tiles have a 1 px border (style switch “Cards” → “Tile”: no border).
+**“Collection list”** block: collections as tiles; left empty, every collection with products. On the “All collections” page the list is paginated (**“Number of collections”** per page). **“Layout on phones”**: “Grid” (default) or “Swipe row”, one row of tiles you swipe sideways (see [Product cards](#product-cards); on pages with page navigation it is always the grid). **“Columns on small screens”** applies to the grid: 2 (default) or 1 for large stacked tiles on phones. **“Image aspect ratio”** (1 : 1, 20 : 21, 4 : 5, 4 : 3, 3 : 2) and **“Image fit”** (“Show whole image”, the default – nothing is cropped – or “Fill frame”). The name sits in the free corner at the bottom left of the photo, long names on two lines and smaller, very long ones below the photo. With the style switch “Photo badges” → “Flush in the corner”, all names sit below the photo. The number of products is only read out by screen readers. Like product cards, the tiles have a 1 px border (style switch “Cards” → “Tile”: no border).
 
-**“Display” → “Shelf”:** Instead of tiles, each collection gets a shelf: its name on the left, up to eight packs next to it and the number of products on the right. The whole row links to the collection. **“Shelves side by side”**: 1 or 2 (always stacked on phones), **“Pack size”**: small, medium or large. The first products are shown in the order of the collection, as many as fit the width. This works best with cut-out packs (PNG or WebP with transparency); photos with a background appear as small tiles. With “Shelf”, columns, aspect ratio and image fit no longer apply.
+**“Display” → “Shelf”:** Instead of tiles, each collection gets a shelf: its name on the left, up to eight packs next to it and the number of products on the right. The whole row links to the collection. **“Shelves side by side”**: 1 or 2 (always stacked on phones), **“Pack size”**: small, medium or large. The first products are shown in the order of the collection, as many as fit the width. This works best with cut-out packs (PNG or WebP with transparency); photos with a background appear as small tiles. With “Shelf”, columns, swipe row, aspect ratio and image fit no longer apply.
 
 ## Search page
 

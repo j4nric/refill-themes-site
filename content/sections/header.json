@@ -2,7 +2,7 @@
  "slug": "header",
  "kind": "section",
  "source": "sections/header.liquid",
- "source_sha1": "467f2aadeec2",
+ "source_sha1": "d3fa93641d59",
  "accepts_blocks": true,
  "en": {
   "name": "Header",
@@ -635,7 +635,7 @@
    "slug": "_header-menu",
    "kind": "block",
    "source": "blocks/_header-menu.liquid",
-   "source_sha1": "dd0f09d26b2f",
+   "source_sha1": "c7b71f331174",
    "accepts_blocks": true,
    "en": {
     "name": "Menu",
@@ -1251,6 +1251,29 @@
         "label": "With image"
        }
       ],
+      "visible_if": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobile menu",
+        "op": "is",
+        "value": "Shelf"
+       }
+      ],
+      "hidden_by_default": true,
+      "hidden_by": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobile menu",
+        "op": "is",
+        "value": "Shelf"
+       }
+      ]
+     },
+     {
+      "type": "checkbox",
+      "id": "mobile_tab_open",
+      "label": "Open the first tab right away",
+      "default": false,
       "visible_if": [
        {
         "setting": "mobile_style",
@@ -2039,6 +2062,29 @@
       ]
      },
      {
+      "type": "checkbox",
+      "id": "mobile_tab_open",
+      "label": "Ersten Reiter gleich öffnen",
+      "default": false,
+      "visible_if": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobiles Menü",
+        "op": "is",
+        "value": "Regal"
+       }
+      ],
+      "hidden_by_default": true,
+      "hidden_by": [
+       {
+        "setting": "mobile_style",
+        "label": "Mobiles Menü",
+        "op": "is",
+        "value": "Regal"
+       }
+      ]
+     },
+     {
       "type": "select",
       "id": "mobile_tile_image",
       "label": "Bilder in den Kacheln",
@@ -2503,7 +2549,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "d846b91794ab",
+   "source_sha1": "e2b0c55a4470",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",

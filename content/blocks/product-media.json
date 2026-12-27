@@ -2,7 +2,7 @@
  "slug": "product-media",
  "kind": "block",
  "source": "blocks/product-media.liquid",
- "source_sha1": "b9eccfae0eaa",
+ "source_sha1": "5118fea33cd4",
  "accepts_blocks": false,
  "en": {
   "name": "Product media",
@@ -119,6 +119,27 @@
       "label": "Layout on large screens",
       "op": "is",
       "value": "Slider"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "mobile_layout",
+    "label": "Layout on phones",
+    "info": "“Next image peeks in” needs at least two images. With “Edge to edge”, the first image starts right below the header; the back arrow of the breadcrumbs then sits in its corner.",
+    "default": "strip",
+    "options": [
+     {
+      "value": "strip",
+      "label": "One image with margins"
+     },
+     {
+      "value": "peek",
+      "label": "Next image peeks in"
+     },
+     {
+      "value": "edge",
+      "label": "Edge to edge"
      }
     ]
    },
@@ -262,6 +283,27 @@
       "label": "Anordnung auf großen Bildschirmen",
       "op": "is",
       "value": "Slider"
+     }
+    ]
+   },
+   {
+    "type": "select",
+    "id": "mobile_layout",
+    "label": "Darstellung am Handy",
+    "info": "„Nächstes Bild schaut hervor“ braucht mindestens zwei Bilder. Bei „Bis an den Rand“ beginnt das erste Bild direkt unter der Kopfzeile; der Zurück-Pfeil der Brotkrumen steht dann in seiner Ecke.",
+    "default": "strip",
+    "options": [
+     {
+      "value": "strip",
+      "label": "Ein Bild mit Rand"
+     },
+     {
+      "value": "peek",
+      "label": "Nächstes Bild schaut hervor"
+     },
+     {
+      "value": "edge",
+      "label": "Bis an den Rand"
      }
     ]
    },

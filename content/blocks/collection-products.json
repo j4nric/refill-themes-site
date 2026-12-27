@@ -2,7 +2,7 @@
  "slug": "collection-products",
  "kind": "block",
  "source": "blocks/collection-products.liquid",
- "source_sha1": "f687c8fb7b59",
+ "source_sha1": "d8327ff74373",
  "accepts_blocks": true,
  "en": {
   "name": "Collection: product list",
@@ -173,6 +173,13 @@
     "id": "card_variant",
     "label": "Variant shown on the card",
     "info": "Comma-separated parts of the variant title or SKU, e.g. Refill pouch; with several store languages, in each language. The card shows and sells the first matching available variant. Empty or no match: Shopify’s preselection."
+   },
+   {
+    "type": "checkbox",
+    "id": "view_switch",
+    "label": "Tiles or list on phones",
+    "info": "A small switch above the products. As a list, each product takes one row with a small image, size, price and a plus button. The store remembers the choice.",
+    "default": false
    },
    {
     "type": "header",
@@ -471,6 +478,13 @@
     "id": "card_variant",
     "label": "Gezeigte Variante auf der Karte",
     "info": "Teile des Variantentitels oder der Artikelnummer (SKU), durch Komma getrennt, z. B. Nachfüllbeutel; bei mehreren Shop-Sprachen in jeder Sprache. Die Karte zeigt und verkauft die erste passende verfügbare Variante. Leer oder ohne Treffer: Vorauswahl von Shopify."
+   },
+   {
+    "type": "checkbox",
+    "id": "view_switch",
+    "label": "Kacheln oder Liste am Handy",
+    "info": "Ein kleiner Schalter über den Produkten. Als Liste steht jedes Produkt in einer Zeile mit kleinem Bild, Größe, Preis und Plus-Knopf. Der Shop merkt sich die Wahl.",
+    "default": false
    },
    {
     "type": "header",

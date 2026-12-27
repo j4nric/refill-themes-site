@@ -97,7 +97,19 @@ Block „Menü“ → **„Darstellung (Desktop)“** (direkt unter „Menü“)
 
 Auf dem Handy öffnet das Menü-Symbol eine Liste. Der **Text** eines Menüpunkts führt zu seiner Seite, der **Pfeil** daneben öffnet das Untermenü als eigene Ebene. Oben in der Ebene stehen **„Zurück“** und der Titel des Übermenüs als Link; Escape geht ebenfalls eine Ebene zurück. Die dritte Ebene funktioniert genauso. Ohne JavaScript klappen die Untermenüs in der Liste auf.
 
-Unter 990 px Breite (mit langem Menü auch darüber, siehe [Darstellung am Desktop](#darstellung-am-desktop)) zeigt die Kopfzeile Menü-Symbol, Logo, **Suche** und **Konto** als Symbole und den Warenkorb mit Wort und Anzahl (unter 360 px mit Symbol und Anzahl). Beim mobilen Menü „Regal“ steht das Suchfeld im Menü, das Symbol entfällt. Das **Konto** steht zusätzlich als Zeile im mobilen Menü; beides erscheint nur, wenn Kundenkonten aktiv sind und **„Konto anzeigen“** eingeschaltet ist. Ohne Logobild wird der Shopname am Handy so weit kleiner, dass er neben die Symbole passt; sehr lange Namen brechen um. „Suche“ öffnet die Schnellsuche mit Vorschlägen (ohne JavaScript die Suchseite).
+**„Mobiles Menü“** im Block „Menü“ wählt zwischen dieser **„Liste“** (Standard) und dem **„Regal“**: Dort werden Menüpunkte mit Unterpunkten zu Reitern, ihre Unterpunkte zu Kacheln mit Bild. Ein Tipp öffnet einen Reiter, ein zweiter schließt ihn. Mit **„Ersten Reiter gleich öffnen“** (Standard aus) stehen die Kategorien des ersten Reiters schon da, wenn das Menü aufgeht. Hat nur ein Menüpunkt Unterpunkte, ist sein Reiter immer offen.
+
+Unter 990 px Breite (mit langem Menü auch darüber, siehe [Darstellung am Desktop](#darstellung-am-desktop)) zeigt die Kopfzeile Menü-Symbol, Logo, **Suche** und **Konto** als Symbole und den Warenkorb mit Wort und Anzahl (unter 360 px mit Symbol und Anzahl). Mit der [Leiste unten am Handy](#leiste-unten-am-handy) stehen sie unter 750 px dort. Beim mobilen Menü „Regal“ steht das Suchfeld im Menü, das Symbol entfällt. Das **Konto** steht zusätzlich als Zeile im mobilen Menü; beides erscheint nur, wenn Kundenkonten aktiv sind und **„Konto anzeigen“** eingeschaltet ist. Ohne Logobild wird der Shopname am Handy so weit kleiner, dass er neben die Symbole passt; sehr lange Namen brechen um. „Suche“ öffnet die Schnellsuche mit Vorschlägen (ohne JavaScript die Suchseite).
+
+### Leiste unten am Handy
+
+**Theme-Einstellungen → „Layout“ → „Leiste unten am Handy“** (Standard aus, im Stil Pumice an) legt Menü, Suche, Konto und Warenkorb als vier gleich breite Felder an den unteren Bildschirmrand, in Reichweite des Daumens. Die Leiste bleibt beim Scrollen stehen, auch wenn die Kopfzeile mitscrollt. In der Kopfzeile steht dann nur noch Ihr Logo oder Shopname in der Mitte. Das gilt unter 750 px Breite; auf Tablets und am Computer ändert sich nichts.
+
+- **Was drin ist:** alles, was in der Kopfzeile eingeschaltet ist. Schalten Sie im Block „Suche, Konto, Warenkorb“ die Suche oder das Konto aus, fehlen sie auch hier. Menü, Suche, Konto-Fenster und Warenkorb sind dieselben wie sonst, die Zahl am Warenkorb zählt mit.
+- **Konto:** Es steht am Handy dann unten in der Leiste statt in der Kopfzeile. Damit bleibt es jederzeit zu sehen, wie Shopify es für Themes verlangt.
+- **Aussehen:** Farben aus dem Farbschema der Kopfzeile, Rundung wie Ihre Karten und Flächen. Auf der Warenkorb-, Such- und Kontoseite ist das passende Feld farbig hinterlegt.
+- **Andere Leisten:** Kaufleiste, Vergleichsleiste, die Leiste mit „Zur Kasse“ im Warenkorb und der Button „Nach oben“ rücken von selbst darüber. Das geöffnete Menü, Fenster und das Cookie-Banner liegen über der Leiste.
+- **Buttons aus Apps:** Schwebende Buttons, zum Beispiel für einen Chat, kennen die Leiste nicht und können „Warenkorb“ verdecken. Stellen Sie in der App einen Abstand von rund 90 px zum unteren Rand ein, oder blenden Sie den Button am Handy aus.
 
 ### Bilder im mobilen Menü
 

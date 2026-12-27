@@ -19,7 +19,7 @@ So ist die Vorlage `product` im Stil Refill bestückt (von oben nach unten in de
 | Siegel & Zertifikate | Vertrauen | [Produktdaten](09-product-data.md#siegel-und-prüfbericht) |
 | Produktbeschreibung (offen), Profil-Skalen, Reichweiten- und Ersparnisrechner, Info-Popup „Verzehrempfehlung“, Metafeld-Inhalt, Pflichtangaben, Produktsicherheit, Gewährleistung (EU) | Datenblatt: Zeilen zum Aufklappen | [unten](#datenblatt-unter-dem-kaufknopf) |
 | Häufig zusammen gekauft | Ergänzungen („Passt gut dazu“) | [unten](#häufig-zusammen-gekauft) |
-| Fixierte Kaufleiste | am Handy ab dem ersten Scrollen | [unten](#fixierte-kaufleiste) |
+| Fixierte Kaufleiste | am Handy von Anfang an am unteren Rand | [unten](#fixierte-kaufleiste) |
 
 Die Reihenfolge folgt dem Stil „Etikett“: Am Handy stehen Titel, Kennzahlen, Packungsgröße, Kaufart mit Füllbalken und der Kaufknopf direkt unter der Galerie; Anwendung, Vertrauen und die aufklappbaren Angaben folgen danach. Am Desktop steht die Galerie links (etwas breiter, sie bleibt beim Scrollen stehen), die Kaufspalte rechts. Beides ändern Sie am Abschnitt **„Produkt“**: **„Aufteilung Bild / Inhalt“** („Standard“, etwa 52 / 48, oder 50 / 50, 60 / 40, 40 / 60, 67 / 33, 33 / 67) und **„Position der Medien“** („Links“, Standard, oder „Rechts“ – die gewählte Aufteilung bleibt bei den Medien). Beide wirken, sobald Galerie und Kaufbereich nebeneinander stehen (ab Tablet-Breite); am Handy bleibt die Galerie oben.
 
@@ -60,6 +60,16 @@ Block **„Produktbilder“** → **„Anordnung auf großen Bildschirmen“**:
 Beim **Slider** erscheinen zwei weitere Einstellungen: **„Vorschaubilder“** („Unten“, „Oben“, „Links“, „Rechts“ oder „Keine (Punkte oder Zähler)“) und – nur bei „Keine“ – **„Position anzeigen als“** („Zähler (1 / 4)“ oder „Punkte“). Vorschaubilder links oder rechts stehen am Handy unten. Hat ein Produkt nur ein Bild, entfallen die Vorschaubilder.
 
 **„Seitenverhältnis“**: 1 : 1 oder 4 : 5. Für den Stil „Etikett“ empfehlen wir 1 : 1: Dann stehen am Handy Titel und Kennzahlen noch im ersten Bildschirm. Am Handy ist die Galerie immer eine Wischleiste mit Zähler („1 / 5“ unten rechts) bzw. Vorschaubildern. Produkte stehen unten auf der Bildfläche; Vorschaubilder haben einen dünnen Rahmen, das aktuelle einen doppelt so starken.
+
+**„Darstellung am Handy“** bestimmt, wie die Wischleiste aussieht:
+
+| Auswahl | Darstellung |
+|---|---|
+| „Ein Bild mit Rand“ (Standard) | ein Bild je Ansicht mit dem Seitenrand links und rechts |
+| „Nächstes Bild schaut hervor“ | das Bild ist etwas schmaler, am rechten Bildschirmrand beginnt schon das nächste: So sieht man, dass es mehr zu wischen gibt. Ab zwei Bildern; ein einzelnes behält die volle Breite |
+| „Bis an den Rand“ | das Bild füllt die ganze Breite und beginnt direkt unter der Kopfzeile, das Badge steht unten links. Steht der Abschnitt mit den Brotkrumen direkt darüber, sitzt der Pfeil zurück in der oberen Ecke des Bilds |
+
+„Bis an den Rand“ wirkt, wenn die Produktbilder der erste Block im Abschnitt „Produkt“ sind. Auf breiten Bildschirmen ändert die Einstellung nichts.
 
 **Fotos im Querformat** (ab 1,2 : 1) füllen ihre Kachel bis zum Rand, statt zwischen zwei leeren Streifen zu stehen. Packungen bleiben immer ganz: Mit Theme-Einstellungen → „Produktdaten“ → **„Bildanpassung“** › „Ganzes Bild zeigen“ gilt das nicht für das erste Bild, Bilder einer Variante und frei zugeschnittene PNG-Dateien. Den Ausschnitt bestimmt der Fokuspunkt aus Shopify (Inhalte → Dateien); im Vollbild ist das ganze Foto zu sehen.
 
@@ -176,7 +186,7 @@ Bei ausverkauften Varianten und bei Vorbestellungen blendet sich die Zeile aus. 
 
 ## Fixierte Kaufleiste
 
-Der Block **„Fixierte Kaufleiste“** erscheint am Handy ab dem ersten Scrollen und bleibt, solange der eigentliche Kaufknopf nicht zu sehen ist; ganz oben und solange der Kaufknopf im Bild ist, ist sie verborgen. Links stehen Kaufart (Variante und Abo-Plan bzw. „Einmalkauf“) und Preis, rechts der Knopf. Sie hält Abstand zur Home-Leiste des iPhones. Steht eine Schnellbestellliste auf der Seite, verschwindet die Kaufleiste, solange deren eigene Leiste zu sehen ist. **„Auch auf großen Bildschirmen“** zeigt sie zusätzlich am Desktop, dort mit Bild der Variante, Produktname, Kaufart, Preis und Grundpreis. Ohne JavaScript bleibt sie aus.
+Der Block **„Fixierte Kaufleiste“** steht am Handy von Anfang an am unteren Rand. Kommt der eigentliche Kaufknopf ins Bild, macht die Leiste Platz, danach ist sie wieder da. Links stehen Kaufart (Variante und Abo-Plan bzw. „Einmalkauf“) und Preis, rechts der Knopf. Sie hält Abstand zur Home-Leiste des iPhones. Steht eine Schnellbestellliste auf der Seite, verschwindet die Kaufleiste, solange deren eigene Leiste zu sehen ist. **„Auch auf großen Bildschirmen“** zeigt sie zusätzlich am Desktop, dort ab dem ersten Scrollen und mit Bild der Variante, Produktname, Kaufart, Preis und Grundpreis. Ohne JavaScript bleibt sie aus.
 
 ## Häufig zusammen gekauft
 
@@ -297,7 +307,8 @@ erscheinen, setzen Sie das Metafeld.
 
 **Am Handy** steht statt des ganzen Pfads ein Schritt zurück: ein Pfeil mit dem Namen der Ebene darüber, auf der Produktseite
 also der Kollektion, im Beitrag dem Blog, sonst der Startseite. Im Beitrag entfällt dafür der Blogname in der Zeile über dem
-Titel. Die strukturierten Daten nennen weiter den ganzen Pfad.
+Titel. Die strukturierten Daten nennen weiter den ganzen Pfad. Gehen die [Produktbilder](#produktbilder) bis an den Rand, steht
+nur der Pfeil in ihrer Ecke; Screenreader lesen „Zurück zu …“ mit dem Namen der Ebene.
 
 ## Hervorgehobenes Produkt
 

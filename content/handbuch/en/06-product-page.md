@@ -19,7 +19,7 @@ This is the `product` template in the Refill style (top to bottom in the buy col
 | Badges and certificates | Trust | [Product data](09-product-data.md#trust-badges-and-lab-report) |
 | Product description (open), Profile scales, supply and savings calculator, info pop-up “Suggested use”, Metafield content, Mandatory information, Product safety, Legal guarantee (EU) | Data sheet: rows that open | [below](#data-sheet-below-the-buy-button) |
 | Often bought together | Add-ons (“Goes well with”) | [below](#often-bought-together) |
-| Sticky buy bar | On phones from the first scroll | [below](#sticky-buy-bar) |
+| Sticky buy bar | At the bottom of the screen on phones from the start | [below](#sticky-buy-bar) |
 
 The order follows the “Label” style: on phones the title, key figures, pack size, purchase option with fill bar and the buy button sit right below the gallery; usage, trust and the collapsible details follow. On desktop the gallery is on the left (slightly wider, it stays in place while scrolling), the buy column on the right. You change both on the **“Product”** section: **“Image / content split”** (“Default”, about 52 / 48, or 50 / 50, 60 / 40, 40 / 60, 67 / 33, 33 / 67) and **“Media position”** (“Left”, the default, or “Right” – the chosen split stays with the media). Both apply once gallery and buy area sit side by side (from tablet width up); on phones the gallery stays on top.
 
@@ -60,6 +60,16 @@ Gallery and buying column sit side by side from tablet width (windows from about
 With **Slider**, two more settings appear: **“Thumbnails”** (“Below”, “Above”, “Left”, “Right” or “None (dots or counter)”) and – only with “None” – **“Show position as”** (“Counter (1 / 4)” or “Dots”). Thumbnails on the left or right move below the image on phones. If a product has only one image, there are no thumbnails.
 
 **“Aspect ratio”**: 1 : 1 or 4 : 5. For the “Label” style we recommend 1 : 1: title and key figures then still fit on the first phone screen. On phones the gallery is always a swipeable strip with a counter (“1 / 5” bottom right) or thumbnails. Products sit at the bottom of the image area; thumbnails have a thin border, the current one a border twice as strong.
+
+**“Layout on phones”** sets how the swipeable strip looks:
+
+| Option | Appearance |
+|---|---|
+| “One image with margins” (default) | One image at a time, with the page margin on both sides |
+| “Next image peeks in” | The image is slightly narrower and the next one already starts at the right edge of the screen, so shoppers see there is more to swipe. From two images; a single one keeps the full width |
+| “Edge to edge” | The image fills the full width and starts right below the header, with the badge at the bottom left. If the section with the breadcrumbs sits directly above, the back arrow moves into the top corner of the image |
+
+“Edge to edge” applies when the product media is the first block in the “Product” section. The setting changes nothing on wide screens.
 
 **Landscape photos** (from 1.2 : 1) fill their tile to the edge instead of standing between two empty strips. Packs always stay whole: with Theme settings → “Product data” → **“Image fit”** › “Show whole image”, this doesn't apply to the first image, images of a variant and freely cropped PNG files. The focal point set in Shopify (Content → Files) decides which part is visible; full screen shows the whole photo.
 
@@ -176,7 +186,7 @@ The line uses the data font and has no icon. It is hidden for sold-out variants 
 
 ## Sticky buy bar
 
-The **“Sticky buy bar”** block appears on phones from the first scroll and stays while the actual buy button is out of view; at the very top and while the buy button is visible it is hidden. On the left it shows the purchase option (variant and subscription plan, or “One-time purchase”) and the price, on the right the button. It keeps clear of the iPhone home indicator. If the page has a quick order list, the buy bar disappears while the list's own bar is visible. **“Also on large screens”** shows it on desktop too, there with variant image, product name, purchase option, price and unit price. Without JavaScript it stays hidden.
+The **“Sticky buy bar”** block sits at the bottom of the screen on phones from the start. When the actual buy button comes into view, the bar makes way, and afterwards it is back. On the left it shows the purchase option (variant and subscription plan, or “One-time purchase”) and the price, on the right the button. It keeps clear of the iPhone home indicator. If the page has a quick order list, the buy bar disappears while the list's own bar is visible. **“Also on large screens”** shows it on desktop too, there from the first scroll and with variant image, product name, purchase option, price and unit price. Without JavaScript it stays hidden.
 
 ## Often bought together
 
@@ -297,7 +307,8 @@ the metafield.
 
 **On phones** a single step back replaces the full path: an arrow with the name of the level above – the collection on the
 product page, the blog on a blog post, otherwise the home page. On blog posts the blog name in the line above the title is
-left out in return. The structured data still lists the full path.
+left out in return. The structured data still lists the full path. If the [product media](#product-media) runs edge to edge, only the
+arrow shows in its corner; screen readers read “Back to …” with the name of the level.
 
 ## Featured product
 

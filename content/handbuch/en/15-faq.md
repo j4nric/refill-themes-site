@@ -18,7 +18,7 @@ Go through these points in order:
 | Subscription choice in “Build a set” | “Offer set on subscription” is on and all products and variants in the set share the same subscription plan |
 | “Recently viewed” | the visitor has viewed products in the last 30 days and, where required, agreed in the cookie banner |
 | “Countdown” | the end is in the future, or a “Text after the end” is set |
-| “Sticky buy bar” | the “Buy buttons” block is on the page and scrolls out of view; on large screens only with “Also on large screens” |
+| “Sticky buy bar” | the “Buy buttons” block is on the page and its button is out of view; on large screens only with “Also on large screens” and from the first scroll |
 | “Set contents (bundle)” | the variant has bundle metafields |
 | “Rating stars” | a reviews app fills `reviews.rating` and there is at least one review |
 | “Often bought together” | the selected variant is available and the source returns at least one add-on |
@@ -42,7 +42,7 @@ Section → **“Visibility”** → “Mobile only (below 750 px)” or “Desk
 
 ## How do I make product rows swipeable on phones?
 
-In “Products from collection”, “Recently viewed” and “Product recommendations”: **“Layout on phones”** → “Swipe row”. See [Collections and product cards](05-collections.md#product-cards).
+In “Products from collection”, “Collection list”, “Recently viewed” and “Product recommendations”: **“Layout on phones”** → “Swipe row”. See [Collections and product cards](05-collections.md#product-cards).
 
 ## Images are missing
 

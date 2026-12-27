@@ -2,7 +2,7 @@
  "slug": "product",
  "kind": "section",
  "source": "sections/product.liquid",
- "source_sha1": "2299b6896da5",
+ "source_sha1": "b53b85ab5866",
  "accepts_blocks": true,
  "en": {
   "name": "Product",

@@ -19,12 +19,14 @@ Den Preis pro Tag zeigt die Karte auch bei mehreren Packungsgrößen: Er gilt f�
 | „Farbfelder anzeigen“ | Farbfelder (Swatches) auf Karten, in der Variantenauswahl und in Filtern. | an |
 | „Verwandte Produkte auf Karten zeigen“ | Sorten, die eigene Produkte sind (Duft, Geschmack), als Farbfelder unter dem Titel, siehe [Verwandte Produkte auf Karten](#verwandte-produkte-auf-karten). | aus (Stil Pumice: an) |
 | „Zweites Bild beim Überfahren“ | Mit der Maus blendet die Karte weich auf das zweite Produktbild über (nur bei Produkten mit mindestens zwei Bildern). | aus |
+| „Zweites Bild am Handy durch Wischen“ | Wischen auf dem Bild der Karte zeigt das zweite Produktbild; zwei Punkte weisen darauf hin. Antippen öffnet weiter das Produkt. Nicht in Reihen, die selbst zur Seite laufen. Braucht „Zweites Bild beim Überfahren“. | aus (Stil Mortar: an) |
 | „Bildbewegung beim Überfahren“ | „Keine Bewegung“, „Leichter Zoom“ oder „Zoom mit Bewegung zur Maus“. | Zoom mit Bewegung zur Maus |
 | „Titel beim Überfahren unterstreichen“ | Unterstreicht den Produkttitel, sobald die Maus über der Karte steht. | an |
 | „Titelfarbe beim Überfahren“ | „Akzent“, „Text“ (keine Farbänderung) oder „Sekundärtext“ aus dem Farbschema der Karte, oder eine Markenfarbe. | Akzent |
 | **Kaufen auf Produktkarten** | | |
 | „Varianten auf der Karte wählen“ | Geschmack, Farbe oder Packungsgröße direkt auf der Karte wählen. Aus: kompakte Karten, „In den Warenkorb“ öffnet eine Auswahl im Dialog (siehe [Kompakte Karten](#kompakte-karten-ohne-variantenwahl)). | an |
 | „Schnellkauf auf Produktkarten“ | Knopf „In den Warenkorb“ bzw. „Optionen wählen“ auf der Karte; ausverkaufte Produkte zeigen an derselben Stelle einen grauen, gesperrten Knopf „Ausverkauft“. Ist die Variante nur noch vorbestellbar, heißt er „Vorbestellen“. | an |
+| „Kürzere Karten am Handy“ | Siehe [Kürzere Karten am Handy](#kürzere-karten-am-handy). | aus (Stil Mortar: an) |
 | „Bevorzugte Option für Karten“, „Optionen für Packungsgrößen“ | Reihenfolge und Darstellung der Optionszeilen, siehe unten. | – |
 
 Darunter folgen eigene Badges und Badge-Farben (siehe [Badges](#badges)).
@@ -43,7 +45,7 @@ Darunter folgen eigene Badges und Badge-Farben (siehe [Badges](#badges)).
 
 Der Grundpreis (z. B. „16,86 €/100 g“) bleibt in jeder Stufe sichtbar: Die Preisangabenverordnung verlangt ihn bei Waren nach Gewicht, Volumen oder Länge in der Regel überall, wo ein Preis steht. Das Feld gibt es in „Produkte aus Kollektion“, „Kollektion: Produktliste“, „Suche: Ergebnisse“ (auch für die Vorschläge bei leerer Suche), „Inhaltsstoff: Produkte“, „Zuletzt angesehen“, „Produktfinder“ (Ergebnisse auf der Seite) und im Abschnitt „Produktempfehlungen“. Eigener Schalter daneben bleibt **„Variantenwahl auf der Karte“** (Standard: an, siehe [Kompakte Karten](#kompakte-karten-ohne-variantenwahl)); er erscheint nicht bei „Minimal“.
 
-**Wischreihe am Handy:** „Produkte aus Kollektion“, „Zuletzt angesehen“ und „Produktempfehlungen“ haben **„Darstellung am Handy“**: „Raster“ (Standard) oder „Wischreihe“. Unter 750 px Fensterbreite stehen die Karten dann in einer Zeile zum seitlichen Wischen, die nächste Karte ist angeschnitten; ab 750 px bleibt das Raster. Das spart Höhe auf Startseiten mit mehreren Produktreihen. Die Karten sind in der Wischreihe breiter als im zweispaltigen Raster; „Spalten auf kleinen Bildschirmen“ ist bei „Wischreihe“ ausgeblendet. „Zuletzt angesehen“ hat diese Einstellung nur in der Darstellung „Karten“; der „Streifen“ lässt sich am Handy immer wischen.
+**Wischreihe am Handy:** „Produkte aus Kollektion“, „Kollektionsliste“, „Zuletzt angesehen“ und „Produktempfehlungen“ haben **„Darstellung am Handy“**: „Raster“ (Standard) oder „Wischreihe“. Unter 750 px Fensterbreite stehen die Karten dann in einer Zeile zum seitlichen Wischen, die nächste Karte ist angeschnitten; liegt der Block direkt im Abschnitt, läuft die Zeile bis an beide Bildschirmränder. Ab 750 px bleibt das Raster. Das spart Höhe auf Startseiten mit mehreren Produktreihen. Die Karten sind in der Wischreihe breiter als im zweispaltigen Raster; „Spalten auf kleinen Bildschirmen“ ist bei „Wischreihe“ ausgeblendet. „Zuletzt angesehen“ hat diese Einstellung nur in der Darstellung „Karten“; der „Streifen“ lässt sich am Handy immer wischen.
 
 Produkttitel stehen auf Karten immer ganz, auch lange. Preise und Knöpfe einer Reihe bleiben dabei auf einer Linie. Im Warenkorb-Drawer und bei Empfehlungen im Warenkorb enden sehr lange Titel mit „…“. Überschriften und Titel trennen Wörter nur, wenn ein Wort allein nicht in die Zeile passt.
 
@@ -81,6 +83,16 @@ So steuern Sie die Zeilen (gilt für alle vier Stellen):
 | „Optionen für Packungsgrößen“ | Die Werte dieser Optionen erscheinen als Text-Felder, auch wenn sie Farbfelder haben. Alle anderen Optionen zeigen das Farbfeld neben dem Namen, sofern „Farbfelder anzeigen“ an ist und der Wert eins hat. Vorbelegt mit gängigen Namen in fünf Sprachen. | `Größe, Packungsgröße, Inhalt` |
 
 Ohne JavaScript entfallen die Zeilen auf der Karte, und der Knopf führt auf die Produktseite.
+
+### Kürzere Karten am Handy
+
+Mit **„Kürzere Karten am Handy“** (Theme-Einstellungen → „Produktdaten“ → „Produktkarten“) passen mehr Produkte auf einen Bildschirm, ohne dass etwas fehlt:
+
+- Packungsgröße und Preis pro Tag, Portion oder Tasse teilen sich eine Zeile: „100 g … 0,22 € / Tasse“.
+- Der Kaufknopf wird zum Plus neben dem Preis. Er legt die Größe in den Warenkorb, die darüber steht, und zeigt danach einen Haken. Screenreader hören weiter „In den Warenkorb: Produktname“.
+- Knöpfe, die etwas anderes sagen („Im Abo dazu“, „Vorbestellen“, „Optionen wählen“, „Ausverkauft“), behalten Text und eigene Zeile. Dasselbe gilt neben sehr langen Beträgen (ab neun Zeichen, etwa „1.194,00 €“).
+
+Ab 750 px Fensterbreite ändert sich nichts.
 
 ### Kompakte Karten ohne Variantenwahl
 
@@ -173,6 +185,7 @@ Block **„Kollektion: Kopfbereich“** (Standard wie bisher: Text links, Bild r
 | „Textausrichtung“ | Links, mittig oder rechts. |
 | „Höhe“ | „Nach Inhalt“ (Standard) oder Klein / Mittel / Groß – Mindesthöhe von Bild bzw. Kopf je nach Bildschirmhöhe. |
 | „Eigenes Farbschema verwenden“ | Kopf als Fläche im gewählten Schema; beim Hintergrund bestimmt es auch Überlagerung und Textfarbe. |
+| „Beschreibung am Handy“ | **„Eine Zeile mit ‚Mehr‘“** (Standard): Lange Texte stehen in einer Zeile, ein Tipp auf „Mehr“ zeigt sie ganz. So beginnen die Produkte höher. „Ganzer Text“ zeigt alles, „Nicht zeigen“ blendet die Beschreibung am Handy aus. Suchmaschinen und Screenreader finden immer den ganzen Text. |
 
 ### Produktliste
 
@@ -180,13 +193,15 @@ Block **„Kollektion: Produktliste“**:
 
 | Gruppe | Einstellungen |
 |---|---|
-| „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5, Standard 4), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (20 : 21 = 1 : 1,05 als Standard, 1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), „Karten-Detail“, „Preis pro Tag bzw. Portion anzeigen“, „Variantenwahl auf der Karte“, „Gezeigte Variante auf der Karte“ (siehe [Bestimmte Variante zeigen](#bestimmte-variante-zeigen)) |
+| „Darstellung“ | „Spalten auf großen Bildschirmen“ (2–5, Standard 4), „Spalten auf kleinen Bildschirmen“ (1–2), „Bild-Seitenverhältnis“ (20 : 21 = 1 : 1,05 als Standard, 1 : 1, 4 : 5, 9 : 16), „Bildanpassung“ („Feld füllen (zuschneiden)“ oder „Ganzes Bild zeigen“ für freigestellte Produkte), „Karten-Detail“, „Preis pro Tag bzw. Portion anzeigen“, „Variantenwahl auf der Karte“, „Gezeigte Variante auf der Karte“ (siehe [Bestimmte Variante zeigen](#bestimmte-variante-zeigen)), „Kacheln oder Liste am Handy“ |
 | „Filter & Sortierung“ | „Filter anzeigen“, „Filter am Computer“, „Sortierung anzeigen“, „Standard-Sortierung“ |
 | „Seitennavigation“ | „Produkte pro Seite“, „Seitennavigation“ |
 
 Neben einer Filterleiste werden Karten nie schmaler als etwa 200 px; bei wenig Platz zeigt das Raster dann eine Spalte weniger als eingestellt. Der Abstand zwischen den Karten ist 12 px am Handy und 24 px ab 750 px (Stil-Schalter „Luft“ → „Luftig“: etwas mehr).
 
-Am Handy (Liste schmaler als 900 px) stehen die Knöpfe **„Filter“** und **„Sortieren nach“** nebeneinander in einer Zeile zwischen zwei Linien, darunter mittig die Zahl der Produkte; die Zahl aktiver Filter steht als kleines Etikett im Knopf. „Filter“ öffnet die Filter in einem Panel über die ganze Breite. Ab 900 px stehen die Filter als Seitenleiste links, die Zahl links und die Sortierung rechts über der Liste. Filtergruppen klappen mit Plus/Minus auf; jeder Wert ist eine Zeile mit Kästchen, gewählte Werte haben die Auswahlfläche und ein gefülltes Kästchen. Aktive Filter stehen als Chips mit Kreuz über dem Raster.
+Am Handy stehen **„Filter“** und **„Sortieren nach“** in einer Leiste nebeneinander, mit der Zahl der Produkte im Feld „Filter“ („Alle 32“, mit Filtern „14 von 32“). Beide öffnen ein Blatt von unten. Wer weiterscrollt, behält sie: Ist die Leiste aus dem Bild, schweben „Filter“ und „Sortieren“ am unteren Rand mit und gehen am Ende der Liste wieder. Nach einer Wahl steht die neue Liste von oben da. Ab 900 px stehen die Filter als Seitenleiste links, die Zahl links und die Sortierung rechts über der Liste. Filtergruppen klappen mit Plus/Minus auf; jeder Wert ist eine Zeile mit Kästchen, gewählte Werte haben die Auswahlfläche und ein gefülltes Kästchen. Aktive Filter stehen als Chips mit Kreuz über dem Raster.
+
+**Kacheln oder Liste am Handy:** Mit **„Kacheln oder Liste am Handy“** (Standard aus) steht neben der Anzahl ein kleiner Schalter. Als Liste nimmt jedes Produkt eine Zeile ein: kleines Bild, Name, Größe, Reichweite, Preis und Kaufknopf. Das hilft bei vielen Produkten, deren Namen man kennt. Der Shop merkt sich die Wahl für den Besuch, mit Einwilligung in Präferenzen auch für den nächsten. Am Computer bleiben es Kacheln.
 
 **Filter am Computer:** Mit **„Leiste über den Produkten“** (statt „Spalte neben den Produkten“) steht jeder Filter als Knopf in einer Zeile über dem Raster, daneben Anzahl und Sortierung; die Produkte nutzen die ganze Breite. Ein Klick klappt das Feld des Filters auf, ein Klick daneben oder Escape schließt es, und es ist immer nur eins offen. Was nicht in die Zeile passt, steht hinter **„Alle Filter“**: Der Knopf öffnet alle Filter in einem Fenster am Rand. Am Handy ändert sich nichts. Dieselbe Einstellung hat der Block **„Suche: Ergebnisse“**.
 
@@ -252,7 +267,7 @@ Die Chips stehen in einer Zeile, die sich bei vielen Einträgen waagerecht wisch
 | Wert | Wirkung |
 |---|---|
 | „Chips“ (Standard) | Leiste mit Chips, wie oben beschrieben. |
-| „In der Überschrift“ | Die Kollektionen stehen als Überschrift der Seite: die aktuelle groß, die anderen als Liste. Am Computer steht die Liste rechts neben dem Titel, am Handy und Tablet darunter. Der Titel im Kollektionskopf ist dann nur noch für Screenreader da. |
+| „In der Überschrift“ | Die Kollektionen stehen als Überschrift der Seite: die aktuelle groß, die anderen als Liste. Am Computer steht die Liste rechts neben dem Titel, am Tablet darunter; am Handy als eine Reihe von Chips zum Wischen. Der Titel im Kollektionskopf ist dann nur noch für Screenreader da. |
 | „Reiter“ | Karteireiter: Die aktuelle Kollektion geht ohne Kante in die Fläche mit Titel und Beschreibung über, die anderen stehen daneben. Steht die aktuelle Kollektion nicht in der Liste, führt sie die Reihe an; statt „Alle“ trägt der erste Reiter den Namen der übergeordneten Kollektion. Passt zum großen und zum flachen Kopf. |
 
 Für „In der Überschrift“ und „Reiter“ stellen Sie den Block **direkt über „Kollektion: Kopfbereich“**.
@@ -263,9 +278,9 @@ Für „In der Überschrift“ und „Reiter“ stellen Sie den Block **direkt �
 
 ## Kollektionsliste
 
-Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Anzahl Kollektionen“** je Seite). **„Spalten auf kleinen Bildschirmen“**: 2 (Standard) oder 1 für große Kacheln untereinander am Handy. **„Bild-Seitenverhältnis“** (1 : 1, 20 : 21, 4 : 5, 4 : 3, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Der Name steht unten links in der freien Ecke des Fotos, lange Namen zweizeilig und kleiner, sehr lange unter dem Foto. Mit dem Stil-Schalter „Badges am Foto“ → „Bündig in der Ecke“ stehen alle Namen unter dem Foto. Die Zahl der Produkte lesen nur Screenreader vor. Die Kacheln haben wie die Produktkarten einen 1-px-Rand (Stil-Schalter „Karten“ → „Kachel“: ohne Rand).
+Block **„Kollektionsliste“**: Kollektionen als Kacheln; leer gelassen alle Kollektionen mit Produkten. Auf der Seite „Alle Kollektionen“ ist die Liste seitenweise (**„Anzahl Kollektionen“** je Seite). **„Darstellung am Handy“**: „Raster“ (Standard) oder „Wischreihe“, eine Zeile Kacheln zum seitlichen Wischen (siehe [Produktkarten](#produktkarten); auf Seiten mit Seitennavigation immer das Raster). **„Spalten auf kleinen Bildschirmen“** gilt im Raster: 2 (Standard) oder 1 für große Kacheln untereinander am Handy. **„Bild-Seitenverhältnis“** (1 : 1, 20 : 21, 4 : 5, 4 : 3, 3 : 2) und **„Bildanpassung“** („Ganzes Bild zeigen“, Standard – nichts wird abgeschnitten – oder „Feld füllen“). Der Name steht unten links in der freien Ecke des Fotos, lange Namen zweizeilig und kleiner, sehr lange unter dem Foto. Mit dem Stil-Schalter „Badges am Foto“ → „Bündig in der Ecke“ stehen alle Namen unter dem Foto. Die Zahl der Produkte lesen nur Screenreader vor. Die Kacheln haben wie die Produktkarten einen 1-px-Rand (Stil-Schalter „Karten“ → „Kachel“: ohne Rand).
 
-**„Darstellung“ → „Regal“:** Statt Kacheln steht je Kollektion ein Regalbrett: links der Name, daneben bis zu acht Packungen, rechts die Zahl der Produkte. Die ganze Reihe führt zur Kollektion. **„Regale nebeneinander“**: 1 oder 2 (am Handy immer untereinander), **„Größe der Packungen“**: klein, mittel oder groß. Gezeigt werden die ersten Produkte in der Reihenfolge der Kollektion, so viele, wie in die Breite passen. Am schönsten wirkt das mit freigestellten Packungen (PNG oder WebP mit Transparenz); Fotos mit Hintergrund erscheinen als kleine Kacheln. Bei „Regal“ entfallen Spalten, Seitenverhältnis und Bildanpassung.
+**„Darstellung“ → „Regal“:** Statt Kacheln steht je Kollektion ein Regalbrett: links der Name, daneben bis zu acht Packungen, rechts die Zahl der Produkte. Die ganze Reihe führt zur Kollektion. **„Regale nebeneinander“**: 1 oder 2 (am Handy immer untereinander), **„Größe der Packungen“**: klein, mittel oder groß. Gezeigt werden die ersten Produkte in der Reihenfolge der Kollektion, so viele, wie in die Breite passen. Am schönsten wirkt das mit freigestellten Packungen (PNG oder WebP mit Transparenz); Fotos mit Hintergrund erscheinen als kleine Kacheln. Bei „Regal“ entfallen Spalten, Wischreihe, Seitenverhältnis und Bildanpassung.
 
 ## Suchseite
 

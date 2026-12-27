@@ -148,6 +148,7 @@ Das Theme setzt selbst keine Cookies; die Cookies Ihres Shops stammen von Shopif
 | Warenkorb | `refill:cart-last-added`, `refill:cart-drawer` | das zuletzt hinzugefügte Produkt, der letzte Stand des Warenkorb-Fensters | bis der Tab geschlossen wird |
 | Produktseite | `refill:buy-missed` | die Adresse einer Produktseite, auf der „In den Warenkorb“ nicht geklappt hat | bis der Tab geschlossen wird |
 | Kontaktformular | `refill:contact:…` | die eingegebenen Angaben und der Zeitpunkt des Absendens, damit nach einem Fehler nichts verloren geht und die Bestätigung beides zeigen kann; nach dem Absenden gelöscht | bis der Tab geschlossen wird |
+| „Kacheln oder Liste am Handy“ (Kollektion) | `refill-view` | die gewählte Darstellung | mit Einwilligung, bis der Browserspeicher geleert wird; sonst bis der Tab geschlossen wird |
 | Animation | `refill:hero-greeted` | dass die Begrüßung im Aufmacher schon lief | bis der Tab geschlossen wird |
 
 **Einwilligung für „Zuletzt angesehen“:** Das Theme fragt vorher Shopify, ob sich der Shop Vorlieben merken darf. Verlangt Ihr Shop in einem Land eine Einwilligung (Shopify-Admin → **Einstellungen → Kundendatenschutz**), beginnt der Verlauf dort erst nach der Zustimmung im Cookie-Banner. Lehnt jemand ab, löscht das Theme einen vorhandenen Verlauf. Nutzen Sie statt des Banners von Shopify eine App, muss sie die Antwort an Shopify weitergeben (Customer Privacy API); sonst bleibt „Zuletzt angesehen“ in diesen Ländern leer.

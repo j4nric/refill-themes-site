@@ -99,7 +99,19 @@ Make individual items such as “Sale” or “New” stand out. “Menu” bloc
 
 On phones, the menu icon opens a list. The **text** of a menu item goes to its page; the **arrow** next to it opens the submenu as its own level. Each level starts with **“Back”** and the parent's title as a link; Escape also goes back one level. The third level works the same way. Without JavaScript, submenus expand inside the list.
 
-Below 990 px (with a long menu above it too, see [Desktop appearance](#desktop-appearance)), the header shows the menu icon, the logo, **Search** and **Account** as icons and the cart with word and count (below 360 px with icon and count). With the “Shelf” mobile menu, the search field sits in the menu and the icon is dropped. The **account** also appears as a row in the mobile menu; both show only when customer accounts are on and **“Show account”** is turned on. Without a logo image, the store name shrinks on phones until it fits next to the icons; very long names wrap. “Search” opens the quick search with suggestions (without JavaScript, the search page).
+**“Mobile menu”** in the “Menu” block switches between this **“List”** (default) and the **“Shelf”**: there, menu items with subitems become tabs and their subitems become tiles with an image. One tap opens a tab, a second tap closes it. With **“Open the first tab right away”** (off by default), the categories of the first tab are already there when the menu opens. If only one menu item has subitems, its tab is always open.
+
+Below 990 px (with a long menu above it too, see [Desktop appearance](#desktop-appearance)), the header shows the menu icon, the logo, **Search** and **Account** as icons and the cart with word and count (below 360 px with icon and count). With the [bar at the bottom on phones](#bar-at-the-bottom-on-phones), they sit there below 750 px. With the “Shelf” mobile menu, the search field sits in the menu and the icon is dropped. The **account** also appears as a row in the mobile menu; both show only when customer accounts are on and **“Show account”** is turned on. Without a logo image, the store name shrinks on phones until it fits next to the icons; very long names wrap. “Search” opens the quick search with suggestions (without JavaScript, the search page).
+
+### Bar at the bottom on phones
+
+**Theme settings → “Layout” → “Bar at the bottom on phones”** (off by default, on in the Pumice style) puts menu, search, account, and cart at the bottom edge of the screen, as four equally wide fields within reach of the thumb. The bar stays in place while scrolling, even if the header scrolls away. The header then only shows your logo or store name, centered. This applies below a width of 750 px; nothing changes on tablets and computers.
+
+- **What it holds:** everything that is turned on in the header. If you turn off search or account in the “Search, account, cart” block, they are missing here as well. Menu, search, account window, and cart are the same as elsewhere, and the number on the cart keeps counting.
+- **Account:** on phones it then sits at the bottom, in the bar, instead of in the header. It stays visible at all times, as Shopify requires for themes.
+- **Appearance:** colors come from the header's color scheme, corners match your cards and surfaces. On the cart, search, and account pages, the matching field is filled with color.
+- **Other bars:** the sticky buy bar, the compare bar, the bar with “Checkout” in the cart, and the “Back to top” button move above it on their own. The open menu, windows, and the cookie banner cover the bar.
+- **Buttons from apps:** floating buttons, for example for a chat, don't know about the bar and can cover “Cart”. In the app, set a distance of about 90 px from the bottom edge, or hide the button on phones.
 
 ### Images in the mobile menu
 
