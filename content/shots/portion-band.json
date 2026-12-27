@@ -9,7 +9,7 @@
    "file": "de/portion-band-desktop.webp",
    "width": 1600,
    "height": 456,
-   "bytes": 32178,
+   "bytes": 31718,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/portion-band-desktop-800.webp",
    "width": 800,
    "height": 228,
-   "bytes": 14224,
+   "bytes": 14462,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/portion-band.webp",
    "width": 640,
    "height": 182,
-   "bytes": 10930,
+   "bytes": 10838,
    "quality": 80
   },
   "markers": [
@@ -34,7 +34,7 @@
     "y": 20.7,
     "box": [
      75.5,
-     16.9,
+     16.8,
      18.3,
      65.3
     ],

@@ -45,7 +45,7 @@
    "file": "de/bundle-builder-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 63504,
+   "bytes": 63506,
    "quality": 80,
    "how": "block"
   }
@@ -91,7 +91,7 @@
    "file": "en/bundle-builder-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 65250,
+   "bytes": 65246,
    "quality": 80,
    "how": "block"
   }

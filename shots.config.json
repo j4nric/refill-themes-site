@@ -223,6 +223,24 @@
   },
   "metafield-content": {
    "open": true
+  },
+  "breadcrumbs": {
+   "shop": "kessel-und-blatt",
+   "template": "collection.json",
+   "section": "main",
+   "block": "breadcrumbs"
+  },
+  "shelf": {
+   "shop": "nordform",
+   "template": "404.json",
+   "section": "bestseller",
+   "block": "bestseller-shelf"
+  },
+  "product-media": {
+   "shop": "kessel-und-blatt",
+   "template": "product.json",
+   "section": "main",
+   "block": "product-media"
   }
  },
  "prefer": [

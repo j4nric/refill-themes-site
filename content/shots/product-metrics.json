@@ -42,7 +42,7 @@
    "file": "en/product-metrics-desktop.webp",
    "width": 669,
    "height": 592,
-   "bytes": 28190,
+   "bytes": 27714,
    "quality": 80,
    "how": "context"
   },
@@ -50,14 +50,14 @@
    "file": "en/product-metrics-desktop-800.webp",
    "width": 669,
    "height": 592,
-   "bytes": 28190,
+   "bytes": 27714,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-metrics.webp",
    "width": 640,
    "height": 480,
-   "bytes": 23446,
+   "bytes": 23370,
    "quality": 80
   },
   "markers": [],

@@ -9,7 +9,7 @@
    "file": "de/product-rating-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 18590,
+   "bytes": 16650,
    "quality": 80,
    "how": "context"
   },
@@ -17,14 +17,14 @@
    "file": "de/product-rating-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 18590,
+   "bytes": 16650,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-rating.webp",
    "width": 640,
    "height": 480,
-   "bytes": 16276,
+   "bytes": 15810,
    "quality": 80
   },
   "markers": [
@@ -55,7 +55,7 @@
    "file": "en/product-rating-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 18446,
+   "bytes": 16920,
    "quality": 80,
    "how": "context"
   },
@@ -63,14 +63,14 @@
    "file": "en/product-rating-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 18446,
+   "bytes": 16920,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-rating.webp",
    "width": 640,
    "height": 480,
-   "bytes": 15990,
+   "bytes": 15662,
    "quality": 80
   },
   "markers": [

@@ -9,7 +9,7 @@
    "file": "de/delivery-estimate-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 22870,
+   "bytes": 22316,
    "quality": 80,
    "how": "context"
   },
@@ -17,14 +17,14 @@
    "file": "de/delivery-estimate-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 22870,
+   "bytes": 22316,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/delivery-estimate.webp",
    "width": 640,
    "height": 480,
-   "bytes": 18970,
+   "bytes": 18650,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/delivery-estimate-mobile.webp",
    "width": 732,
    "height": 920,
-   "bytes": 26738,
+   "bytes": 26280,
    "quality": 80,
    "how": "context"
   }
@@ -42,7 +42,7 @@
    "file": "en/delivery-estimate-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 20664,
+   "bytes": 19722,
    "quality": 80,
    "how": "context"
   },
@@ -50,14 +50,14 @@
    "file": "en/delivery-estimate-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 20664,
+   "bytes": 19722,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/delivery-estimate.webp",
    "width": 640,
    "height": 480,
-   "bytes": 18866,
+   "bytes": 18070,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/delivery-estimate-mobile.webp",
    "width": 732,
    "height": 920,
-   "bytes": 29062,
+   "bytes": 27622,
    "quality": 80,
    "how": "context"
   }

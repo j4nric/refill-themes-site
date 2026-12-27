@@ -31,8 +31,8 @@
   "mobile": {
    "file": "de/cart-items-mobile.webp",
    "width": 732,
-   "height": 2190,
-   "bytes": 61610,
+   "height": 2156,
+   "bytes": 61586,
    "quality": 80,
    "how": "block"
   }
@@ -64,8 +64,8 @@
   "mobile": {
    "file": "en/cart-items-mobile.webp",
    "width": 732,
-   "height": 2190,
-   "bytes": 59096,
+   "height": 2156,
+   "bytes": 59194,
    "quality": 80,
    "how": "block"
   }

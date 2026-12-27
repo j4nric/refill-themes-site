@@ -9,7 +9,7 @@
    "file": "de/heading-desktop.webp",
    "width": 711,
    "height": 288,
-   "bytes": 8850,
+   "bytes": 9018,
    "quality": 80,
    "how": "block"
   },
@@ -17,24 +17,24 @@
    "file": "de/heading-desktop-800.webp",
    "width": 711,
    "height": 288,
-   "bytes": 8850,
+   "bytes": 9018,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/heading.webp",
    "width": 640,
    "height": 259,
-   "bytes": 8402,
+   "bytes": 8302,
    "quality": 80
   },
   "markers": [
    {
     "setting": "heading",
     "x": 4.2,
-    "y": 21.4,
+    "y": 21.3,
     "box": [
      1.4,
-     15.3,
+     15.2,
      97.1,
      81.4
     ],
@@ -46,7 +46,7 @@
     "y": 6.9,
     "box": [
      1.4,
-     3.8,
+     3.7,
      97.1,
      6.3
     ],

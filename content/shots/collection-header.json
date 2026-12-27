@@ -31,10 +31,10 @@
   "mobile": {
    "file": "de/collection-header-mobile.webp",
    "width": 732,
-   "height": 328,
-   "bytes": 15906,
+   "height": 938,
+   "bytes": 28892,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   }
  },
  "en": {
@@ -64,10 +64,10 @@
   "mobile": {
    "file": "en/collection-header-mobile.webp",
    "width": 732,
-   "height": 328,
-   "bytes": 14632,
+   "height": 938,
+   "bytes": 26678,
    "quality": 80,
-   "how": "block"
+   "how": "context"
   }
  }
 }

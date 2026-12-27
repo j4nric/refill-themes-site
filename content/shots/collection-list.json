@@ -56,8 +56,8 @@
   "mobile": {
    "file": "de/collection-list-mobile.webp",
    "width": 732,
-   "height": 976,
-   "bytes": 51188,
+   "height": 482,
+   "bytes": 20414,
    "quality": 80,
    "how": "block"
   }
@@ -114,8 +114,8 @@
   "mobile": {
    "file": "en/collection-list-mobile.webp",
    "width": 732,
-   "height": 976,
-   "bytes": 50372,
+   "height": 482,
+   "bytes": 19554,
    "quality": 80,
    "how": "block"
   }

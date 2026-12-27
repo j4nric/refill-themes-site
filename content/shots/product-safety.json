@@ -9,7 +9,7 @@
    "file": "de/product-safety-desktop.webp",
    "width": 669,
    "height": 213,
-   "bytes": 6668,
+   "bytes": 6330,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/product-safety-desktop-800.webp",
    "width": 669,
    "height": 213,
-   "bytes": 6668,
+   "bytes": 6330,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-safety.webp",
    "width": 640,
    "height": 204,
-   "bytes": 6218,
+   "bytes": 6550,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/product-safety-mobile.webp",
    "width": 732,
    "height": 376,
-   "bytes": 10992,
+   "bytes": 11080,
    "quality": 80,
    "how": "block"
   }
@@ -42,7 +42,7 @@
    "file": "en/product-safety-desktop.webp",
    "width": 669,
    "height": 213,
-   "bytes": 6236,
+   "bytes": 6180,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/product-safety-desktop-800.webp",
    "width": 669,
    "height": 213,
-   "bytes": 6236,
+   "bytes": 6180,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-safety.webp",
    "width": 640,
    "height": 204,
-   "bytes": 6142,
+   "bytes": 6120,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/product-safety-mobile.webp",
    "width": 732,
    "height": 376,
-   "bytes": 10438,
+   "bytes": 10712,
    "quality": 80,
    "how": "block"
   }

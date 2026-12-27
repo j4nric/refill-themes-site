@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/product-grid-mobile.webp",
    "width": 732,
-   "height": 1962,
-   "bytes": 63966,
+   "height": 1066,
+   "bytes": 26112,
    "quality": 80,
    "how": "block"
   }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/product-grid-mobile.webp",
    "width": 732,
-   "height": 1962,
-   "bytes": 61098,
+   "height": 1066,
+   "bytes": 25746,
    "quality": 80,
    "how": "block"
   }

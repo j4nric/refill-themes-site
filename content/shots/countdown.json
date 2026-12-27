@@ -9,7 +9,7 @@
    "file": "de/countdown-desktop.webp",
    "width": 1360,
    "height": 575,
-   "bytes": 35208,
+   "bytes": 34914,
    "quality": 80,
    "how": "context"
   },
@@ -17,14 +17,14 @@
    "file": "de/countdown-desktop-800.webp",
    "width": 800,
    "height": 338,
-   "bytes": 20042,
+   "bytes": 20030,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/countdown.webp",
    "width": 640,
    "height": 271,
-   "bytes": 14334,
+   "bytes": 14398,
    "quality": 80
   },
   "markers": [
@@ -45,7 +45,7 @@
    "file": "de/countdown-mobile.webp",
    "width": 732,
    "height": 920,
-   "bytes": 43970,
+   "bytes": 43956,
    "quality": 80,
    "how": "context"
   }
@@ -55,7 +55,7 @@
    "file": "en/countdown-desktop.webp",
    "width": 1360,
    "height": 519,
-   "bytes": 31818,
+   "bytes": 31858,
    "quality": 80,
    "how": "context"
   },
@@ -63,14 +63,14 @@
    "file": "en/countdown-desktop-800.webp",
    "width": 800,
    "height": 305,
-   "bytes": 17184,
+   "bytes": 17164,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/countdown.webp",
    "width": 640,
    "height": 244,
-   "bytes": 13360,
+   "bytes": 13372,
    "quality": 80
   },
   "markers": [
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/countdown-mobile.webp",
    "width": 732,
-   "height": 818,
-   "bytes": 38316,
+   "height": 820,
+   "bytes": 39596,
    "quality": 80,
    "how": "context"
   }

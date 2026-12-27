@@ -1,42 +1,42 @@
 {
  "block": "product-media",
- "shop": "nordform",
+ "shop": "kessel-und-blatt",
  "template": "product.json",
  "section": "main",
  "id": "product-media",
  "de": {
   "desktop": {
    "file": "de/product-media-desktop.webp",
-   "width": 734,
-   "height": 1250,
-   "bytes": 24950,
+   "width": 691,
+   "height": 601,
+   "bytes": 13844,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "de/product-media-desktop-800.webp",
-   "width": 734,
-   "height": 625,
-   "bytes": 12874,
+   "width": 691,
+   "height": 601,
+   "bytes": 13844,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/product-media.webp",
    "width": 640,
    "height": 480,
-   "bytes": 8008,
+   "bytes": 9814,
    "quality": 80
   },
   "markers": [
    {
     "setting": "layout",
-    "x": 4.1,
-    "y": 3,
+    "x": 11.7,
+    "y": 4.7,
     "box": [
-     1.4,
-     0.8,
-     97.2,
-     57
+     14.6,
+     1.8,
+     84,
+     96.5
     ],
     "n": 1
    }
@@ -44,8 +44,8 @@
   "mobile": {
    "file": "de/product-media-mobile.webp",
    "width": 732,
-   "height": 732,
-   "bytes": 12846,
+   "height": 876,
+   "bytes": 16812,
    "quality": 80,
    "how": "block"
   }
@@ -53,36 +53,36 @@
  "en": {
   "desktop": {
    "file": "en/product-media-desktop.webp",
-   "width": 734,
-   "height": 1250,
-   "bytes": 24754,
+   "width": 691,
+   "height": 601,
+   "bytes": 13306,
    "quality": 80,
    "how": "block"
   },
   "desktop_small": {
    "file": "en/product-media-desktop-800.webp",
-   "width": 734,
-   "height": 625,
-   "bytes": 12734,
+   "width": 691,
+   "height": 601,
+   "bytes": 13306,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/product-media.webp",
    "width": 640,
    "height": 480,
-   "bytes": 7818,
+   "bytes": 9308,
    "quality": 80
   },
   "markers": [
    {
     "setting": "layout",
-    "x": 4.1,
-    "y": 3,
+    "x": 11.7,
+    "y": 4.7,
     "box": [
-     1.4,
-     0.9,
-     97.2,
-     57
+     14.6,
+     1.8,
+     84,
+     96.5
     ],
     "n": 1
    }
@@ -90,8 +90,8 @@
   "mobile": {
    "file": "en/product-media-mobile.webp",
    "width": 732,
-   "height": 732,
-   "bytes": 12484,
+   "height": 876,
+   "bytes": 15640,
    "quality": 80,
    "how": "block"
   }

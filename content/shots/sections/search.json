@@ -8,7 +8,7 @@
    "file": "de/sections/search-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 72556,
+   "bytes": 72760,
    "quality": 80,
    "how": "section"
   },
@@ -16,14 +16,14 @@
    "file": "de/sections/search-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 30252,
+   "bytes": 30244,
    "quality": 80
   },
   "thumb": {
    "file": "de/sections/thumbs/search.webp",
    "width": 640,
    "height": 480,
-   "bytes": 22154,
+   "bytes": 22142,
    "quality": 80
   },
   "markers": [
@@ -68,7 +68,7 @@
    "file": "de/sections/search-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 83714,
+   "bytes": 84816,
    "quality": 80,
    "how": "section"
   }
@@ -78,7 +78,7 @@
    "file": "en/sections/search-desktop.webp",
    "width": 1581,
    "height": 1250,
-   "bytes": 70336,
+   "bytes": 70452,
    "quality": 80,
    "how": "section"
   },
@@ -86,14 +86,14 @@
    "file": "en/sections/search-desktop-800.webp",
    "width": 800,
    "height": 625,
-   "bytes": 29470,
+   "bytes": 29474,
    "quality": 80
   },
   "thumb": {
    "file": "en/sections/thumbs/search.webp",
    "width": 640,
    "height": 480,
-   "bytes": 21584,
+   "bytes": 21574,
    "quality": 80
   },
   "markers": [
@@ -138,7 +138,7 @@
    "file": "en/sections/search-mobile.webp",
    "width": 780,
    "height": 2800,
-   "bytes": 83760,
+   "bytes": 84946,
    "quality": 80,
    "how": "section"
   }

@@ -130,8 +130,8 @@
   "mobile": {
    "file": "de/sections/footer-mobile.webp",
    "width": 780,
-   "height": 2506,
-   "bytes": 62894,
+   "height": 2250,
+   "bytes": 53588,
    "quality": 80,
    "how": "section"
   }
@@ -263,8 +263,8 @@
   "mobile": {
    "file": "en/sections/footer-mobile.webp",
    "width": 780,
-   "height": 2508,
-   "bytes": 62904,
+   "height": 2250,
+   "bytes": 52460,
    "quality": 80,
    "how": "section"
   }

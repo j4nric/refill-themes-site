@@ -9,7 +9,7 @@
    "file": "de/buy-buttons-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 25480,
+   "bytes": 25220,
    "quality": 80,
    "how": "context"
   },
@@ -17,14 +17,14 @@
    "file": "de/buy-buttons-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 25480,
+   "bytes": 25220,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/buy-buttons.webp",
    "width": 640,
    "height": 480,
-   "bytes": 23032,
+   "bytes": 23008,
    "quality": 80
   },
   "markers": [
@@ -55,7 +55,7 @@
    "file": "en/buy-buttons-desktop.webp",
    "width": 669,
    "height": 575,
-   "bytes": 25200,
+   "bytes": 24302,
    "quality": 80,
    "how": "context"
   },
@@ -63,14 +63,14 @@
    "file": "en/buy-buttons-desktop-800.webp",
    "width": 669,
    "height": 575,
-   "bytes": 25200,
+   "bytes": 24302,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/buy-buttons.webp",
    "width": 640,
    "height": 480,
-   "bytes": 21832,
+   "bytes": 20980,
    "quality": 80
   },
   "markers": [

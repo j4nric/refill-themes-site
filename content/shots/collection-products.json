@@ -27,12 +27,25 @@
    "bytes": 24358,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "end_heading",
+    "x": 24.4,
+    "y": 38.2,
+    "box": [
+     25.8,
+     36.8,
+     14.8,
+     6.9
+    ],
+    "n": 1
+   }
+  ],
   "mobile": {
    "file": "de/collection-products-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 86316,
+   "bytes": 83916,
    "quality": 80,
    "how": "block"
   }
@@ -60,12 +73,25 @@
    "bytes": 23496,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "end_heading",
+    "x": 24.4,
+    "y": 38.2,
+    "box": [
+     25.8,
+     36.8,
+     14.8,
+     6.9
+    ],
+    "n": 1
+   }
+  ],
   "mobile": {
    "file": "en/collection-products-mobile.webp",
    "width": 732,
    "height": 2800,
-   "bytes": 83648,
+   "bytes": 80630,
    "quality": 80,
    "how": "block"
   }

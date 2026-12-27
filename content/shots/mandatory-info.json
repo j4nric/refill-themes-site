@@ -9,7 +9,7 @@
    "file": "de/mandatory-info-desktop.webp",
    "width": 669,
    "height": 715,
-   "bytes": 38072,
+   "bytes": 38162,
    "quality": 80,
    "how": "block"
   },
@@ -17,7 +17,7 @@
    "file": "de/mandatory-info-desktop-800.webp",
    "width": 669,
    "height": 625,
-   "bytes": 35370,
+   "bytes": 35074,
    "quality": 80
   },
   "thumb": {
@@ -42,7 +42,7 @@
    "file": "en/mandatory-info-desktop.webp",
    "width": 669,
    "height": 661,
-   "bytes": 32698,
+   "bytes": 32488,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/mandatory-info-desktop-800.webp",
    "width": 669,
    "height": 625,
-   "bytes": 32648,
+   "bytes": 32486,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/mandatory-info.webp",
    "width": 640,
    "height": 480,
-   "bytes": 24878,
+   "bytes": 24222,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/mandatory-info-mobile.webp",
    "width": 732,
    "height": 1278,
-   "bytes": 56042,
+   "bytes": 56050,
    "quality": 80,
    "how": "block"
   }

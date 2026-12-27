@@ -80,8 +80,8 @@
   "mobile": {
    "file": "de/product-finder-mobile.webp",
    "width": 732,
-   "height": 1642,
-   "bytes": 73978,
+   "height": 1524,
+   "bytes": 70370,
    "quality": 80,
    "how": "block"
   }
@@ -162,8 +162,8 @@
   "mobile": {
    "file": "en/product-finder-mobile.webp",
    "width": 732,
-   "height": 1638,
-   "bytes": 70178,
+   "height": 1520,
+   "bytes": 67694,
    "quality": 80,
    "how": "block"
   }

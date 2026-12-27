@@ -27,7 +27,44 @@
    "bytes": 36920,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "empty_heading",
+    "x": 52.3,
+    "y": 21.9,
+    "box": [
+     53.7,
+     20.5,
+     45.6,
+     7.1
+    ],
+    "n": 1
+   },
+   {
+    "setting": "empty_text",
+    "x": 52.3,
+    "y": 30,
+    "box": [
+     53.7,
+     28.6,
+     45.6,
+     5.2
+    ],
+    "n": 2
+   },
+   {
+    "setting": "last_link_label",
+    "x": 52.3,
+    "y": 40.9,
+    "box": [
+     53.7,
+     39.5,
+     23.9,
+     4.8
+    ],
+    "n": 3
+   }
+  ],
   "mobile": {
    "file": "de/events-mobile.webp",
    "width": 732,
@@ -60,7 +97,44 @@
    "bytes": 35546,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "empty_heading",
+    "x": 52.3,
+    "y": 21.9,
+    "box": [
+     53.7,
+     20.5,
+     45.6,
+     7.1
+    ],
+    "n": 1
+   },
+   {
+    "setting": "empty_text",
+    "x": 52.3,
+    "y": 30,
+    "box": [
+     53.7,
+     28.6,
+     45.6,
+     5.2
+    ],
+    "n": 2
+   },
+   {
+    "setting": "last_link_label",
+    "x": 52.3,
+    "y": 40.9,
+    "box": [
+     53.7,
+     39.5,
+     26,
+     4.8
+    ],
+    "n": 3
+   }
+  ],
   "mobile": {
    "file": "en/events-mobile.webp",
    "width": 732,

@@ -9,7 +9,7 @@
    "file": "de/video-desktop.webp",
    "width": 660,
    "height": 380,
-   "bytes": 5176,
+   "bytes": 5160,
    "quality": 80,
    "how": "block"
   },
@@ -17,14 +17,14 @@
    "file": "de/video-desktop-800.webp",
    "width": 660,
    "height": 380,
-   "bytes": 5176,
+   "bytes": 5160,
    "quality": 80
   },
   "thumb": {
    "file": "de/thumbs/video.webp",
    "width": 640,
    "height": 368,
-   "bytes": 4824,
+   "bytes": 4806,
    "quality": 80
   },
   "markers": [],
@@ -32,7 +32,7 @@
    "file": "de/video-mobile.webp",
    "width": 732,
    "height": 426,
-   "bytes": 6608,
+   "bytes": 6590,
    "quality": 80,
    "how": "block"
   }
@@ -42,7 +42,7 @@
    "file": "en/video-desktop.webp",
    "width": 660,
    "height": 380,
-   "bytes": 5148,
+   "bytes": 5132,
    "quality": 80,
    "how": "block"
   },
@@ -50,14 +50,14 @@
    "file": "en/video-desktop-800.webp",
    "width": 660,
    "height": 380,
-   "bytes": 5148,
+   "bytes": 5132,
    "quality": 80
   },
   "thumb": {
    "file": "en/thumbs/video.webp",
    "width": 640,
    "height": 368,
-   "bytes": 4814,
+   "bytes": 4802,
    "quality": 80
   },
   "markers": [],
@@ -65,7 +65,7 @@
    "file": "en/video-mobile.webp",
    "width": 732,
    "height": 426,
-   "bytes": 6594,
+   "bytes": 6602,
    "quality": 80,
    "how": "block"
   }

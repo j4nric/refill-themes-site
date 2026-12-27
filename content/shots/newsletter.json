@@ -27,7 +27,20 @@
    "bytes": 8614,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "button_label",
+    "x": 85.2,
+    "y": 52.7,
+    "box": [
+     86.7,
+     48.5,
+     12.6,
+     16.1
+    ],
+    "n": 1
+   }
+  ],
   "mobile": {
    "file": "de/newsletter-mobile.webp",
    "width": 732,
@@ -60,7 +73,20 @@
    "bytes": 8228,
    "quality": 80
   },
-  "markers": [],
+  "markers": [
+   {
+    "setting": "button_label",
+    "x": 85.2,
+    "y": 52.4,
+    "box": [
+     86.7,
+     48.2,
+     12.7,
+     16.1
+    ],
+    "n": 1
+   }
+  ],
   "mobile": {
    "file": "en/newsletter-mobile.webp",
    "width": 732,
