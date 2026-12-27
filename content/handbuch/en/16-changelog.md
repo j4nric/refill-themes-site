@@ -27,6 +27,7 @@ First version for the Theme Store. From now on settings and block types are only
 - **Events:** if none is coming up, the last one stays as a look back, next to a sign-up for the next. Set the heading, text, link and customer tags in the block. See [Events](09-product-data.md#events).
 - **Buying without a connection:** if the internet drops, the pack waits at the button and is in the cart once the connection is back, exactly once. There is nothing to set up.
 - **Newsletter signup:** the button has its own label.
+- **Shelf with names:** when sizes have different prices, the tag names the size the price is for, e.g. “€8.90 / 40 g”.
 
 ### December 27, 2026 – Phones, full rows, centered logo
 

@@ -27,6 +27,7 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Termine:** Steht keiner an, bleibt der letzte als Rückblick stehen, daneben trägt man sich für den nächsten ein. Überschrift, Text, Link und Kunden-Tags stellen Sie am Block ein. Siehe [Termine](09-product-data.md#termine).
 - **Kauf ohne Verbindung:** Reißt das Internet ab, wartet die Packung am Knopf und liegt im Warenkorb, sobald die Verbindung wieder steht, genau einmal. Einzustellen gibt es nichts.
 - **Newsletter-Anmeldung:** Der Button hat eine eigene Beschriftung.
+- **Regal mit Namen:** Sind Größen verschieden teuer, steht hinter dem Preis, für welche er gilt, z. B. „8,90 € / 40 g“.
 
 ### 27. Dezember 2026 – Handy, volle Reihen, Logo in der Mitte
 
