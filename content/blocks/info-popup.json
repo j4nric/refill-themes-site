@@ -2,7 +2,7 @@
  "slug": "info-popup",
  "kind": "block",
  "source": "blocks/info-popup.liquid",
- "source_sha1": "a9f3ebfaed46",
+ "source_sha1": "d2e134c9e444",
  "accepts_blocks": false,
  "en": {
   "name": "Info pop-up",
@@ -80,6 +80,12 @@
       "label": "Style",
       "op": "is",
       "value": "Row"
+     },
+     "and",
+     {
+      "setting": "collapsible",
+      "label": "Collapsible",
+      "op": "off"
      }
     ],
     "hidden_by_default": true,
@@ -306,6 +312,12 @@
       "label": "Darstellung",
       "op": "is",
       "value": "Zeile"
+     },
+     "and",
+     {
+      "setting": "collapsible",
+      "label": "Aufklappbar",
+      "op": "off"
      }
     ],
     "hidden_by_default": true,

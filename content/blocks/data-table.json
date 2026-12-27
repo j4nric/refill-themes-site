@@ -2,7 +2,7 @@
  "slug": "data-table",
  "kind": "block",
  "source": "blocks/data-table.liquid",
- "source_sha1": "5aa68d4c107e",
+ "source_sha1": "8f5fda5de535",
  "accepts_blocks": false,
  "en": {
   "name": "Facts table",
@@ -46,6 +46,30 @@
     "id": "heading",
     "label": "Heading",
     "info": "Empty: default of the table type. Text in double square brackets is highlighted, e.g. [[refill]]."
+   },
+   {
+    "type": "select",
+    "id": "heading_tag",
+    "label": "Heading level (SEO)",
+    "default": "h2",
+    "options": [
+     {
+      "value": "h2",
+      "label": "H2 – Section"
+     },
+     {
+      "value": "h3",
+      "label": "H3 – Subsection"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Minor subsection"
+     },
+     {
+      "value": "p",
+      "label": "Normal text"
+     }
+    ]
    },
    {
     "type": "text",
@@ -291,6 +315,30 @@
     "id": "heading",
     "label": "Überschrift",
     "info": "Leer: Standard des Tafeltyps. Text in doppelten eckigen Klammern wird hervorgehoben, z. B. [[nachfüllen]]."
+   },
+   {
+    "type": "select",
+    "id": "heading_tag",
+    "label": "Gliederungsebene (SEO)",
+    "default": "h2",
+    "options": [
+     {
+      "value": "h2",
+      "label": "H2 – Abschnitt"
+     },
+     {
+      "value": "h3",
+      "label": "H3 – Unterpunkt"
+     },
+     {
+      "value": "h4",
+      "label": "H4 – Unter-Unterpunkt"
+     },
+     {
+      "value": "p",
+      "label": "Normaler Text"
+     }
+    ]
    },
    {
     "type": "text",

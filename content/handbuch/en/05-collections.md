@@ -66,7 +66,7 @@ The whole card is a link. To show which card is about to open, it highlights the
 With **“Choose variants on the card”**, shoppers buy straight from the grid without opening the product page:
 
 - Every option with several values appears as a **quiet row** above the button: the option name on the left (e.g. FLAVOR), the selected value next to it, a small edit icon (a pencil over a square) on the right.
-- A click on the row shows the values below it as choices; the icon turns into an ×. Only one row is open at a time. After choosing, the row stays open so shoppers can compare at their leisure; it closes with the × (or Escape on the keyboard). The area behind the icon and the × follows the “Corners” setting (square, slightly rounded or round).
+- A click on the row shows the values below it as choices, or, with “Row in the info box” on desktop, as a strip at the bottom of the image; the product stays visible above it. The icon turns into an ×. Only one row is open at a time. After choosing, the row stays open so shoppers can compare at their leisure; it closes with the × (or Escape on the keyboard). The area behind the icon and the × follows the “Corners” setting (square, slightly rounded or round).
 - Choosing updates the image (variant image), price, compare-at price and unit price. Sold-out or unavailable combinations are struck through.
 - **“Add to cart”** adds exactly the chosen variant and opens the cart. If “Preselect subscription” is on and the variant offers a subscription, the subscription is added; the card then shows the subscription price (one-time price struck through), the price per day at the subscription price and the button “Subscribe”.
 - Products with a single variant have no rows. If a product is only sold as a subscription, the button reads **“Choose options”** and opens quick view.
@@ -228,7 +228,7 @@ Good to know:
 - With a link, the whole tile is clickable. Without heading, text and image it stays hidden in the store; the editor shows a hint.
 - Like the foot of the product cards, the button sits below the tile area, in line with the card feet in the same row.
 - Keep button labels short: in one column on a phone (390 px) about 18 characters fit on one line, e.g. “About subscriptions”. Longer labels wrap.
-- If a 2-column tile lands in the last column of a row, the next product card moves into the gap. On phones, a tile that stands alone in its row is at least half the grid width tall.
+- If a 2-column tile lands in the last column of a row, the next product card moves into the gap. If the rows don't add up on phones with two columns, a 1-column tile spans both there. On phones, a tile that stands alone in its row is at least half the grid width tall.
 
 ## Subcollections
 
@@ -252,7 +252,7 @@ The chips sit in one row that scrolls sideways when there are many (on desktop t
 | Value | Effect |
 |---|---|
 | “Chips” (default) | A bar of chips, as described above. |
-| “In the heading” | The collections sit side by side as the page heading, the current one large. The title in the collection header is then only there for screen readers. |
+| “In the heading” | The collections form the page heading: the current one large, the others as a list. On desktop the list sits to the right of the title, on phones and tablets below it. The title in the collection header is then only there for screen readers. |
 | “Tabs” | Index-card tabs: the current collection opens seamlessly into the area with title and description, the others sit next to it. If the current collection isn't in the list, it comes first; instead of “All”, the first tab shows the name of the parent collection. Works with the large and the compact header. |
 
 For “In the heading” and “Tabs”, place the block **directly above “Collection: header”**.

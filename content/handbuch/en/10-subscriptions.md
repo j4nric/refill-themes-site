@@ -171,7 +171,7 @@ The calculator is a sentence: “At 2 cups per day, one pack lasts 25 days, unti
 
 The starting value is “servings per day” from the product data. The unit in the sentence follows the theme setting **“Serving label”**, e.g. “cups”, “doses” or “applications”.
 
-With **“Collapsible”** the calculator becomes a row in the [data sheet](06-product-page.md#data-sheet-below-the-buy-button): the supply (“45 days”) shows even while it is closed and follows size and usage. The savings calculator can do the same (“saves €27.92”).
+With **“Collapsible”** the calculator becomes a row in the [data sheet](06-product-page.md#data-sheet-below-the-buy-button). The savings calculator can do the same.
 
 Settings: **Heading** (empty: “How long does it last?”), **Text**, **Enter usage per** day or week (default; customers can switch), **Pack in the sentence** (e.g. “one tub” or “one pouch”, also from a metafield; empty: “one pack”), **Input label** (only read by screen readers; empty: automatic), **Recommend matching subscription interval**. Without subscription plans the block only shows how long the pack lasts.
 

@@ -2,7 +2,7 @@
  "slug": "shelf",
  "kind": "block",
  "source": "blocks/shelf.liquid",
- "source_sha1": "f99e42f21aa4",
+ "source_sha1": "fdc33cdb0371",
  "accepts_blocks": true,
  "en": {
   "name": "Shelf",

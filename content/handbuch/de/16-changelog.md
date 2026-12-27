@@ -6,6 +6,48 @@ Versionen nach Semantic Versioning. Ab Version 1.0.0 werden Einstellungen und Bl
 
 Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Typen nur noch ergänzt, nicht mehr umbenannt, entfernt oder in ihrer Bedeutung geändert.
 
+### 27. Dezember 2026 – Volle Reihen, Logo in der Mitte, neu geordnete Seiten
+
+**Bitte prüfen**
+- **„Menü links, Logo mittig“:** Das Logo steht erst in der Mitte, wenn das Menü links daneben in eine Zeile passt. Auf schmaleren Fenstern steht es links. Vorher brachen längere Menüs dort in zwei Zeilen um, und die Kopfzeile wurde höher. Siehe [Kopfzeile und Navigation](04-header.md#darstellung-am-desktop).
+- **Kollektionen mit Aktionskachel:** Am Ende steht keine Reihe mit einem einzelnen Produkt mehr. Es erscheint mit „Mehr laden“, die Anzeige zählt mit.
+- **Aufklapper sind wieder schlicht:** Jede Zeile zeigt nur Titel und Symbol. Ergebnisse, Bezeichnung und Hersteller stehen im Inhalt; die „Kurzantwort“ an FAQ und aufklappbaren Einträgen entfällt.
+- **Mengenfeld:** Wie lange die Menge reicht, steht nur noch mit **„Reichweite im Mengenfeld“** darin (Theme-Einstellungen → „Produktdaten“). Im Stil Pumice ist es aus.
+- **Knopf direkt in einem Abschnitt:** Er ist so breit wie sein Text. Vorher war er so breit wie die Seite; das erreichen Sie weiter mit **„Breite“**.
+- **Kopfzeile auf kleinen iPads und in schmalen Fenstern:** Passt Ihr Menü nicht neben Logo und Aktionen in eine Zeile, steht dort bis höchstens 1.200 px Fensterbreite der Menü-Knopf. Vorher brach das Menü in zwei Zeilen um. Siehe [Kopfzeile](04-header.md#darstellung-am-desktop).
+- **Unterkollektionen „In der Überschrift“:** Am Computer stehen die anderen Kollektionen rechts neben dem Titel statt darunter. Ihre Produkte beginnen dadurch höher.
+- **Seitentitel** von Blog, „Alle Kollektionen“, Produktvergleich und Rechtstexten sind so groß wie auf Ihren anderen Seiten und stehen links.
+
+**Neu**
+- **Vorlagen aller drei Stile:** Startseiten, Produktseiten, „Über uns“ und Abo-Seiten sind kürzer und führen früher zu Produkten. Die Unterschiede der Stile bei Kopfzeile, Karten, Warenkorb und Fuß stehen unter [Stile](02-presets.md#überblick). In bestehenden Shops ändert sich nichts.
+- **Datentabelle:** neue Einstellung **„Ebene der Überschrift“**.
+
+**Behoben**
+- **Zahl am Warenkorb:** Als Blase oder Punkt ist sie auf dem gefüllten Knopf zu sehen, in der Leitfarbe Ihres Shops. Vorher hatte sie die Farbe des Knopfs.
+- **Profil-Skalen auf Produktkarten:** Lange Namen wie „Intensität“ brechen am Handy nicht mehr mitten im Wort, und die Zahl stößt nicht mehr an die Karte daneben.
+- **Soziale Netzwerke** mit Symbol und Namen stehen nebeneinander.
+- **Füllbalken am Handy:** „30 Tage bis zur nächsten Packung“ ist in keiner Sprache mehr angeschnitten.
+- **Etikett-Tafel:** Lange Wörter wie „Magnesiumbisglycinat“ zerteilen am Handy die Bezeichnung nicht mehr.
+- **Regal über die ganze Breite:** Preise brechen auch mit sieben oder acht Packungen nicht um. Am Handy stehen drei Packungen nebeneinander.
+- **Karussell, Steuerung auf den Folien:** Haben die Bilder eine Unterschrift, steht die Steuerung oben und verdeckt sie nicht mehr.
+- **Popup, Schnellansicht und Info-Fenster:** Nur noch der Inhalt scrollt. Kreuz, Rand und Griff stehen fest, auch wenn das iPhone am Ende nachfedert.
+- **Große Überschriften** werden in schmalen Spalten etwas kleiner, statt mitten im Wort umzubrechen.
+- **Produktlisten mit vier oder acht Karten** stehen am Tablet zu viert nebeneinander. Vorher blieb eine Karte allein in der letzten Reihe.
+- **Leerer Warenkorb und Regal mit Studiofotos:** Der Hintergrund des Fotos verdeckt das Preisschild nicht mehr.
+- **Kaufknopf am Handy:** Ist die Reichweite im Mengenfeld an und das Abo gewählt, steht der Knopf unter der Menge über die ganze Breite.
+- **Warenkorb am Handy:** „Gerade hinzugefügt“ liegt beim Scrollen nicht mehr über der Leiste „Rückgängig“.
+- **„Häufig zusammen gekauft“ als Regal:** Die gewählte Größe steht vollständig da, bei Bedarf in zwei Zeilen.
+- **Set zusammenstellen, Zeilen:** Kleine Packungen sind größer zu sehen, in der Liste und in den Plätzen darunter.
+- **Zähler-Leiste mit Zellen:** Die Werte stehen auf einer Höhe, auch wenn eine Beschriftung zwei Zeilen braucht.
+- **Abholung im Geschäft:** Die Zeit steht kurz da („in 1 Stunde“), jetzt auch auf Deutsch, Französisch, Spanisch, Italienisch, Niederländisch und Polnisch.
+- **Terminkalender:** Lange Namen sind ganz zu lesen.
+- **Gutschein an jemand anderen und Passwortseite:** Bezeichnungen stehen wieder über den Feldern, und alle Felder sind gleich breit.
+- **Kategorie-Leiste:** Die aktuelle Kollektion ist am Handy beim Laden ganz zu sehen, auch wenn sie weit hinten steht.
+- **Produktkarten einer Reihe** lesen sich wie eine Tabelle: Größe, Preis pro Einheit, Abo und Preis stehen je auf einer Höhe. Der Grundpreis steht am Handy und auf dem iPad immer unter dem Preis.
+- **Varianten auf der Karte:** Am Computer öffnet sich die Auswahl als Streifen unten am Bild. Das Produkt bleibt zu sehen, während Ihre Kundschaft wählt.
+- **Brecher-Kachel am Handy:** Neben ihr oder neben dem letzten Produkt bleibt kein Platz mehr leer. Gehen die Reihen nicht auf, reicht sie über beide Spalten.
+- **Leerer Warenkorb:** Die Packungen beginnen links unter der Überschrift.
+
 ### 26. Dezember 2026 – Neunzig Verbesserungen an Blöcken und Abschnitten
 
 **Bitte prüfen**
@@ -28,12 +70,10 @@ Erste Version für den Theme Store. Ab jetzt werden Einstellungen und Block-Type
 - **Rechner, die man liest:** „Bei 2 Tassen pro Tag reicht eine Packung 25 Tage.“ Ihre Kunden ändern die Zahl im Satz. Der Ersparnisrechner zeigt eine große Zahl und darunter zwei Balken. Mit „Packung im Satz“ schreiben Sie „eine Dose“ oder „ein Beutel“.
 - **Anwendung, Profil-Skalen, Abo in Schritten und Nachhaltigkeits-Bilanz** sind neu gestaltet: eine Karte statt zwei Tafeln, eine Zeile je Eigenschaft, der Kalender als Hauptsache, die Ersparnis als Lücke im Balken. Ihre Inhalte bleiben, wie sie sind.
 - **Countdown:** Wählen Sie „Zeile“ für eine Restzeit in einer Zeile. Tragen Sie bei „Zahlenfelder“ den Beginn Ihrer Aktion ein, zeigt ein Balken, wie viel Zeit noch bleibt.
-- **Datenblatt unter dem Kaufknopf:** In den Vorlagen folgen auf den Kaufknopf nur noch Zeilen: Lieferung, Siegel, dann alles zum Aufklappen. Reichweiten- und Ersparnisrechner sowie Profil-Skalen haben dafür die Einstellung „Aufklappbar“; das Ergebnis der Rechner steht auch zugeklappt da.
+- **Datenblatt unter dem Kaufknopf:** In den Vorlagen folgen auf den Kaufknopf nur noch Zeilen: Lieferung, Siegel, dann alles zum Aufklappen. Reichweiten- und Ersparnisrechner sowie Profil-Skalen haben dafür die Einstellung „Aufklappbar“.
 - **Lieferung als Liste:** Bestand und Lieferdatum stehen in einer Zeile („Bestand anzeigen“ im Block „Lieferdatum“), darunter Versandkosten, Abholung und „Vergleichen“. Abholung an mehreren Standorten klappt auf.
 - **Versandkosten-Fortschritt:** Auf Produktseiten zählt die gewählte Packung schon mit, mit Größe, Abo und Menge; was im Warenkorb liegt, steht davor.
-- **Kurzantwort:** Einträge in „Aufklappbare Inhalte“ und „FAQ“ können rechts eine kurze Antwort zeigen, auch zugeklappt.
 - **Info-Popup und Gewährleistung:** neue Darstellung „Zeile“; das Info-Popup mit Kurzantwort und auf Wunsch zum Aufklappen statt mit Fenster.
-- **Metafeld-Inhalt:** Kurze Werte bis 24 Zeichen stehen groß in der Zeile, ohne Aufklappen.
 - **Siegel & Zertifikate** sind kleine Schilder in der Form Ihrer Badges.
 - **In bestehenden Shops:** Die Vorlagen bleiben, wie Sie sie eingerichtet haben. Für den neuen Aufbau schalten Sie „Aufklappbar“ ein und ordnen die Blöcke wie im Handbuch unter „Datenblatt unter dem Kaufknopf“.
 - **Karussell:** **„Position der Steuerung“** › „In der Ecke“ setzt die Pfeile in eine freie Ecke der letzten sichtbaren Folie und zeigt Zitate auf Karten mit Namensschild.

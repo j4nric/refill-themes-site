@@ -2,7 +2,7 @@
  "slug": "profile-scales",
  "kind": "block",
  "source": "blocks/profile-scales.liquid",
- "source_sha1": "475dfa350f58",
+ "source_sha1": "281ee799825d",
  "accepts_blocks": true,
  "en": {
   "name": "Profile scales",
@@ -50,7 +50,7 @@
     "type": "checkbox",
     "id": "collapsible",
     "label": "Collapsible",
-    "info": "As a row with a plus, like the product description. Rows of neighboring blocks form one list. Calculators also show their result while closed.",
+    "info": "As a row with a plus, like the product description. Rows of neighboring blocks form one list.",
     "default": false,
     "visible_if": [
      {
@@ -218,7 +218,7 @@
     "type": "checkbox",
     "id": "collapsible",
     "label": "Aufklappbar",
-    "info": "Als Zeile mit Plus wie die Produktbeschreibung. Zeilen benachbarter Blöcke bilden eine Liste. Rechner zeigen ihr Ergebnis auch zugeklappt.",
+    "info": "Als Zeile mit Plus wie die Produktbeschreibung. Zeilen benachbarter Blöcke bilden eine Liste.",
     "default": false,
     "visible_if": [
      {

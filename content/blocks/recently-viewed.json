@@ -2,7 +2,7 @@
  "slug": "recently-viewed",
  "kind": "block",
  "source": "blocks/recently-viewed.liquid",
- "source_sha1": "59d2d61327c3",
+ "source_sha1": "2aea143b5bf2",
  "accepts_blocks": false,
  "en": {
   "name": "Recently viewed",

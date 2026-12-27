@@ -90,6 +90,8 @@ Den Preis pro Tag bzw. Portion rechnet überall dieselbe Formel: Preis ÷ Portio
 
 Für Produkte, die man nicht nach Tagen verbraucht – Tee, Kaffee, Gewürze –, zählt die Reichweite besser in Portionen: **Theme-Einstellungen → „Produktdaten“ → „Reichweite zählen in“** → **„Portionen“** (Standard „Tage“). Dann zeigen alle Stellen, die bisher „Reicht 30 Tage“ zeigten, die Portionen je Packung mit der **„Bezeichnung der Portion“** in der Mehrzahl:
 
+**„Reichweite im Mengenfeld“** (Standard aus) schreibt im Mengenfeld der Produktseite unter die Zahl, wie lange die gewählte Menge reicht, z. B. „50 Tage“ oder „50 Tassen“.
+
 | Stelle | Tage (Standard) | Portionen |
 |---|---|---|
 | Reichweiten-Strich der Produktkarte und Hervorhebung im Mega-Menü | „Reicht · 30 Tage“, Strich voll ab 100 Tagen | „Ergibt · 50 Tassen“, Strich voll ab 100 Portionen |

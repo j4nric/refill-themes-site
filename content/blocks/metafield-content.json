@@ -2,7 +2,7 @@
  "slug": "metafield-content",
  "kind": "block",
  "source": "blocks/metafield-content.liquid",
- "source_sha1": "3ec2bf78399d",
+ "source_sha1": "42d30d24e27b",
  "accepts_blocks": false,
  "en": {
   "name": "Metafield content",
@@ -75,7 +75,7 @@
     "type": "checkbox",
     "id": "collapsible",
     "label": "Collapsible",
-    "info": "Only with a heading. A short value (up to 24 characters) sits in the row right away, with nothing to open.",
+    "info": "Only with a heading.",
     "default": true,
     "visible_if": [
      {
@@ -177,7 +177,7 @@
     "type": "checkbox",
     "id": "collapsible",
     "label": "Aufklappbar",
-    "info": "Nur mit Überschrift. Ein kurzer Wert (bis 24 Zeichen) steht gleich in der Zeile, ohne Aufklappen.",
+    "info": "Nur mit Überschrift.",
     "default": true,
     "visible_if": [
      {

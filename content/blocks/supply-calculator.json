@@ -16,7 +16,7 @@
     "type": "checkbox",
     "id": "collapsible",
     "label": "Collapsible",
-    "info": "As a row with a plus, like the product description. Rows of neighboring blocks form one list. Calculators also show their result while closed.",
+    "info": "As a row with a plus, like the product description. Rows of neighboring blocks form one list.",
     "default": false
    },
    {
@@ -102,7 +102,7 @@
     "type": "checkbox",
     "id": "collapsible",
     "label": "Aufklappbar",
-    "info": "Als Zeile mit Plus wie die Produktbeschreibung. Zeilen benachbarter Blöcke bilden eine Liste. Rechner zeigen ihr Ergebnis auch zugeklappt.",
+    "info": "Als Zeile mit Plus wie die Produktbeschreibung. Zeilen benachbarter Blöcke bilden eine Liste.",
     "default": false
    },
    {

@@ -2,7 +2,7 @@
  "slug": "pickup-availability",
  "kind": "block",
  "source": "blocks/pickup-availability.liquid",
- "source_sha1": "8180b4337d2e",
+ "source_sha1": "bd84fecc99f2",
  "accepts_blocks": false,
  "en": {
   "name": "Pickup availability",

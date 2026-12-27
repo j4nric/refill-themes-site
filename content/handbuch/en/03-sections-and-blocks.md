@@ -208,8 +208,8 @@ The **“Add block”** picker sorts blocks into 15 categories; within a categor
 
 | Block | Purpose |
 |---|---|
-| Collapsible content | Collapsible entries. **“Short answer”** on an entry (optional): one to three words on the right of the row, visible even while it is closed, e.g. “Yes”, “10–15%” or “anytime”; if there is no room next to the heading, it moves below it. **“Only one entry open at a time”** closes the others when one opens (off by default). Also on the landing page without a header. |
-| FAQ | Collapsible questions and answers, with structured data for search engines. Here, too, every question has an optional **“Short answer”**. “Heading level (SEO)” and **“Size”** of the heading (six steps, as in the other blocks; “Extra large” suits question groups on the FAQ page) and “Anchor” can be set; hidden in the store without questions. |
+| Collapsible content | Collapsible entries. **“Only one entry open at a time”** closes the others when one opens (off by default). Also on the landing page without a header. |
+| FAQ | Collapsible questions and answers, with structured data for search engines. “Heading level (SEO)” and **“Size”** of the heading (six steps, as in the other blocks; “Extra large” suits question groups on the FAQ page) and “Anchor” can be set; hidden in the store without questions. |
 | Topic list | Frame for several “FAQ” or “Collapsible content” blocks. A list of topics sits on the left, the questions in one column on the right. The list is built from the headings of the blocks inside; a click jumps to the topic. From 800 px width it stays in place while scrolling and shows the topic being read; on mobile it sits above the questions. It appears from two topics. You can also place other blocks between the questions, e.g. an image or a button. |
 | Tabs | Content in tabs; a tab can be connected to a product metafield and hold further blocks. **“Bottom spacing”** per tab: space below the content and between further blocks, e.g. before a product grid (default Medium). |
 | Info pop-up / Info pop-up: table / Info pop-up: dosage table / Info pop-up: size chart | A link, a button or a row with a short answer opens a window with content from text, a page or a product metafield – a size chart, for example. Replaces size chart apps. See [Product page](06-product-page.md#info-pop-up-size-chart-and-dosage-table). |
@@ -275,7 +275,7 @@ The three product categories show data of the current product and only work on p
 | Often bought together | The product on the page plus up to three add-ons with checkboxes, a total and “Add all”. See [Product page](06-product-page.md#often-bought-together). |
 | Free shipping progress | Bar with “€12.50 to free shipping”; on product pages the selected pack already counts, on other pages only the cart. The threshold comes from Theme settings → “Cart” → **“Free shipping threshold”**; with `0` the block doesn’t appear. Set up the shipping rate itself in Shopify, see [Cart and checkout](07-cart-and-checkout.md#progress-bar-with-tiers). |
 | Compare checkbox | Adds the product to the product comparison. See [Collections](05-collections.md#product-comparison). |
-| Supply calculator | Works out how long a pack lasts and suggests the matching subscription interval. With “Collapsible” a row that shows the result even while closed. See [Subscriptions](10-subscriptions.md#supply-calculator-how-long-does-it-last). |
+| Supply calculator | Works out how long a pack lasts and suggests the matching subscription interval. With “Collapsible” a row in the list of collapsibles. See [Subscriptions](10-subscriptions.md#supply-calculator-how-long-does-it-last). |
 | Savings calculator | Shows how much the subscription saves compared to one-time purchases. “Collapsible” as with the supply calculator. See [Subscriptions](10-subscriptions.md#savings-calculator). |
 
 ### Product: content

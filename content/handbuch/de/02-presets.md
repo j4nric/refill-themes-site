@@ -16,12 +16,17 @@ Refill gibt es in drei Stilen. Alle drei nutzen denselben Code, dieselben Blöck
 | „Stil eigener Badges“ | „Neutral“ | „Leitfarbe“ | „Neutral“ |
 | Pflichtangaben: „Produktart“ | „Nahrungsergänzung“ | „Lebensmittel (z. B. Kaffee, Tee, Gewürze)“ | „Kosmetik“ |
 | Datentafel: „Tafeltyp“ | „Nahrungsergänzung (Menge · % NRV)“ | „Eigene Spalten“ | „Zusammensetzung (Bestandteil · Anteil oder Funktion)“ |
-| Kopfzeile | Linie unten, Ankündigung in Tinte, im Mega-Menü ein hervorgehobenes Produkt als gelbes Feld, Warenkorb als dunkles Feld mit Anzahl | Versalien mit weitem Abstand, Untermenü gleitet auf, Suche klappt in der Leiste aus, Globus, klebt immer | Linie unten, Ankündigung in Tannengrün, Menüpunkte als Pillen, Untermenü nach Inhalt mit Bildkacheln, Suche, Konto und Warenkorb als Text |
+| Kopfzeile | Linie unten, Ankündigung in Tinte, im Mega-Menü ein hervorgehobenes Produkt als gelbes Feld, der Abo-Punkt im Menü fett, Warenkorb als dunkles Feld mit gelber Zahl | Logo in der Mitte (bei langen Menüs erst auf breiten Fenstern), „Sale“ gestrichelt unterstrichen, Untermenü mit Bildkacheln, Suche klappt in der Leiste aus, klebt immer; am Handy Menü als Liste | Linie unten, Ankündigung in Tannengrün, Menüpunkte als Pillen, „Sale“ unterstrichen, Untermenü nach Inhalt mit Bildkacheln, Suchfeld, Konto und Warenkorb als Symbole |
 | Produktgalerie | Raster | Slider mit Vorschaubildern links | Mosaik |
 | Kollektion | 4 Spalten, 20 : 21, Kopf mit Anzahl ohne Bild, gelbe Brecher-Kachel nach Produkt 5 | 4 Spalten, 20 : 21, Kopf mit Anzahl ohne Bild, Unterkollektionen aus dem Hauptmenü, ockerfarbene Brecher-Kachel nach Produkt 5 | 4 Spalten, 20 : 21, Kopf mit Anzahl ohne Bild, Unterkollektionen aus dem Hauptmenü, mintfarbene Brecher-Kachel nach Produkt 5 |
 | Produktkarten beim Überfahren | Zoom mit Bewegung zur Maus, Fuß der Karte in der Leitfarbe | Zweites Bild, kein Zoom | Leichter Zoom |
-| „Vergleichen“ auf Produktkarten | aus (Vergleich über die Produktseite und die Seite „Vergleich“) | aus (wie Refill) | aus (wie Refill) |
-| Warenkorb nach dem Hinzufügen | „Seitenleiste“ | „Seitenleiste“ | „Seitenleiste“ |
+| „Vergleichen“ auf Produktkarten | an | aus (Vergleich über die Produktseite und die Seite „Vergleich“) | aus (wie Mortar) |
+| Produktkarten zeigen | Reichweite am Bild | Reichweite am Bild, Geschmacksprofil als Skala | Reichweite unter dem Titel |
+| „Reichweite im Mengenfeld“ | an | an | aus |
+| Warenkorb nach dem Hinzufügen | „Seitenleiste“ | „Hinweis“ (kurze Meldung; der Warenkorb-Knopf öffnet weiter die Seitenleiste) | „Seitenleiste“ |
+| Fußzeile | Shopname groß unten, soziale Netzwerke als Namen | Shopname groß oben, soziale Netzwerke mit Symbol und Namen | Shopname groß unten, schlichte Überschriften, soziale Netzwerke als Symbole |
+| „Aufklapper-Symbol“ | „Plus / Minus“ | „Pfeil“ | „Plus / Minus“ |
+| Text-Buttons | „Text mit Pfeil“ | „Text mit Pfeil“ | „Getönte Fläche“ |
 | Animation | Handschrift „Schnitt – hart und schnell“: Flächen stehen mit Schnitt da, der Inhalt wird hineingestellt, Überschriften zeilenweise aus der Kante, Karten mit Schnitt; Seitenwechsel blendet über | Handschrift „Ruhig“: Flächen und Karten heben sich an, Buttons geben beim Drücken nach | Handschrift „Weich“: Bilder zuerst, Text aus kurzer Maske, Seitenwechsel steigt auf |
 
 Alle Werte lassen sich nachträglich ändern. Die Begriffe stehen unter **Theme-Einstellungen → „Produktdaten“**, Produktart und Tafeltyp in den Blöcken **„Pflichtangaben“** und **„Datentafel“** der Produktvorlage, Kopfzeile in [Kopfzeile und Navigation](04-header.md), Karten und Kollektion in [Kollektionen und Produktkarten](05-collections.md), Galerie in [Produktseite](06-product-page.md), Animation in [Animation](08-animation.md).

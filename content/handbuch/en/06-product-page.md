@@ -27,7 +27,7 @@ Below follow the “Facts table and ingredients” and “Routine with products�
 
 ### Data sheet below the buy button
 
-In the templates, only rows follow the buy button. Your customers find every detail in the same place, and the result shows on the right even while a row is closed:
+In the templates, only rows follow the buy button. Your customers find every detail in the same place:
 
 1. **Delivery:** stock status with delivery date, shipping costs, pickup, “Compare”.
 2. **Badges** as small tags.
@@ -37,10 +37,9 @@ These blocks have settings for it:
 
 | Block | Setting | Effect |
 |---|---|---|
-| Supply calculator, Savings calculator, Profile scales | **“Collapsible”**, “Open by default” | The block becomes a row. The calculators show their result in the title (“45 days”, “saves €27.92”); it follows pack size, purchase option and usage. |
+| Supply calculator, Savings calculator, Profile scales | **“Collapsible”**, “Open by default” | The block becomes a row in the list of collapsibles. |
 | Info pop-up | **“Style” “Row”** with **“Short answer”** and **“Collapsible”** | see [Info pop-up](#info-pop-up-size-chart-and-dosage-table) |
 | Legal guarantee (EU) | **“Style” “Row”** | last row with an arrow; the window stays the same |
-| Mandatory information, Product safety | – | While closed, the designation and the manufacturer’s name appear quietly next to the title if there is room. |
 
 Blocks placed directly below each other share their lines and read as one list, even if they differ. The heavy line sits only above the first collapsible. Another block in between (such as “Badges and certificates”) separates the lists. Rows your customers have opened stay open when they change size or purchase option.
 

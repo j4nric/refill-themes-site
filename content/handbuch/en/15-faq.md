@@ -38,7 +38,7 @@ Section → **“Visibility”** → “Mobile only (below 750 px)” or “Desk
 
 ## How do I center the logo?
 
-“Header” section → **“Layout”** → “Menu left, logo centered”. It applies from a window width of 990 px and suits short menus with about four items; longer ones wrap to two lines. See [Header and navigation](04-header.md#desktop-appearance).
+“Header” section → **“Layout”** → “Menu left, logo centered”. The logo is centered as soon as the menu fits beside it on one line; with longer menus, that takes a wider window. See [Header and navigation](04-header.md#desktop-appearance).
 
 ## How do I make product rows swipeable on phones?
 

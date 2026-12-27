@@ -6,6 +6,48 @@ Versions follow semantic versioning. From version 1.0.0 on, settings and block t
 
 First version for the Theme Store. From now on settings and block types are only added, never renamed, removed or changed in meaning.
 
+### December 27, 2026 – Full rows, centered logo, reorganized pages
+
+**Please check**
+- **Collapsibles are plain again:** each row shows only its title and icon. Results, designation and manufacturer are inside; the “Short answer” on FAQ entries and collapsible entries is gone.
+- **Quantity field:** how long the quantity lasts now only shows with **“Reach in the quantity field”** (Theme settings → “Product data”). In the Pumice style it is off.
+- **“Menu left, logo centered”:** the logo is centered only once the menu fits beside it on one line. On narrower windows it sits on the left. Before, longer menus wrapped to two lines there and the header got taller. See [Header and navigation](04-header.md#desktop-appearance).
+- **Collections with a promo tile:** the last row no longer holds a single product. It appears with “Load more”, and the count follows.
+- **Button placed directly in a section:** it is as wide as its text. It used to be as wide as the page; you still get that with **“Width”**.
+- **Header on small iPads and in narrow windows:** if your menu does not fit beside the logo and actions on one line, the menu button takes its place up to a window width of 1,200 px at most. Before, the menu wrapped to two lines. See [Header](04-header.md#desktop-appearance).
+- **Subcollections “In the heading”:** on desktop, the other collections sit to the right of the title instead of below it. Your products start higher up as a result.
+- **Page titles** of the blog, “All collections”, product comparison and policies are as large as on your other pages and sit on the left.
+
+**New**
+- **Templates of all three styles:** home pages, product pages, “About” and subscription pages are shorter and lead to products sooner. [Theme styles](02-presets.md#overview) lists how the styles differ in header, cards, cart and footer. Existing stores don’t change.
+- **Data table:** new setting **“Heading level”**.
+
+**Fixed**
+- **Cart count:** as a bubble or dot it is now visible on the filled button, in your store’s lead color. It used to have the color of the button.
+- **Profile scales on product cards:** long names such as “Intensity” no longer break in the middle of the word on phones, and the number no longer touches the card next to it.
+- **Social networks** with icon and name sit side by side.
+- **Fill bar on phones:** “30 days until the next pack” is no longer cut off in any language.
+- **Facts label:** long words such as “Magnesium bisglycinate” no longer break up the label on phones.
+- **Full-width shelf:** prices no longer wrap with seven or eight packs. On phones, three packs sit side by side.
+- **Carousel with controls on the slides:** if images have a caption, the controls move to the top and no longer cover it.
+- **Pop-up, quick view and info window:** only the content scrolls now. The close button, border and handle stay put, even when the iPhone bounces at the end.
+- **Large headings** shrink a little in narrow columns instead of breaking in the middle of a word.
+- **Product lists with four or eight cards** show four side by side on tablets. Before, one card was left alone in the last row.
+- **Empty cart and shelf with studio photos:** the photo's background no longer covers the price tag.
+- **Buy button on phones:** with supply shown in the quantity field and a subscription selected, the button sits below the quantity at full width.
+- **Cart on phones:** “Just added” no longer covers the “Undo” bar while scrolling.
+- **“Frequently bought together” as a shelf:** the chosen size is shown in full, on two lines if needed.
+- **Set builder, rows:** small packs are shown larger, in the list and in the slots below it.
+- **Counter bar with cells:** the values line up, even when one label needs two lines.
+- **In-store pickup:** the time is short (“in 1 hour”), now also in German, French, Spanish, Italian, Dutch and Polish.
+- **Event calendar:** long names can be read in full.
+- **Gift card for someone else and password page:** labels are back above the fields, and all fields have the same width.
+- **Category bar:** on phones, the current collection is fully visible on load, even if it sits far back in the row.
+- **Product cards in a row** read like a table: size, price per unit, subscription and price each line up. On phones and tablets the unit price always sits below the price.
+- **Variants on the card:** on desktop, the choices open as a strip at the bottom of the image. The product stays visible while your customers choose.
+- **Promo tile on phones:** no empty space remains next to it or next to the last product. If the rows don't add up, it spans both columns.
+- **Empty cart:** the packs start on the left, below the heading.
+
 ### December 26, 2026 – Ninety improvements to blocks and sections
 
 **Please check**
@@ -28,12 +70,10 @@ First version for the Theme Store. From now on settings and block types are only
 - **Calculators you can read:** “At 2 cups per day, one pack lasts 25 days.” Your customers change the number inside the sentence. The savings calculator shows one large number with two bars below it. With “Pack in the sentence” you write “one tub” or “one pouch”.
 - **Usage, profile scales, subscription in steps and the sustainability balance** have a new look: one card instead of two panels, one row per property, the schedule first, the saving as a gap in the bar. Your content stays as it is.
 - **Countdown:** Choose “Row” to show the time left in a single row. Enter the start of your offer with “Number boxes”, and a bar shows how much time is left.
-- **Data sheet below the buy button:** in the templates, only rows follow the buy button: delivery, badges, then everything that opens. The supply and savings calculators and the profile scales have a “Collapsible” setting for this; the calculators show their result even while closed.
+- **Data sheet below the buy button:** in the templates, only rows follow the buy button: delivery, badges, then everything that opens. The supply and savings calculators and the profile scales have a “Collapsible” setting for this.
 - **Delivery as a list:** stock status and delivery date share one row (“Show stock status” in the “Delivery date” block), followed by shipping costs, pickup, and “Compare”. Pickup at several locations opens a list.
 - **Free shipping progress:** on product pages, the selected pack already counts, with size, subscription, and quantity; what is in the cart appears in front of it.
-- **Short answer:** entries in “Collapsible content” and “FAQ” can show a short answer on the right, even while closed.
 - **Info pop-up and legal guarantee:** new “Row” style; the info pop-up comes with a short answer and can open in place instead of in a window.
-- **Metafield content:** short values up to 24 characters appear large in the row, with nothing to open.
 - **Badges and certificates** are small tags in the shape of your badges.
 - **In existing stores:** your templates stay as you set them up. For the new layout, turn on “Collapsible” and arrange the blocks as described in the docs under “Data sheet below the buy button”.
 - **Carousel:** **“Controls position”** › “In the corner” puts the arrows into a free corner of the last visible slide and shows quotes on cards with a name tag.

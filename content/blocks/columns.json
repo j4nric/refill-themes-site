@@ -2,7 +2,7 @@
  "slug": "columns",
  "kind": "block",
  "source": "blocks/columns.liquid",
- "source_sha1": "7224eaec9589",
+ "source_sha1": "4abb441dddc3",
  "accepts_blocks": true,
  "en": {
   "name": "Columns",

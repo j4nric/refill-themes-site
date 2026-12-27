@@ -38,7 +38,7 @@ Abschnitt → **„Sichtbarkeit“** → „Nur Handy (unter 750 px)“ bzw. „
 
 ## Wie zentriere ich das Logo?
 
-Abschnitt „Kopfzeile“ → **„Anordnung“** → „Menü links, Logo mittig“. Das gilt ab 990 px Fensterbreite und passt für kurze Menüs mit etwa vier Punkten; längere brechen in zwei Zeilen um. Siehe [Kopfzeile und Navigation](04-header.md#darstellung-am-desktop).
+Abschnitt „Kopfzeile“ → **„Anordnung“** → „Menü links, Logo mittig“. Das Logo steht in der Mitte, sobald das Menü links daneben in eine Zeile passt; mit längeren Menüs erst auf breiteren Fenstern. Siehe [Kopfzeile und Navigation](04-header.md#darstellung-am-desktop).
 
 ## Wie mache ich Produktreihen am Handy wischbar?
 

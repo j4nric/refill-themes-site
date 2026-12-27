@@ -27,7 +27,7 @@ Darunter folgen die Abschnitte „Datentafel und Inhaltsstoffe“, „Routine mi
 
 ### Datenblatt unter dem Kaufknopf
 
-Nach dem Kaufknopf kommen in den Vorlagen nur noch Zeilen. So findet Ihre Kundschaft jede Angabe an derselben Stelle, und das Ergebnis steht auch zugeklappt am rechten Rand:
+Nach dem Kaufknopf kommen in den Vorlagen nur noch Zeilen. So findet Ihre Kundschaft jede Angabe an derselben Stelle:
 
 1. **Lieferung:** Bestand mit Lieferdatum, Versandkosten, Abholung, „Vergleichen“.
 2. **Siegel** als kleine Schilder.
@@ -37,10 +37,9 @@ Diese Blöcke lassen sich dafür einstellen:
 
 | Block | Einstellung | Wirkung |
 |---|---|---|
-| Reichweitenrechner, Ersparnisrechner, Profil-Skalen | **„Aufklappbar“**, „Standardmäßig geöffnet“ | Der Block wird eine Zeile. Die Rechner zeigen ihr Ergebnis im Titel („45 Tage“, „spart 27,92 €“), es folgt Packungsgröße, Kaufart und Verbrauch. |
+| Reichweitenrechner, Ersparnisrechner, Profil-Skalen | **„Aufklappbar“**, „Standardmäßig geöffnet“ | Der Block wird eine Zeile in der Liste der Aufklapper. |
 | Info-Popup | **„Darstellung“ „Zeile“** mit **„Kurzantwort“** und **„Aufklappbar“** | siehe [Info-Popup](#info-popup-größen-und-dosiertabelle) |
 | Gewährleistung (EU) | **„Darstellung“ „Zeile“** | letzte Zeile mit Pfeil; das Fenster bleibt gleich |
-| Pflichtangaben, Produktsicherheit | – | Zugeklappt stehen Bezeichnung und Herstellername leise daneben, solange Platz ist. |
 
 Blöcke, die direkt untereinander stehen, teilen sich ihre Linien und wirken wie eine Liste, auch wenn sie verschieden sind. Die starke Linie steht nur über dem ersten Aufklapper. Ein anderer Block dazwischen (z. B. „Siegel & Zertifikate“) trennt die Listen. Was Kunden aufgeklappt haben, bleibt offen, wenn sie Größe oder Kaufart wechseln.
 
@@ -242,7 +241,7 @@ Ein Link, ein Button oder eine Zeile öffnet ein Fenster mit Zusatzinformationen
 | „Beschriftung“, „Überschrift im Fenster“ | Text des Links und Überschrift im Fenster (leer = Beschriftung). |
 | „Darstellung“ | „Textlink“, „Button“ oder „Zeile“; „Icon zeigen“. |
 | „Kurzantwort“ | nur bei „Zeile“: Antwort am rechten Rand, z. B. „100 g ergeben etwa 50 Tassen“. Die ganze Zeile öffnet das Fenster. Ohne Fensterinhalt ist sie nur Text. Ist der Inhalt selbst ein kurzer Satz (bis 48 Zeichen) und die Kurzantwort leer, steht er gleich als Antwort da. Je Produkt verschieden: das Feld mit einem Metafeld verbinden, z. B. `custom.usage_short` (Einzeiliger Text) mit „4 Kapseln am Tag“. |
-| „Aufklappbar“ | nur bei „Zeile“: Der Inhalt klappt in der Zeile auf statt in einem Fenster; die Zeile gehört dann zu den Aufklappern darüber und darunter. |
+| „Aufklappbar“ | nur bei „Zeile“: Der Inhalt klappt in der Zeile auf statt in einem Fenster; die Zeile gehört dann zu den Aufklappern darüber und darunter und zeigt nur die Beschriftung, keine Kurzantwort. |
 | „Quelle“ | „Text“, „Seite“ oder „Produkt-Metafeld“. |
 | „Text“ | nur bei Quelle „Text“: formatierter Text ohne Tabellen. |
 | „Seite“ | Shopify-Seite, deren Inhalt im Fenster erscheint. |

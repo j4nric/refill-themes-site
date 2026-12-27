@@ -171,7 +171,7 @@ Der Rechner ist ein Satz: „Bei 2 Tassen pro Tag reicht eine Packung 25 Tage, b
 
 Der Startwert ist „Portionen pro Tag“ aus den Produktdaten. Die Einheit im Satz folgt der Theme-Einstellung **„Bezeichnung der Portion“**, z. B. „Tassen“, „Dosen“ oder „Anwendungen“.
 
-Mit **„Aufklappbar“** wird der Rechner eine Zeile im [Datenblatt](06-product-page.md#datenblatt-unter-dem-kaufknopf): Die Reichweite („45 Tage“) steht auch zugeklappt da und folgt Größe und Verbrauch. Der Ersparnisrechner kann dasselbe („spart 27,92 €“).
+Mit **„Aufklappbar“** wird der Rechner eine Zeile im [Datenblatt](06-product-page.md#datenblatt-unter-dem-kaufknopf). Der Ersparnisrechner kann dasselbe.
 
 Einstellungen: **Überschrift** (leer: „Wie lange reicht das?“), **Text**, **Verbrauch eingeben pro** Tag oder Woche (Voreinstellung, Kunden können wechseln), **Packung im Satz** (z. B. „eine Dose“ oder „ein Beutel“, auch aus einem Metafeld; leer: „eine Packung“), **Bezeichnung des Eingabefelds** (liest nur der Screenreader vor; leer: automatisch), **Passendes Abo-Intervall empfehlen**. Ohne Abo-Pläne zeigt der Block nur die Reichweite.
 

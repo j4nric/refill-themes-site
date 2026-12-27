@@ -90,6 +90,8 @@ The price per day or serving uses the same formula everywhere: price ÷ servings
 
 For products that are not used up by the day – tea, coffee, spices – supply reads better in servings: **Theme settings → “Product data” → “Count reach in”** → **“Servings”** (default “Days”). Every place that showed “Lasts 30 days” then shows the servings per pack, named after **“Serving label”** in the plural:
 
+**“Reach in the quantity field”** (off by default) shows how long the chosen quantity lasts, below the number in the quantity field of the product page, e.g. “50 days” or “50 cups”.
+
 | Place | Days (default) | Servings |
 |---|---|---|
 | Supply bar on product cards and the mega menu feature | “Lasts · 30 days”, bar full from 100 days | “Makes · 50 cups”, bar full from 100 servings |

@@ -2,7 +2,7 @@
  "slug": "header",
  "kind": "section",
  "source": "sections/header.liquid",
- "source_sha1": "c9166cfe4987",
+ "source_sha1": "467f2aadeec2",
  "accepts_blocks": true,
  "en": {
   "name": "Header",
@@ -24,7 +24,7 @@
     "type": "select",
     "id": "layout",
     "label": "Layout",
-    "info": "“Logo left, menu next to it” (default): logo, menu and, on the right, search, account and cart. “Logo left, menu centered”: the menu sits in the middle of the bar; if the actions on the right need more room than the logo, it moves toward the logo. “Menu left, logo centered”: the logo sits exactly in the middle and the menu gets about half the bar. This suits short menus with about four items; longer ones wrap to two lines, and the expanded search field is narrower. The layout applies from a window width of 990 px; below that the header stays unchanged.",
+    "info": "“Logo left, menu next to it” (default): logo, menu and, on the right, search, account and cart. “Logo left, menu centered”: the menu sits in the middle of the bar; if the actions on the right need more room than the logo, it moves toward the logo. “Menu left, logo centered”: the logo sits exactly in the middle and the menu gets about half the bar. This applies as soon as the menu fits there on one line: always with four short items, with six from a window width of about 1,200 to 1,450 px, depending on their length. Below that, the logo sits on the left. The expanded search field is narrower. The layout applies from a window width of 990 px; below that the header stays unchanged.",
     "default": "logo_start",
     "options": [
      {
@@ -278,7 +278,7 @@
     "type": "select",
     "id": "layout",
     "label": "Anordnung",
-    "info": "„Logo links, Menü daneben“ (Standard): Logo, Menü und rechts Suche, Konto, Warenkorb. „Logo links, Menü mittig“: Das Menü steht in der Mitte der Leiste; brauchen die Aktionen rechts mehr Platz als das Logo, rückt es zum Logo. „Menü links, Logo mittig“: Das Logo steht genau in der Mitte, dem Menü bleibt etwa die halbe Leiste. Das passt für kurze Menüs mit etwa vier Punkten; längere brechen in zwei Zeilen um, und das ausgeklappte Suchfeld ist schmaler. Die Anordnung gilt ab 990 px Fensterbreite; darunter bleibt die Kopfzeile unverändert.",
+    "info": "„Logo links, Menü daneben“ (Standard): Logo, Menü und rechts Suche, Konto, Warenkorb. „Logo links, Menü mittig“: Das Menü steht in der Mitte der Leiste; brauchen die Aktionen rechts mehr Platz als das Logo, rückt es zum Logo. „Menü links, Logo mittig“: Das Logo steht genau in der Mitte, dem Menü bleibt etwa die halbe Leiste. Das gilt, sobald das Menü dort in eine Zeile passt: mit vier kurzen Punkten immer, mit sechs je nach Länge ab etwa 1.200 bis 1.450 px Fensterbreite. Darunter steht das Logo links. Das ausgeklappte Suchfeld ist schmaler. Die Anordnung gilt ab 990 px Fensterbreite; darunter bleibt die Kopfzeile unverändert.",
     "default": "logo_start",
     "options": [
      {
@@ -635,7 +635,7 @@
    "slug": "_header-menu",
    "kind": "block",
    "source": "blocks/_header-menu.liquid",
-   "source_sha1": "eb246641a890",
+   "source_sha1": "dd0f09d26b2f",
    "accepts_blocks": true,
    "en": {
     "name": "Menu",
@@ -2503,7 +2503,7 @@
    "slug": "_header-actions",
    "kind": "block",
    "source": "blocks/_header-actions.liquid",
-   "source_sha1": "010c3dee381c",
+   "source_sha1": "d846b91794ab",
    "accepts_blocks": false,
    "en": {
     "name": "Search, account, cart",

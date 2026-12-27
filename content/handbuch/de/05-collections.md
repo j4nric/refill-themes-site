@@ -66,7 +66,7 @@ Die ganze Karte ist ein Link. Damit sichtbar ist, welche Karte gleich geöffnet 
 Mit **„Varianten auf der Karte wählen“** kaufen Kundinnen und Kunden direkt aus der Liste, ohne die Produktseite zu öffnen:
 
 - Jede Option mit mehreren Werten erscheint als **ruhige Zeile** über dem Knopf: links der Optionsname (z. B. GESCHMACK), daneben der gewählte Wert, rechts ein kleines Bearbeiten-Symbol (Stift über einem Quadrat).
-- Ein Klick auf die Zeile zeigt die Werte darunter als Auswahlfelder; das Symbol wird zum ×. Es ist immer nur eine Zeile offen. Nach der Wahl bleibt die Zeile offen, damit man in Ruhe vergleichen kann; geschlossen wird sie mit dem × (oder per Tastatur mit Escape). Die Fläche hinter Symbol und × folgt der Einstellung „Ecken“ (eckig, leicht gerundet oder rund).
+- Ein Klick auf die Zeile zeigt die Werte darunter als Auswahlfelder, bei „Zeile in der Infobox“ am Computer als Streifen unten am Bild; das Produkt bleibt darüber zu sehen. Das Symbol wird zum ×. Es ist immer nur eine Zeile offen. Nach der Wahl bleibt die Zeile offen, damit man in Ruhe vergleichen kann; geschlossen wird sie mit dem × (oder per Tastatur mit Escape). Die Fläche hinter Symbol und × folgt der Einstellung „Ecken“ (eckig, leicht gerundet oder rund).
 - Die Auswahl wechselt Bild (Variantenbild), Preis, Streichpreis und Grundpreis. Ausverkaufte oder nicht vorhandene Kombinationen sind durchgestrichen.
 - **„In den Warenkorb“** legt genau die gewählte Variante in den Warenkorb, der sich danach öffnet. Ist „Abo vorauswählen“ aktiv und bietet die Variante ein Abo, kommt das Abo mit; die Karte zeigt dann den Abo-Preis (Einmalpreis durchgestrichen), den Preis pro Tag zum Abo-Preis und den Knopf „Im Abo dazu“.
 - Produkte mit nur einer Variante haben keine Zeilen. Gibt es ein Produkt nur im Abo, heißt der Knopf **„Optionen wählen“** und öffnet die Schnellansicht.
@@ -228,7 +228,7 @@ Gut zu wissen:
 - Mit Link ist die ganze Kachel klickbar. Ohne Überschrift, Text und Bild bleibt sie im Shop unsichtbar; im Editor erscheint ein Hinweis.
 - Der Knopf steht wie der Fuß der Produktkarten unter der Fläche, auf einer Linie mit den Füßen der Karten in derselben Reihe.
 - Kurze Knopftexte wählen: In einer Spalte am Handy (390 px) passen rund 18 Zeichen in eine Zeile, z. B. „Mehr zum Abo“. Längere Texte brechen um.
-- Fällt eine Kachel mit 2 Spalten in die letzte Spalte einer Reihe, rückt die nächste Produktkarte in die Lücke. Am Handy hat eine Kachel, die allein in ihrer Reihe steht, mindestens die halbe Rasterbreite als Höhe.
+- Fällt eine Kachel mit 2 Spalten in die letzte Spalte einer Reihe, rückt die nächste Produktkarte in die Lücke. Gehen die Reihen am Handy mit zwei Spalten nicht auf, reicht eine Kachel mit 1 Spalte dort über beide. Am Handy hat eine Kachel, die allein in ihrer Reihe steht, mindestens die halbe Rasterbreite als Höhe.
 
 ## Unterkollektionen
 
@@ -252,7 +252,7 @@ Die Chips stehen in einer Zeile, die sich bei vielen Einträgen waagerecht wisch
 | Wert | Wirkung |
 |---|---|
 | „Chips“ (Standard) | Leiste mit Chips, wie oben beschrieben. |
-| „In der Überschrift“ | Die Kollektionen stehen nebeneinander als Überschrift der Seite, die aktuelle groß. Der Titel im Kollektionskopf ist dann nur noch für Screenreader da. |
+| „In der Überschrift“ | Die Kollektionen stehen als Überschrift der Seite: die aktuelle groß, die anderen als Liste. Am Computer steht die Liste rechts neben dem Titel, am Handy und Tablet darunter. Der Titel im Kollektionskopf ist dann nur noch für Screenreader da. |
 | „Reiter“ | Karteireiter: Die aktuelle Kollektion geht ohne Kante in die Fläche mit Titel und Beschreibung über, die anderen stehen daneben. Steht die aktuelle Kollektion nicht in der Liste, führt sie die Reihe an; statt „Alle“ trägt der erste Reiter den Namen der übergeordneten Kollektion. Passt zum großen und zum flachen Kopf. |
 
 Für „In der Überschrift“ und „Reiter“ stellen Sie den Block **direkt über „Kollektion: Kopfbereich“**.

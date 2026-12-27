@@ -16,12 +16,17 @@ Refill comes in three styles. All three share the same code, blocks and metafiel
 | “Custom badge style” | “Neutral” | “Lead color” | “Neutral” |
 | Mandatory information: “Product type” | “Food supplement” | “Food (e.g. coffee, tea, spices)” | “Cosmetics” |
 | Facts table: “Table type” | “Supplements (amount · % NRV)” | “Custom columns” | “Composition (ingredient · share or function)” |
-| Header | Rule below, announcement bar in ink, a featured product as a yellow field in the mega menu, cart as a dark field with the count | Small uppercase with wide spacing, submenu slides down, search expands in the bar, globe icon, always sticky | Rule below, announcement bar in fir green, pill-shaped menu items, content-width submenu with image tiles, search, account and cart as text |
+| Header | Rule below, announcement bar in ink, a featured product as a yellow field in the mega menu, the subscription item in bold, cart as a dark field with a yellow count | Logo centered (with long menus only on wide windows), “Sale” with a dashed underline, submenu with image tiles, search expands in the bar, always sticky; list menu on phones | Rule below, announcement bar in fir green, pill-shaped menu items, “Sale” underlined, content-width submenu with image tiles, search field, account and cart as icons |
 | Product gallery | Grid | Slider with thumbnails on the left | Mosaic |
 | Collection | 4 columns, 20 : 21, header with product count and no image, yellow promo tile after product 5 | 4 columns, 20 : 21, header with product count and no image, subcollections from the main menu, ochre promo tile after product 5 | 4 columns, 20 : 21, header with product count and no image, subcollections from the main menu, mint promo tile after product 5 |
 | Product cards on hover | Zoom that follows the mouse, card footer in the lead color | Second image, no zoom | Subtle zoom |
-| “Compare” on product cards | Off (compare from the product page and the “Compare” page) | Off (like Refill) | Off (like Refill) |
-| Cart after adding | “Drawer” | “Drawer” | “Drawer” |
+| “Compare” on product cards | On | Off (compare from the product page and the “Compare” page) | Off (like Mortar) |
+| Product cards show | Reach bar on the image | Reach bar on the image, flavor profile as a scale | Reach bar below the title |
+| “Reach in the quantity field” | on | on | off |
+| Cart after adding | “Drawer” | “Notification” (a short message; the cart button still opens the drawer) | “Drawer” |
+| Footer | Large shop name at the bottom, social networks as names | Large shop name at the top, social networks with icon and name | Large shop name at the bottom, plain headings, social networks as icons |
+| “Disclosure icon” | “Plus / minus” | “Chevron” | “Plus / minus” |
+| Text buttons | “Text with arrow” | “Text with arrow” | “Tinted fill” |
 | Animation | Motion character “Cut – sharp and fast”: surfaces appear with a cut and their content is set in, headings slide out of an edge line by line, cards appear with a cut; pages crossfade | Motion character “Calm”: surfaces and cards lift, buttons give when pressed | Motion character “Soft”: images first, text from a short mask, pages rise |
 
 You can change all of these later. The terms are in **Theme settings → “Product data”**; product type and table type are in the **“Mandatory information”** and **“Facts table”** blocks of the product template. The header is covered in [Header and navigation](04-header.md), cards and collections in [Collections and product cards](05-collections.md), the gallery in [Product page](06-product-page.md) and animation in [Animation](08-animation.md).
